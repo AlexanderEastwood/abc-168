@@ -4,6 +4,8 @@ Can one discard the Weyl curvature from the [single-observer experiment](edge.md
 
 We require a smooth regular first arrival as in the [wavefront proof](edge.md), ideal data on both sides, and a non-diagonal angle. These include all the allowed compact examples. Choosing a comoving observer is an extra preparation condition. The ratios use ever smaller quantities near the front. This is an exact limit in the model and can be extremely sensitive to noise.
 
+A [generalization](drift.md) drops the comoving assumption, allows motion in the angular directions and recovers a possibly nonzero cosmological constant.
+
 ## 1. What to record
 
 Use proper time $s$, velocity $T$ and first contact $s_*$. Recover $\bar Q=\ell^2 Q$ with $\ell^2=\gamma/\sigma$ using $K=\gamma/(\kappa\sigma^2)$ from the pre-contact history as in [the previous construction](edge.md#1-the-observers-construction). No value of $\ell$ is needed for that step.

@@ -1,0 +1,2 @@
+PASS 36 direct Ricci, angular inverse and twist checks
+PASS 279 equal volume rates and opposite shear checks
