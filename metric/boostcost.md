@@ -143,7 +143,7 @@ It has success probability at least $p$. The residual filter $M$ taking this acc
 
 The first inequality follows from $`(I-M)(M-rI)\ge0`$, the second from $`[(1+r)m-2r]^2\ge0`$. Trace distance between pure states is the square root of one minus squared overlap and cannot increase on discarding the purification. This proves the second optimum.
 
-For $`r<1`$ the record-sensitive error is strictly larger since $`(\sqrt2+r)^2>(1+r)^2`$. At $p=1$ the reference-optimal choice keeps the unitary part of the singular value decomposition alone. The qubit-only optimum uses damping. Thus keeping track of **which inputs were accepted** changes the best physical prescription.
+For $`r<1`$ the record-sensitive error is strictly larger since $`(\sqrt2+r)^2>(1+r)^2`$. At $p=1$ the reference-optimal choice keeps the unitary part of the singular value decomposition alone. The qubit-only optimum uses damping. The distinction between classical and quantum records matters for deciding which devices are optimal.
 
 **What if arbitrary quantum references are tested?** The optimum then fixes the successful map on the span of any strong and weak singular vectors, for $p>q^2$. Equality in the classical lower bound already forces $`p_0=1,p_1=p`$. Take the pure joint input $`\sqrt{1-x}\,|0,0\rangle+\sqrt x\,|1,1\rangle`$ with $y=1/(1+r)$. The accepted and target reference populations on label 1 are $y$ and $1-y$. Testing just the label already achieves the full allowed distance.
 
@@ -154,6 +154,41 @@ For a Hermitian traceless difference, a projector attaining the positive trace-d
 ```
 
 Taking the indicated matrix element in a Kraus expansion saturates Cauchy-Schwarz since the two output columns across all Kraus operators have total squared norms one and $p$. Hence each Kraus operator sends $`|0\rangle`$ to $`a_i|0\rangle`$ and $`|1\rangle`$ to $`a_i\sqrt p\,|1\rangle`$ for the same $`a_i`$, with $`\sum_i|a_i|^2=1`$. In two dimensions this fixes the whole success operation to the undamped filter. In higher dimensions we have made no assertion of uniqueness on intermediate singular spaces. The argument uses an entangled input for rigidity, although the optimal error itself needs only a classical flag for its lower bound.
+
+**The surprise with a classical notebook.** The best qubit-only device in Section 2 is *also* optimal for all classical references. The error increases but the optimal device need not change. The undamped filter and the damped one both attain the optimum. This contrasts with the rigidity just proved for quantum references.
+
+To prove it, first apply the filter $`\mathrm{diag}(1,\sqrt p)`$ and use the distribution of the labels conditioned on that success. The damped channel acts directly on this ensemble. The target applies $`\mathrm{diag}(1,r)`$, normalizing over the entire ensemble. Let $u$ be its mean population on 1 and set
+
+```math
+ c=1-(1-r^2)u,\qquad A=1/c-1,\qquad B=1-r^2/c,\qquad E=(1-r)/(1+r).
+```
+
+In particular $A(1-u)=Bu$. For each classical label let $y$ be its population on 1 and $z$ its coherence. The difference block per unit weight is
+
+```math
+ \begin{pmatrix}
+ -A(1-y)+\gamma y & (b-r/c)z\\
+ (b-r/c)\bar z & (B-\gamma)y
+ \end{pmatrix},
+```
+
+where $`b,\gamma`$ are those of Section 2. The trace norm of a Hermitian two-by-two matrix is the larger of the absolute trace and the eigenvalue gap. The trace here is $By-A(1-y)$, and the gap squared is at most
+
+```math
+ [A(1-y)+(B-2\gamma)y]^2+4(b-r/c)^2y(1-y).
+```
+
+Bound the norm by $U(1-y)+Vy$. It suffices by expanding its square and comparing coefficients that
+
+```math
+ U\ge A,\qquad V\ge\max(B,|B-2\gamma|),\qquad
+ UV-A(B-2\gamma)\ge 2(b-r/c)^2.
+```
+
+* If $`B\ge\gamma`$, take $V=B$ and $U=A+2(1-r/c)^2/B$. The third inequality reduces to $`(1-r/c)^2+\gamma A\ge(b-r/c)^2`$. Their difference is $`(1-b)(1+b-2r)/c\ge0`$. The mean bound is $U(1-u)+Vu=2E$ by substitution.
+* If $`B<\gamma`$, take $`U=A+2\gamma`$ and $`V=2\gamma-B`$. The third inequality reduces to $`(A+\gamma)(2\gamma-B)\ge(b-r/c)^2`$. Subtraction gives exactly $`2\gamma(r^2/c-b^2)`$, since $`(b-r)^2=\gamma(1-r^2)`$. This is positive by the case condition. The mean bound is $`2\gamma\le2E`$.
+
+The joint trace norm is the mean of the block norms. Dividing by two proves the assertion. Thus the classical and full quantum tests have the same optimal value but different sets of optimal operations.
 
 ## 4. Joint controls and a protected subspace
 

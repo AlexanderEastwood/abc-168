@@ -102,6 +102,35 @@ def check_four():
     print("400 aligned tetrahedra: coherence feasibility and matched errors")
 
 
+def check_classical():
+    s = Quad(0,1)
+    counts = [0, 0]
+    for j in range(1,14):
+        r = Q(j,14)
+        b = (1+s*r)/(s+r)
+        gamma = 1-b*b
+        assert (b-r)**2==gamma*(1-r*r)
+        E = (1-r)/(1+r)
+        for i in range(101):
+            u = Q(i,100)
+            c = 1-(1-r*r)*u
+            A,B = 1/c-1,1-r*r/c
+            assert A*(1-u)==B*u
+            if (gamma-B).positive():
+                U,V = A+2*gamma, 2*gamma-B
+                assert U*(1-u)+V*u==2*gamma
+                assert (A+gamma)*(2*gamma-B)-(b-r/c)**2==2*gamma*(r*r/c-b*b)
+                counts[1]+=1
+            else:
+                U,V = A+2*(1-r/c)**2/B,B
+                assert U*(1-u)+V*u==2*E
+                counts[0]+=1
+            slack = U*V-A*(B-2*gamma)-2*(b-r/c)**2
+            assert slack==0 or slack.positive()
+    assert all(counts)
+    print("Classical record block bounds in two cases:", *counts)
+
+
 def check_clipping():
     count = 0
     for a,b,c,d in product(range(1,6),repeat=4):
@@ -140,5 +169,6 @@ def check_singlets():
 if __name__ == "__main__":
     check_qubit()
     check_four()
+    check_classical()
     check_clipping()
     check_singlets()
