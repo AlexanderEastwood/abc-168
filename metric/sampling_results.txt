@@ -1,0 +1,3 @@
+PASS exact order-five contact, determinant and strict positivity
+PASS 12 derivative and branch checks
+PASS 128 scale, gap and linearized exclusion checks

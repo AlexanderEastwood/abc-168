@@ -1,0 +1,2 @@
+PASS 40 leading determinant coefficients and 24 logarithmic residues
+PASS 90 projector recurrences and determinant evolutions

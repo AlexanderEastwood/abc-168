@@ -42,11 +42,13 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 **Can the shape be derived?** For [one compact class of preparations](metric/closed.md), an ambiguity between different associated settings forces the image to be a Clifford torus. The field equations still leave the winding number open. In the Clifford model [one family of light rays](metric/geodesic.md) permits a twisting alternative. A [test on curvature](metric/criterion.md) detects the condition on open sets.
 
+**How much symmetry is too much?** Two commuting translations along the setting fibers are [impossible under a causality and growth condition](metric/fibers.md), including periodic geometries of the stated kind. With all coefficients varying along one setting axis, even a [small patch is impossible](metric/transverse.md).
+
 **Which symmetries actually follow?** If two different Clifford angles solve the equations on the same spacetime and one family of light fronts follows constant settings, [the warped form is forced](metric/null.md) at zero or positive cosmological constant. The compact twisting solutions show why the light-front condition matters.
 
 **Moving sideways makes two arriving waves distinguishable.** With a fixed calibration, one observer can recover [the incoming shear profile](metric/pulse.md). A sideways component of velocity allows [two waves arriving together](metric/both.md) to be separated on a short interval, with both polarizations. With a bound on the first derivative of the shear, the best worst-case error scales as the square root of the measurement error. At rest, exchanging the sides can give identical measurements.
 
-**Nine timed curvature measurements suffice** in the unperturbed [twisting or warped family](metric/nine.md). One falling observer can recover the normalized mass and twist without knowing the couplings or initial velocity. This is a finite, noiseless result.
+**[Eight sampling times suffice, and six can fail](metric/sampling.md)** in the unperturbed [twisting or warped family](metric/nine.md). One falling observer can recover the normalized mass and twist from eleven numbers without knowing the couplings or initial velocity. Accuracy deteriorates near zero twist.
 
 **Even matching the initial spatial metric and overall expansion leaves two geometries.** Two [compact twisting solutions](metric/nut.md) with identical detector histories differ in how fast each direction expands. In the separate [pulse experiment](metric/drift.md) one freely falling observer can recover the angle relative to the shear, both effective couplings and the background constants, even with unknown initial velocity and cosmological constant.
 

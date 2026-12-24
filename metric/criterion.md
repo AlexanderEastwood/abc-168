@@ -65,4 +65,6 @@ For the final implication apply [the twisting calculation](geodesic.md#3-the-rem
 
 This does not show that criterion 1 holds for every scalar strain solution. It identifies exactly what a counterexample to the local geodesic classification must violate on some open set.
 
+See the restrictions on [two commuting fiber symmetries](fibers.md) and [variation along a single setting axis](transverse.md).
+
 Run `python3 -I -B metric/check_criterion.py` for [tests of the curvature identity and null operators](check_criterion.py) and the [recorded results](criterion_results.txt).
