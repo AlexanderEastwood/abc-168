@@ -1,4 +1,4 @@
-"""Reproduce all ten sets of checks and verify the diagram offline."""
+"""Reproduce the studies and verify the diagram offline."""
 import difflib
 from pathlib import Path
 import subprocess
@@ -19,6 +19,7 @@ CASES = (
     ('reference/check_reference.py', 'results.txt'),
     ('gauge/check_gauge.py', 'results.txt'),
     ('joint/check_joint.py', 'results.txt'),
+    ('geometry/check_geometry.py', 'results.txt'),
 )
 
 def main():

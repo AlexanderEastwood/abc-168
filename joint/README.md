@@ -116,6 +116,8 @@ $$
 
 The trace sum is $-4\,dx^1\wedge dx^2\wedge dx^3\wedge dx^4$. Even this commuting example is excluded. Adding arbitrary independent connections or a new ambient dynamics changes the model. The 12 loop generators alone give no independent Yang–Mills fields, kinetic terms, couplings, chiral matter or gravity.
 
+The [dynamical geometry study](../geometry/README.md) changes the ambient comparison rule and asks which parts of this obstruction survive.
+
 ## Reproduction
 
 Run **python3 joint/check_joint.py** from the repository root. The [output](results.txt) includes joint orbit counts, exact real ranks of 12, 4 and 9 for the paired and separate curvature spans, all 495 basis quadruples for the trace identity, the counterexample, and the [interference checks](interferometer.md). There are 33 quadruples for which the two nonzero terms cancel. The general statements follow from the arguments above.

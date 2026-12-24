@@ -4,6 +4,13 @@
 
 This is an exploratory, AI-assisted research note with reproducible checks. The 168-state candidate was known before these tests were designed. The results are conditional mathematical statements. They carry no claim of experimental confirmation, peer review or priority.
 
+## Can a changing geometry lift the curvature restriction?
+
+**At one point, yes. Across a whole region, a restriction survives in the simplest metric model.** Let the detector's five internal states have a varying positive inner product as well as a moving division into two bands. Under a specified comparison law the [pointwise theorem and its limit](geometry/README.md) give two complementary results.
+
+* All 72 real curvature components can be prescribed at a point, even on solutions of a chosen wave equation. An [exact integer calculation](geometry/check_geometry.py) certifies the key rank.
+* Across a region one of the apparent setting variables is invisible to the connection. A count of derivatives rules out generic field profiles. This model presupposes spacetime and its linear waves are scalars.
+
 ## What if the detector moves too?
 
 **A joint measurement can respect the full symmetry and keep information in correlations.** The distinction is familiar from a double slit. When the paths leave distinguishable records, the interference disappears from the unsorted counts even if the detector is never read. The phase can survive in the combined state. In the ABC model a second issue arises because the symmetry itself can rotate one scale into another. With a completely symmetric detector and readout there is no absolute scale signal.
@@ -65,7 +72,7 @@ Use Python 3.9 or later with the standard library. Run from the repository root 
 python3 verify.py
 ```
 
-The runner executes ten studies, compares their output with the committed results and checks that the diagram matches its generator. Exact checks cover the finite actions, partitions, commutants, comparison measurement, curvature ranks and trace identity. Numerical checks include response rates, actuator amplitudes and products of moving projectors. No network, account or external data are needed.
+The runner executes each study, compares its output with the committed results and checks that the diagram matches its generator. Exact checks cover the finite actions, partitions, commutants, comparison measurement, curvature ranks and trace identity. Numerical checks include response rates, actuator amplitudes and products of moving projectors. No network, account or external data are needed.
 
 For an independent worksheet in Maxima, start in the repository root and run
 

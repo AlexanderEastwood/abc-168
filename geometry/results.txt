@@ -1,0 +1,6 @@
+Metric example: two matching fine rotations, trace-square sum -4
+Certified zero curvature in all 72 real coordinates
+Exact derivative columns 144 rank mod 101 72
+Order 47 derivative count: at most 11995153 versus 11995200
+Wave solutions, order 5: at most 5748 versus 6048
+PASS
