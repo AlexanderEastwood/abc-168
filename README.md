@@ -108,11 +108,17 @@ Suppose we encode records as pure quantum states and allow different labels to o
 
 If the auxiliary system [can move independently of the record](metric/approx.md), the same signs can be corrected in four dimensions for this example. That system has no obligation to follow the 512 labels. This distinction matters when interpreting any proposed minimum.
 
+### Can we get the wires back?
+
+The equilateral layout takes 4.5 units of weighted wire length per independent sign record. In large batches, converting the shared labels back to independent pairwise wires can [recover at most 4 units](metric/return.md). Try the Line preset in the [explorer](docs/index.html) to see where the gap disappears. These are costs of exact tensor conversions.
+
+A [quantum preparation test](metric/filter.md) asks how often those algebraic maps could succeed. With independent pair sources and no messages during preparation, the probability of producing a perfect coherent label for ten independent records is at most **one in 32,768**. This restriction concerns the quantum preparation protocol.
+
 ### Can sharing costs reveal the shape of a detector?
 
 Imagine turning three sensors together and measuring the cost of sharing one bit. In the [calibrated spectral model](metric/flat.md), average the cost over all orientations. If it reaches half the triangle’s straight-line perimeter in calibrated units, [one triangle fixes the cost between every pair of settings](metric/costsphere.md#what-a-single-rotating-triangle-can-certify-without-pair-symmetry). The settings then bound a flat five-dimensional ball in the space of information costs. A lower reading can stay constant while individual distances change. The result describes the detector. It leaves the dynamics of spacetime open.
 
-**What could a finite test miss?** After 100 perfectly matching three-sensor readings, a [hidden deformation](metric/sharp.md#1-an-error-that-a-finite-experiment-can-miss) can still change a distance by 0.025 in unit calibration, even if each test was chosen in response to earlier results. The [forward-move construction](metric/orbitcost.md) approximates the rotation average while returning all 168 records to their starting values. The guaranteed word lengths are very large.
+**What could a finite test miss?** After 100 perfectly matching three-sensor readings, a [hidden deformation](metric/sharp.md#1-an-error-that-a-finite-experiment-can-miss) can still change a distance by 0.025 in unit calibration, even if each test was chosen in response to earlier results. The [forward-move construction](metric/orbitcost.md) approximates the rotation average while returning all 168 records to their starting values. The guaranteed word lengths are very large. With freely chosen settings, a [matching upper bound](metric/mesh.md) shows that halving the worst undetected error takes roughly four times as many exact measurements in the scaling law.
 
 ### Where the same matrix appears in a wave equation
 

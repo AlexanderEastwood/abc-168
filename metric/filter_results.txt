@@ -1,0 +1,7 @@
+Labels 2 accepted terms 2 probability 1/2048
+Labels 3 accepted terms 3 probability 3/4096
+Labels 8 accepted terms 8 probability 1/512
+Labels 16 accepted terms 16 probability 1/256
+Labels 24 accepted terms 24 probability 3/512
+Labels 32 accepted terms 32 probability 1/128
+Capacity and success exponent inequalities verified for 1 to 1024 records.

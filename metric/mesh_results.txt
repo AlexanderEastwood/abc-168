@@ -1,0 +1,3 @@
+Grid m = 4: 2560 cells, 2882 directions, 235961 distinct queries.
+One cap misses the whole grid. Halving its slope hides a polar error of 1/256.
+Barycentric, angular and variance inequalities: 600 numerical cases on all ten faces.

@@ -56,6 +56,10 @@ A [second-moment calculation](metric/arrows.md) gives a signed area detectable a
 
 [Near equality](metric/meanprobe.md) controls the relative root mean square error at every angle. [Worst-case error](metric/sharp.md) admits a power $1/6$ bound and a hidden-cap example rules out powers above $1/3$. A [fixed-depth construction](metric/orbitcost.md) approximates any rotation with forward moves while restoring all 168 records. The proof covers designed words and gives no mixing time for random ones.
 
+[Exact wire recovery](metric/return.md) gives the optimum split for every triangle, even if the stations may borrow and return an auxiliary tensor. [Quantum filters](metric/filter.md) have a sharp success exponent with independent pair sources and no messages during preparation.
+
+[How many exact measurements suffice?](metric/mesh.md) With freely chosen pair probes the worst undetected error scales as the inverse square root of the budget. Perfect agreement also forces an exact flat inner ball in the extension.
+
 ## Does gravity emerge?
 
 [Allowing rotation of the detector relative to the spatial axes](metric/noncommuting.md) gives a ten-variable Hessian test for extra exact solutions. It detects every nonzero analytic correction built from the two stated commutator invariants, including examples invisible to diagonal histories and formal perturbations.

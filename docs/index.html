@@ -271,6 +271,18 @@ footer .muted{font-weight:400}
 #station-c .puck{fill:#b9401a}
 #station-c .target{fill:transparent}
 #station-c:focus-visible .handle,#station-c:hover .handle{stroke:var(--ink);stroke-dasharray:none}
+.wire .switch{grid-template-columns:.78fr .73fr 1.54fr 1fr}
+.wire .caption{margin:.6rem 0 1rem}
+.wire .caption p{font-size:.82rem}
+.wire .metric-grid small{font:500 .81rem/1.55 var(--sans);color:var(--ink)}
+.wire .metric-grid small b{font-family:var(--mono)}
+.roundtrip{margin-top:1rem}
+.return-legend{display:flex;justify-content:space-between;gap:.25rem;flex-wrap:wrap;font-size:.79rem;color:var(--deep)}
+.return-legend strong{font:600 .85rem var(--mono)}
+.return-legend span+span{color:#a83916}
+.return-bar{background:repeating-linear-gradient(120deg,#dd6a43 0 4px,#f4b499 4px 6px);border-radius:.25rem;height:.8rem;margin-top:.38rem;overflow:hidden;print-color-adjust:exact}
+#wire-credit{height:100%;background:var(--teal);width:88.888889%}
+@media(max-width:380px){.return-legend{font-size:.75rem}.return-legend strong{font-size:.8rem}}
 #wire-perim{font-family:var(--mono);font-size:.95em;color:var(--deep)}
 @media(max-width:380px){nav a{font-size:.70rem}}
 </style>
@@ -437,13 +449,29 @@ footer .muted{font-weight:400}
     <div class="copy">
       <div class="eyebrow"><span>04</span> Arithmetic tensor geometry</div>
       <h2 id="wire-heading">How far must a label <em>travel?</em></h2>
-      <p>Imagine three stations that need the same label. Each station then applies its own move. In arithmetic tensor geometry (ATG), the cost of sharing that label depends on the distances between stations.</p>
-      <p><strong>Cost = half the perimeter × log₂(label count).</strong> Compare the eight directions needed for one spinor correction with all 168 records. This triangle shows where the stations sit. You can move C without changing the right triangle at the top of the page.</p>
-      <p>The cost measures weighted wire length in a tensor model. It does not give a physical energy or travel time.</p>
-      <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/cost.md">The three-wire proof ↗</a></div>
+      <p>Each pair of stations starts with a wire that carries its own label. The goal is to create one label shared by all three stations. In arithmetic tensor geometry (ATG), the stations’ layout sets the cost.</p>
+      <p><strong>Cost = half the perimeter × log₂(label count).</strong> Compare the eight directions needed for one spinor correction with all 168 records. Moving C here leaves the right triangle above unchanged.</p>
+      <p><strong>Can we get the wires back?</strong> Convert that shared label back into independent wires. We can choose the split that gives back the most weighted wire length. In an equilateral triangle the best split recovers only <strong>8/9</strong> of the original cost. Try <strong>Line</strong> and watch the gap close.</p>
+      <p>The numbers show the best rates per copy as we process larger batches using exact local linear maps. The gap measures weighted wire length. It says nothing about physical energy or lost information.</p>
+      <details>
+        <summary>How the gap is calculated</summary>
+        <div class="rules">
+          <p>Let <var>S</var> be half the perimeter. Subtract each of the three side lengths from <var>S</var> to get <var>a</var>, <var>b</var> and <var>c</var>.</p>
+          <div>Gap per bit = 1 / (1/a + 1/b + 1/c)</div>
+          <p>If any difference is zero, the gap is zero. The most wire length we can recover per bit is <var>S</var> minus the gap. Multiply both quantities by log₂(label count) for the whole label.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Would it work on every quantum trial?</summary>
+        <div class="rules">
+          <p>Suppose independent quantum pairs connect the stations and no messages pass during preparation. Keep only trials that produce a perfect coherent shared state. For ten independent eight-direction records, success is at most one in 32,768. The algebraic maps can discard outcomes. <a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/filter.md">See the probability bound ↗</a></p>
+        </div>
+      </details>
+      <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/cost.md">Sharing a label ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/return.md">Getting wires back ↗</a></div>
     </div>
     <div class="instrument wire">
       <div class="switch" role="group" aria-label="Station placement">
+        <button type="button" data-site="line" aria-pressed="false">Line</button>
         <button type="button" data-site="near" aria-pressed="false">Low</button>
         <button type="button" data-site="equal" aria-pressed="true" class="is-active">Equilateral</button>
         <button type="button" data-site="far" aria-pressed="false">Offset</button>
@@ -453,7 +481,7 @@ footer .muted{font-weight:400}
           <defs><pattern id="wireGrid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#c6d7ce"/></pattern></defs>
           <rect width="460" height="274" rx="8" fill="url(#wireGrid)"/>
           <path id="wire-loop" d="M124 226L230 42.4L336 226Z" stroke="#08796e" fill="#b9ddd3" fill-opacity=".46" stroke-width="2.5" stroke-linejoin="round"/>
-          <g class="wire-distance" aria-hidden="true"><text x="230" y="255">1.00</text><text id="wire-left" x="145" y="131">1.00</text><text id="wire-right" x="315" y="131">1.00</text></g>
+          <g class="wire-distance" aria-hidden="true"><path id="wire-span" d="M124 130V90H336V130" stroke="#587b74" stroke-width="1.8" stroke-dasharray="4 4" fill="none" visibility="hidden"/><text id="wire-base" x="230" y="255">1.00</text><text id="wire-left" x="145" y="131">1.00</text><text id="wire-right" x="315" y="131">1.00</text></g>
           <g class="stations">
             <circle cx="124" cy="226" r="19"/><text x="124" y="233">A</text>
             <circle cx="336" cy="226" r="19"/><text x="336" y="233">B</text>
@@ -463,12 +491,18 @@ footer .muted{font-weight:400}
           </g>
         </svg>
       </div>
-      <div class="metric-grid" aria-live="polite" aria-atomic="true">
-        <div><span>8 directions</span><strong id="wire-eight">4.50</strong></div>
-        <div><span>168 records</span><strong id="wire-full">11.09</strong></div>
-      </div>
       <div class="caption"><h3>Perimeter <span id="wire-perim">3.00</span></h3>
         <p id="wire-help">Drag station C, use its arrow keys or choose a layout. A and B stay one unit apart.</p>
+      </div>
+      <div aria-live="polite" aria-atomic="true">
+        <div class="metric-grid">
+          <div><span>8 directions</span><strong id="wire-eight">4.50</strong><small><b id="wire-eight-back">4.00</b> back</small></div>
+          <div><span>168 records</span><strong id="wire-full">11.09</strong><small><b id="wire-full-back">9.86</b> back</small></div>
+        </div>
+        <div class="roundtrip">
+          <div class="return-legend"><span>Recovered <strong id="wire-recovered">88.89%</strong></span><span>Gap <strong id="wire-gap">11.11%</strong></span></div>
+          <div class="return-bar" aria-hidden="true"><div id="wire-credit"></div></div>
+        </div>
       </div>
     </div>
   </section>
@@ -851,21 +885,27 @@ footer .muted{font-weight:400}
   'use strict';
   const el = id => document.getElementById(id);
   const map = el('wire-map'), point = el('station-c');
-  const layouts = {near:[230,160],equal:[230,226-106*Math.sqrt(3)],far:[409,33]};
+  const layouts = {line:[230,226],near:[230,160],equal:[230,226-106*Math.sqrt(3)],far:[409,33]};
   const controls = [...document.querySelectorAll('[data-site]')];
   const clamp = (v,min,max) => Math.max(min,Math.min(max,v));
   let x, y, dragging = null;
   function update(px,py) {
     x=clamp(px,34,426);
-    y=clamp(py,32,162);
+    // Keep C clear of both fixed handles, including on the straight segment.
+    const sideRoom=clamp(Math.min(x-124,336-x),0,64);
+    y=clamp(py,32,226-Math.sqrt(64*64-sideRoom*sideRoom));
+    el('wire-span').setAttribute('visibility',y>164?'visible':'hidden');
+    el('wire-base').setAttribute('y',y>164?96:255);
     point.setAttribute('transform','translate('+x+' '+y+')');
     el('wire-loop').setAttribute('d','M124 226L'+x+' '+y+'L336 226Z');
     let perimeter=1;
+    const sides=[1];
     for (const [id,bx,sign] of [['wire-left',124,-1],['wire-right',336,1]]) {
       const label=el(id), dx=x-bx, dy=226-y, len=Math.hypot(dx,dy);
       label.setAttribute('x',clamp((x+bx)/2+sign*41*dy/len,32,428));
       label.setAttribute('y',clamp((y+226)/2+sign*41*dx/len+6,24,260));
       label.textContent=(len/212).toFixed(2);
+      sides.push(len/212);
       perimeter+=len/212;
     }
     for(const button of controls){
@@ -877,6 +917,15 @@ footer .muted{font-weight:400}
     el('wire-perim').textContent=perimeter.toFixed(2);
     el('wire-eight').textContent=(1.5*perimeter).toFixed(2);
     el('wire-full').textContent=(Math.log2(168)*perimeter/2).toFixed(2);
+    // See metric/return.md. The straight-line limit has no conversion gap.
+    const half=perimeter/2, arms=sides.map(d=>half-d);
+    const gap=y===226 || arms.some(a=>a<=0) ? 0 : 1/arms.reduce((s,a)=>s+1/a,0);
+    const back=half-gap, share=100*back/half;
+    el('wire-eight-back').textContent=(3*back).toFixed(2);
+    el('wire-full-back').textContent=(Math.log2(168)*back).toFixed(2);
+    el('wire-recovered').textContent=share.toFixed(2)+'%';
+    el('wire-gap').textContent=(100-share).toFixed(2)+'%';
+    el('wire-credit').style.width=share+'%';
   }
   for (const button of controls) button.addEventListener('click',()=>update(...layouts[button.dataset.site]));
   point.addEventListener('pointerdown',e=>{
