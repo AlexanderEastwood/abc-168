@@ -29,6 +29,7 @@ CASES = (
     ('ambient/check_projector.py', 'projector_results.txt'),
     ('metric/check_metric.py', 'results.txt'),
     ('metric/check_reconstruction.py', 'reconstruction_results.txt'),
+    ('metric/check_first_order.py', 'first_order_results.txt'),
     ('extension/check_extension.py', 'results.txt'),
 )
 

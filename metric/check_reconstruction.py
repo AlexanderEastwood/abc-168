@@ -41,9 +41,12 @@ def check_restricted_rank():
     assert len(columns) == 108
     grad = list(gradient_columns(responses(H,Y)))
     for p in (101,1009):
-        r, s = rank(columns,p), rank(grad,p)
+        pivots = []
+        r, s = rank(columns,p,pivots), rank(grad,p)
         assert (r,s) == (72,240)
         print('Restricted curvature rank and derivative rank mod', p, r, s)
+        if p==101:
+            print('Independent columns in the 108-column table, zero based', pivots)
 
 
 def ricci_twice(k,h):

@@ -1,6 +1,6 @@
 # A Hopf four-sphere and a test for gravity
 
-The [curvature reconstruction theorem](reconstruction.md) treats a different proposal, in which the measured internal curvature itself determines a candidate spacetime metric. It covers smooth formulas even when they are singular at zero field.
+The [curvature reconstruction theorem](reconstruction.md) treats a different proposal, in which the measured internal curvature itself determines a candidate spacetime metric. It covers smooth formulas even when they are singular at zero field. The [first-order classification](first_order.md) then allows all the detector settings and their first derivatives as inputs, with a stronger restriction on the source.
 
 **A curved solution exists. The detector by itself has no linear gravitational wave on this solution.** The distinction matters. A sphere can satisfy an Einstein equation even when the variables used to construct it cannot carry a propagating change of its metric.
 

@@ -36,6 +36,8 @@ The [metric reconstruction theorem](metric/reconstruction.md) gives a negative a
 
 Two detector histories can agree on the field, its slope and the vacuum gauge equation at an event, yet predict different gravitational curvature there. Additional dynamical constraints, an independent metric or other inputs could change the result.
 
+**Why one plus three is possible.** The [first-order classification](metric/first_order.md) considers the setting values and their first derivatives directly. A Hermitian two-by-two block has one trace and three spatial components. Its determinant gives a Lorentzian metric where those components are independent coordinates. Under the stated assumptions every automatic vacuum metric of this kind is locally a reparametrization of a prescribed geometry. The full internal symmetry near a regular resting center then forces constant curvature in the Lorentzian vacuum case.
+
 ## What if the detector moves too?
 
 **A joint measurement can respect the full symmetry and keep information in correlations.** The distinction is familiar from a double slit. When the paths leave distinguishable records, the interference disappears from the unsorted counts even if the detector is never read. The phase can survive in the combined state. In the ABC model a second issue arises because the symmetry itself can rotate one scale into another. With a completely symmetric detector and readout there is no absolute scale signal.

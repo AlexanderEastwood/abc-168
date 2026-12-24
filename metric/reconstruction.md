@@ -14,7 +14,7 @@ $$
 
 It takes values in the 12-dimensional Lie algebra of $S(U(2)\times U(3))$. In a local frame this is a list of 72 real entries. The setting dynamics already have a causal cone from $\eta$. The question here is whether a second, gravitational metric can be inferred from $F$ and automatically satisfy a gravitational field equation.
 
-The natural candidates are invariant under changes of the internal frame. The obstruction below even allows an arbitrary fixed frame in the calculation. No spacetime symmetry, coordinate covariance or internal invariance of the proposed formula is needed until the last corollary.
+The natural candidates are invariant under changes of the internal frame. The obstruction below even allows an arbitrary fixed local section over setting space pulled back by $q$. A frame chosen separately using derivatives of each solution could introduce extra inputs. No spacetime symmetry, coordinate covariance or internal invariance of the proposed formula is needed until the last corollary.
 
 ## 2. A positive construction and its ambiguity
 
@@ -75,7 +75,7 @@ $$
 
 The right-hand side is a fixed rule with no dependence on derivatives above second order after all substitutions. Then $\mathcal G$ is constant on each connected component of its domain.
 
-This includes a proposed vacuum Einstein metric with any cosmological constant. It also covers the trace-free part of an Einstein equation with ordinary algebraic gauge-field stress. Quantities such as $F,DF,g,\partial g$ use at most two derivatives of $q$ here. The result does not cover an independent gravitational field, feedback that changes the setting equations, a metric using additional inputs, or a restricted set of solutions.
+This includes a proposed vacuum Einstein metric with any cosmological constant. It also covers the trace-free part of an Einstein equation with ordinary algebraic gauge-field stress. Quantities such as $F,DF,g,\partial g$ use at most two derivatives of $q$ here. The result does not cover an independent gravitational field, feedback that changes the setting equations, a metric using additional inputs, or a restricted set of solutions. Sources containing $D^2F$ generally exceed the allowed derivative order. A locally constant metric is flat, so its source must vanish on all the solutions in the hypothesis.
 
 ### Step A. A rank test in three null directions
 
@@ -128,7 +128,7 @@ This follows by differentiating the Christoffel symbols. It is the principal sym
 
 For $\kappa\ne0$, solving $r=0$ gives $H=k\otimes a+a\otimes k$ with $a=(z-\tau k/2)/\kappa$. These are the coordinate directions of the Einstein symbol. See [Reall, Tanahashi and Way, section 3.2](https://arxiv.org/pdf/1406.3379#page=9). In particular $H(w,w)=0$ whenever $k(w)=0$.
 
-If $g$ is not proportional to $\eta$, the $\eta$-null covectors with $\kappa\ne0$ are dense in the $\eta$-null cone. Indeed, a quadratic form vanishing on an open part of $(1,n)$ with $|n|=1$ vanishes on the entire sphere by analyticity. Comparing $n,-n$ and then diagonalizing its spatial part forces that quadratic form to be proportional to $\eta^{-1}$. The vanishing of $H$ on the kernel of $k$ extends by continuity to every nonzero $\eta$-null $k$.
+If $g$ is not proportional to $\eta$, the $\eta$-null covectors with $\kappa\ne0$ are dense in the $\eta$-null cone. Indeed, a quadratic form vanishing on an open part of $(1,n)$ with $|n|=1$ vanishes on the entire sphere by analyticity. Comparing $n,-n$ and then diagonalizing its spatial part forces that quadratic form to be proportional to $\eta^{-1}$. The vanishing of $H$ on the kernel of $k$ extends by continuity to every nonzero $\eta$-null $k$. For $k_m\to k$ and $k(w)=0$ choose $y$ with $k(y)\ne0$ and approximate $w$ by $w-k_m(w)y/k_m(y)$ in $\ker k_m$.
 
 **Coincident cones require another argument.** When $g$ is proportional to $\eta$, a single null mode can have two physical polarizations. Here, however, the *same linear map* $L_v$ must pass the symbol test for every null direction. Define its trace reversal
 
@@ -162,6 +162,8 @@ For a covariant metric rule using only $F$ and no spacetime background, coordina
 The proof is local at each $F$. Whenever $d\mathcal G_F\ne0$, it gives two detector solutions with the same chosen curvature and first covariant derivatives but different trace-free Ricci tensors. Even imposing the vacuum gauge equation **at that event** cannot resolve this ambiguity. Requiring the gauge equation on an entire neighborhood would be a stronger hypothesis, outside this proof.
 
 There are known ways to obtain Einstein metrics from connections with additional dynamics. For example, [Fine, Krasnov and Panov, theorem 2.6](https://arxiv.org/pdf/1312.2831#page=5) impose a differential equation on a definite connection. That is precisely the kind of extra constraint the freely evolving detector lacks. Our result does not rule out such theories, nonlocal rules, or a metric built from the underlying settings or their derivatives instead of the field alone.
+
+The [first-order classification](first_order.md) admits the setting values and their first derivatives as direct metric inputs while imposing a lower derivative bound on the source. In that larger class a prescribed Einstein geometry can be pulled back using four coordinates, including the four entries of the coarse Hermitian matrix.
 
 ## Reproduction
 

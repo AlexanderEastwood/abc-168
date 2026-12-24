@@ -1,0 +1,7 @@
+Fixed symmetric variation: null Ricci constraints of rank 10
+Hessian-square contraction checked in three signatures or frames
+Invariant setting forms: 666 components, rank 659, 7 degrees of freedom
+Traceless block curvature rank 11, four-coordinate maximum 6
+Pauli determinant at 625 inputs, de Sitter Ricci at 6 scale and time pairs
+Regular center: base, mixed and spherical sectional curvatures agree
+PASS
