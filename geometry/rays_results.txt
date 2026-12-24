@@ -1,0 +1,6 @@
+First axis, c=0: stack 35, longitudinal 12, transverse 23
+First axis, c=1: stack 36, longitudinal 12, transverse 24
+Scaled nonaxial frame gives the same determinant after normalization
+Projected derivative matrix [[12, 32, 60], [32, -12, -36], [60, -36, 792]]
+Determinant -1035648 => at most 21 amplitudes at this test
+PASS

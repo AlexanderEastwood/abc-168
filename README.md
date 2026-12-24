@@ -10,6 +10,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 For an elementary example see [two pulses crossing](geometry/current.md#4-two-pulses-that-agree-separately-and-disagree-when-combined). Each pulse alone obeys the vacuum field equation. During overlap a detector driven by two scalar waves gives a different answer from the freely propagated sum. The [two-path experiment](geometry/signal.md) gives a second operational test. Both are predictions for designed models.
 
+**Can all 24 wave polarizations travel?** In the [high-frequency test](geometry/rays.md) a single configuration admits every transverse amplitude instantaneously in every direction. With suitable initial motion, none can continue according to the vacuum transport law.
+
 **Matching a field and its slope does not determine the force law.** The [wave-map theorem](geometry/current.md) shows that either five-level comparison can fit the curvature and all first covariant derivatives consistent with the Bianchi identity at finitely many simultaneous points. At the same curvature the effective current can take any value. Requiring every unconstrained wave solution to yield a vacuum field would force the comparison to be flat.
 
 **Measurement resolution matters.** In the continuum model, exact point samples can cost arbitrarily little total setting energy. A [fixed-volume measurement](geometry/energy.md) instead has a quantitative energy bound. The added phase changes which calibration data are needed.

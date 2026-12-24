@@ -2,7 +2,7 @@
 
 Can a wave of detector settings reproduce a genuine source-free gauge field? Matching a few values at an event is a weak test. Here we match an entire open patch of **initial data**, including the vacuum constraint everywhere on the patch. Even then there are vacuum solutions that **no regular wave-map realization can follow**.
 
-In the examples below the two fields also agree on all first covariant derivatives at the center of the patch. The first disagreement there is an electric acceleration. It has a fixed formula and can be detected in a scalar that does not depend on a choice of internal frame.
+In the examples below the two fields also agree on all first covariant derivatives at the center of the patch. Their electric accelerations differ there. The gap has a fixed formula and can be detected in a scalar that does not depend on a choice of internal frame. The theorem uses special initial data and leaves singular realizations open.
 
 ## 1. The field test
 
@@ -30,7 +30,9 @@ $$
 
 is injective. Equivalently no nonzero setting perturbation is invisible in all four contractions. This holds whenever the [three-direction matrix](local.md#2-a-rank-certificate) is invertible on any three directions. Injectivity itself does not depend on a choice of coordinates or frame.
 
-**Theorem.** A source-free field satisfying (1) has no regular wave-map realization on a neighborhood of the event. The obstruction applies to any fixed pullback connection and any smooth wave-map target. It leaves singular realizations open.
+**Theorem.** A source-free field satisfying (1) has no regular wave-map realization on a neighborhood of the event. The obstruction applies to any fixed pullback connection and any smooth wave-map target.
+
+At $E=0$, regularity forces $X_0=0$ as shown below. The target dimension can then be at most three times the gauge algebra dimension. The modified five-level example reaches this limit of 36. In the original metric law with $c=0$, the relative scale tangent is always invisible, so this theorem alone gives no obstruction for that law.
 
 More precisely, take a regular detector wave with the same spatial connection and electric field as that vacuum solution on the initial patch, up to a common choice of frame. Suppose $J_i=0$ for the detector at the center. Then the following difference is forced there,
 
@@ -125,7 +127,7 @@ $$
 
 Change only the three diagonal slots $U_{i;ii}$ to impose $\sum_a U_{i;aa}=-L_i$. This leaves all differences unchanged. Invert $T$ on each symmetric pair to obtain $S_{jk}$, with $\sum_j S_{jj}=Z$.
 
-**Then fit the whole spatial connection.** In the [successive analytic construction](local.md#4-from-one-point-to-analytic-connections-on-a-neighborhood) use just three spatial axes. The free components of $\partial_k q$ can be affine functions instead of constants. Choose their first derivatives to give the desired second derivatives in local chart coordinates, converting $S$ back to ordinary derivatives. The prescribed Hessian satisfies the differentiated curvature equations by the preceding calculation, including the frame terms through the covariant derivatives.
+**Then fit the whole spatial connection.** In the [successive analytic construction](local.md#4-from-one-point-to-analytic-connections-on-a-neighborhood) use just three spatial axes. Take the free components of $\partial_k q$ to be affine functions of $x^1,\ldots,x^k$, including the new coordinate. Choose their first derivatives to give the desired second derivatives in local chart coordinates, converting $S$ back to ordinary derivatives. The prescribed Hessian satisfies the differentiated curvature equations by the preceding calculation, including the frame terms through the covariant derivatives.
 
 For clarity, at each new axis $k$ first differentiate the solved system in earlier directions. The earlier Hessians are known from the previous slice. The invertible minor now forces the specified mixed derivatives $\partial_j\partial_k q$, $j<k$. Differentiating in direction $k$ then fixes the remaining $\partial_k^2 q$ using those mixed derivatives and the chosen free slots. First derivatives of the frame are already fixed by equality of the connections. This proves the spatial lift can attain the chosen Hessian while matching $A_i$ on a patch.
 
@@ -143,5 +145,7 @@ v=y(1+\lambda t)+\tfrac12(y^2+t^2)+\tfrac12\lambda t x^2+\tfrac16\lambda t^3 .
 $$
 
 Both have zero wave operator. Compute $F=du\wedge dv$. Initially $F_{xy}=1+y$, $E_x=-\lambda(y+x^2/2)$ and $E_y=\lambda x(1+y)$. The divergence vanishes on the slice. At the origin $L_x=-1$ and the central detector signal is $E_x(t)=-(1+\lambda t)(t+\lambda t^2/2)$. Its acceleration is $-3\lambda$. Maxwell evolution gives the spatial Laplacian of the initial electric field, hence $-\lambda$. The gap is $-2\lambda$, exactly (3).
+
+The [ray test](rays.md) uses the same matched initial data to distinguish instantaneous polarization counts from actual transport.
 
 Run **python3 geometry/check_propagation.py** for the [exact checks](propagation_results.txt).
