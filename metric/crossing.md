@@ -43,7 +43,7 @@ $$
 
 The second line is the Einstein constraint, preserved by the first and third equations. The third is the trace equation because the gauge stress is traceless. These equations are smooth at both poles of the target in the displayed embedding.
 
-On a slab with endpoints $\chi=0,\pi$,
+Take $d\eta\wedge\mathrm{vol}_{S^3}$ positive on spacetime and $d\chi\wedge\mathrm{vol}_{S^3}$ positive for $0<\chi<\pi$ on the target. On a slab with endpoints $\chi=0,\pi$,
 
 $$
 \frac1{8\pi^2}\int\mathrm{tr}(F_2\wedge F_2)
@@ -107,7 +107,7 @@ $$
 \sigma+\gamma w^2,\sigma+\gamma w^2)-\gamma\xi\xi^\top .
 $$
 
-The upper two-by-two determinant is $\sigma(1-\omega^2)[\sigma-\gamma u^2-(\sigma+\gamma w^2)\omega^2]$. Consequently one squared speed is $(1-h)/(1+\gamma w^2/\sigma)$. At $h=1$ zero frequency is a double characteristic with one polarization in this block. Above one this mode has imaginary frequency for every nonzero spatial wave number. Its quadratic factor is then definite, so changing observer cannot restore a wave equation.
+The upper two-by-two determinant is $\sigma(1-\omega^2)[\sigma-\gamma u^2-(\sigma+\gamma w^2)\omega^2]$. Consequently one squared speed is $(1-h)/(1+\gamma w^2/\sigma)$. At $h=1$ zero frequency is a double characteristic with one polarization in this block. Above one this mode has imaginary frequency for every nonzero spatial wave number in the frozen principal symbol. Its quadratic factor is then definite, so changing observer cannot restore a wave equation.
 
 For completeness, write $v=\gamma w^2/\sigma$. The other modes follow by using the ordinary bivector product on tangent inputs and $L_X^*L_X=|X|^2 I/4$ on spectator-row inputs. The latter follows by polarizing the [operator norm calculation](winding.md#2-which-part-of-the-curvature-does-gravity-see). On the tangent block $L_X^*L_X=|X|^2 I-X X^\top$. Inserting these expressions in the principal symbol gives the following multiplicities, with coincident speeds counted by their listed sectors.
 

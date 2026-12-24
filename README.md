@@ -38,7 +38,7 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
-**A complete gravitational history can miss a winding number.** On the [Hopf four-sphere](metric/winding.md), separated preparations can have different integer degrees and identical spacetime metrics over an arbitrarily long finite interval if the setup is scaled up. Both gauge blocks are active. An electric curvature derivative or an internal acceleration measurement can tell the preparations apart. A [closed cosmological example](metric/crossing.md) carries opposite unit charges through the two bands.
+**A complete gravitational history can miss a winding number.** On the [Hopf four-sphere](metric/winding.md), separated preparations can have different integer degrees and identical spacetime metrics over an arbitrarily long finite interval if the setup is scaled up. Both gauge blocks are active. When the regions [begin to interact](metric/collision.md), two spatial Ricci measurements per neighboring pair can recover all relative orientations for a calibrated family. An electric curvature derivative or an internal acceleration measurement can tell the preparations apart. A [closed cosmological example](metric/crossing.md) carries opposite unit charges through the two bands.
 
 **Can spacetime curvature tell us about the geometry inside the detector?** In a [two-pulse experiment](metric/section.md), every initial spacetime curvature component agrees while one tidal slope reads how strongly two generators fail to commute. Under ideal geodesic controls, weak experiments recover the local metric of an analytic wave-map target. Einstein gravity is supplied throughout. The gauge curvature is zero in this test.
 

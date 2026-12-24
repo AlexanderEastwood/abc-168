@@ -1,0 +1,5 @@
+Rational tests: midpoint rank 6, two-sample rank 9, skew coefficients verified
+All 48 signed permutations separated, parity statistic verified
+Scaled transverse offset 0.000: a=-0.1205908 b=0.0069186 cross=0.0000000
+Scaled transverse offset 0.075: a=-0.1192875 b=0.0067603 cross=0.0062867
+PASS
