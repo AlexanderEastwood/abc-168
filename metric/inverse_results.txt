@@ -1,0 +1,5 @@
+Null Jordan block recovered
+Two threshold families verified through parameter 1/10000
+Equal signed densities feasible at full rank. Gauge intensity separates.
+Compact slice: equal Ricci, unequal absolute densities, matched first slopes at positive coupling
+PASS

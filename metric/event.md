@@ -2,7 +2,7 @@
 
 Can one observer recover the twist between two waves? In the [calibrated Hopf collision](collision.md), **yes**. Place the observer a little to one side, just inside both fronts. Record the spatial Ricci tensor and the flux normal to the plane of the two centers and observer. Combine that flux with the spatial trace. This gives six numbers that determine the entire relative orthogonal matrix, including its sign.
 
-* Six is **optimal for linear measurements in the limiting experiment**. The lower bound uses both components of $O(3)$. It applies to any five linear functionals on three-by-three matrices, even with arbitrary nonlinear decoding.
+* Six is **optimal for fixed linear measurements in the limiting experiment**. The lower bound uses both components of $O(3)$. It applies to any five linear functionals on three-by-three matrices, even with arbitrary nonlinear decoding.
 * For small finite parameters, six still suffice. Five bounded linear readouts cannot keep a uniform inverse sensitivity in this limit. The limit alone does not rule out a poorly conditioned five-number scheme at a fixed finite scale.
 * At the chosen positions, omitting **any one** of the three Ricci components with a single normal index can leave an exact ambiguity, even at finite scales and even with all other components available.
 
@@ -33,7 +33,7 @@ I_0=\int_{r-s}^{R}qH(q)\,dq,\qquad
 J=\int_{r-s}^R(r^2+q^2-s^2)qH(q)\,dq,\qquad f=\frac{WJ}{4r^2}.
 $$
 
-Indeed the radial projection of the sampled displacement is $(r^2+q^2-s^2)/(2r)$ and the angular measure is $q\,dq/(2rs)$. In units of $W/(4r^2)$ the three derivatives are
+Indeed the radial projection of the sampled displacement is $(r^2+q^2-s^2)/(2r)$ and the angular measure is $q\,dq/(2rs)$. With $W>0$ as in the preparation, in units of $W/(4r^2)$ the three derivatives are
 
 $$
 a=2r I_0-2r(r-s)^2H(r-s)-2J/r,\quad
@@ -97,7 +97,7 @@ This also proves a general fact. Six linear functionals suffice to distinguish a
 
 ### What survives at finite size
 
-The minimum gain on the compact set of unit difference directions is positive. Call it $m$ in Frobenius norms. The [controlled limit](collision.md#2-a-controlled-limit-through-the-collision) gives an error tending to zero in value and first derivative with respect to $C$. Its Lipschitz constant on the group tends to zero, using the arc to chord bound within a component and the positive distance between components as in [the two-position proof](collision.md#5-a-second-position-reveals-the-full-relative-orientation). For sufficiently small $\ell,A^{-1}$ the exact normalized six-number measurement therefore separates any two matrices by at least $m/2$ times their distance. A fit to the exact model within the actual error tolerance $\eta$ has matrix error at most $4\eta/m$. No uniform lower bound on $m$ near first contact is asserted. Raw curvature also falls as $A^{-2}$.
+The minimum gain on the compact set of unit difference directions is positive. Call it $m$ in Frobenius norms. For the normalized Ricci entries the [controlled limit](collision.md#2-a-controlled-limit-through-the-collision) gives an error tending to zero in value and first derivative with respect to $C$. Its Lipschitz constant on the group tends to zero, using the arc to chord bound within a component and the positive distance between components as in [the two-position proof](collision.md#5-a-second-position-reveals-the-full-relative-orientation). For sufficiently small $\ell,A^{-1}$ the exact normalized six-number measurement therefore separates any two matrices by at least $m/2$ times their distance. A fit to the exact model within the actual error tolerance $\eta$ has matrix error at most $4\eta/m$. No uniform lower bound on $m$ near first contact is asserted. Raw curvature also falls as $A^{-2}$.
 
 ## 3. Why five linear readings cannot suffice
 
@@ -119,7 +119,7 @@ Linearity and the presence of reflections matter. For comparison, [Zhou et al., 
 
 The normal reflection in the observation plane acts by $P=\operatorname{diag}(1,1,-1)$ on transverse coordinates. It sends $C$ to $PCP$ by spatial reflection and a compensating target reflection. This is exact on the round slice because the center reflections commute with the great-sphere reflection and the radial profiles are equivariant. Take the right orientation to be identity using the common target symmetry. Both observers and their transported frames are related by the reflection, so only the three components with one $z$ index change sign. Work with an isolated pair, or use locality to exclude the rest of the chain.
 
-Use independent planar unit vectors $v,w$ and
+Use independently chosen planar unit vectors $v,w$ and
 
 $$
 C=\begin{pmatrix}

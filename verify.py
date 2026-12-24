@@ -52,6 +52,8 @@ CASES = (
     ('metric/check_crossing.py', 'crossing_results.txt'),
     ('metric/check_collision.py', 'collision_results.txt'),
     ('metric/check_event.py', 'event_results.txt'),
+    ('metric/check_inverse.py', 'inverse_results.txt'),
+    ('metric/check_shear.py', 'shear_results.txt'),
     ('metric/check_feedback.py', 'feedback_results.txt'),
     ('metric/check_cosmology.py', 'cosmology_results.txt'),
     ('extension/check_extension.py', 'results.txt'),

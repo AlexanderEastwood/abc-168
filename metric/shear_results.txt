@@ -1,0 +1,4 @@
+D 63 81
+lower 3386 4718
+upper 3078 4289
+PASS. Matching jets would force positive sphere-minus-circle Ricci.
