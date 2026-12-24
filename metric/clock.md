@@ -16,7 +16,7 @@ q=\tfrac12\operatorname{tr}(\bar Q_{\rm ang})\big|_{s_*},
 $$
 Here the angular components are in an orthonormal pair, and $R$ is the scalar curvature. At contact $q=\ell^2/a_b^2$ with background radius $a_b$ there. The pre-contact history fixes $H_*$.
 
-Let $d(s)$ be half the eigenvalue gap of $\bar Q_{\rm ang}$, a positive number immediately after first arrival, with onset at $s_*$. Choose the **limiting** eigenaxes at onset, holding them parallel in time. Record the off-diagonal component $w(s)$ of $\bar Q_{\rm ang}$ in those axes. Using the instantaneous eigenaxes would give a zero component regardless of angle.
+Let $d(s)$ be half the eigenvalue gap of $\bar Q_{\rm ang}$, a positive number immediately after first arrival, with onset at $s_*$. Choose the **limiting** eigenaxes at onset, holding them parallel in time. Record the off-diagonal component $w(s)$ of $\bar Q_{\rm ang}$ in those axes. Using the instantaneous eigenaxes would give a zero component regardless of angle. A small error $\omega$ in the chosen axes can contaminate $w$ by order $d|\omega|$. In the notation of section 2, $\omega=o(|J|/E)$ suffices to make that contribution negligible. This is a stringent accuracy requirement near contact.
 
 The two future null directions in the base have representatives $n_\pm=(T\pm N)/2$ with $N$ a parallel unit spacelike vector in the base orthogonal to $T$. Label the direction with larger $\bar Q(n,n)$ just after arrival by $+$. Define
 $$

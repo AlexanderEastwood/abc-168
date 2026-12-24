@@ -56,7 +56,7 @@ W_u=W_v=(e(v)^2/(4H),\, a^2 e(v)D,\,0)
 $$
 where $a$ is the initial angular radius and $H>0$ the initial expansion.
 
-Here are uniform bounds that allow even an infinitely flat edge. On $-v\le u\le u_{\max}$ for fixed $u_{\max}>u_*$ in the chart, set
+Here are uniform bounds that allow even an infinitely flat edge. On $-v\le u\le u_{\max}$ for fixed $u_{\max}>u_*$ in the chart chosen before any second front arrives, set
 $$
 N(v)=\int_d^v\sup_{-w\le u\le u_{\max}} |W_v(u,w)|\,dw.
 $$
@@ -126,12 +126,12 @@ The signal in $L$ can be smaller than every power of time since first contact. T
 
 ## 4. A reference that cannot be removed
 
-No observer needs a compass. The preparation itself still supplies a reference. In this experiment the applied shear is aligned with the original winding axes. With an unknown shear orientation $\varphi$ replace $D$ by $D_\varphi=R_\varphi^\top D R_\varphi$. In shear-adapted coordinates the same proof recovers $\cos^2(2(\theta-\varphi))$.
+No observer needs a compass. The preparation itself still supplies a reference. In this experiment the applied shear is aligned with the rectangular spatial period axes. With an unknown shear orientation $\varphi$ replace $D$ by $D_\varphi=R_\varphi^\top D R_\varphi$. In shear-adapted coordinates the same proof recovers $\cos^2(2(\theta-\varphi))$.
 
 There is an exact obstruction to learning more from a local record under that change. On the covering space rotate the angular coordinates by $\beta$. Pullback sends the whole initial preparation $(\theta,\varphi)$ to $(\theta+\beta,\varphi+\beta)$. Both the metric data and the full setting agree after this transformation. Evolution respects it by uniqueness. All local curvature and gauge histories agree under this identification, even for ideal observations far beyond initial contact in the common region of existence.
 
 For example, take period factor $5$ and the two directions $5+0i$ and $3+4i$. They give distinct [global classes](torus.md#5-counting-the-unseen-alternatives). Rotating the shear by the same angle as the direction hides this difference locally. The covering rotation need not preserve the rectangular lattice, so global experiments that detect the periods fall outside this obstruction. The reference is a relation between the initial shear and the winding lattice.
 
-A [Ricci-only version](clock.md) is possible for a comoving observer.
+[A returning light ray](compass.md) can supply the missing direction. A [Ricci-only version](clock.md) is possible for a comoving observer.
 
 Run `python3 -I -B metric/check_edge.py` for the [algebraic checks](check_edge.py) and [recorded output](edge_results.txt). The wavefront estimates are analytical.

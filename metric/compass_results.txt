@@ -1,0 +1,3 @@
+Rotation and axis checks: 1728
+Angular null travel cases: 12
+PASS

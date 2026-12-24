@@ -74,6 +74,7 @@ CASES = (
     ('metric/check_scalar.py', 'scalar_results.txt'),
     ('metric/check_edge.py', 'edge_results.txt'),
     ('metric/check_clock.py', 'clock_results.txt'),
+    ('metric/check_compass.py', 'compass_results.txt'),
     ('metric/check_gap.py', 'gap_results.txt'),
     ('metric/check_angle.py', 'angle_results.txt'),
     ('metric/check_tilt.py', 'tilt_results.txt'),
