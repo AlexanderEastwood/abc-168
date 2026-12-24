@@ -1,0 +1,4 @@
+Einstein symbol, rank-one variation and coframe tested: 256 jets
+Jet obstruction: 573352626 coefficients vs 572393640 unconstrained initial numbers
+Binary tail exponents distinct for 25 small menu and degree tests
+Analytic interpolation through two derivatives and 18 shifted products

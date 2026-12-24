@@ -153,6 +153,8 @@ At a shared zero with all slopes negative, [one limiting tidal number at each wa
 
 Suppose there are at most two unknown modes. [Three fixed strengths always suffice](metric/curvecount.md) for the wave shape. [Choosing the second strength after the first result](metric/curvemenu.md) cuts that to two. Each run still requires a limiting measurement. [A second tidal component](metric/curvepair.md) can reveal how the first reading changes with strength.
 
+**How much freedom is left in the law of gravity?** Allow a candidate law to use [all twenty curvature components](metric/riemannlaw.md). If it accepts every original solution and its metric equation never needs fourth derivatives of the metric, only the original local dynamics survive in this class, apart from the case of no dynamics. Testing only which small disturbances are possible can miss [even a quadratic change](metric/riccimodes.md) in the action. Both results assume the original Einstein model as the test.
+
 ### What could a falling clock learn?
 
 In the [clock experiment](metric/crossings.md) the observer measures three numbers describing spacetime curvature. The graph follows two different models at the same curvature levels. Each white circle marks a time when all three numbers match. The orange point marks a place where one extra reading would expose the difference.

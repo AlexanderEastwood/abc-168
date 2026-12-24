@@ -18,6 +18,8 @@ The original detector and its field equations are inputs, including a positive t
 
 For context, [Sushkov, equations 7–10](https://arxiv.org/pdf/0910.0980#page=3) exhibits an Einstein tensor coupling to a scalar gradient with second-order equations. It is the test on the original solutions that excludes such a term here. [Criado and Pérez-Victoria](https://arxiv.org/pdf/1811.09413#page=13) discuss redefinitions in perturbation theory for terms quadratic in field equations. Here we compare the exact classical equations on the same fields.
 
+A [full curvature test](riemannlaw.md) extends the derivative restriction. A [counterexample with 36 settings](riccimodes.md) shows what can go undetected when we test only the solutions of the linearized equations.
+
 ## 1. Remove the part invisible on original solutions
 
 Taylor-expand in $G$ at $Z(w)$ using the integral remainder. This gives

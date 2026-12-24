@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+[All twenty components of curvature](metric/riemannlaw.md) are permitted if fourth metric derivatives are excluded from the metric equation. This leaves the same local equations up to a constant factor. Testing derivative order only on the original histories admits additional terms cubic or higher in the residual. Testing just the solutions to the linearized equations can miss [a quadratic term](metric/riccimodes.md) even with all original backgrounds and all perturbation orders.
+
 [The full Ricci tensor test](metric/riccilaw.md) allows arbitrary smooth dependence on the ten Ricci components. Matching all original solutions forces any new terms, after normalization and closed forms, to vanish at least quadratically in the Einstein equation residual. Eliminating fourth metric derivatives on all histories removes those terms too.
 
 **Can two different laws agree on every Einstein history?** [An action classification](metric/dynamics_test.md) answers yes when curvature enters only through the Ricci scalar. If the metric equation must stay second order on arbitrary histories, the ambiguity disappears up to normalization and a closed form. The [linear test](metric/branch.md) finds a scalar mode for a quadratic correction. A cubic correction can evade tests to all perturbative orders, even though the exact theory admits extra solutions.

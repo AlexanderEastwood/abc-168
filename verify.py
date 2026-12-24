@@ -135,6 +135,8 @@ CASES = (
     ('metric/check_branch.py', 'branch_results.txt'),
     ('metric/check_riccilaw.py', 'riccilaw_results.txt'),
     ('metric/check_diameter.py', 'diameter_results.txt'),
+    ('metric/check_riccimodes.py', 'riccimodes_results.txt'),
+    ('metric/check_riemannlaw.py', 'riemannlaw_results.txt'),
     ('metric/check_saddle.py', 'saddle_results.txt'),
     ('metric/check_manyfalls.py', 'manyfalls_results.txt'),
     ('metric/check_curvecount.py', 'curvecount_results.txt'),

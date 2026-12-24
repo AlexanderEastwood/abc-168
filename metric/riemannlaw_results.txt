@@ -1,0 +1,6 @@
+Simple squares span 20 dimensions, fourth symbol tests have rank 189 of 210
+Independent wedge-paired quadratic terms: 21
+Both wave jets have zero Ricci, mixed cubic pairing: -8
+Ricci and both characteristic form contractions: 64 Weyl samples
+Checked mixed curvature prescription and quartic Hessian component: -2
+Weyl derivative constraints: rank 208 before two wave tests, 210 after
