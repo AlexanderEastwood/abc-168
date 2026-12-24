@@ -1,8 +1,8 @@
 # Does unwrapping the angles repair causality?
 
-It removes closed causal loops. **It still leaves every two events with different null coordinate $u$ connected by timelike paths of arbitrarily long duration**, in the direction of increasing $u$. Events with the same $u$ have exactly the same chronological past and future. This holds for **every nonzero global wave** in the fixed model, including infinite sums and arbitrary phases. The zero wave on the cover admits a smooth time function with timelike gradient.
+It removes closed causal loops. **It still leaves every two events with different null coordinate $u$ connected by timelike paths of arbitrarily long duration**, in the direction of increasing $u$. Events with the same $u$ have exactly the same chronological past and future. This holds for **every nonzero global wave** in the fixed model with constant curl excluded, including infinite sums and arbitrary phases. The zero wave on the cover admits a smooth time function with timelike gradient.
 
-This is a serious limit on the global physical interpretation of the model. It also gives a measurement counterexample. A record of which events can be joined by a timelike signal, even supplemented by their maximum possible elapsed time understood as a supremum, is identical for all these nonzero waves. Their [freely falling records](phase.md) can be different.
+This is a serious limit on the global physical interpretation of the model. It also gives a measurement counterexample. A record of which events can be joined by a timelike signal, even supplemented by their maximum possible elapsed time understood as a supremum, is identical for all these nonzero waves when matching events by $(u,v,X,Y)$. Their [freely falling records](phase.md) can be different.
 
 The assumption of a full continuation matters. There are smaller regions with a good time coordinate that keep a clock's entire singular fall. A [stronger requirement on prediction](diamond.md) rules out even those regions for a class of falling clocks.
 
@@ -19,7 +19,7 @@ The same phenomenon of identical chronological futures occurs for some waves of 
 
 ## 2. A timelike path between any two ordered events
 
-Fix endpoints with $u_1<u_2$. Inside this interval reserve a closed subinterval of positive width on which $u$ has one strict sign. There use the increasing parameter
+Fix endpoints with $u_1<u_2$. Strictly inside this interval reserve a closed subinterval of positive width on which $u$ has one strict sign. There use the increasing parameter
 $$
  \xi=\operatorname{sign}(u)\log|u|.
 $$
@@ -49,11 +49,11 @@ Thus $I^\pm(p)=\{q:\ \pm(u_q-u_p)>0\}$. The cover fails even weak distinction, m
 
 ## 3. What happens after identification?
 
-On the original compact quotient the deck transformations include
+On the original angularly periodic quotient the deck transformations include
 $$
  (u,v,X,Y)\mapsto(e^{-L}u,e^L v,X+L,Y),\qquad L=\sqrt2\pi .
 $$
-For any two events with positive $s$, a lift of the second can be chosen with $u$ larger than that of the first, and the reverse is also possible. The same holds for two negative $s$. Consequently **every point with $s\ne0$ lies on a closed timelike curve**, and each sign gives one mutually communicating class. There is no closed causal curve through $s=0$. Any lifted return there has $u=0$ throughout and hence $X,Y$ constant and $v$ strictly increasing, incompatible with the deck identifications. This conclusion about the two classes concerns nonzero waves. Even the zero wave on the compact full chart has closed timelike curves [at large $|uv|$](escape.md#1-finding-an-escaping-orbit).
+For any two events with positive $s$, a lift of the second can be chosen with $u$ larger than that of the first, and the reverse is also possible. The same holds for two negative $s$. Consequently **every point with $s\ne0$ lies on a closed timelike curve**, and each sign gives one mutually communicating class. There is no closed causal curve through $s=0$. Any lifted return there has $u=0$ throughout and hence $X,Y$ constant and $v$ strictly increasing, incompatible with the deck identifications. This conclusion about the two classes concerns nonzero waves. Even the zero wave on the full angularly periodic chart has closed timelike curves [at large $|uv|$](escape.md#1-finding-an-escaping-orbit).
 
 ## 4. How much of a fall can be kept with a time function?
 

@@ -6,6 +6,8 @@ Use the [entire positive profile](lifetail.md#1-result-and-assumptions), finite 
 
 If the number of modes is bounded, see the exact run counts for [one reading](curvecount.md) or [two readings](curvepair.md) per fall and the [error bounds](curvemenu.md).
 
+For a guarantee with absolute error and no upper label bound see [certifying a mode from two strengths](curvepure.md).
+
 ## 1. The curve is a radial scan
 
 Write $x=\log A$ and $y=\log s_*(A)$, where $s_*$ is the limiting radius. Let $z=3/2-c^2$ and $\mu(y)=d\log J(\exp y)/dy$. The [limiting orbit equations](stretch.md#1-two-readings) give

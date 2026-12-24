@@ -1,14 +1,14 @@
 # Can one globally hyperbolic region contain the whole fall?
 
-**No, even with both angles unwrapped.** Start sufficiently late on a normal fall at a shared zero with all occupied slopes negative. Follow the clock until just **one tenth** of its then-remaining lifetime remains. No globally hyperbolic open subset of the model can contain even this segment. The same is true of the compact quotient.
+**No, even with both angles unwrapped.** Start sufficiently late on a normal fall at a shared zero with all occupied slopes negative. Follow the clock until just **one tenth** of its then-remaining lifetime remains. No globally hyperbolic open subset of the model can contain even this segment. The same is true of the angularly periodic quotient.
 
 Why does this matter? In a globally hyperbolic spacetime the possible routes between two events are confined to a compact causal diamond. Here the clock travels between two fixed events in a short time. Its path can be continuously deformed, with endpoints fixed, into timelike routes reaching arbitrarily large radii and lasting arbitrarily long. A neighborhood keeping only the original path would lose compactness at its own boundary. The obstruction thus goes beyond the [pathologies of the entire chart](causal.md).
 
-We assume the prescribed [full Einstein–Hopf metric](pell.md) and the [positive finite or infinite profile](lifetail.md#1-result-and-assumptions) in its fixed units. The result concerns **open subsets with the inherited metric**. It does not rule out a different global spacetime agreeing just along a narrow tube, with different equations or data outside. It also leaves intact short local experiments.
+We assume the prescribed [full Einstein–Hopf metric](pell.md) and the [positive finite or infinite profile](lifetail.md#1-result-and-assumptions) in its fixed units. At least one coefficient is positive. The result concerns **open subsets with the inherited metric**. It does not rule out a different global spacetime agreeing just along a narrow tube, with different equations or data outside. It also leaves intact short local experiments.
 
 ## 1. A compactness test
 
-Use the characterization of global hyperbolicity by causality and compact diamonds, see [Bernal and Sánchez, Theorem 3.2](https://arxiv.org/pdf/gr-qc/0611138#page=3). Suppose an open set $O$ contains a future timelike path from $p$ to $q$ and its intrinsic causal diamond $J_O^+(p)\cap J_O^-(q)$ is compact. In a continuous family of future timelike paths in the ambient spacetime with those endpoints, parametrized by $d\in[0,\infty)$ and starting at the given path, **every path stays in $O$**. Indeed the set of such parameters is open by compactness of the path interval. It is closed because the images for those parameters lie in the intrinsic diamond, a compact and hence closed set in the ambient spacetime. Connectedness finishes the proof. In particular no continuous real coordinate can become unbounded on the family.
+Use the characterization of global hyperbolicity by causality and compact diamonds, see [Bernal and Sánchez, Theorem 3.2](https://arxiv.org/pdf/gr-qc/0611138#page=3). Suppose an open set $O$ contains a future timelike path from $p$ to $q$ and its intrinsic causal diamond $J_O^+(p)\cap J_O^-(q)$ is compact. In a jointly continuous family of future timelike paths in the ambient spacetime with those endpoints, parametrized by $d\in[0,\infty)$ and starting at the given path, **every path stays in $O$**. Indeed the set of such parameters is open by compactness of the path interval. It is closed because the images for those parameters lie in the intrinsic diamond, a compact and hence closed set in the ambient spacetime. Connectedness finishes the proof. In particular no continuous real coordinate can become unbounded on the family.
 
 ## 2. A deformation on the node
 
@@ -51,7 +51,7 @@ Integrals with unspecified limits here are over the chosen interval. Suppose thi
 $$
  H(\xi)=b(\xi)^{-1}\int_{\xi_0}^{\xi} b(t)(F(t)+\eta)\,dt .
 $$
-Then $H$ vanishes at both ends and $H'+cH=F+\eta$. All the paths are timelike, with $E\le E_0-\eta d^2$. Their durations are at least $L\sqrt{2\eta}\,d$. At the midpoint $s=\exp(x_0+d\phi)$ is unbounded as $d$ increases. This coordinate descends even to the compact quotient. Section 1 gives the obstruction in either spacetime.
+Then $H$ vanishes at both ends and $H'+cH=F+\eta$. All the paths are timelike, with $E\le E_0-\eta d^2$. Their durations are at least $L\sqrt{2\eta}\,d$. At the midpoint $s=\exp(x_0+d\phi)$ is unbounded as $d$ increases. This coordinate descends even to the angularly periodic quotient. Section 1 gives the obstruction in either spacetime.
 
 ## 4. How late and how long?
 

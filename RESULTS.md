@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+**Can two different laws agree on every Einstein history?** [An action classification](metric/dynamics_test.md) answers yes when curvature enters only through the Ricci scalar. If the metric equation must stay second order on arbitrary histories, the ambiguity disappears up to normalization and a closed form. The [linear test](metric/branch.md) finds a scalar mode for a quadratic correction. A cubic correction can evade tests to all perturbative orders, even though the exact theory admits extra solutions.
+
 **The model still assumes Einstein's equations.** Even complete knowledge of the setting and both gauge connections [leaves a continuous gravitational parameter free](metric/mass.md). It changes how far light travels. We [derive an extra symmetry](metric/rigid_base.md) in a class of orthogonal metrics and isolate an exception with two arbitrary tidal polarizations.
 
 **The detector can gravitate once Einstein gravity is supplied.** An [exact coupled solution](metric/beam.md) includes the energy of the settings and the gauge field made from them. It permits both gravitational tidal polarizations to change independently while the detector and gauge histories stay fixed. Its transverse surface is incomplete. A general bound rules out nonzero radiation with bounded or finite transverse gauge energy on complete fronts under the stated assumptions.
@@ -87,6 +89,8 @@ The [leading precision constant](metric/condition.md) resolves tied powers. [Var
 [The winding proof](metric/degenerate.md) gives a singular null and timelike fall for every nonzero global wave in the fixed Pell model without constant curl. [The generic result](metric/global_wave.md) also studies instability. [The pure-mode lifetime](metric/lifetime.md) decreases strictly near both extremes of the amplitude range. The first weak-wave correction has exponent $1/q$.
 
 For up to $N$ unknown weights, [one tidal limit per run](metric/curvecount.md) needs $2N-1$ fixed strengths or $N$ adaptively. [One final choice](metric/curvemenu.md) retains linear accuracy on a finite dictionary. [Two limiting channels](metric/curvepair.md) give the strength derivative as well, with separate sharp counts.
+
+[Two strengths with bounded error](metric/curvepure.md) can certify that a label is present with no cutoff, even for infinite mixtures. One run can be imitated arbitrarily closely at high labels.
 
 [A curve of limiting tidal measurements](metric/curve.md) across wave strengths determines every positive profile up to dilation, including infinite mixtures. [A single lifetime test per high mode](metric/scan.md) detects its presence asymptotically under coefficient bounds with a sharp threshold in the leading formula.
 

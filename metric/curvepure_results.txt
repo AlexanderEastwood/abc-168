@@ -1,0 +1,4 @@
+Pure gaps exceed 10 and labels meet the spacing test: 101
+Two-channel identities on rational fixtures: 65
+At discrepancy 1/250, the forced drop for share <= 7/10 exceeds band width
+Derivative share > 2/3 throughout, profile share > 95 percent somewhere

@@ -1,0 +1,7 @@
+Target dimension 4 independent derivative slots 16
+Target dimension 36 independent derivative slots 144
+Exact tilde constraints, physical Ricci and shear through degree 9 for 18 solutions
+Passed scalar reconstruction, curvature matching, reflection and sixth-order potential tests
+Legendre Hessian at fixed auxiliary scalar: 88 exact comparisons
+Smooth constraints and positive symmetrizer: 108 exact symbols
+Hopf scalar range and adjustable expansion constraints: 150 tests
