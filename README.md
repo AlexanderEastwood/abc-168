@@ -73,6 +73,8 @@ Choose each move with probability one third, starting from the root assignment. 
 
 [Two arrows retain a signal](metric/arrows.md) that the mean of one arrow misses. After 25 steps conditioned on a complete return, their mean projected signed area exceeds 0.022 in a particular plane. The uniform rotation average is zero. The full second moment first comes within 0.01 of its uniform value for every permutation at step 37, in the stated norm.
 
+**The [spinor sign](metric/spinlift.md) needs only eight directions.** Two operations that commute on triangles can differ by a minus sign on a spinor of the internal rotation space when their order is reversed. A phase controlled by direction modulo seven cancels that sign exactly. This is the smallest compatible summary of the 168 records for this task. It gives no reason to retain the finer direction modulo 49.
+
 ### Where the same matrix appears in a wave equation
 
 In [one fixed model of waves near a torus](metric/pell.md), the allowed powers and frequencies follow [the recurrence in the middle triangle move](metric/ladder.md). The third wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. The model assumes Einstein gravity and specific couplings.

@@ -42,6 +42,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 A [second-moment calculation](metric/arrows.md) gives a signed area detectable after the initial mean has nearly disappeared. The norm threshold of 0.01 holds for all permutations from step 37.
 
+[The joint spinor action](metric/spinlift.md) uses the same triangle group relations. Its smallest phase-controlling summary of the 168 records has exactly eight states. This assumes the prescribed rotations and allows reversible moves.
+
 ## Does gravity emerge?
 
 [Allowing rotation of the detector relative to the spatial axes](metric/noncommuting.md) gives a ten-variable Hessian test for extra exact solutions. It detects every nonzero analytic correction built from the two stated commutator invariants, including examples invisible to diagonal histories and formal perturbations.

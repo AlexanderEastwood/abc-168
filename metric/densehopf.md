@@ -8,6 +8,8 @@ The action on the sphere is a choice. The finite arithmetic record alone cannot 
 
 The [joint theorem](independent.md) allows a different choice of parent triangle in every experiment and the same random word in all of them. For the root choice with equal probabilities, [25 steps](walkmix.md) is a sharp first-moment threshold.
 
+For spinors, [a sign problem and its solution](spinlift.md) distinguish the action on the detector alone from the joint action on detector and arithmetic direction.
+
 ## 1. An exact presentation in the triangle convention
 
 Use the [pair coordinates](../arithmetic/README.md) and write $t=v/u$, allowing infinity. Put

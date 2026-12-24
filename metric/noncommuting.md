@@ -145,6 +145,12 @@ where $`p_{CC}`$ is the Hessian of the quadratic in the six entries of $C$. It i
 In both cases section 1 supplies an additional solution. Only the proof required $X$ to be invertible. The conclusion on $f$ covers singular gradients by continuity. We have not classified every possible simultaneous dependence on $Y$ and $M$, and the argument does not deduce the underlying Einstein–detector action from arithmetic.
 
 
+### Exact agreement at launch
+
+When $j=1$ the regular test can be made directly at zero residual. In this case we can prescribe a whole homogeneous initial three-sphere on which both histories have the same metric through its second derivatives and the same setting through its first derivatives. Choose the generic data above with $`\mathcal E=0`$. Section 3 realizes them as $h,U,A,d,V$ in the gauge there. They satisfy the original constraints. The original analytic evolution exists and uniquely determines the spatial metric acceleration $A$ by the spatial Einstein equations. The setting acceleration is fixed by the positive time matrix. Spatial homogeneity is preserved by uniqueness and symmetry.
+
+For the competitor the four independent constraint rows leave two components of $p$ free. Distinct choices change $`(\dot A,\dot V)`$ because the regular Hessian is invertible and $p$ enters the evolution equations injectively. At most one such choice gives the original derivatives. The other solutions initially agree in the stated data and then depart. This does not assert that a higher-derivative theory has multiple evolutions for its own complete initial data.
+
 ## 5. Even a preexisting correction leaves at most six exceptions
 
 One might try to cancel this effect by starting from an entirely different detector-dependent gravitational law. Fix **any** normalized analytic law with the symmetries of section 1

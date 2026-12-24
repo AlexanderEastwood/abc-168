@@ -148,6 +148,7 @@ CASES = (
     ('metric/check_walkmix.py', 'walkmix_results.txt'),
     ('metric/check_arrows.py', 'arrows_results.txt'),
     ('metric/check_noncommuting.py', 'noncommuting_results.txt'),
+    ('metric/check_spinlift.py', 'spinlift_results.txt'),
     ('metric/check_saddle.py', 'saddle_results.txt'),
     ('metric/check_manyfalls.py', 'manyfalls_results.txt'),
     ('metric/check_curvecount.py', 'curvecount_results.txt'),

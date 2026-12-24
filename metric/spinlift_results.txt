@@ -1,0 +1,4 @@
+Clifford relations, three induced rotations, spin squares and order sign verified
+Joint sign equations checked on all 168 records
+Identifications forcing the constant summary from the base record: 147
+Odd primes through 100 tested: 24
