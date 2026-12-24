@@ -61,13 +61,13 @@ def splits(n):
                  for a in product(*(range(i+1) for i in n)))
 
 
-def shear(labels, targets, root, prime=None):
-    """Coefficient of tau^2 Z with signed inputs i*t_j at mu=0.
+def shear(labels, targets, root, prime=None, speed=False):
+    """Coefficient of tau^2 Z with signed inputs i*t_j and optional mu.
 
     Series use multiindices in t_j. Every coefficient implicitly carries
     tau^W. Build an evaluation graph, then solve its ODEs by total degree.
     """
-    zero = (0,) * len(labels)
+    zero = (0,) * (len(labels) + int(speed))
     ops = []
 
     def divide(a, b):
@@ -128,8 +128,9 @@ def shear(labels, targets, root, prime=None):
         H, Hu = H + f*(q-k)**2, Hu + fu*(q-k)**2
 
     ww, wc, wh = w*w, w*c, w*h
+    mu = Jet({(0,)*len(labels)+(1,): 1}) if speed else Jet()
     momentum = [
-        (h, (h*h - wc*wc)*fourth + (a*a - b*b)*half + w*(Y*a - X*b)),
+        (h, (h*h - wc*wc)*fourth + (a*a - b*b + mu)*half + w*(Y*a - X*b)),
         (a, -ww*Yu - wh*Y*half - wc*w*X*half - wc*b),
         (b, -ww*Xu - wh*X*half - wc*w*Y*half - wc*a),
     ]
@@ -146,6 +147,8 @@ def shear(labels, targets, root, prime=None):
     for n in sorted(indices, key=sum):
         if n != zero:
             W = sum(d*q for d, (q, m) in zip(n, labels))
+            if speed:
+                W += 2*n[-1]
             evaluate(n)
             for var, rhs in momentum:
                 var[n] = divide(rhs[n], W-1)
@@ -163,14 +166,14 @@ for _ in range(21):
     ladder.append((3*q + 4*m, 2*q + 3*m))
 
 
-def determinant(terms):
+def determinant(terms, p=P, r=ROOT):
     """List of (mode index, signed number of copies)."""
     labels = [(ladder[j][0], ladder[j][1]*(1 if n > 0 else -1))
               for j, n in terms if n]
     t = tuple(abs(n) for j, n in terms if n)
-    assert sum(t) < P
-    a, b = (shear(labels, [t], s*ROOT, P)[t] for s in (1, -1))
-    det = (a*a - b*b) % P
+    assert sum(t) < p
+    a, b = (shear(labels, [t], s*r, p)[t] for s in (1, -1))
+    det = (a*a - b*b) % p
     assert det
     return det
 
@@ -259,7 +262,91 @@ def tail():
               "modular", certified, "neutral 1")
 
 
+P2 = 471978251263
+ROOT2 = 471823795403
+
+
+def charge(i):
+    return ladder[i][1] // 2 % 49
+
+
+def balance(j, value):
+    possible = [d for d in range(-3, 4) if (charge(j)*d + value) % 49 == 0]
+    assert len(possible) == 1
+    return possible[0]
+
+
+def extra_products():
+    for j in range(3, 21, 3):
+        for i in range(1, 21):
+            if i % 3 == 0:
+                d = balance(j, charge(i))
+                if abs(d) > 1:
+                    yield ((j, d), (i, 1))
+                continue
+            yield ((j, balance(j, 7*charge(i))), (i, 7))
+            # Unordered pairs suffice up to conjugation. Matching
+            # classes and zero balancing exponents give quadratics.
+            for k in range(i+1, 21):
+                if k % 3 == 0:
+                    continue
+                s = 1 if i % 3 != k % 3 else -1
+                d = balance(j, s*charge(i) + charge(k))
+                if d:
+                    yield ((j, d), (i, s), (k, 1))
+
+
+def speed_column(terms):
+    labels = [ladder[j] for j, d in terms]
+    t = tuple(d for j, d in terms)
+    assert 1 + sum(t) < P2
+    a, b = (shear(labels, [t+(1,)], s*ROOT2, P2, speed=True) for s in (1, -1))
+    return [(a[t+(u,)], b[t+(u,)]) for u in (0, 1)]
+
+
+def order_seven():
+    assert all(P2 % d for d in range(2, isqrt(P2)+1))
+    assert ROOT2**2 % P2 == 2
+    for _ in range(42):
+        q, m = ladder[-1]
+        ladder.append((3*q+4*m, 2*q+3*m))
+    assert [j for j, (q, m) in enumerate(ladder)
+            if (q % P2, m % P2) == (1, 0)] == [0, 63]
+    assert all(charge(i) % 7 == (0, 1, 6)[i % 3] for i in range(21))
+    first = second = 0
+    for terms in extra_products():
+        try:
+            determinant(terms)
+        except ValueError:  # Nonunit divisor at P. Check every lift modulo 63.
+            for lifts in product(range(3), repeat=len(terms)):
+                lifted = tuple((i + 21*b, d) for (i, d), b in zip(terms, lifts))
+                determinant(lifted, P2, ROOT2)
+                second += 1
+        else:
+            first += 1
+    print("Order-seven anchor, modular checks at", P, first, "and", P2, second)
+    for j in range(3, 21, 3):
+        e = balance(j, 7*charge(j+1))
+        f = balance(j, charge(j+1) + charge(j+2))
+        print("anchor class", j, "exponents", e, f)
+        assert abs(f) <= abs(e) + 1
+        if abs(f) != abs(e) + 1:
+            continue
+        assert f == e + 1 and e > 0
+        for i in range(j, 63, 21):
+            col1 = speed_column(((i, e), (i+1, 7)))
+            col2 = speed_column(((i, f), (i+1, 1), (i+2, 1)))
+            dets = []
+            for s in (1, -1):
+                a, b = [x+s*y for x, y in col1]
+                c, d = [x+s*y for x, y in col2]
+                dets.append((a*d - b*c) % P2)
+            assert all(dets)
+            print("  class", i, "mod 63, speed determinants", *dets)
+
+
 if __name__ == "__main__":
     early()
     collision()
     tail()
+    order_seven()

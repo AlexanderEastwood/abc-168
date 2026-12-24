@@ -12,3 +12,16 @@ bases (1,) max cost 66 quadratic 2 modular 18 neutral 1
 bases (1, 2) max cost 63 quadratic 4 modular 16 neutral 1
 bases (2,) max cost 374 quadratic 2 modular 18 neutral 1
 bases (2, 3) max cost 215 quadratic 4 modular 16 neutral 1
+Order-seven anchor, modular checks at 4663 576 and 471978251263 756
+anchor class 3 exponents -3 -2
+anchor class 6 exponents 2 3
+  class 6 mod 63, speed determinants 437561261518 206869161797
+  class 27 mod 63, speed determinants 449754018241 365571954424
+  class 48 mod 63, speed determinants 156747619422 441232719568
+anchor class 9 exponents -1 0
+anchor class 12 exponents 1 2
+  class 12 mod 63, speed determinants 464729496030 210898904299
+  class 33 mod 63, speed determinants 368519933742 143072190453
+  class 54 mod 63, speed determinants 402954102359 238079959758
+anchor class 15 exponents -2 -1
+anchor class 18 exponents 3 -3

@@ -1,0 +1,5 @@
+PASS exact linear and quadratic checks of the bivariate tidal jet
+PASS all 16 signed degree-seven coefficients modulo 3137
+PASS modes 2 fractions [1, 2, 3, 4] / 4 ranks 144 of 144 and 16 of 16
+PASS modes 3 fractions [1, 2, 3, 4, 5] / 5 ranks 144 of 144 and 16 of 16
+PASS two-time complexified leading zero test with Sylvester rank 16

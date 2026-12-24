@@ -175,6 +175,35 @@ $$
 $$
 Since $B_0\to0$ and the error is absolutely integrable, $\log D$ is bounded below on the tail. Thus $\int^\infty\sqrt D\,d\xi/\alpha=\infty$ as asserted. This proves future completeness for this observer only. The negative-slope launch already proves incompleteness of the same single-mode spacetime.
 
+### Time reversal and what the divergence measures
+
+Replace $(s,t)$ by $(-s,-t)$. In the [metric formula](pell.md#1-the-mass-term-in-the-mode-equation) this sends $C(s,Y)$ to $-C(-s,Y)$, and reversing the tangent restores the normal launch. Thus the past fall is determined by multiplying each coefficient by $(-1)^q$. Each pure odd-$q$ nodal launch has one complete and one incomplete time direction. For even $q$ the positive-slope launch is complete both ways and the negative-slope launch has finite proper time both ways. All the fixed Pell weights are odd.
+
+Even the *rate* of tidal divergence carries information. For the single negative-slope mode suppose we know the boost and can read $I=\lim_{\tau\uparrow\tau_*}(\tau_*-\tau)^2\operatorname{Ric}(T,T)$. Recover
+$$
+ r=(2I)^{-1/2},\qquad a=(1+2\alpha^2-2r^2)/2,\qquad
+ q=\frac{r(1-a)}{\alpha a}
+$$
+directly from section 2. The amplitude cancels. At $\alpha=1$ we have $r=\sqrt{3/2}+O(q^{-1})$, hence
+$$
+ I=\frac13+\frac{2\sqrt{3/2}}{9q}+O(q^{-2}).
+$$
+Adjacent Pell weights have ratio tending to $3+2\sqrt2$. The gap in this ideal endpoint measurement thus shrinks in proportion to $1/q$. This uses the asymptotic limit at unbounded tides. It gives no finite-precision protocol for taking a measurement at the endpoint.
+
+### The large-boost limit reverses the impression
+
+For a pure $q=2$ sine with coefficient $b\ne0$, use the [joint-budget scaling](joint_budget.md#1-uniform-control-for-the-two-earliest-powers), writing $\sigma=\alpha\tau$, $\mathcal X=\alpha X$, $\mathcal U=\alpha u$, $\mathcal V=\alpha v$. At $1/\alpha=0$ the nodal metric has zero $d\mathcal U^2$ coefficient and the angular one-form has $X$ component $-2b\mathcal U e^{2\mathcal X}$. Consequently $\mathcal U=\sigma$ and
+$$
+ \frac{d^2\mathcal X}{d\sigma^2}=2b e^{2\mathcal X},\qquad
+ \mathcal X(0)=\mathcal X'(0)=0 .
+$$
+The solution is $-\log\cos(\sqrt{2b}\,\sigma)$ for $b>0$ and $-\log\cosh(\sqrt{2|b|}\,\sigma)$ for $b<0$. Normalization recovers $\mathcal V$ by a smooth quadrature wherever these solutions are finite. The scaled equations depend smoothly on $1/\alpha$ there, so the finite-boost trajectories converge in position and velocity on each compact time interval before a limiting singularity.
+
+* For $b>0$ the limiting trajectory diverges at $\sigma_0=\pi/(2\sqrt{2b})$. At each finite boost the observer is future complete, yet $\sup_{0\le\tau\le\sigma_0/\alpha}|\dot X|\to\infty$. Indeed choose a fixed $\sigma<\sigma_0$ with limiting speed above any desired bound and use convergence there, since $\dot X=d\mathcal X/d\sigma$.
+* For $b<0$ the limiting trajectory exists for all positive scaled times. Every finite boost has a finite proper-time endpoint, but $\alpha\tau_*\to\infty$ by convergence on arbitrary fixed scaled intervals. In particular $D_{\rm sheets}\tau_*\to\infty$ along the large winning covers for a fixed coefficient. Their null affine interval from section 2 and the normal observer's lifetime have different scales.
+
+Thus taking the large-boost limit before testing completeness gives the wrong answer for **both** signs in this experiment.
+
 ## 4. Why massive observers can fall into it
 
 This alternative construction starts near the orbit and allows a different launch. It works at **any** zero of $H$ with $V>0$, including a degenerate zero. Write $\xi=X_0-X$ and $y=(x,h,Y)$. Let $W=(-1,y')$ in coordinates $(X,y)$, with prime denoting $d/d\xi$, and put

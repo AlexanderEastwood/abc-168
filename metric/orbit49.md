@@ -2,7 +2,7 @@
 
 Use the same [freely falling ring](ring.md) with **49 stations**, keeping only the equal-weight mean of the two marked tidal components at each proper time. The linearized mean misses 20 out of every 21 modes. Can nonlinear motion restore the missing phases?
 
-**Theorem.** Within the [smooth Pell wave family](pell.md), if either of the first two modes is present, the exact mean history on any sufficiently short interval from launch determines the entire profile up to one common cyclic relabeling. Infinitely many higher modes are allowed. The condition on the first two modes is itself observable. With a cutoff at the third mode, the conclusion holds for every profile, including zero.
+**Theorem.** Within the [smooth Pell wave family](pell.md), if either of the first two modes is present, the exact mean history on any sufficiently short interval from launch determines the entire profile up to one common cyclic relabeling. Infinitely many higher modes are allowed. The condition on the first two modes is itself observable. The same conclusion holds whenever the first occupied mode missed by the linearized mean has charge of order seven, and also when no occupied mode is missed. In particular **any one of the first three modes may serve as the first occupied mode**.
 
 The hardest early ambiguity occurs when the first two modes are present and the third is unknown. Two different products give their first phase signal at exactly the same time order, 137. There is a continuous family giving identical data through that order. **One more Taylor coefficient separates them.** The proof uses both real channels and a finite arithmetic check that applies to the whole infinite tail.
 
@@ -68,11 +68,11 @@ First read $|z|^2$ at 198. Through weight 416 the only nonzero surviving nets up
 
 When $z=0$, the fourth mode can enter before $y^{49}$. The only surviving nonzero nets up to sign through 833 now give $y^{15}w$ at 832 and $y^{49}$ at 833. Both maps are invertible and the former cannot contribute a correction one unit later. This also recovers $w$.
 
-### Neither present, with a three-mode cutoff
+### Neither present
 
-The third charge has order seven. The pure-mode result applies, and all seven choices are realized by station shifts. Without the cutoff, the argument here leaves the case $x=y=0$ open.
+The third charge has order seven. A pure third mode is determined up to the seven choices realized by station shifts. Section 5 handles an arbitrary tail when the third mode is present.
 
-## 3. The infinite tail
+## 3. The infinite tail when the first or second mode is present
 
 After fixing one shift, suppose $z_i$ is next with $i\ge4$ and $Q=q_i$. A neutral charge is read directly at $Q$. Otherwise find the **least weight** $D$ of a product of known nonzero signed harmonics cancelling $h_i$. Use copies of $x$ or its conjugate if available to get $D\le24\cdot3=72$. This excludes $z$ and every higher mode from the minimum. When $x=0$, copies of $y$ or its conjugate give $D\le24\cdot17=408$, excluding all modes from the fourth on.
 
@@ -125,5 +125,58 @@ $$
 The singular values are $\big||C_+|-|C_-|\big|$ and $|C_+|+|C_-|$. For the four colliding products, enclose $\sqrt2$ between consecutive multiples of $2^{-280}$ using integer square root, then round every product and division outwards on the same grid. The check verifies the strict bounds of section 2 by integer comparisons.
 
 For other mixed products only nonvanishing of $C_+^2-C_-^2$ is needed. Reduce modulo the prime 4663 with $\sqrt2\mapsto676$. Every divisor in the requested recurrences is checked to be a unit by modular inversion. A nonzero image certifies a nonzero exact value. This same finite test works for arbitrarily high $i$ because $(q_i,m_i)$ also returns after 21 steps modulo 4663. For the powers of $U$ it suffices to reduce the exponent modulo 4663, since $U$ has constant term one and $U^{4663}=1$ through every tested total degree in that field. The check treats the higher input as independent even when its reduced label coincides with a lower one. Quadratic cases use the real proof for distinct **actual** weights, since the modular reduction can make those weights coincide.
+
+## 5. When the first hidden charge has order seven
+
+There is a second infinite class with an exact inverse. **If the first occupied mode invisible to the linearized mean has charge of order seven, all modes are recoverable up to a common shift.** In particular this covers $x=y=0$, $z\ne0$ with an arbitrary tail. Profiles with only linearly visible modes are also identifiable.
+
+Call a charge zero modulo 49 *neutral*. Call the other charges *hidden*, distinguishing order seven (nonzero multiples of seven) and order 49 (units). To identify the first occupied hidden mode, compare any two profiles and take the earliest such index $j$ of either. Write $B=q_j$. Neutral modes below $2B$ can be read successively by linear response since every term containing a hidden factor needs at least two. At $2B$ the only new term is the squared magnitude of the first hidden coefficient. Thus both profiles have the same first hidden index, or neither has one and linear comparison finishes the proof.
+
+Suppose $b=z_j$ has charge of order seven. The index $j$ is a multiple of three, but not of 21. Both next indices have unit charge. Each would need another unit to survive modulo seven, already costing more than $7B$. The next possible nonunit index is three steps away. At $7B$ the pure seventh power determines $b$ up to a shift. Fix that shift. The remaining shifts form a group of order seven.
+
+Write $b^{[d]}=b^d$ for $d\ge0$ and $\bar b^{-d}$ otherwise. Any charge divisible by seven is balanced by a unique least-cost factor $b^{[d]}$ with $-3\le d\le3$. This costs at most $3B$, while the next hidden mode costs more than $5B$ and neutral modes cannot change charge. Thus an unknown nonunit mode of weight $P>B$ can be read at $P+|d|B$ by its product with this factor, provided earlier terms involving units are accounted for. Its map is invertible by linear response, the quadratic argument or the check below.
+
+### The first unit and its neighbor
+
+Let $u=z_i$ be the first occupied unit of either profile and $Q=q_i$. If there is none, the nonunit comparisons suffice. All nonunit indices between $j$ and $i$ are settled before $Q$ by the weight gap. At $2Q$ the magnitude of $u$ is common, since each unit requires at least one more. The unit charges are $+1$ or $-1$ modulo seven. Before any other unit is involved, the first unknown phase product is
+$$
+ b^{[e]}u^7,\qquad eh_j+7h_i\equiv0\pmod{49},\qquad
+ W_1=7Q+|e|B.
+$$
+Indeed lower powers with nonzero net exponent cannot pass modulo seven, and the least-cost balancing factor is unique.
+
+Only the very next mode $v=z_{i+1}$ can intervene, since $q_{i+2}>25Q$. If its charge is divisible by seven, its first comparison weight is at most $q_{i+1}+3B<7Q$. Read it as above, then use $W_1$. If it is a unit, its charge is opposite to that of $u$ modulo seven. Its first product is
+$$
+ b^{[f]}uv,\qquad fh_j+h_i+h_{i+1}\equiv0\pmod{49},\qquad
+ W_2=Q+q_{i+1}+|f|B.
+$$
+Here $e,f$ always use representatives in $[-3,3]$. No other net exponents of these units besides the two indicated pairs and their conjugates need consideration through $W_1+2$. Indeed two copies of $v$ cost more than this. With one positive copy the net exponent of $u$ must be $1$ modulo seven, and even six copies would cost too much. With no $v$, net exponent zero gives known magnitude terms and the only other possibilities are $\pm7$.
+
+By the recurrence,
+$$
+ W_2-W_1=-q_{i-1}+(|f|-|e|)B .
+$$
+This is negative if $i>j+1$. For $i=j+1$ the complete table is
+
+| $j\bmod21$ | 3 | 6 | 9 | 12 | 15 | 18 |
+|---|---:|---:|---:|---:|---:|---:|
+| $e$ | $-3$ | 2 | $-1$ | 1 | $-2$ | 3 |
+| $f$ | $-2$ | 3 | 0 | 2 | $-1$ | $-3$ |
+
+When $W_2<W_1$, read $uv$ first. Any terms with the same net exponents at $W_1$ are then known, since $v\bar v$ is too costly. Recover $u^7$ at $W_1$. The remaining seven choices are exactly the shifts preserving $b$, since $h_i$ is a unit. Then $uv$ fixes $v$ in the chosen frame.
+
+### Exact ties at indices 6 and 12 modulo 21
+
+In both tied cases $e>0$ and $f=e+1$. At the common weight $W$ the two unknown products are $b^e u^7$ and $b^{e+1}uv$. At $W+2$ they recur with a single speed correction. No extra conjugate pair costs two, no neutral input has weight two, and a different balancing factor costs at least $B$ more. The products have degrees differing by four, hence the same factor $i^{-d}$ in section 4.
+
+For each product take a column of two coefficients $C_+$ at speed powers zero and one, and similarly $C_-$ with reversed frequencies. After removing the common factor, the two real equations have columns $C_++C_-$ and the two imaginary equations have columns $C_+-C_-$. Both two-by-two determinants are nonzero for each tied class, as checked below. Thus the products are recovered together. The same sevenfold alignment finishes this step.
+
+### Later modes and verification
+
+Every later nonunit uses its unique cheapest power of $b$. For a later unit, multiply by one signed copy of $u$ to cancel modulo seven, then by the cheapest $b^{[d]}$ to cancel modulo 49. This is uniquely cheapest. A unit factor is mandatory, the sign is forced for a single copy of $u$, and the cost $Q+3B$ is less than $2Q$ or any later unit weight. For either kind of mode this added cost is below the new weight, so the same induction as in section 3 applies.
+
+The check enumerates all six residues of $j$, all nonzero charge classes of the new input, all seventh-power products for units, and all mixed unit pairs up to interchange and conjugation. Quadratics again use the analytic argument. The prime 4663 suffices for 576 higher products. Where a divisor is not invertible, check every lift of the indices modulo 63 instead. This gives 756 further tests at the prime $471978251263$, with $\sqrt2$ mapped to $471823795403$ and Pell period 63. For the tied products use this latter prime directly at all three lifts of each tied class. To compute speed order one, add $\mu\tau^2/2$ to the right side for $(\partial-1)h$ in section 4 and assign the new variable weight two. The script verifies both determinants at every lift.
+
+This leaves profiles whose first hidden mode is a unit at index four or later outside the general recovery results here.
 
 The result is an exact inverse for a prescribed measurement protocol and metric family. It gives no uniform stability claim for the multimode 49-station experiment. Even a single second mode can hide phase until proper-time order 831. The geometry and free-fall dynamics are inputs, and recoverability supplies no selection rule for the number of stations or states.

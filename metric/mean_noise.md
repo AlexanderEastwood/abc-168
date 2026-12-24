@@ -29,7 +29,7 @@ Call the label-zero modes neutral and the others charged, using the [ring conven
 * $q_i+q_j$ for two charged indices, repetitions allowed.
 * $q_{i_1}+\cdots+q_{i_L}$ for $L$ charged indices, repetitions allowed.
 
-Use $|\mathcal W|$ different fixed positive fractions of $T$ up to one, for example evenly spaced with the last at $T$. This is a sufficient count. It can exceed the minimum. We retain a weight only once even if many expressions yield it. The matrix evaluating the powers $t^{w-2}$ at the selected fractions is invertible by the [root argument](tidal.md#5-error-bounds-and-minimum-sample-counts).
+Use $|\mathcal W|$ different fixed positive fractions of $T$ up to one, for example evenly spaced with the last at $T$. This is a sufficient count. It can exceed the minimum. See [four fixed samples or three adaptive ones](few.md) for the first two modes at seven. We retain a weight only once even if many expressions yield it. The matrix evaluating the powers $t^{w-2}$ at the selected fractions is invertible by the [root argument](tidal.md#5-error-bounds-and-minimum-sample-counts).
 
 Scale each mode coefficient by $T^{q_i}$ and multiply the output by $T^2$. By [time rescaling](ring.md#2-the-grading-of-the-nonlinear-signal) this gives the mean at the fixed fractions with squared-speed parameter $\mu=T^2$. Write $u$ for the scaled neutral vector. Write $x$ for the scaled charged vector, conjugating the coefficient whenever necessary to give it label $+2$. Then a station shift multiplies every entry of $x$ by the same $L$th root of unity, and all such multipliers occur.
 
