@@ -12,7 +12,7 @@ Here $F$ is the frequency gain, $`\Theta`$ the angle in a parallel frame, $T$ th
 
 This control changes the geometry. No Einstein–detector field equations or energy condition are imposed. In particular it shows why the ratios alone cannot diagnose a singularity, a loss of global hyperbolicity or arithmetic selection.
 
-The construction here compares single returns. It leaves the [three consecutive returns](flash.md#4-three-consecutive-returns) for a separate test.
+The construction here compares single returns. A [stronger construction](fit.md) also handles consecutive returns.
 
 ## 1. One model pulse
 

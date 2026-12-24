@@ -1,0 +1,2 @@
+Bump moments, focus shifts and pulse rescaling: 64 rational trials
+All five normalized values and full Jacobian determinants verified

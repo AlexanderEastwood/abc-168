@@ -173,7 +173,9 @@ A [single prescribed sequence](metric/family.md) of model universes works for ev
 
 In the specified wave, [one ray returns](metric/fold.md) just before a cloud of freely falling particles first focuses. A combination of the frequency change, angle and clock readings tends to $3/4$. [Three consecutive returns](metric/flash.md#4-three-consecutive-returns) give another test approaching $5/4$ without the cloud.
 
-A [different spacetime](metric/echovacuum.md) can reproduce the single-return limits even when the observer lives forever and the light travels entirely through vacuum. The [distinction](metric/echocontrol.md#5-what-the-clock-can-still-establish) is whether shorter and shorter focusing intervals pile up in a finite lifetime.
+**Which measurements can tell two worlds apart?** A [different spacetime](metric/fit.md) can copy five readings exactly on every leg of arbitrarily long finite experiments. Its observer lives forever. The light travels entirely through vacuum. The experiments happen at [increasingly late times](metric/echocontrol.md#5-what-the-clock-can-still-establish).
+
+Now keep track of which way the light leaves and returns using the same frame for two flashes. [Those four directions and the two frequency changes](metric/axis.md) rule out every imitation with a common parallel lightlike vector, including the one we constructed. Other geometries remain possible.
 
 ### What could a falling clock learn?
 

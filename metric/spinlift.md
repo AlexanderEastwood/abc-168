@@ -6,7 +6,7 @@ This result also limits a selection argument. Neither the finer direction modulo
 
 ## 1. The sign in a reversible comparison
 
-Use the presentation from [the triangle action](densehopf.md#1-an-exact-presentation-in-the-triangle-convention). Write $S=A^{-1}B$ and $D=B^{-1}C$. Then the defining relations are
+Use the presentation from [the triangle action](densehopf.md#1-an-exact-presentation-in-the-triangle-convention). Write $S=A^{-1}B$ and $D=B^{-1}C$. Read products from right to left, so $SD$ applies $D$ first. The defining relations are
 ```math
  S^2=D^2=1,\qquad SD=DS,\qquad DAD=A^{-1}.
 ```
@@ -52,7 +52,7 @@ Extend linearly. These are unitary because they permute the records and apply un
 
 One way to find the signs is to attach to a nonzero pair the quadratic character of its first nonzero entry, using $u$ first. The attached sign changes under overall negation since $-1$ is a nonsquare. Taking the ratio after and before a move gives precisely $1,s(t),d(t)$, independently of the pair representative.
 
-Indeed $s(1/t)=s(t)$, $d(-t)=d(t)$ and $d(t+2)=d(t)$. The factors $i$ repair the two negative squares. The last identity ensures the inversion relation with $A$. The crucial comparison is
+Indeed $s(1/t)=s(t)$, $d(-t)=d(t)$ and $d(t+2)=d(t)$. The factors $i$ repair the two negative squares. For $DAD$ the two factors of $i$ give $-1$, while $d(t)d(2-t)=1$ and $`\widetilde W=-\widetilde W^{-1}`$, giving precisely the lift of $A^{-1}$. The crucial comparison is
 ```math
  d(t)s(-t)=-s(t)d(1/t).
 ```

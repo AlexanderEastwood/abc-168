@@ -120,6 +120,8 @@ def run(eps,n,xinit=0.0,Winit=0.0,return_only=False):
     p=y[6]
     F=m.exp(y[8])*(e*e+(p*d)**2)*eps/(e*(eps*eps+(v*d)**2))
     ang=2*(m.atan(e/abs(p*d))+m.atan(eps/(v*d)))
+    if return_only == "axis":
+        return F,2*m.atan(eps/(v*d)),2*m.atan(e/(p*d)),e,y[0],y[1]
     if return_only:
         return F,ang,e,y[0],y[1]
     t=L

@@ -10,6 +10,8 @@ for any $`F_0,J_0>0`$. Use the same definitions, normalization and repeated late
 
 This restriction is significant because even the dominant energy condition and a locally vacuum light path leave the interpretation ambiguous. The control prescribes a specially chosen train of waves. It has no dynamical Hopf detector, and it makes no claim to imitate the **complete** curvature or clock histories in the original model.
 
+For an extension that matches all five readings exactly on arbitrarily long finite chains see [the fitting proof](fit.md). [Recording directions across legs](axis.md) distinguishes even those examples.
+
 ## 1. A vacuum pulse with the required gain
 
 Set $`r=\sqrt{F_0}`$, $`b=\pi/L`$ as in [the original pulse](echocontrol.md#1-one-model-pulse). We need a strictly positive coefficient $k$ so that the second transverse direction will defocus in vacuum. Near $[0,L]$ put

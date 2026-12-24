@@ -155,6 +155,8 @@ CASES = (
     ('metric/check_rayfocus.py', 'rayfocus_results.txt'),
     ('metric/check_echocontrol.py', 'echocontrol_results.txt'),
     ('metric/check_echovacuum.py', 'echovacuum_results.txt'),
+    ('metric/check_fit.py', 'fit_results.txt'),
+    ('metric/check_axis.py', 'axis_results.txt'),
     ('metric/check_saddle.py', 'saddle_results.txt'),
     ('metric/check_manyfalls.py', 'manyfalls_results.txt'),
     ('metric/check_curvecount.py', 'curvecount_results.txt'),

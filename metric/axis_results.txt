@@ -1,0 +1,8 @@
+Parallel-axis equality and perturbed directions: 256 rational pairs each
+Gram norm, fourth-order sign and limiting system: 256 rational tests
+Predicted scaled excess: 0.04957861
+Initial rate     Scaled excess
+1e-03            0.04938506
+1e-05            0.04956993
+1e-07            0.04957823
+1e-08            0.04957855
