@@ -116,6 +116,8 @@ The sign is an orientation record for steering or interpreting the actual probe.
 
 ## 7. Can extra copies replace the sign record?
 
+See [one output from a packet](raypacket.md) for a different test where redundant inputs can be consumed.
+
 Fix one of the two spanning designs, with $N=4$ or $12$ distinct rays. Give the device $m$ identical copies of the unknown state. Require $m$ identical copies of the successor. This is an alternative encoding. No cloning from one unknown input is assumed.
 
 | Requirement for exact B | Four rays | Twelve rays |

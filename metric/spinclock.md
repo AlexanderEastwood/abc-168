@@ -121,6 +121,8 @@ If the test holds at every event, $`\omega`$ is constant, so $g$ is Einstein wit
 
 ## 5. Why a detector might evade the inference
 
+The [split-trip comparison](routeclock.md) replaces the demand for first-order accuracy by optimality and consistency on every subinterval. The [massive particle example](movingprobe.md) works out how carrying momentum changes both the target and the recovery problem.
+
 An apparatus may transform with the transported spinor. For example take the connection along the lab path in its instantaneous spin frame and keep only the anti-Hermitian part of the infinitesimal generator. A time-dependent rotation changes the generator by unitary conjugation and an anti-Hermitian frame derivative, so this prescription respects the choice of rotating spatial axes. It gives a unitary channel for **every** $`\omega`$. It changes the projective action whenever a boost is present. A rule transporting both the system and its comparison frame can likewise preserve all their mutual inner products.
 
 The usual [current conservation test](spinflux.md) has another freedom in its scalar density or coupling. The two tests have different additional assumptions. Neither proves that nature must transport a standalone unknown qubit by the full projective parallel map relative to an independently falling detector. Curvature holonomy of a classical field, quantum state evolution and an endpoint detector calibration are distinct physical ingredients.

@@ -1,0 +1,4 @@
+144 damping composition identities over Q(sqrt(2))
+729 pairs of boosts: positivity, polar factor and composition criterion
+Finite and infinite exceptional directions, 22 exterior products
+Six timelike launches at 11 gradients: symmetric Hessian kernel dimension two

@@ -42,6 +42,8 @@ That lets us [test the rules using only a light cone](metric/conformalphase.md).
 
 ## A detector with a notebook
 
+Imagine drawing a line across the road halfway through a trip. Does passing that line change anything? We found that [the best trick for one long trip](metric/routeclock.md) can disagree with doing the best trick twice. One reason is that the traveler can carry more than we counted. For example a spinning particle also carries [momentum](metric/movingprobe.md).
+
 Imagine a machine that changes a quantum signal. Sometimes it says it failed. You check the signals it accepts. A friend keeps a private notebook with just one bit per trial, saying which of two signals went in. Your friend can also check **which trials made it through**. A machine can get the output signals close while getting those proportions wrong.
 
 In our [model of a moving detector](metric/boostcost.md), that one bit can raise the smallest possible error. We also found a way to [compare two freely falling labs](metric/spinclock.md) using four test signals. The catch is that we had to specify what the apparatus was trying to copy. Let the detector move with the signal in a different way and the test can lose its power to tell clocks apart.

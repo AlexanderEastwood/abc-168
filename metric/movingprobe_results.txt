@@ -1,0 +1,6 @@
+2425 boost and momentum pairs, inner products, polar rotations, speed bound
+485 unambiguous two-ray intersections after rest calibration
+12 different boosts on an ambiguous chord, identical spin rotations
+99 speed limits: equal-azimuth triple spectra and one-bit recovery
+40 recovering channels: Bell test probability sums equal one
+99 symmetric trace cancellations and both two-slot reversals

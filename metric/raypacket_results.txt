@@ -1,0 +1,6 @@
+Tetrahedron, m = 2: deterministic, Kraus rank 2, uniqueness rank 4
+m = 5: 12 independent constraints on 12 unknowns
+m = 6 exact success 3/5 Kraus rank 2 uniqueness rank 4
+m = 7 exact success 3/5 Kraus rank 4 uniqueness rank 16
+m = 8 exact success 4/5 Kraus rank 6 uniqueness rank 36
+m = 9 exact success 1 Kraus rank 8 uniqueness rank 64

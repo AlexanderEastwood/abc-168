@@ -1,0 +1,10 @@
+1 species, free Hessian / cubic coefficients: 1 0
+2 species, free Hessian / cubic coefficients: 4 0
+3 species, free Hessian / cubic coefficients: 9 0
+4 species, free Hessian / cubic coefficients: 16 0
+364 spinor jets satisfy causal current and divergence equations
+15 raw weight and blank-register comparisons, two holonomy examples
+2 labels, same unitary, exact / up to phase / dephased: 2 8 32
+3 labels, same unitary, exact / up to phase / dephased: 6 24 384
+4 labels, same unitary, exact / up to phase / dephased: 24 96 6144
+Two labels, three separately chosen unitaries: 512 2048 8192
