@@ -18,6 +18,8 @@ The following statements concern a fixed base point and its entire angular torus
 
 Thus if the first test forces constant $p$ on each torus, [the periodic orthogonal argument](rigid_base.md#3-the-local-alternative) gives angular independence of the **entire metric**. The second test has the same consequence when a smoothly selected branch on an open base patch has a real angle lift and one-sign acceleration on each torus. Indeed a line independent of angular position determines a base null direction, hence also a spacetime geodesic direction. Its acceleration in the angular directions vanishes by differentiating its null norm. Apply the [null foliation argument](null.md) and then periodicity. Equivalently the line is tangent to a local family of null hypersurfaces obtained by lifting the base null curves. The signs in the two tests can be chosen separately on each torus, and zero is allowed.
 
+There is also an [integral restriction on the two null directions](turn.md) and a [continuation result from a single torus](one.md).
+
 ## 1. The angular area test
 
 Write $w=\log a$, $C=\sigma+\gamma/p$, $r=C^{-1/2}$, $c=\gamma/(\sigma p+\gamma)$, $h=p(dx^2+dy^2)$. With angular indices $i,j$ set

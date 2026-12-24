@@ -78,6 +78,8 @@ Conversely any such functions give solutions with the same fixed setting, includ
 
 For any $\Lambda$ each component of $b$ in the original chart is harmonic in $x,y$. This holds on the varying patches by the formula for $H$ and because the coordinate transformations used only the base. It holds trivially in the interior of the zero-derivative set. These two open sets have dense union and the angular Laplacian is continuous. Consequently if the base components are smooth periodic functions on a full angular torus in a product chart, they are independent of the angles by integration by parts. The same holds on the entire angular plane if the components are bounded there, by the Liouville theorem for harmonic functions.
 
+A [boost around one cycle](boost.md) illustrates why a global orthogonal chart matters for the periodic result.
+
 ## 4. What the waves can hide
 
 For a local example choose

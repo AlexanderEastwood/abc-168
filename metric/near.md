@@ -154,6 +154,8 @@ Suppose there are points $z_n\to z_*$ with $M_0(z_n)>0$. Write $r_n=|z_n-z_*|$ a
 
 In particular $|s|=o(h^4)$ there, so $s,ds,\nabla^2s$ all vanish at $z_*$ by the finite difference argument. The mean identities of section 4 hold exactly at this point since the fluctuation derivatives vanish. If $da\ne0$, then $ds=0$ gives $\phi=0$ and the angular equation gives $\Lambda<0$. But then the Hessian formula makes $\nabla^2s\ne0$. Hence $da=0$, and the same Hessian formula now forces $\phi=0$, again implying $\Lambda<0$. These are precisely the pointwise conditions used in section 4. By continuity $V,\phi$ tend uniformly to zero on the shrinking balls, and the coefficient of $da\otimes da$ stays positive. Applying the null-geodesic and uncontracted base estimates of section 4 gives the same contradiction. Thus $F$ vanishes in a neighborhood of $z_*$. This proves openness and hence the continuation claim.
 
-The pointwise condition includes a whole torus and several derivatives of the metric. It is stronger than observing a single worldline. A pulse that changes the two angular scale factors differently, as in [the remote experiment](remote.md), leaves the stipulated metric class and is consistent with this theorem.
+The [Taylor coefficient argument](one.md) now allows one to drop the derivative hypotheses entirely in this same class.
+
+The pointwise condition above includes a whole torus and several derivatives of the metric. It is stronger than observing a single worldline. A pulse that changes the two angular scale factors differently, as in [the remote experiment](remote.md), leaves the stipulated metric class and is consistent with this theorem.
 
 Seven and nine are sufficient orders for the two neighborhood statements. We make no minimal regularity claim. Run `python3 -I -B metric/check_near.py` for the [local algebra checks](check_near.py) and [output](near_results.txt). The torus and small-scale arguments are analytical.

@@ -1,0 +1,2 @@
+PASS 80 exact null Gram, Hessian and change of variable identities
+PASS two scalar quadrature checks of the logarithmic coefficient

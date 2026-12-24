@@ -1,0 +1,2 @@
+PASS 48 pure curvature and area coefficients for orders 1 through 12
+PASS 20 exact lowest mixed coefficients, including the quadratic trace term

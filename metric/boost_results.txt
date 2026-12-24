@@ -1,0 +1,2 @@
+PASS 16 direct inverse, Ricci and tidal tests including off-resonance cases
+PASS 1960 resonance and derivative-order checks
