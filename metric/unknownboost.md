@@ -87,6 +87,8 @@ For the upper bound shrink every Bloch vector by $a=1-2u$, using a mixture of id
 
 ## 4. A three-message threshold
 
+A follow-up gives the [exact small-boost optimum with two possible messages](twomessages.md).
+
 Allow a sender who knows the launch setting, boost and bound $T$ to send one classical message from an alphabet of size $K$. A different spin recovery is available for each message. The sender can randomize. The receiver has no shared seed or other information about the launch. Score the returned spin and its private quantum reference **after discarding the message**. The receiver knows the boost and the bound $T$. For fixed $K$ let $`e_K`$ be the smallest guaranteed error as $`\beta`$ tends to zero.
 
 Then
@@ -149,6 +151,8 @@ when $`e\lt r`$. In particular every family with error $`O(\beta^2)`$ has limiti
 **If each message must work separately**, or the encoder is deterministic, any fixed finite alphabet leaves a first-order error. Choose $K+1$ equally spaced target directions on the radius-$`R`$ circle. Two must use a common message and the minimum separation of the target vectors is $`2R\sin(\pi/(K+1))`$. Even the weaker score averaging the error while keeping a copy of the actual message has this obstruction, since each launch must have at least one used message with error no larger than the average. With a shared random seed hidden from the score the conclusion can also change. Choose one of two orthogonal axes with a shared fair coin and send a sign whose conditional mean is the desired vector component divided by $R$. Using the corresponding signed axis of length $2R$ reproduces the same first row on average. Two messages now suffice for second-order accuracy.
 
 ## 5. Separate and shared launches
+
+In this experiment one encoder knows all the launch settings. A collection of separate senders with no means of communicating would pose a different problem.
 
 Use a fixed number of spins with the same known boost. There are $r$ independently adjustable hidden momenta. Each acts on one or more slots, and the groups are disjoint. Allow arbitrary joint spin recoveries. The least number of messages for uniform $`O(\beta^2)`$ accuracy with randomized encoding and no shared seed is
 

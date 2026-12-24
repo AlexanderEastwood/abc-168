@@ -1,0 +1,7 @@
+No record, fair three-way example: four-spin mixture works, cubic fails
+Three rotations, 5-spin invariant witness: block lengths 3 + 2
+Symmetric weights: 25/32 1875/2176
+100 rational relative cosines: character cancellation checked
+Tetrahedral isometry: all 84 Pauli words on 1, 2, 3 sites
+125 gradients: tetrahedral covariance, merged classes and square axes
+Square: 41 series coefficients, 78470 binomial minors, crossing 4/15

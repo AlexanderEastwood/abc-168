@@ -1,0 +1,5 @@
+A coefficients from order 0 to 6 : 1/4 0 1/4 -5/32 41/128 -205/512 1233/2048
+f coefficients from order 0 to 6 : 1/8 1/32 3/32 -3/128 9/128 -149/2048 201/2048
+h coefficients from order 0 to 6 : 1/4 -1/8 1/8 -15/64 61/256 -393/1024 2179/4096
+924 rational Bell inequalities including all corner tests
+Rational candidate errors use R + beta^4 (f_truncated + beta^7)

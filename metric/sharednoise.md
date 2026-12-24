@@ -6,6 +6,8 @@ The formulas below are for a specified noise process and the worst-case error af
 
 ## 1. Results for a single shared choice
 
+For arbitrary independent channels see the [identity-weight formula](identityweight.md). A [separate calculation](collective.md) treats any finite family of rotations shared across many spins, including four ABC momentum settings.
+
 Suppose the known [massive spin rotations](movingprobe.md) are $`W_0,W_1`$, chosen with probabilities $p,1-p$ independently of the input. All $n$ slots receive the same choice. Undo $`W_0`$ on each output, leaving either the identity or $`U^{\otimes n}`$ with $`U=W_0^\dagger W_1`$. Choose a physically irrelevant scalar phase so the eigenvalues of $U$ are $`e^{\pm i\theta}`$, $`0\le\theta\le\pi/2`$.
 
 Let $`\epsilon`$ be the minimum, over all joint trace-preserving quantum recoveries, of the largest trace distance from the original joint input including its reference. Trace distance is one half the trace norm of the difference. Put $`a=\min(n\theta,\pi/2)`$.

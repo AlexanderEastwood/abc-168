@@ -1,0 +1,12 @@
+All 20 phase classes verified. 18 commuting spectra, 2 anticommuting disks.
+15 -> 15: quadratic discriminant 291249984 is not square.
+15 -> 20: degree-eight discriminant irreducible mod 37.
+Mixed inputs: ranks at (11,0), (5,1), (3,2) are 12. Reversal at (3,2): 1/2.
+110 packet comparisons through ten inputs. Disk tests use a 2^-30 upper gap.
+11 -> 11: 7/12
+22 -> 22: 7315/7552
+12 -> 12: 60/91
+11 -> 14: [93669693/268435456, 46834847/134217728]
+15 -> 15: [236274371/268435456, 59068593/67108864]
+15 -> 20: [112110643/134217728, 224221287/268435456]
+25 -> 20: 1

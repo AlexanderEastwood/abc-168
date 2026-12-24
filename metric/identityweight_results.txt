@@ -1,0 +1,3 @@
+Reversed damping: exact identity weight 319/625
+One device: 306/625 error
+Independent pair: 288864/390625 error

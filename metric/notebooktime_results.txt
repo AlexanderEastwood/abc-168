@@ -1,0 +1,4 @@
+1875 quadratic Kraus determinant interpolations
+108 turning-axis series through order five, leakage coefficient rate*a*omega^4/1280
+Classical blocks in the two outer cases: 820 200
+50 solo cubic coefficients, strictly positive

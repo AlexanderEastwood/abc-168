@@ -1,0 +1,5 @@
+(1,) first order [1, 4, 6, 7, 8] largest classes [8, 2, 2, 2, 1] exact [1, 8, 8, 7, 8]
+(1, 2) first order [1, 16, 36, 49, 64] largest classes [64, 4, 4, 4, 1] exact [1, 64, 64, 49, 64]
+(1, 2, 4) first order [1, 64, 216, 343, 512] largest classes [512, 8, 8, 8, 1] exact [1, 512, 512, 343, 512]
+(1, 2, 3) first order [1, 64, 108, 235, 256] largest classes [256, 4, 8, 4, 1] exact [1, 256, 256, 235, 256]
+(1, 2, 4, 7) first order [1, 256, 648, 1753, 2048] largest classes [2048, 8, 16, 8, 1] exact [1, 2048, 2048, 1753, 2048]

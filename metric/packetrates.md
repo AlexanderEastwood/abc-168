@@ -6,6 +6,8 @@ On the four-direction design the best chance to update a packet of three into an
 
 ## 1. Experiment and results
 
+The [plane criterion and calculator](packetplane.md) extend this analysis to all input and output counts for twelve directions, including a separate result for packets of mixed orientation.
+
 Take either [ABC qubit design](spinrays.md). The source supplies $`m\ge1`$ identical copies of an unknown pure state $`\psi_i`$ from the design. The apparatus must return $`k\ge1`$ copies of its image under the orientation-reversing move B. Undoing a known output unitary reduces the target to $`\bar\psi_i^{\otimes k}`$. The device knows the design, with no label or correlated memory supplied. It can announce failure, but all successes must be exact. No preparation of extra copies from an arbitrary unknown qubit is assumed.
 
 Let $`p_{m,k}`$ be the best worst-label success probability of a completely positive trace-nonincreasing operation. It is also the best uniform-average probability. The proper rotations of each design act transitively on its labels. Randomize by such a rotation on the inputs and undo its complex conjugate on the outputs. This equalizes the probabilities at their uniform mean and preserves correctness.
@@ -231,7 +233,7 @@ If $`L\ge r^h`$, take $C$ attaining $y=r^h$ and put $`E=(1-\epsilon)C`$. The dia
 | Lower $i$ to lower $i+1$ | $-1$ |
 | Upper $i$ to lower $i+2e$, $`e=\pm1`$ | $e-4i$ |
 
-Indices wrap modulo five. The script counts closed walks at the north pole through length twelve by total phase modulo 20. Multiply the summed phase factors at power $j$ by twelve to get $`\mathrm{tr}(A_j^\ell)`$ at each length $`\ell`$, since rotation symmetry makes the diagonal constant. Newton's identities give the characteristic polynomial. Shift the polynomial's argument by $5r^h$. Its roots are real, so all coefficients are nonnegative exactly when no root is positive. Indeed then each linear factor has nonnegative coefficients, and conversely a positive root would contradict coefficient nonnegativity. This compares $L$ with $r^h$.
+Indices wrap modulo five. The script counts closed walks at the north pole through length twelve by total phase modulo 20. Multiply the summed phase factors at power $j$ by twelve to get $`\mathrm{tr}(A_j^\ell)`$ at each length $`\ell`$, since rotation symmetry makes the diagonal constant. Newton's identities give the characteristic polynomial. Shift the polynomial's argument by $5r^h$. Its roots are real, so all coefficients are nonnegative exactly when no root is positive. Indeed then each linear factor has nonnegative coefficients, and conversely a positive root would contradict coefficient nonnegativity. The checker also verifies that the constant coefficient after shifting never vanishes in these cases, excluding equality. This compares $L$ with $r^h$.
 
 All computations use $`X=2\cos(\pi/10)`$, $X^4-5X^2+5=0$, $`X^2=(5+\sqrt5)/2`$ and $r=2X^3/5-X$. The cosine recurrence computes the real parts. Each shifted coefficient is either even or odd in $X$ after reduction, so the sign follows by comparing rational multiples of $1$ and $`\sqrt5`$ after removing a possible positive factor $X$. There is no floating-point eigenvalue test.
 
