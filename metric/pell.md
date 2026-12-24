@@ -78,6 +78,8 @@ A_2=(j+1)s^j\cos(\sqrt2 mY).
 $$
 Compare with $C=B=0$. For $j>N$ every metric derivative through order $N$ agrees along $s=0$, in particular on $s=t=0$. At the compact central torus the squared norm of $d(s+t)$ is $-2$. Hence $s+t$ is a time function on a small neighborhood by compactness. A timelike direction keeping $X,Y$ fixed is also available since the $(s,t)$ block is Lorentzian. Only the angular torus is assumed compact.
 
+For the fate of clocks launched at opposite nodes, see [a finite fall with unbounded tides](escape.md).
+
 ## 3. How to tell the metrics apart
 
 The larger Ricci eigenplane is the orthogonal complement of the setting fibers. Its frame dual to $dX,dY$ is

@@ -56,6 +56,8 @@ With [49 observers](metric/orbit49.md), the average loses 20 of every 21 modes a
 
 ## What if the detector moves too?
 
+In a [classical ring instrument](metric/device.md), each station can compare its reading with a moving ripple in the detector. Shifting both rings leaves the result unchanged. A prepared reference can turn a seventh-root dependence on readout noise into a linear one. Motion alone does not guarantee that gain.
+
 **A joint measurement can respect the full symmetry and keep information in correlations.** The distinction is familiar from a double slit. When the paths leave distinguishable records, the interference disappears from the unsorted counts even if the detector is never read. The phase can survive in the combined state. In the ABC model a second issue arises because the symmetry itself can rotate one scale into another. With a completely symmetric detector and readout there is no absolute scale signal.
 
 | Experiment | Result | What has to be supplied |
@@ -86,6 +88,8 @@ See [the geometry guide](RESULTS.md#can-a-changing-geometry-lift-the-curvature-r
 ## Does gravity emerge?
 
 **We still have to supply Einstein’s equations.** In one family, two [model universes](metric/nut.md) share the full detector record, starting spatial geometry and total expansion rate. They stretch differently in individual directions. A falling observer with a way to measure curvature can tell them apart.
+
+**Does the wave make a physical difference in the model?** Release two clocks where the same sinusoid crosses zero in opposite directions. [One clock has infinite future proper time. The other encounters unbounded tidal forces in finite time.](metric/escape.md#3-the-observer-launched-from-the-central-torus) All scalar polynomial curvature invariants can agree throughout. This assumes the full continuation of the wave, which also permits closed timelike curves on the compact quotient.
 
 ### What could a falling clock learn?
 

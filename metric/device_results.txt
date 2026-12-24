@@ -1,0 +1,9 @@
+L = 3 first phase terms [(0, 3), (3, 0)] four sample ranks and threshold OK
+Numerical oscillator checks for 3 joint shifts OK
+Normalized tensor squared-distance comparisons: 6732
+L = 5 first phase terms [(0, 5), (5, 0)] four sample ranks and threshold OK
+Numerical oscillator checks for 5 joint shifts OK
+Normalized tensor squared-distance comparisons: 6732
+L = 7 first phase terms [(0, 7), (7, 0)] four sample ranks and threshold OK
+Numerical oscillator checks for 7 joint shifts OK
+Normalized tensor squared-distance comparisons: 6732

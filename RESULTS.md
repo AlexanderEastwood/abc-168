@@ -80,11 +80,15 @@ On the primitive square at the central coupling [one boost minimizes every power
 
 The [leading precision constant](metric/condition.md) resolves tied powers. [Varying the couplings](metric/coupling.md) can switch the best design when a third mode is added. The [covering degree](metric/degree.md) also matters. Eight sheets first allow powers one and two together.
 
+[Two normal launches at opposite nodes](metric/escape.md) give finite and infinite lifetimes in the same sinusoidal wave. Almost every finite mixture admits both incomplete null and timelike geodesics. The proof uses the full polynomial continuation of the spacetime.
+
 [Seven normal launches with only their mean retained](metric/ring.md) determine the wave up to cyclic shifts, despite exact cancellation of most modes in the linear response.
 
 The [joint limit for covering degree and duration](metric/joint_budget.md) quantifies the cost of larger tori. The [clock error bounds](metric/timing.md) include unknown drift. In the exact experiment the wave itself can reveal [proper time](metric/selftime.md), [alignment and common gain](metric/unaligned.md). A [two-launch placement theorem](metric/pair.md) explains when a seventh of a turn works.
 
 [A ring of 49](metric/orbit49.md) resolves a phase ambiguity at proper-time order 138 when the first two modes are present and the third is unknown. Either of the first two suffices to recover an arbitrary smooth tail from the exact mean.
+
+[A prepared moving reference](metric/device.md) changes the optimal accuracy of smooth cyclically invariant instruments. The bound depends on where the error enters. A continuous readout with a corner at zero evades the smooth limit.
 
 [Finite multimode recovery](metric/mean_noise.md) has sharp worst-case error exponents for three, five and seven stations. The proof allows higher-order products of different modes to enter the same coefficient.
 

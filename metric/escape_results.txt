@@ -1,0 +1,9 @@
+Positive-slope derivative cancellations with exact residuals: 18 jets
+Central launch equations, conserved momentum and monotonicity: 18 jets
+Metric, determinant, Killing row and gradient: 27 rational jets
+Null Killing equation and exact affine law: 6 rational witnesses
+Fixed Pell family: 10 exact brackets, 100 bisections each
+D=8: 1124204652597/10^12 < r/alpha < 1124204652598/10^12
+D=80: 1002377194984/10^12 < r/alpha < 1002377194985/10^12
+D=80000: 1000000002399/10^12 < r/alpha < 1000000002400/10^12
+Seven cover checks passed. Existence for mixtures and timelike fall use proof.

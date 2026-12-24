@@ -6,6 +6,8 @@ A [ring of seven observers](ring.md) can reconstruct a wave from the average of 
 
 There is a related statistical problem of identifying an orbit from noisy copies under independent random group actions, studied by [Bandeira et al.](https://arxiv.org/abs/1712.10163). Here the input to the estimator is a deterministic nonlinear average with an error bound on that average. The rates below refer to this experiment.
 
+If the stations can share individual readings, [a moving reference](device.md) changes the error law.
+
 ## 1. Experiment and result
 
 Use the fixed [tidal model](tidal.md) with the first $n\ge1$ modes. Keep their complex coefficients $z_i$ in disks $|z_i|\le M$, $M>0$, with $f_i(Y)=z_i e^{ik_iY}+\bar z_i e^{-ik_iY}$. Measure the [complex mean](ring.md#1-the-array-and-its-linear-blind-spots) over $L=3,5$ or $7$ stations with pointwise additive errors of modulus at most $\varepsilon$. Error in the recovered list is the maximum absolute coefficient difference, minimized over **one common** cyclic relabeling. All sampling times and launch frames are exact.
