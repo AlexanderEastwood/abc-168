@@ -20,6 +20,7 @@ The distinction between internal geometry and spacetime is essential. The origin
 | [The transport rule remembers the resting measurement](ambient/projector.md) | Two symmetry-compatible interactions give opposite signs for the trace sum on the same motion. Both leave the earlier path records intact. Full five-level equivariance forbids both corrections. |
 | [An independent internal connection gets a field equation](ambient/README.md) | A finite-energy solution on flat spacetime violates the old identity and marks two paths perfectly. In that example both registers separately look completely random. An integrated constraint remains on closed four-cycles. |
 | [A Hopf four-sphere supplies an induced metric](metric/README.md) | Its metric is Einstein, but the embedding has zero physical first-order metric perturbations at fixed scale. Its positive signature gives no time direction. |
+| [Two hidden levels in a larger flat detector](extension/README.md) | Two suffice and are minimal with smooth joint covariance and paired determinant conservation. The 16-setting construction still misses generic Yang–Mills solutions when their first curvature derivatives are tested. |
 
 **Does gravity emerge?** These examples allow a curved internal field even on flat spacetime. The same signal also works for arbitrary conformal expansion histories in the aligned solution. An Einstein equation selects a history only when supplied separately. The Hopf example shows why finding one curved Einstein metric falls short of deriving a theory of gravitational waves.
 

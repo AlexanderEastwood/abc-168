@@ -1,0 +1,10 @@
+F and first covariant derivative: general 312 Yang-Mills 264 detector upper bound 252
+Quaternionic projector checks: 82 samples, Clifford relations pass
+Anti-self-dual visible density numerator +48, hidden -48
+Trace integral divided by 8 pi^2: +1
+Both hidden representations preserve quaternionic basis span
+Quaternionic curvature Jacobian rank mod 1009: 71 of 72
+Sheared curvature Jacobian rank mod 1009: 72 of 72
+Hidden dimension 1 - 81 exact points: F2=0, trace-square sum -4, flag unitary
+Hidden dimension 2 - 81 exact points: F2=0, trace-square sum -4, flag unitary
+PASS

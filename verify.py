@@ -24,6 +24,7 @@ CASES = (
     ('ambient/check_ambient.py', 'results.txt'),
     ('ambient/check_projector.py', 'projector_results.txt'),
     ('metric/check_metric.py', 'results.txt'),
+    ('extension/check_extension.py', 'results.txt'),
 )
 
 def main():
