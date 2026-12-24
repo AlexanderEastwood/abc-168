@@ -62,6 +62,8 @@ CASES = (
     ('metric/check_wilson.py', 'wilson_results.txt'),
     ('metric/check_rigidity.py', 'rigidity_results.txt'),
     ('metric/check_torus.py', 'torus_results.txt'),
+    ('metric/check_remote.py', 'remote_results.txt'),
+    ('metric/check_tilt.py', 'tilt_results.txt'),
     ('metric/check_feedback.py', 'feedback_results.txt'),
     ('metric/check_cosmology.py', 'cosmology_results.txt'),
     ('extension/check_extension.py', 'results.txt'),

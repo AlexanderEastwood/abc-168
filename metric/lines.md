@@ -4,7 +4,7 @@ In the [four-reading experiment](parity.md), how much of the trajectory genuinel
 
 * A single freely falling observer cannot stably tell the handedness, however many times it samples the two-wave overlap.
 * Even two sampling lines chosen in advance can miss the handedness. Three successive preset sampling lines suffice for the full orientation in an explicit family.
-* If the second course can depend on the first three readings, two sampling lines and four readings suffice for the handedness in that family. Both counts are sharp in this adaptive directional setting.
+* If the second course can depend on the first three readings, two sampling lines and four readings suffice for the handedness in that family. The line count below and [the directional lower bound](parity.md#1-a-lower-bound-even-if-only-the-sign-matters) make both counts sharp in this adaptive setting.
 
 These are ideal normalized scalar Ricci readings and bounded motions on compact subsets of the [controlled collision limit](collision.md#2-a-controlled-limit-through-the-collision). The lower bounds include vanishing-error obstructions to uniform noise tolerance, with no assertion of exact degeneracy at every finite scale.
 

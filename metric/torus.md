@@ -24,7 +24,7 @@ $$
 \widehat e=R_\alpha e,\qquad R_\alpha=\cos\alpha\,I+\sin\alpha\,J
 $$
 
-on $P$, where $J$ is a quarter turn.
+on $P$, where $J$ is a quarter turn and $\alpha$ is defined modulo $2\pi$.
 
 By constant rank, locally $\Phi$ maps onto an immersed surface. Let $\beta$ be its second fundamental form inside $S^4$. The tangential connection on $P$ preserves $J$. The covariant exterior derivatives of both $e$ and $\widehat e$ vanish by torsion freeness. For $\widehat e$ the tangential part gives $d\alpha\wedge J R_\alpha e=0$. The two independent component one-forms force $d\alpha=0$. The normal part says
 
@@ -71,7 +71,7 @@ f(a)=\kappa\sigma+\frac{\mu}{a}-\frac{\kappa\gamma}{2a^2},\qquad
 g=-\frac{da^2}{f(a)}+a^2(dx^2+dy^2)+f(a)\,dz^2 .
 $$
 
-For instance, $\mu=0$ works for $a>\sqrt{\gamma/(2\sigma)}$. Let $(X,Y)^\top=R_\theta(x,y)^\top$ for any constant planar rotation, and set
+For instance, $\mu=0$ gives expansion in all three spatial directions for $a>\sqrt{\gamma/(2\sigma)}$. For general $\mu$ the $z$ direction may contract. Let $(X,Y)^\top=R_\theta(x,y)^\top$ for any constant planar rotation, and set
 
 $$
 \Phi_\theta=2^{-1/2}(e^{i\sqrt2 X},e^{i\sqrt2 Y},0)
@@ -155,6 +155,10 @@ Here is the count. The Gaussian integers admit Euclidean division by rounding th
 | $5^N$ | $2N+1$ | $N+1$ |
 
 For $D_0=5,M=2$, the vectors $5$ and $3+4i$ give different classes even with relabelling. The first has both components divisible by five, the second does not. The spatial period is an input. This count concerns imposed periods. It gives no physical selection rule for $7$ or $49$. The number of alternatives grows without bound across the family.
+
+## An active test
+
+The [expansion experiment](tilt.md) distinguishes the labelled classes using new initial data for the surrounding geometry. A [localized pulse](remote.md) can carry this information beyond its initial support.
 
 ## 6. Reproduction
 

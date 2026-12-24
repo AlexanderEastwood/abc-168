@@ -1,0 +1,3 @@
+Constraint, normal response and two independent contractions: 126 cases
+Every nonzero shear gives the same recovered fourth-angle pair in both channels
+PASS

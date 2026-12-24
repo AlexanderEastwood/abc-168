@@ -1,0 +1,4 @@
+Block Ricci tensor agrees with direct differentiation on five exact jets
+Retarded kernel verified on monomials through degree 12 and a compact pulse
+Two-component response verified at 19 rational rotations
+PASS
