@@ -1,0 +1,147 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.84in,top=0.74in,bottom=0.72in]{geometry}
+\usepackage{amsmath,amssymb,xcolor,tikz,hyperref}
+\definecolor{ink}{HTML}{152B41}
+\definecolor{sea}{HTML}{006B69}
+\definecolor{rust}{HTML}{AD4225}
+\definecolor{pale}{HTML}{E8F4F1}
+\definecolor{line}{HTML}{B9CED1}
+\hypersetup{colorlinks=true,urlcolor=sea,pdftitle={ABC-168 | Symmetry, measurement and gravity},pdfauthor={ABC-168 research notes}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\linespread{1.00}
+\raggedright
+\newcommand{\repo}[2]{\href{https://github.com/AlexanderEastwood/abc-168/blob/main/#1}{#2}}
+\newcommand{\head}[3]{%
+ {\sffamily\bfseries\small\color{sea}ABC-168\quad / \quad #1\hfill 24 DEC 2026\quad / \quad #2}\par
+ {\color{line}\hrule height .8pt}\vspace{13pt}
+ {\sffamily\bfseries\fontsize{23}{26}\selectfont #3\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\large\color{sea}#1\par}\nopagebreak}
+\newcommand{\limit}[1]{\par\vspace{3pt}{\color{rust}\sffamily\bfseries Scope}\enspace #1\par}
+\newcommand{\foot}[1]{\vfill{\color{line}\hrule}\vspace{3pt}
+ {\small\sffamily\textbf{Proofs}\enspace #1\hfill\repo{RESULTS.md}{Research index}}\par}
+\newcommand{\eqbox}[1]{\par{\setlength{\fboxsep}{8pt}\colorbox{pale}{\makebox[\dimexpr\linewidth-16pt\relax]{\(\displaystyle #1\)}}}\par}
+\begin{document}\color{ink}
+\head{ARITHMETIC AND MEASUREMENT}{01 / 03}{From right triangles to 168 records}
+
+Three integer matrices send one right triangle to three more. A surprising part of the calculation is where seven appears. The choice to stop at 168 records takes an extra assumption.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\sffamily}]
+\node[fill=ink,text=white,rounded corners=3pt,inner sep=7pt] at (0,0) {$(3,4,5)$};
+\foreach \t/\l/\x/\co in {{5,12,13}/A/-4.65/ink,{21,20,29}/B/0/sea,{15,8,17}/C/4.65/ink}{
+  \draw[thick,\co,->] (0,-.38) -- (\x,-1.30);
+  \node[fill=white,text=\co,font=\sffamily\bfseries,inner sep=2pt] at (.52*\x,-.86) {\l};
+  \node[fill=pale,text=ink,minimum width=3.7cm,minimum height=.74cm,rounded corners=3pt] at (\x,-1.76) {$(\t)$};
+}
+\end{tikzpicture}
+\end{center}
+The three Berggren moves act on columns with $a^2+b^2=c^2$.
+\[
+ A=\begin{pmatrix}1&-2&2\\2&-1&2\\2&-2&3\end{pmatrix},\quad
+ B=\begin{pmatrix}1&2&2\\2&1&2\\2&2&3\end{pmatrix},\quad
+ C=\begin{pmatrix}-1&2&2\\-2&1&2\\-2&2&3\end{pmatrix}.
+\]
+For a triple $(a,b,c)$ the middle move acts on $(a+b,c)$ by $T$ and reverses the sign of $a-b$. Its short return is visible in one matrix identity.
+\eqbox{T=\begin{pmatrix}3&4\\2&3\end{pmatrix},\qquad
+ I_2+T+T^2=7T,\qquad T^3-I_2=7T(T-I_2).}
+After three middle moves the two outer children return to their starting remainders modulo seven. The root takes six moves. Seven is the only odd modulus above one permitting such a three-step return for at least one primitive triple.
+
+\sub{What the detector keeps}
+Record the triple modulo seven and refine its direction modulo 49. There are eight coarse directions, seven finer choices per direction and three scale choices.
+\[
+ \underbrace{8\cdot 7\cdot 3}_{\text{mixed record}}=168,\qquad
+ \underbrace{8\cdot 7\cdot 21}_{\text{full triple modulo 49}}=1176.
+\]
+Two specified detector comparisons favor 168. Change the cost of storage and a different record can win.
+
+\sub{Where quantum information goes}
+In a model with a moving detector, the system and its reference can each look random while the pair tells two paths apart perfectly. Cycles of a chosen measurement with bands of sizes two and three generate the group
+\[
+ S(U(2)\times U(3))\simeq
+ \big(SU(2)\times SU(3)\times U(1)\big)/\mathbb{Z}_6 .
+\]
+\limit{This group is a possible Standard Model gauge group. The measurement rule is supplied. The calculation leaves the observed particle content and force laws open.}
+\foot{\repo{arithmetic/README.md}{Triangles}\quad
+\repo{probes/README.md}{Readout costs}\quad
+\repo{joint/README.md}{Symmetry}\quad
+\repo{geometry/beam.md}{Path records}}
+\newpage
+\head{GRAVITATIONAL DYNAMICS}{02 / 03}{Can two laws agree on every test?}
+
+Imagine a library containing every solution of one proposed gravity law. A second law could allow every history in that library and also allow new ones. We can describe this ambiguity for a precise class of theories.
+
+\sub{Start with the original law}
+The metric $g$ describes spacetime. A field $q$ describes detector settings. Its gradients give a tensor $Q$ and a gauge curvature $F$. The original action uses the scalar
+\[
+ L_0=R-2\Lambda-\kappa\sigma\,\mathrm{tr}_g Q
+             -\tfrac12\kappa\gamma\,\langle F_{ij},F^{ij}\rangle .
+\]
+Here $R$ is scalar curvature, $\Lambda$ is the cosmological constant and the other constants are positive. Write $S$ for the original matter stress. The tensor $\mathcal E$ measures the failure of Einstein's equation.
+\eqbox{\mathcal E_{ij}=\mathrm{Ric}_{ij}-\tfrac12R g_{ij}
+                         +\Lambda g_{ij}-\kappa S_{ij}.}
+
+\sub{What can change without spoiling any original solution?}
+Allow any smooth action density depending on the metric, Ricci tensor, settings and their first derivatives, with no preferred coordinates or background fields. In four dimensions, requiring every original local analytic solution to survive gives
+\[
+ P\,dV_g =
+ \left(cL_0+\mathcal A[\mathcal E,\mathcal E]\right)dV_g+q^*\omega .
+\]
+Here $c$ is constant, $\omega$ is a closed four-form on the setting space and $\mathcal A$ is a smooth bilinear form that can depend on the allowed inputs. The extra quadratic term and its first variation vanish on every original solution. The proof uses the detector equations to show that this list exhausts the possibilities.
+
+\sub{Two tests with different consequences}
+\textbf{Small disturbances.} Put $E=-\mathrm{tr}_g\mathcal E$. Adding $\lambda E^2$ with constant $\lambda\ne0$ allows a scalar disturbance obeying
+\[
+ \left(3\Box_g+4\Lambda-\frac{1}{2\lambda}\right)\psi=0 .
+\]
+The added scalar can change the rate of an ideal clock while leaving the paths of light unchanged at first order. A term $\lambda E^3$ can evade every order of perturbation theory around the original histories. Extra exact solutions still exist.
+
+\textbf{Derivative order.} Forbidding fourth derivatives of the metric in its equation on arbitrary fields removes the quadratic remainder. The nontrivial local dynamics are then fixed within the stated class.
+
+\limit{The test begins with Einstein solutions. It does not derive gravity from the three matrices. The unrestricted Riemann tensor is outside this theorem.}
+\foot{\repo{metric/dynamics_test.md}{Scalar classification}\quad
+\repo{metric/riccilaw.md}{Ricci tensor}\quad
+\repo{metric/branch.md}{Perturbations}}
+\newpage
+\head{FREE FALL AND CAUSALITY}{03 / 03}{What can a falling clock tell us?}
+
+The same matrix $T$ from the triangle tree appears in one Einstein--Hopf wave model. The recurrence follows from the chosen coupling and angular periods. The wave labels and triangle coordinates start from different seeds. Here $q_n-1$ is a power of the radial coordinate and $m_n$ counts oscillations around a circle.
+\eqbox{q_n^2-2m_n^2=1,\qquad
+ \binom{q_{n+1}}{m_{n+1}}=T\binom{q_n}{m_n},\qquad
+ (q_0,m_0)=(1,0).}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\sffamily}]
+\foreach \x/\q/\m/\j in {0/3/2/2,3.6/17/12/16,7.2/99/70/98,10.8/577/408/576}{
+  \node[fill=ink,minimum width=2.8cm,minimum height=.83cm,rounded corners=3pt,text=white] at (\x,0) {$(\q,\m)$};
+  \node[font=\sffamily\small,text=sea] at (\x,-.76) {power $\j$};
+}
+\foreach \x in {0,3.6,7.2} {\draw[very thick,sea,->] (\x+1.47,0) -- (\x+2.13,0);}
+\end{tikzpicture}
+\end{center}
+
+\sub{Identical curvature summaries can hide opposite futures}
+In one sinusoidal wave, launch two clocks normally where the wave crosses zero in opposite directions. One has infinite future proper time. The other meets divergent tidal forces in finite proper time. The spacetime's scalar polynomial curvature invariants can agree throughout. A clock carrying a tidal instrument also supplies its direction of motion $U$.
+
+For the finite fall from a negative slope in the pure mode $q$, let $\Delta$ be the remaining proper time. In the fixed model units,
+\[
+ \lim_{\Delta\downarrow0}\Delta^2\mathrm{Ric}(U,U)=\frac{1}{2c_*^2},
+ \qquad c_*^2=\frac32-\frac{c_*}{q+c_*},\quad c_*>1.
+\]
+Here $c_*$ is an orbit parameter. In a mixture the same number can result from different labels. Small oscillations in the approach to the limit can distinguish examples that agree on both lifetime and leading tidal readings.
+
+\sub{A test with two runs}
+For a positive mixture at a shared zero, compare two specified tidal limits at a given strength and at twice that strength. If all four readings agree with a pure label to within $0.004$ in the model units, that label must be present. Tiny additional components can still escape detection.
+
+\sub{A serious limit on the experiment}
+The full angularly periodic extension has closed timelike curves. Unwrapping the angles removes those loops, yet distinct events can still have identical chronological pasts and futures. A smaller region with a time coordinate can contain a whole singular fall.
+
+For a common zero with all occupied slopes negative, no globally hyperbolic open subset of this model contains the entire late fall. Arbitrarily long timelike detours between fixed events prevent the compactness needed for such a region.
+
+\limit{These are mathematical results in a specified continuation. The formulas are ideal limits. No experimental confirmation, independent peer review or priority claim is implied.}
+\foot{\repo{metric/ladder.md}{Recurrence}\quad
+\repo{metric/escape.md}{Two clocks}\quad
+\repo{metric/subleading.md}{Reconstruction}\quad\repo{metric/curvepure.md}{Two runs}\quad
+\repo{metric/diamond.md}{Causal limit}}
+\end{document}

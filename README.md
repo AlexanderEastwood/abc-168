@@ -1,10 +1,37 @@
-# ABC-168
+# ABC-168 · Symmetry, measurement and gravity
+
+[Read the three-page summary (PDF)](paper/ABC-168.pdf) · [LaTeX source](paper/ABC-168.tex) · [Proofs and checks](RESULTS.md)
 
 **Can three moves on right triangles tell us anything about physics?** The arithmetic gives a precise way to keep track of 168 states. Two proposed experiments favor that record. The harder question is what a detector can learn about a system while both of them move.
 
 This is an exploratory, AI-assisted research note with reproducible checks. The 168-state candidate was known before these tests were designed. The results are conditional mathematical statements. They carry no claim of experimental confirmation, peer review or priority.
 
 [Arithmetic](#why-study-168-states) · [Double slit and symmetry](#what-if-the-detector-moves-too) · [Gravity](#does-gravity-emerge) · [All geometry results](RESULTS.md) · [Reproduce](#reproduce)
+
+## What we found
+
+**The same arithmetic appears twice.** The middle triangle move acts on the sum of the legs and the hypotenuse by the matrix below. In [one gravitational wave model](metric/ladder.md), it also generates the allowed wave labels. The initial vectors differ.
+
+```math
+T=\begin{pmatrix}3&4\\2&3\end{pmatrix},\qquad
+I_2+T+T^2=7T,\qquad
+\binom{q_n}{m_n}=T^n\binom{1}{0}.
+```
+
+The first three wave pairs are $(3,2)$, $(17,12)$ and $(99,70)$. The identity helps explain a short return modulo seven. Keeping the triangle modulo seven and its direction modulo 49 gives $8\times7\times3=168$ records. The arithmetic alone leaves other choices open.
+
+**A pair can remember what each part forgets.** In one [two-path experiment](geometry/beam.md), neither register alone reveals which path was taken. Together they reveal it perfectly. The experiment supplies the detector coupling.
+
+**Two gravity laws can agree on every original solution.** Write $G$ for the Einstein tensor, $S$ for the original matter stress and $L_0$ for the original Lagrangian. One example of an alternative law is
+
+```math
+\mathcal E=G+\Lambda g-\kappa S,\qquad
+L_{\rm alt}=L_0+\lambda\big(\operatorname{tr}_g\mathcal E\big)^3 .
+```
+
+On the original solutions $\mathcal E=0$. The added term can [hide from perturbation tests to every order](metric/branch.md) while allowing extra exact solutions. A [classification theorem](metric/riccilaw.md) explains what rules these alternatives out in a specified class. We still assume Einstein gravity in this test.
+
+**A clock can see what curvature summaries miss.** In the same model wave, [two free falls](metric/escape.md) can last for radically different amounts of time. One clock falls forever. The other encounters unbounded tidal forces in finite time. [Causality limits](metric/causal.md) make it important to distinguish this mathematical example from a model of our universe.
 
 ## The experiment in one picture
 
@@ -165,6 +192,14 @@ batchload("arithmetic/ABC_Seven.mac")$
 ```
 
 This worksheet covers the initial returns, the two frames, and the three record sizes. The Python checks cover the additional physical models.
+
+## Typeset the summary
+
+The PDF and its editable source are in [paper](paper/ABC-168.tex). To compile with Tectonic, run the following from the repository root. This is optional and separate from the numerical checks.
+
+```sh
+tectonic paper/ABC-168.tex
+```
 
 ## Background
 
