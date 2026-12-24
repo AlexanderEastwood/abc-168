@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+**Gravity must be allowed to change the wave.** A [local contradiction in the spacetime equations](metric/feedback.md) rules out a differentiable rule that assigns a metric to every weak free scalar wave while leaving the whole wave unchanged. The rule can know the entire future and can break rotation symmetry. The proof uses a single setting direction after testing the response to arbitrary wave shapes. Coupled evolution remains possible.
+
 **One exterior reading can reveal relative signs.** On an [outgoing light cone](metric/echo.md), changing the signs of separated spherical pulses leaves the mass profile unchanged. Their interaction with gravity gives an exterior observer a curvature signal that can distinguish every relative sign in a calibrated family. The required precision grows exponentially. This effect already occurs for an ordinary self-gravitating scalar.
 
 **A snapshot misses signs that the next instant reveals.** The [long interior construction](metric/interior.md) fits arbitrarily many fixed-size signed gauge experiments inside the same exterior mass and radius by increasing proper volume. For each arrangement all sign choices give identical initial spacetime curvature. Its first time derivative reads them locally. The construction assumes the Einstein equations and makes no claim of access from infinity.

@@ -52,6 +52,8 @@ This is a directional Ricci component measurable in principle from the trace of 
 
 ## 3. A single reading with a decoder
 
+The observer knows the shapes, coupling, amplitude and measurement radius. Only the signs are unknown.
+
 Take a smooth nonnegative nonzero bump $p_*$ supported in $[a,b]$, $0<a<b$. Choose $q>b/a$ and prepare
 
 $$
@@ -99,7 +101,7 @@ At $r=bq^{N-1}$ we have $P=2^N$ and $A/P$ bounded below independently of $N$. Th
 
 In fact for **any** fixed list of $N\ge2$ ordered disjoint smooth nonzero nonnegative bumps $p_i$ away from zero, *any* $N-1$ distinct positive strengths suffice to recover all relative signs. A single strength works outside a finite exceptional set. The guarantee for arbitrary choices of strengths is sharp in the worst case.
 
-Keep the shapes and signs fixed while varying $\epsilon$. Put $p=\sum_i\delta_i p_i$. The exterior response has the form
+The supports are ordered with $\sup\operatorname{supp} p_i<\inf\operatorname{supp}p_{i+1}$. Keep the shapes and signs fixed while varying $\epsilon$. Put $p=\sum_i\delta_i p_i$. The exterior response has the form
 
 $$
 \frac{4 S}{\alpha\epsilon^3}=\sum_i\delta_i B_i(\lambda),\qquad
@@ -132,6 +134,10 @@ For a numerical margin, let $d$ be the smallest singular value minimized over al
 **Worst case, even for strengths chosen in advance.** Fix any $N-2$ positive distinct strengths with $N\ge3$. On the first $N-1$ annuli choose templates $f_i$ and vary the signed heights $x_i$ on a sphere $S^{N-2}$ of any positive radius. Evaluate the signed normalized signal for $\sum_i x_i f_i$ at the chosen strengths. This map to $\mathbb R^{N-2}$ is continuous and odd. By [Borsuk–Ulam, in the form of Taylor's Corollary 1.3](https://mtaylor.web.unc.edu/wp-content/uploads/sites/16915/2021/11/borsuk.pdf#page=1), it has a zero. All heights at this zero are nonzero. Otherwise there are at most $N-2$ active columns, contradicting invertibility on those columns using the active shapes $|x_i| f_i$. Append any last bump. It leaves the earlier coefficients unchanged because their integrals end at their respective supports. Flipping only the last sign gives identical squared readings at every prescribed strength. Thus the heights that defeat a given design may depend on the design. For known fixed shapes one can pick a strength avoiding the finite exceptional set.
 
 **Weak signals.** The same determinant proof works for the first $k$ derivative rows of $k$ columns at $\lambda=0$, starting with order zero. The exponential determinant is replaced by the Vandermonde determinant of the $H(s_l)$. A combination of $k$ columns can therefore vanish to order at most $k-1$ at zero. The difference of two squared normalized responses vanishes to order at most $N-2$. In the actual Ricci measurement these are coefficients of $\epsilon^6,\epsilon^8,\ldots,\epsilon^{2N+2}$, with known nonvanishing geometric factor at zero. Applying the same odd-map argument to the first $N-2$ signed derivative rows gives examples that require the last of these coefficients.
+
+Here the order of a zero is the index of the first nonzero derivative. Multiplication by the common factor $1/(PA)$ preserves the order of the first difference because its value at zero is one. For $N\ge3$ the last appended bump has $B_N(0)>0$, so cancellation of the first $N-2$ rows gives order exactly $N-2$ in the squared normalized difference.
+
+For the converse question of keeping the wave unchanged while assigning it a metric, see the [feedback obstruction](feedback.md).
 
 ## 5. Reproduction
 

@@ -1,0 +1,9 @@
+Degree 0: 5 unknowns, modular nullity 0
+Degree 1: 20 unknowns, modular nullity 0
+Degree 2: 45 unknowns, modular nullity 0
+Degree 3: 80 unknowns, modular nullity 0
+Degree 4: 125 unknowns, modular nullity 5
+36 skew parameters: sampled curl rank 30, no extra rank from curvature
+Off-shell mass, angular Ricci and wave identities pass
+Exact nonzero cubic integral: 16334611921/36683160614100
+PASS

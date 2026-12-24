@@ -6,7 +6,7 @@ We prove a lower bound on the metric change on every sufficiently distant annulu
 
 ## 1. What is assumed
 
-For the converse question of reconstructing detector data from a gravitational snapshot, see the [interior counterexamples](interior.md).
+For the converse question of reconstructing detector data from a gravitational snapshot, see the [interior counterexamples](interior.md). If a rule must preserve every free wave throughout spacetime, the [feedback obstruction](feedback.md) removes the memory and spatial decay assumptions under a differentiability hypothesis.
 
 Use three spatial dimensions, a complete spacelike slice diffeomorphic to $\mathbb R^3$, one asymptotically flat end, no boundary and zero cosmological constant. Use a common asymptotically Cartesian chart in which rest gives $h=\delta$, $K=0$. Here $h$ is the spatial metric and $K$ its extrinsic curvature. Assume smooth standard asymptotic decay for the spacetime positive mass theorem, for instance $h-\delta=O_2(r^{-1})$, $K=O_1(r^{-2})$ with the corresponding local Hölder bounds and integrable constraint densities. The subscript counts controlled derivatives, each with an extra power of decay.
 
