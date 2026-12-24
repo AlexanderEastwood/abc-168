@@ -1,0 +1,3 @@
+Exact Ricci clock coefficient checks: 1728
+PASS
+PASS pre-contact intercept for 9 momenta and masses

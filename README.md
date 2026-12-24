@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+**One freely falling observer can read the setting.** A [history of curvature](metric/edge.md) just after a gravitational pulse arrives recovers the hidden angle up to relabelling. Even [Ricci alone](metric/clock.md) works for a comoving observer. The inference requires an aligned preparation and ideal precision. If the shear orientation is also unknown, [only a relative angle survives locally](metric/edge.md#4-a-reference-that-cannot-be-removed).
+
 **No compass or known pulse strength is necessary.** In the [expanding torus example](metric/scalar.md), a local measurement of the metric, the Ricci tensor and its first derivative determines two coupling combinations. At sufficiently short distances it also identifies the hidden class for a known compact period.
 
 **How much data does it take to distinguish the hidden settings?** In the compact example [one calibrated curvature reading](metric/gap.md) distinguishes classes up to relabelling. [One gauge band](metric/angle.md) reads the labelled angle without a calibrated pulse amplitude. There is a [local extension to associated minimal surfaces](metric/surface_probe.md).
