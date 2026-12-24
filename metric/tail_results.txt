@@ -1,0 +1,5 @@
+Cartesian flux reduction and areal Schwarzschild coefficient verified
+Annulus integral and squared norm agree to 1e-9 for four widths
+Radial free wave identity holds for the sample jets
+Signed bilinear average verified over all 128 sign choices
+PASS

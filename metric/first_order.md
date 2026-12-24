@@ -1,5 +1,7 @@
 # A time coordinate from two complex levels
 
+The [long-range test](tail.md) covers arbitrarily many derivatives under different assumptions, including a regular flat rest state.
+
 **What can come from the detector itself?** A Hermitian two-by-two matrix gives four real coordinates. Its trace is one scalar and its traceless part transforms as a spatial triplet. We can use these coordinates to write down a flat spacetime metric, or an expanding one. The same detector motion works for both.
 
 There is a reason these examples feel like relabeling a familiar spacetime. Under the hypotheses below, **every first-derivative metric formula that gives a vacuum Einstein metric for every detector wave is locally a change of coordinates on a prescribed geometry**. We also rule out automatic coupling to the detector's ordinary positive Yang–Mills stress under the same assumptions.
