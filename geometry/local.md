@@ -106,4 +106,6 @@ At large $k$ its leading term is only one quarter of the unrestricted target cou
 
 **What an experiment measures.** A locally programmed connection and a target field with identical transport produce the same ideal holonomies and path interference on that patch. To tell them apart one needs additional information, for example a dynamical response to a specified disturbance, limits on the accessible settings, or global topology. The construction specifies no gravitational law and no mechanism by which nature would program the detector.
 
+For an explicit test on a solution of the detector equations, see the [two-arm phase comparison](signal.md).
+
 Run **python3 geometry/check_local.py** from the repository root. The code checks the scalar differentials, the rank certificate and the witness triple. The extension to a neighborhood is the analytic argument in sections 3 and 4.

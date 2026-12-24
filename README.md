@@ -6,6 +6,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 ## Can a changing geometry lift the curvature restriction?
 
+**Start with the [two-path test](geometry/signal.md).** On the same moving internal geometry two admissible comparison laws predict different output counts. One gives 100% in both runs. The other gives 50% in the coarse run and 75% in the fine run, with full fringe visibility in each. These are ideal model predictions under chosen settings. The field in that example also fails the source-free Yang–Mills equation, even though the underlying detector solves its own wave equation.
+
 **At one point, yes. Across a whole region, a restriction survives in the simplest metric model.** Let the detector's five internal states have a varying positive inner product as well as a moving division into two bands. Under a specified comparison law the [pointwise theorem and its limit](geometry/README.md) give two complementary results.
 
 * All 72 real curvature components can be prescribed at a point, even on solutions of a chosen wave equation. An [exact integer calculation](geometry/check_geometry.py) certifies the key rank.
