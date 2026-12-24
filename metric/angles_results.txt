@@ -1,0 +1,4 @@
+Exact linear kernel dimensions for 2 through 16 pulses verified
+Equal exterior responses, distinct Gram matrices: 2, 4, 8, 16 lists at three ratios
+All pair sums distinct in four perturbed energy schedules
+PASS

@@ -42,6 +42,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 **One exterior reading can reveal relative signs.** On an [outgoing light cone](metric/echo.md), changing the signs of separated spherical pulses leaves the mass profile unchanged. Their interaction with gravity gives an exterior observer a curvature signal that can distinguish every relative sign in a calibrated family. The required precision grows exponentially. This effect already occurs for an ordinary self-gravitating scalar.
 
+**Can the same experiment read angles?** In a [train of scaled pulses](metric/angles.md), varying the common strength determines every pairwise angle through five pulses. Six can give the same reading at every strength despite different angles. The ambiguity depends on preparation and on what the observer measures.
+
 **A snapshot misses signs that the next instant reveals.** The [long interior construction](metric/interior.md) fits arbitrarily many fixed-size signed gauge experiments inside the same exterior mass and radius by increasing proper volume. For each arrangement all sign choices give identical initial spacetime curvature. Its first time derivative reads them locally. The construction assumes the Einstein equations and makes no claim of access from infinity.
 
 **A local recipe fails an energy test.** The [long-range bound](metric/tail.md) covers detector formulas of every finite derivative order near flat rest. A compact disturbance with positive energy needs a gravitational tail reaching arbitrarily far. Even unlimited causal memory fails under the response bounds in the note. This leaves room for independent geometry and genuinely nonlocal constructions.

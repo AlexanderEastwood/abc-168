@@ -141,4 +141,6 @@ For the converse question of keeping the wave unchanged while assigning it a met
 
 ## 5. Reproduction
 
+For pulses with an internal direction, the [angle experiment](angles.md) shows how a six-pulse ambiguity can survive measurements at every strength.
+
 Run `python3 -I -B metric/check_echo.py`. The [script](check_echo.py) integrates the mass, radius and wave equations independently of the formula for the coefficients. It compares a seven-pulse example with quadrature, decodes all 128 choices, checks the smallest gap, tests the weak-field powers and samples all minors of one four-pulse matrix. It also checks the coefficient identities with rational arithmetic. See the [recorded results](echo_results.txt). Numerical integration supports the examples. The analytic derivations give the general statements.
