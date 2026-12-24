@@ -34,6 +34,8 @@ The first three wave pairs are $(3,2)$, $(17,12)$ and $(99,70)$. The identity he
 
 **One way to score information loss gives a known action for gravity.** Prepare a three-level state, let the detector record a bit and try to restore the state. For any fixed rotation-invariant ensemble, the leading loss in a [single-trial overlap test](metric/recordaction.md) gives the same field equation as a known Riemannian gravity action **if we require its integral to be stationary**. A different information score gives different dynamics. Neither stationarity nor the physical time direction follows from protecting records.
 
+**Which prime gives the right test?** Ask the triangle moves to reproduce every one-use overlap score for a uniformly chosen three-level pure state. With [fixed unitary or antiunitary moves](metric/arithscore.md), the complex test selects seven among odd primes, while the real test selects five. The complex test needs only 24 distinct states. The higher digits in the 168 records add no information to this score. Both tests give the same stationary equation, so that equation alone cannot choose between them.
+
 **Even all the clocks in a finite network can miss a gravitational wave in a scalar theory.** We constructed [two spacetimes](metric/recordshadow.md) with the same gauge transport everywhere, the same light cones and matching clock histories at every station. They can have different tidal forces in between. A [local horizon calculation](metric/recordhorizon.md) identifies an extra law that would connect the measurements to spacetime curvature.
 
 **An area reading leaves the time scale open.** Even complete gauge transport and the light cones can agree in an expanding and a contracting spacetime. If we impose the Einstein equation with known coupling and the gauge stress is nonzero somewhere, [two clock rates suffice](metric/gaugelight.md) to fix the labelled metric under the exact data assumptions. This result uses the gravitational law as an input.
@@ -305,7 +307,7 @@ Use Python 3.9 or later with the standard library. Run from the repository root 
 python3 verify.py
 ```
 
-The runner executes each study, compares its output with the committed results and checks both diagrams against their generators. Exact checks cover the finite actions, partitions, commutants, comparison measurement, curvature ranks and trace identity. Numerical checks include response rates, actuator amplitudes and products of moving projectors. No network, account or external data are needed.
+The runner checks for two common GitHub math rendering errors. It then executes each study, compares its output with the committed results and checks both diagrams against their generators. Exact checks cover the finite actions, partitions, commutants, comparison measurement, curvature ranks and trace identity. Numerical checks include response rates, actuator amplitudes and products of moving projectors. No network, account or external data are needed.
 
 For the rotation experiments the Python tests check bounds using the saved integer tables. The [first moment](metric/walkmix.md) and [second moment](metric/arrows.md) notes include C++17 commands to regenerate the tables independently.
 

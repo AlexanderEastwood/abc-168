@@ -1,0 +1,6 @@
+Four-slot identities, bilateral frame changes, lift signs, Pauli readout: 49 path pairs, 14 nonreal trace squares
+Optimal worst-input probability, diag(2,1/2): 1/16
+Rational measurement ranks with future timelike steps: 20 planar, 21 with joint
+Opposite chiralities: planar differences zero, joint difference 8i
+Exact small-loop shear family: 4(1-z)/h^4 = G - h^4*(xy)^2
+Fixed trace 6i, same chirality: opposite signs for 30 pairs

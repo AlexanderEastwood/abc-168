@@ -9,6 +9,10 @@ Start with [the experiment and its assumptions](README.md). The links below lead
 * **Measure the source.** [Nine null flux readings](metric/recordhorizon.md) recover the gauge stress from timelike path comparisons. A local horizon balance would imply the Einstein equation. The click record by itself does not enforce that balance.
 * **Change the tides.** [Finite-energy perturbations of a scalar gravitational field](metric/recordshadow.md) keep the calibrated records intact, even with all clock histories at a finite set of stations. At other prescribed positions on a slice all nine trace-free Ricci components can change.
 
+* **Try changing the encoding.** Requiring [two equivalent shift errors](metric/scorechoice.md) to have the same joint pass rate selects entanglement fidelity within a specified family of tests. Two calibrations tell when the action survives without that requirement.
+* **Return to the triangles.** [Exact complex three-level tests](metric/arithscore.md) select seven among odd primes if antiunitary moves are allowed. The real version selects five. Both give the same stationary equation and discard higher digits.
+* **Recover the phase.** [Four spinors on two paths](metric/complexloops.md) can measure the missing complex curvature products given suitable filters and a phase convention. Even with these data the continued loss takes both signs at fixed trace.
+
 ## Can gauge interference determine geometry?
 
 * [Twenty fixed planar measurements](metric/gaugesky.md) recover all leading planar losses at an event for a smooth SU(2) field in four dimensions. If they fit a positive area metric throughout a region, that metric is Einstein. If two fields fit and differ in their mixed products throughout the region, the metric has constant nonzero sectional curvature. One joint comparison then resolves the two local choices. The metric is Riemannian. Unitary transport alone does not enforce the area condition.

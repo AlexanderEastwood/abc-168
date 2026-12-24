@@ -1,0 +1,6 @@
+Real target at 5: C^2 = 5I and all three signed Gram symmetries
+ABC orbit: 168 records, 24 base labels with multiplicity 7
+Balanced 24-step preparation cycle, 7 repeats visit 168 records
+72 exact ray transitions including conjugation for B
+81 exact second-moment identities
+Tensor projector Gram rank modulo 29: 24

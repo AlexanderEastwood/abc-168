@@ -176,6 +176,8 @@ The two coefficients of each $`F_i`$ in the corresponding orthonormal coframe ar
 ```
 Indeed the only nonzero Christoffel symbols up to symmetry are $`\Gamma^t_{tt}=N'/N`$, $`\Gamma^t_{ii}=-s_i^2 y_i/N^2`$ and $`\Gamma^i_{ti}=y_i`$, giving this difference directly. At zero the logarithmic derivatives $`b_i'/b_i`$ are $1,1,-1/2$ with derivatives $-2,-2,1/4$. Thus $D=1/4$, $D'=-5/8$, $N'/N=7/16$ and $`\sum_i y_i-N'/N=3/8`$. The Ricci difference is $17/(32N^2)$, nonzero. Even replacing $R(b)$ by $H(b)$ in the volume rule gives a nonzero difference, $31/(48N^2)$, using $N'/N=5/24$.
 
+For a classification of single-use tests including ones with a quantum reference, see [the two calibration gates](scorechoice.md). The [arithmetic orbit construction](arithscore.md) realizes the real and complex pure-state tests using finitely many preparations.
+
 ## 5. The signature obstacle is visible in the data
 
 A positive real wedge triple gives Riemannian signature. On Lorentzian four-space the Hodge star on two-forms squares to $-1$. The [Lorentzian action and reality conditions of Krasnov, equations (3)–(4)](https://arxiv.org/pdf/1103.4498#page=1) use complex curvature and the **bilinear** matrix of wedge products. A quantum effect uses a **Hermitian** square. Simply replacing real amplitudes by complex ones loses relevant data.
@@ -196,3 +198,5 @@ No constant multiple of the trace term removes the dependence on $`\cos\theta`$.
 **Bottom line.** The real action follows from a whole class of single-trial state tests. Stationarity over the calibrated field, the binary record and the gauge group are physical inputs. Neither conservation of information in a closed quantum system nor the price of sharing a classical label has been shown to impose them. In particular this calculation does not derive Lorentzian gravity, matter coupling or the observed cosmological constant.
 
 Run **python3 -I -B metric/check_recordaction.py** for [finite checks](check_recordaction.py) and [results](recordaction_results.txt). The differential and variational results use the proofs above. No claim of priority or experimental validation is made.
+
+[Four spinors on two paths](complexloops.md) can recover the missing complex products under additional laboratory assumptions. The resulting expression can take either sign even at a fixed trace.
