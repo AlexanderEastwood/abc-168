@@ -1,0 +1,6 @@
+Real and circular polarization branch tests: 256
+Homogeneous initial triples: 125
+Recovery-stationary examples with positive local loss: 120
+Purity trajectory Ricci differences times lapse squared: 17/32 and 31/48
+Pairs of sampling profiles, local residual identity: 5184
+Same Hermitian Gram, distinct Lorentzian densities over 2i: 9 and 169/25

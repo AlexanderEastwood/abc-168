@@ -1,0 +1,7 @@
+Timelike synthesis of both screen bivectors and coefficient 1/16
+Boost weight two and residual rotation tests: one invariant quadratic
+Horizon directions span dimension 4 and null contractions have rank 9
+Stress family at fixed X=2I has tangent rank 9
+Anisotropic Yang-Mills equations and constant response: 648
+Diagonal constraint propagation: 64
+Constant calibrated coefficient, Ricci/flux value and derivative: 2 6

@@ -1,0 +1,5 @@
+Exact boosted Gram tests: 273
+Two-setting counterexamples, positive wedge matrix: 10
+Exterior system rank 24, all four phase-gradient basis solutions
+Normalized field, internal curvature and Weyl tests: 105
+Four-dimensional rotational memory, all 9 block relations

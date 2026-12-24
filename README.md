@@ -2,6 +2,8 @@
 
 [Read the three-page summary (PDF)](paper/ABC-168.pdf) · [LaTeX source](paper/ABC-168.tex) · [Proofs and checks](RESULTS.md)
 
+**[Open the public explorer](https://abc-168.awake-rose-7336.chatgpt.site/)** · [Start with two marbles](https://abc-168.awake-rose-7336.chatgpt.site/#marbles) · [Read the short explanation](START-HERE.md)
+
 **[Download the interactive explorer](https://raw.githubusercontent.com/AlexanderEastwood/abc-168/main/docs/index.html)** · Save [the single HTML file](docs/index.html) and open it in a browser. Try the triangle moves, compare detector memory, test your readout, drag a station to change its sharing cost and set a deadline for seven stations. All experiments run offline.
 
 **Can three moves on right triangles tell us anything about physics?** The arithmetic gives a precise way to keep track of 168 states. Two proposed experiments favor that record. The harder question is what a detector can learn about a system while both of them move.
@@ -29,6 +31,10 @@ The first three wave pairs are $(3,2)$, $(17,12)$ and $(99,70)$. The identity he
 **Two fields can agree in every plane.** In the [gauge interference experiment](metric/gaugesky.md), measuring two loops separately can miss the difference. Measuring them in sequence reveals a sign. If every planar reading for a smooth SU(2) field equals a squared area for one positive metric across a region, that metric must satisfy the Einstein condition. This is a condition on the internal geometry. The area rule is an extra assumption, and the spacetime metric remains separate. Try **Can two gauge fields look identical?** in the explorer.
 
 **Which records become permanent matters.** Run the same [three-mode quantum experiment](metric/gaugechannel.md) many times. If the instrument responds differently to different modes, keeping each outcome separately limits the protected input to one qubit per use. Keeping only a total count while the alternatives stay coherent allows nearly the full three-level rate. Once the records are classical, a different question arises. How many labels preserve all evidence about a control setting? For four binary readings the answer can be [5, 15 or 16](metric/flagcost.md). Try **How many records tell the same story?** in the explorer.
+
+**One way to score information loss gives a known action for gravity.** Prepare a three-level state, let the detector record a bit and try to restore the state. For any fixed rotation-invariant ensemble, the leading loss in a [single-trial overlap test](metric/recordaction.md) gives the same field equation as a known Riemannian gravity action **if we require its integral to be stationary**. A different information score gives different dynamics. Neither stationarity nor the physical time direction follows from protecting records.
+
+**Even all the clocks in a finite network can miss a gravitational wave in a scalar theory.** We constructed [two spacetimes](metric/recordshadow.md) with the same gauge transport everywhere, the same light cones and matching clock histories at every station. They can have different tidal forces in between. A [local horizon calculation](metric/recordhorizon.md) identifies an extra law that would connect the measurements to spacetime curvature.
 
 **An area reading leaves the time scale open.** Even complete gauge transport and the light cones can agree in an expanding and a contracting spacetime. If we impose the Einstein equation with known coupling and the gauge stress is nonzero somewhere, [two clock rates suffice](metric/gaugelight.md) to fix the labelled metric under the exact data assumptions. This result uses the gravitational law as an input.
 

@@ -2,6 +2,13 @@
 
 Start with [the experiment and its assumptions](README.md). The links below lead to individual derivations, counterexamples and checks. Each result uses the particular measurement rule and equations stated in its own note.
 
+## Can a physical principle select the gravitational law?
+
+* **Score the recovered state.** For [rotation-invariant preparations](metric/recordaction.md), optimal state recovery gives a loss whose integral has the same stationary equations as the definite Riemannian pure connection action. An alternative score based on purity separates the theories. A phase example obstructs the direct Lorentzian extension.
+* **Move the detector.** If a [three-setting protection test](metric/recordsym.md) passes for one observer, it fails in every other rest frame for nonzero fields. With the source-free Yang–Mills law the test restricts the spacetime to a conformally flat family and leaves its local scale free.
+* **Measure the source.** [Nine null flux readings](metric/recordhorizon.md) recover the gauge stress from timelike path comparisons. A local horizon balance would imply the Einstein equation. The click record by itself does not enforce that balance.
+* **Change the tides.** [Finite-energy perturbations of a scalar gravitational field](metric/recordshadow.md) keep the calibrated records intact, even with all clock histories at a finite set of stations. At other prescribed positions on a slice all nine trace-free Ricci components can change.
+
 ## Can gauge interference determine geometry?
 
 * [Twenty fixed planar measurements](metric/gaugesky.md) recover all leading planar losses at an event for a smooth SU(2) field in four dimensions. If they fit a positive area metric throughout a region, that metric is Einstein. If two fields fit and differ in their mixed products throughout the region, the metric has constant nonzero sectional curvature. One joint comparison then resolves the two local choices. The metric is Riemannian. Unitary transport alone does not enforce the area condition.

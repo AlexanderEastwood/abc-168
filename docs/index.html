@@ -586,6 +586,27 @@ footer .muted{font-weight:400}
   #flag-strings button{font-size:.86rem;min-height:2.25rem}
 }
 @media(forced-colors:active){#flag-strings button[aria-pressed=true]{outline:3px solid Highlight}}
+#marbles{margin-top:0;border-color:#49716e;border-bottom:0}
+#marbles summary{color:#91decd;text-wrap:balance}
+#marbles summary span,#marbles strong{color:var(--paper)}
+#marbles[open] summary:after{background:#91decd;border-color:#91decd;color:var(--ink)}
+#marbles .comm-copy{color:#d8e7e3}
+#marbles .comm-content{padding-top:.5rem}
+#marbles .comm-demo{padding:1rem 1.15rem;background:#102829;border:1px solid #49716e;border-radius:.7rem}
+#marbles .switch{background:#203f41}
+#marbles .switch button{color:#d8e7e3}
+#marbles .switch button:not(.is-active):hover{background:#315356}
+
+#marbles .switch button.is-active,#marbles .marble-button{background:#91decd;color:var(--ink);font-weight:600}
+#marbles .comm-note{color:#c2dbd5;font-size:.94rem}
+#marbles .comm-copy{font-size:1rem}
+#marbles .marble-button{text-align:center;padding:.42rem .75rem;width:100%;min-height:42px;border-radius:.44rem}
+#marbles .marble-button:hover{background:var(--paper)}
+#marbles .marble-button[aria-pressed=true]{background:#29484b;color:var(--paper)}
+#marbles figcaption{margin:.9rem 0 0;min-height:3.2em;font-size:.94rem;text-align:center;color:#d8e7e3;text-wrap:balance}
+#marble-chart{display:block;width:100%;height:auto;margin:.9rem auto .3rem}
+.intro a.story-start{display:inline-block;margin-top:.95rem;color:#076d60;font-weight:600;font-size:.94rem;text-underline-offset:4px}
+@media(max-width:760px){#marbles .comm-demo{padding:.75rem}#marbles .comm-note{margin:0}}
 </style>
 </head>
 <body>
@@ -628,6 +649,7 @@ footer .muted{font-weight:400}
         <button type="button" id="undo" disabled><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4 3 9l5 5M3 9h8q6 0 6 7"/></svg>Undo</button>
         <button type="button" id="reset"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 8a6.5 6.5 0 1 1 1 6M3 3v6h6"/></svg>Reset</button>
       </div>
+      <a class="story-start" href="#marbles">Can the same clocks hide different gravity?</a>
     </div>
     <figure class="plate" aria-labelledby="live-label">
       <figcaption id="live-label"><span><i class="dot"></i> Current triangle</span><span class="formula">a² + b² = c²</span></figcaption>
@@ -1208,6 +1230,45 @@ footer .muted{font-weight:400}
           <div class="flag-key"><span>+ Rising response</span><span>− Falling response</span></div>
           <div id="flag-strings" role="group" aria-label="Choose four outcomes in detector order"></div>
           <figcaption id="flag-explain" aria-live="polite" aria-atomic="true"></figcaption>
+        </figure>
+      </div>
+    </details>
+<details class="wrap comm" id="marbles">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="17" r="6"/><circle stroke="#ffb68e" cx="28" cy="17" r="6"/><path d="M5 4h28M5 30h28" stroke-dasharray="3 3"/></svg>
+        <span>Can two worlds tell the same time?</span>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Put a clock at each end of a path. Send flashes of light back and forth. Switch worlds. <strong>The clocks still agree with their twins, and the flashes take just as long.</strong> Even the quantum detector keeps the same records.</p>
+          <p>Now look halfway between the clocks. Release two tiny marbles side by side with no motion relative to each other. Does the gap between them start growing or shrinking?</p>
+          <p class="comm-note">These are two mathematical worlds. One obeys Einstein’s gravity with a radiation field. In the other, a wave in the local scale of spacetime changes the pull between the marbles. Both obey the same simpler rule for that scale. We can add more clocks and construct a wave that still evades any finite set of fixed stations.</p>
+          <p class="comm-note">We found a way to score how well a detector restores a quantum signal. If we require tiny changes in the field to leave the total score unchanged to first order, the math gives a geometry Einstein studied. That geometry treats all four directions like space. We still need a reason for the rule and a way to explain time.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/START-HERE.md">Read the short story</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/recordshadow.md">Check the two worlds</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/recordaction.md">See the scoring rule</a></div>
+        </div>
+        <figure class="comm-demo">
+          <div class="switch" role="group" aria-label="Choose a world">
+            <button type="button" data-world="A" class="is-active" aria-pressed="true">World A</button>
+            <button type="button" data-world="B" aria-pressed="false">World B</button>
+          </div>
+          <svg id="marble-chart" viewBox="0 0 360 225" role="img" aria-label="The two station clocks and light travel times agree in both worlds.">
+            <defs>
+              <g id="station-face" stroke-width="1.7"><circle r="26" fill="#203f41" stroke="#91decd"/><path d="M0-22v4M0 18v4M-22 0h4M18 0h4" stroke="#91decd"/><path d="M-9-6L0 0L10-15" fill="none" stroke="#fbfaf5"/><circle r="2.6" fill="#ffb68e"/></g>
+              <radialGradient id="glass-ball" cx=".34" cy=".23" r=".78"><stop stop-color="white"/><stop offset=".42" stop-color="#aceadf"/><stop offset="1" stop-color="#42a99a"/></radialGradient>
+            </defs>
+            <g font-family="Georgia, serif" font-size="16" fill="#d8e7e3" text-anchor="middle"><text x="42" y="21">Clock 1</text><text x="318" y="21">Clock 2</text></g>
+            <use href="#station-face" x="42" y="64"/><use href="#station-face" x="318" y="64"/>
+            <g fill="none" stroke="#91decd" stroke-width="1.5"><path d="M78 54H282l-7-4m7 4-7 4M282 74H78l7 4m-7-4 7-4"/></g>
+            <text x="180" y="40" text-anchor="middle" font-size="15" fill="#91decd">Same travel time</text>
+            <path d="M180 85v31" stroke="#97b5b0" stroke-dasharray="2 4"/>
+            <g fill="url(#glass-ball)"><circle cx="130" cy="154" r="16"/><circle cx="230" cy="154" r="16"/></g>
+            <g fill="none" stroke="#ffc2a4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" id="marble-arrows" visibility="hidden">
+              <path id="marble-left" d="M0 0h27l-6-5m6 5-6 5"/><path id="marble-right" d="M0 0h27l-6-5m6 5-6 5"/>
+            </g>
+            <text id="marble-gap" x="180" y="207" text-anchor="middle" font-size="17" fill="#fbfaf5">Same starting gap</text>
+          </svg>
+          <button class="marble-button" id="marble-measure" type="button" aria-pressed="false">Measure the pull</button>
+          <figcaption id="marble-reading" aria-live="polite">Can you tell the worlds apart using the clocks alone?</figcaption>
         </figure>
       </div>
     </details>
@@ -1959,8 +2020,35 @@ footer .muted{font-weight:400}
   bits.addEventListener('input',showBound);
   for(const button of choices)button.addEventListener('click',()=>choose(Number(button.dataset.records)));
   choose(10);
+(() => {
+    const controls = byId('marbles').querySelectorAll('[data-world]');
+    const measure = byId('marble-measure');
+    let world = 'A', measured = false;
+    function renderPair(){
+      const inward = world === 'A';
+      controls.forEach(function(button){
+        const active = world === button.dataset.world;
+        button.classList.toggle('is-active',active);
+        button.setAttribute('aria-pressed',String(active));
+      });
+      measure.setAttribute('aria-pressed',String(measured));
+      measure.textContent = measured ? 'Hide the pull' : 'Measure the pull';
+      byId('marble-arrows').setAttribute('visibility',measured ? 'visible' : 'hidden');
+      byId('marble-left').setAttribute('transform',inward ? 'translate(150 154)' : 'translate(110 154) scale(-1 1)');
+      byId('marble-right').setAttribute('transform',inward ? 'translate(210 154) scale(-1 1)' : 'translate(250 154)');
+      byId('marble-gap').textContent = !measured ? 'Same starting gap' : (inward ? 'Pulled together' : 'Pulled apart');
+      byId('marble-reading').textContent = !measured
+        ? 'World '+world+' · Can you tell the worlds apart using the clocks alone?'
+        : (inward ? 'World A · The gap starts shrinking. Switch worlds to check the other prediction.'
+                  : 'World B · The gap starts growing. The clocks missed a difference that the marbles reveal.');
+    }
+    controls.forEach(b=>b.addEventListener('click',function(){world=b.dataset.world;renderPair()}));
+    measure.addEventListener('click',function(){measured=!measured;renderPair()});
+    renderPair();
+  })();
+
   function reveal() {
-    if(!['#messages','#deadline','#fringes','#tides','#scanner','#feedback','#gauge','#flags'].includes(location.hash))return;
+    if(!['#messages','#deadline','#fringes','#tides','#scanner','#feedback','#gauge','#flags','#marbles'].includes(location.hash))return;
     const panel=byId(location.hash.slice(1));
     if(!panel.open){
       panel.open=true;
