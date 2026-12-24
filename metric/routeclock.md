@@ -109,7 +109,7 @@ Suppose this holds for every future timelike direction at each event. Section 5 
 
 for smooth real scalars $a,b$ locally. Indeed the wedge identity extends to all vectors by polynomiality. Subtract its values at $u+w$ and $u$ to get $Tw$ parallel to $w$. On the quotient by the line of $w$ the induced map preserves every line, hence is scalar. Self-adjointness with respect to $g$ gives $`T=cI+d\,w\otimes d\omega`$ even for null $w$. The conformal Hessian change adds only multiples of $g$ and $`d\omega\otimes d\omega`$. The two tensor coefficients vary smoothly by linear independence.
 
-**Curvature obstruction.** Now take the real Einstein branch supplied by the [pulse test](conformalphase.md), $`\mathrm{Ric}(h)=\Lambda h`$, and assume the curvature operator on two-forms is invertible. This holds close to the unit de Sitter background since its curvature operator is the identity. Put $`\alpha=d\omega`$, $`Z=\mathrm{grad}_h\omega`$, $F=h(Z,Z)$, and $`D=da-ab\alpha`$. All derivatives below use $h$. Then
+**Curvature obstruction.** Now take the real Einstein branch supplied by the [pulse test](conformalphase.md), $`\mathrm{Ric}(h)=\Lambda h`$, and assume the curvature operator on two-forms is invertible. This holds for metrics sufficiently close through two derivatives to the unit de Sitter background since its curvature operator is the identity. Put $`\alpha=d\omega`$, $`Z=\mathrm{grad}_h\omega`$, $F=h(Z,Z)$, and $`D=da-ab\alpha`$. All derivatives below use $h$. Then
 
 ```math
  \nabla_Y Z=aY+b\alpha(Y)Z,\qquad
@@ -131,7 +131,7 @@ In four dimensions this forces the Weyl tensor to vanish for non-null $Z$. The r
 
 On any open region where $F=0$ but $`Z\ne0`$, the identity for $dF$ gives $a=0$. Then every curvature endomorphism preserves the null line of $Z$. This contradicts invertibility of the curvature operator, since the six endomorphisms would have to span the entire Lorentz algebra. For example a spatial rotation can move the direction of any given null line. By continuity the Weyl tensor therefore vanishes everywhere that $`d\omega\ne0`$.
 
-**Conclusion.** If the Weyl tensor is nonzero on a dense subset, the consistent optimal record test forces $`\omega`$ constant on the connected patch. This includes a real analytic background with Weyl curvature nonzero somewhere. Then the candidate clock metric is Einstein up to an overall choice of scale. For smooth metrics we keep the density assumption. The proof uses the preceding action selection and the specified detector objective. It does not derive the Einstein property of $h$ from channel composition.
+**Conclusion.** On this Einstein branch with invertible curvature operator, if the Weyl tensor is nonzero on a dense subset, the consistent optimal record test forces $`\omega`$ constant on the connected patch. This includes a real analytic background with Weyl curvature nonzero somewhere. Then the candidate clock metric is Einstein up to an overall choice of scale. For smooth metrics we keep the density assumption. The proof uses the preceding action selection and the specified detector objective. It does not derive the Einstein property of $h$ from channel composition.
 
 ## 5. Six launch directions suffice
 

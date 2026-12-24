@@ -2,7 +2,7 @@
 
 [Read the three-page summary (PDF)](paper/ABC-168.pdf) · [LaTeX source](paper/ABC-168.tex) · [Proofs and checks](RESULTS.md)
 
-**[Open the public explorer](https://abc-168.awake-rose-7336.chatgpt.site/)** · [Try two waves](https://abc-168.awake-rose-7336.chatgpt.site/#wavepair) · [Compare three lights](https://abc-168.awake-rose-7336.chatgpt.site/#contrast) · [Start with two marbles](https://abc-168.awake-rose-7336.chatgpt.site/#marbles) · [Read the short explanation](START-HERE.md)
+**[Open the public explorer](https://abc-168.awake-rose-7336.chatgpt.site/)** · [Try the notebook](https://abc-168.awake-rose-7336.chatgpt.site/#notebook) · [Try two waves](https://abc-168.awake-rose-7336.chatgpt.site/#wavepair) · [Compare three lights](https://abc-168.awake-rose-7336.chatgpt.site/#contrast) · [Start with two marbles](https://abc-168.awake-rose-7336.chatgpt.site/#marbles) · [Read the short explanation](START-HERE.md)
 
 **[Download the interactive explorer](https://raw.githubusercontent.com/AlexanderEastwood/abc-168/main/docs/index.html)** · Save [the single HTML file](docs/index.html) and open it in a browser. Try the triangle moves, compare detector memory, test your readout, drag a station to change its sharing cost and set a deadline for seven stations. All experiments run offline.
 

@@ -70,7 +70,7 @@ Taking the trace after multiplication of the current equation by $G^{-1}$ gives 
  d\log\det G=3n\,d\omega+2\,\mathrm{Re}\,\mathrm{tr}\,B.
 ```
 
-Consequently a fixed determinant calibration and $`\mathrm{Re}\,\mathrm{tr}\,B=0`$ in the same basis suffice to fix $`\omega`$ up to a constant. The determinant alone cannot certify a positive conserved current. For example, on a coordinate plane take $`B=\mathrm{diag}(1,-1)x^1 dx^2`$. A rectangle of signed area $`s\ne0`$ has transport $`\mathrm{diag}(e^{-s},e^s)`$. This has determinant one but no invariant positive form, as can be seen on either eigenvector.
+Consequently a constant determinant calibration and $`\mathrm{Re}\,\mathrm{tr}\,B=0`$ in the same basis suffice to fix $`\omega`$ up to a constant. The determinant alone cannot certify a positive conserved current. For example, on a coordinate plane take $`B=\mathrm{diag}(1,-1)x^1 dx^2`$. A rectangle of signed area $`s\ne0`$ has transport $`\mathrm{diag}(e^{-s},e^s)`$. This has determinant one but no invariant positive form, as can be seen on either eigenvector.
 
 Conversely an arbitrary anti-Hermitian $K$ and any smooth function $`\omega`$ give a valid solution with $G=I$ by the displayed formula for $B$. The scalar part cancels the conformal spinor term in the field equation. Conservation alone neither requires a nonzero gauge curvature nor specifies its dynamics.
 
@@ -96,7 +96,7 @@ Indeed the trace norm dominates the absolute trace. Equality is possible, for ex
  =\tanh\left(\tfrac32|b-a|\,|\omega(y)-\omega(x)|\right).
 ```
 
-**One classical bit detects the obstruction.** Toss a fair coin to choose the order and keep its value in an untouched register. If the raw weights are counted together across the two routes, the fraction tagged “copy before” becomes $t^b/(t^a+t^b)$. Its deviation from one half is precisely half the right-hand side of the relative bound. This is the [classical reference effect](boostcost.md) applied to the order of operations. It requires a common gain across both routes. If needed one can multiply both maps by the same positive attenuation small enough to make them trace-nonincreasing and regard these as frequencies among successful trials. If each route is separately normalized before comparing counts the bias disappears.
+**One classical bit detects the obstruction.** Toss a fair coin to choose the order and keep its value in an untouched register. If the raw weights are counted together across the two routes, the fraction tagged “copy before” becomes $t^b/(t^a+t^b)$. Its absolute deviation from one half is precisely half the right-hand side of the relative bound. This is the [classical reference effect](boostcost.md) applied to the order of operations. It requires a common gain across both routes. If needed one can multiply both maps by the same positive attenuation small enough to make them trace-nonincreasing and regard these as frequencies among successful trials. If each route is separately normalized before comparing counts the bias disappears.
 
 **Consequence.** If $`a\ne b`$, exact agreement even for a single preparation implies equal conformal factors at the endpoints. For a short trip of duration $s$ with initial velocity $u$, the relative lower bound is $`\tfrac32|b-a||d\omega(u)|s+O(s^2)`$. Agreement to $o(s)$ along four linearly independent timelike directions at every event forces $`\omega`$ constant. On the real Einstein branch this makes $g$ Einstein up to the undetermined overall scale.
 
@@ -112,7 +112,7 @@ Three limitations are important.
 
 For a common $N$-state record use the [basis-copying isometry](https://arxiv.org/pdf/0810.0812#page=1) $`C e_j=e_j\otimes e_j`$. On a superposition it gives a coherent sum of matching labels. It does not clone the unknown state. The corresponding channel is $`\Phi(\rho)=C\rho C^\dagger`$.
 
-Take the same unitary transport $U$ on all three legs for every path, either after normalization or after fixing the scale. In label bases, covariance of the channel is equivalent to
+Use the same copying array in the local label frames at every event. Take the same unitary transport $U$ on all three legs for every path, either after normalization or after fixing the scale. In label bases, covariance of the channel is equivalent to
 
 ```math
  (U\otimes U)C=\lambda C U,\qquad |\lambda|=1 .
