@@ -16,6 +16,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 **The arithmetic and gravity questions are independent.** The triangle moves give an exact finite record. Choosing 168 requires a criterion. The gravity calculations start with a connection, a spacetime model and a reality condition. No implication from the record count to a gravitational law has been established.
 
+**Can geometry arise from points?** [Three points moved together](arithmetic/frames.md) distinguish 343 configurations over the field of seven elements. One point distinguishes seven. With a particular adjacency rule, [three partially recorded vertices](arithmetic/triangles.md) recover every digit of a compatible face modulo 49. This gives a finite geometry without assuming spacetime. The [Lean proof](arithmetic/Guide.md) verifies the underlying record classification and counts for every odd prime power.
+
 ### Five results worth checking
 
 | Question | Result and evidence |

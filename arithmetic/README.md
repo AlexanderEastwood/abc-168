@@ -22,6 +22,13 @@ For background see [Quadratic forms and their Berggren trees](https://www.scienc
 
 The [rotation construction](../metric/densehopf.md) uses the angles of two child triangles. It respects all group relations and requires an extra rule for how the detector moves.
 
+## From points to geometry
+
+- [What Lean checks](Guide.md) explains the formal classification, starting with the three matrices and the actual seed.
+- [Three jointly moved points](frames.md) recover a finite affine space with a quadratic cone. A fourth point adds redundancy.
+- [Recovering a full triangle](triangles.md) explains why three compatible partial labels recover the missing scale and how B selects one gluing out of seven.
+- [Surface and dimension tests](surface.md) separate a classical triangulation, its compressed labels and the more demanding question of a smooth action of the entire finite group.
+
 ## Where seven first appeared
 
 Take the only determinant-negative move, B. Ask for the shortest positive number of repetitions at which **some** reachable triple readings return and others do not. At an odd modulus above one, put $s=a+b$, $d=a-b$. The move negates $d$ and acts on $(s,c)$ by

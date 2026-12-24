@@ -11,6 +11,10 @@ from draw_cycles import draw
 
 CASES = (
     ('arithmetic/returns.py', 'results.txt'),
+    ('arithmetic/check_frames.py', 'frames_results.txt'),
+    ('arithmetic/check_probes.py', 'probes_results.txt'),
+    ('arithmetic/surface.py', 'surface_results.txt'),
+    ('arithmetic/gluing.py', 'gluing_results.txt'),
     ('probes/probe.py', 'checks.txt'),
     ('dynamics/check_dynamics.py', 'results.txt'),
     ('response/check_response.py', 'results.txt'),

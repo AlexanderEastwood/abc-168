@@ -1,0 +1,4 @@
+A^7, C^7, (AC)^4 give 343 translations in both actions.
+p = 3 mixed 12 fixed counts [(0, 6), (3, 8), (6, 12)] full joint frames 324
+p = 5 mixed 60 fixed counts [(0, 40), (10, 24), (20, 60)] full joint frames 7500
+p = 7 mixed 168 fixed counts [(0, 126), (21, 48), (42, 168)] full joint frames 57624

@@ -1,0 +1,11 @@
+q = 3 vertices, edges, faces, genus = (4, 6, 4, 0)
+q = 5 vertices, edges, faces, genus = (12, 30, 20, 0)
+q = 7 vertices, edges, faces, genus = (24, 84, 56, 3)
+q = 49 vertices, edges, faces, genus = (1176, 28812, 19208, 4215)
+mixed 168 vertices, 4116 edges, 19208 faces, 14 faces on every edge
+p,s,r = (3, 1, 3) stabilizer order 486 real tangent dimension 18
+p,s,r = (3, 2, 3) stabilizer order 162 real tangent dimension 6
+p,s,r = (5, 1, 2) stabilizer order 250 real tangent dimension 10
+p,s,r = (7, 1, 1) stabilizer order 14 real tangent dimension 2
+p,s,r = (7, 1, 2) stabilizer order 686 real tangent dimension 14
+p,s,r = (7, 2, 2) stabilizer order 98 real tangent dimension 2

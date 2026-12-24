@@ -1,0 +1,4 @@
+p, q 3 9 motions 648 choices after two, three 6 1 minimum changed observations 2
+p, q 3 27 motions 17496 choices after two, three 18 1 minimum changed observations 2
+p, q 5 25 motions 15000 choices after two, three 10 1 minimum changed observations 4
+p, q 7 49 motions 115248 choices after two, three 14 1 minimum changed observations 6

@@ -6,11 +6,13 @@ Start with [the experiment and its assumptions](README.md). The links below lead
 
 Start with the [five results](README.md#five-results-worth-checking). The longer entries below form a research notebook. The arithmetic and sensor questions can be read separately from the chiral gravity calculations.
 
-The default for general claims in this index is a **written argument under the stated hypotheses**. No proof assistant has checked those arguments. A result file records what the associated program reproduced. A program can use exact arithmetic on a sample without checking a universal statement.
+The default for general claims in this index is a **written argument under the stated hypotheses**. The [single-prime classification](arithmetic/Guide.md) has also been checked in Lean. The geometric and physical arguments are separate. A result file records what the associated program reproduced. A program can use exact arithmetic on a sample without checking a universal statement.
 
 | Evidence | Example | What it covers |
 |---|---|---|
-| Exhaustive finite enumeration | [Return checks](arithmetic/returns.py) | The explicitly enumerated residue systems. The all-prime classification needs the accompanying argument. |
+| Formal proof | [Lean source](arithmetic/PrimeABC.lean) | Reachability, classification, uniqueness, order and counts at a single odd prime power. |
+| Finite geometry | [Simultaneous moves](arithmetic/frames.md) and [recovering full triangles](arithmetic/triangles.md) | Written proofs, explicit words and tests that include every one of the 115,248 motions at 49 up to sign. |
+| Exhaustive finite enumeration | [Return checks](arithmetic/returns.py) | The explicitly enumerated residue systems. See the separate general proof for other odd prime powers. |
 | Exact identities | [Bianchi I calculation](metric/check_onshell.py) | Laurent polynomial coefficients for the displayed diagonal equations. Choosing and transcribing the equations requires separate scrutiny. |
 | Exact inequalities | [Response comparison](response/check_response.py) | Rational brackets certify one score reversal. Other decimal outputs come from floating-point arithmetic. |
 | Sampled checks | [Causal example](metric/check_causal.py) | 512 seeded rational jets. Global claims about causal paths require the proof. |

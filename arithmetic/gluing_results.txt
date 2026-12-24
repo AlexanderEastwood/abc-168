@@ -1,0 +1,15 @@
+p=3, s=1, r=2, mixed vertices/edges/faces = 12 54 108
+  All 3 twists connected, simple, degree 9, genus 10.
+  Identity twist alone preserves full labels.
+p=3, s=1, r=3, mixed vertices/edges/faces = 36 486 2916
+  All 9 twists connected, simple, degree 27, genus 568.
+  Identity twist alone preserves full labels.
+p=3, s=2, r=3, mixed vertices/edges/faces = 108 1458 2916
+  All 3 twists connected, simple, degree 27, genus 568.
+  Identity twist alone preserves full labels.
+p=5, s=1, r=2, mixed vertices/edges/faces = 60 750 2500
+  All 5 twists connected, simple, degree 25, genus 476.
+  Identity twist alone preserves full labels.
+p=7, s=1, r=2, mixed vertices/edges/faces = 168 4116 19208
+  All 7 twists connected, simple, degree 49, genus 4215.
+  Identity twist alone preserves full labels.
