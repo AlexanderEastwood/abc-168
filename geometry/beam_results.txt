@@ -2,4 +2,7 @@ Five-level frame, exact-phase condition and stress coefficients checked
 Transverse Laplacian cancels on both harmonic factors
 Fine commutator norm squared 10, Lie rank 8 modulo 101
 Two pulse orders: pair overlap 0, same-order overlap 1
+Paired field: both projected derivatives exact, Lie rank 12 modulo 101
+Shift cancels both mixed setting stresses
+Paired sources reproduced from modes -4 through 4 to 1e-10
 PASS

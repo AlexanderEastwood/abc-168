@@ -1,5 +1,6 @@
 """Verify the detector wave on all five levels. Python 3.9+, standard library."""
-from math import cos, exp, sin, sqrt
+import cmath
+from math import cos, exp, pi, sin, sqrt
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -106,25 +107,27 @@ def frame():
     print("Transverse Laplacian cancels on both harmonic factors")
 
 
+def algebra_dimension(x, y):
+    # The Lie words below have small Gaussian integer entries, exact in
+    # binary floating point. Nonzero minors modulo 101 certify real rank.
+    basis = []
+    todo = [x, y]
+    for m in todo:
+        assert adj(m) == lin((-1, m)) and trace(m) == 0 and block(m) == m
+        entries = [v for row in m for z in row for v in (z.real, z.imag)]
+        assert all(int(v) == v and abs(v) < 10**6 for v in entries)
+        if rank(basis+[list(map(int, entries))]) > len(basis):
+            basis.append(list(map(int, entries)))
+            todo.extend([bracket(m, x), bracket(m, y)])
+    return len(basis)
+
+
 def fine_algebra():
     c = bracket(A, B)
     assert norm2(c) == 10
     w = bracket(A, c)
     assert w == lin((-4, imag(3, 4)), (-1, J(3, 5)))
-    # Generate a spanning set by actual commutators, no tolerance.
-    basis = []
-    todo = [A, B]
-    def coords(m):
-        return [int(x) for row in m for z in row for x in (z.real, z.imag)]
-    for m in todo:
-        assert adj(m) == lin((-1, m)) and trace(m) == 0
-        assert all(m[i][j] == 0 for i in range(5) for j in range(5) if min(i, j) < 2)
-        if rank(basis+[coords(m)]) > len(basis):
-            basis.append(coords(m))
-            if len(basis) == 8:
-                break
-            todo.extend([bracket(m, A), bracket(m, B)])
-    assert len(basis) == 8
+    assert algebra_dimension(A, B) == 8
     print("Fine commutator norm squared 10, Lie rank 8 modulo 101")
 
 
@@ -142,8 +145,50 @@ def interferometer():
     print("Two pulse orders: pair overlap 0, same-order overlap 1")
 
 
+def paired_field():
+    # Work with 84 M and 5 exp(xT), so C and C' are scaled by 2100.
+    m = lin((280, e(1,4)), (-140j, e(1,5)), (-280, e(2,3)),
+            (-105j, e(5,3)), (300j, e(1,3)))
+    assert mul(m,m,m) == ZERO
+    assert all(row[0] == row[1] == 0 for row in m)
+    r = lin((5, ID), (4, T), (2, mul(T,T)))
+    assert mul(adj(r), r) == lin((25, ID))
+    c = mul(adj(r), m, r)
+    cp = bracket(c, T)
+    x = lin((1, J(2,1)), (1, A), (1j, e(1,1)), (-1j, e(3,3)))
+    y = lin((1, imag(2,1)), (1, B))
+    assert block(cp) == lin((2100, x))
+    assert block(lin((1j, cp))) == lin((2100, y))
+    assert trace(mul(adj(T), m)) == 300j
+    assert trace(mul(adj(T), c)) == 7500j
+    du = lin((1, c), (-3750j, T), (-1, block(c)))
+    assert trace(mul(adj(T), du)) == 0
+    assert algebra_dimension(x, y) == 12
+    print("Paired field: both projected derivatives exact, Lie rank 12 modulo 101")
+    print("Shift cancels both mixed setting stresses")
+    # Sample away from the real axis too. Recover the three independent
+    # stress functions at a new point from frequencies -4,...,4 alone.
+    def stresses(angle):
+        z = angle+.29j
+        def rot(z):
+            return lin((1, ID), (cmath.sin(z), T), (1-cmath.cos(z), mul(T,T)))
+        h = mul(rot(-z), lin((1/84, m)), rot(z))
+        arc = lin((1, h), (-25j/14, T), (-1, block(h)))
+        assert abs(trace(mul(adj(T), arc))) < 1e-12
+        prime = bracket(h, T)
+        return (norm2(arc), norm2(block(prime)), norm2(block(lin((1j, prime)))))
+    angles = [2*pi*j/16 for j in range(16)]
+    data = list(zip(*(stresses(t) for t in angles)))
+    for f, expected in zip(data, stresses(.391)):
+        fit = sum(value*cmath.exp(1j*k*(.391-t))/16 for k in range(-4,5)
+                  for t, value in zip(angles, f))
+        assert abs(fit-expected) < 1e-10
+    print("Paired sources reproduced from modes -4 through 4 to 1e-10")
+
+
 if __name__ == "__main__":
     frame()
     fine_algebra()
     interferometer()
+    paired_field()
     print("PASS")

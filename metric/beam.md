@@ -116,6 +116,33 @@ The [two-path experiment](../geometry/beam.md#5-a-two-path-signal-with-no-discar
 
 Related constructions include [Coleman's gauge waves](https://www.sciencedirect.com/science/article/pii/0370269377903446), the [curved Yang–Mills profiles reviewed by Fuster](https://arxiv.org/pdf/gr-qc/0511134#page=2) and the nonplanar fronts in [Bonga and Dotti's Einstein sigma models](https://arxiv.org/abs/2201.00671). Here the same $q$ produces both matter terms. We make no priority claim for this particular realization.
 
+### Both blocks in the coupled model
+
+The [second detector solution](../geometry/beam.md#6-can-the-same-method-reach-both-blocks-and-the-relative-phase) also admits gravity with both sources. In this paragraph use its $x,y,z,T,M,b,C$ notation. The transverse setting metric is $2(dx^2+dy^2)$. The shift in $z$ ensures that $Q_{ux}=Q_{uy}=0$. Indeed cyclicity gives
+
+$$
+\operatorname{tr}(T^\dagger C(z))=\operatorname{tr}(T^\dagger M)=25i/7 .
+$$
+
+The tangent in the $u$ direction is obtained by removing the block anti-Hermitian part from $b'(C-25iT/14)$. The subtraction inside the parentheses makes the complex trace pairing with $T$ zero. Removing the block part cannot change either real pairing with $T,iT$.
+
+Take $\psi=-\kappa\sigma y^2$ and use $x,y$ in the transverse metric. As above, it only remains to solve
+
+$$
+(\partial_x^2+\partial_y^2)W=
+-2\kappa\left[\sigma e^{2\psi}Q_{uu}
++\gamma(\|F_{xu}\|^2+\|F_{yu}\|^2)\right].
+$$
+
+For an explicit prescription, expand the right side in $e^{inx}$. Only $|n|\le4$ occur since $e^{zT}$ uses frequencies $0,\pm1$ and the source is quadratic in the conjugated matrices and their derivatives. For coefficient $f_n(u,y)$ take
+
+$$
+W_n(u,y)=\int_0^y K_n(y-r) f_n(u,r)\,dr,\qquad
+K_n(t)=\begin{cases}\sinh(nt)/n&n\ne0,\\ t&n=0.\end{cases}
+$$
+
+Then $W_n''-n^2 W_n=f_n$ in $y$. Combining conjugate coefficients gives a real smooth local metric. The full paired connection, the settings and this metric solve all three equations. The same harmonic freedom discussed next applies with transverse coordinates relabeled.
+
 ## 4. What the settings leave undetermined
 
 Add to $W$ any profile
@@ -137,7 +164,7 @@ Both independent trace-free tidal components are arbitrary functions even with t
 
 ## 5. Why the solution is local
 
-The scalar curvature is $R=4\kappa\sigma e^{2\kappa\sigma s^2}$. It diverges at the end $s\to+\infty$. That end is only a finite proper distance away along a transverse geodesic with $u,v,\theta$ fixed,
+For the first solution the scalar curvature is $R=4\kappa\sigma e^{2\kappa\sigma s^2}$. It diverges at both ends $s\to\pm\infty$. Each end is only a finite proper distance away from zero along a transverse geodesic with $u,v,\theta$ fixed,
 
 $$
 \int_0^\infty e^{-\kappa\sigma s^2}\,ds
@@ -146,7 +173,7 @@ $$
 
 The following restriction explains why simply repairing the remote end while retaining a bounded gauge beam is difficult.
 
-**Complete-front theorem.** Take the metric of section 3 with the transverse term replaced by any smooth Riemannian metric $h_{ij}(u,x)\,dx^i dx^j$, independent of $v$, and take $W=W(u,x)$. Assume the stated metric equation, the pullback relation and the source-free Yang–Mills equation. At a fixed $u$ suppose the connected transverse surface is complete without boundary. If the transverse gauge energy density defined below is bounded or integrable on that surface, then the gauge field vanishes on that front.
+**Complete-front theorem.** Take the metric of section 3 with the transverse term replaced by any smooth Riemannian metric $h_{ij}(u,x)\,dx^i dx^j$, independent of $v$, and take $W=W(u,x)$. There are no $du\,dx^i$ terms. Assume smooth fields satisfying the stated metric equation, the pullback relation and the source-free Yang–Mills equation in a neighborhood of the front. At a fixed $u$ suppose the connected transverse surface is complete without boundary. If the transverse gauge energy density defined below is bounded or integrable on that surface, then the gauge curvature vanishes on that front. Flat holonomy around noncontractible paths is not excluded.
 
 **Proof.** The vector $\partial_v$ is parallel, so $R_{v\mu}=0$. The $vv$ equation again implies $X_v=0$ and hence $F_{v\mu}=0$. Then $T_{uv}$ is half the squared norm of the purely transverse curvature component in an orthonormal pair. The $uv$ equation forces that component to vanish. The transverse Ricci tensor equals that of $h$ at fixed $u$, even with $u$ dependence. Indeed the upper-$u$ Christoffel symbols and all symbols with a lower $v$ vanish, leaving just the transverse contraction for $R_{ij}$. We obtain
 

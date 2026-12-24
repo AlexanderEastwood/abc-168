@@ -6,7 +6,7 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 ## Can a changing geometry lift the curvature restriction?
 
-**Yes, and some fields also move correctly.** An [exact non-Abelian wave](geometry/beam.md) solves both the detector and source-free Yang–Mills equations on a region. Two of its field components generate the entire fine $SU(3)$. A pair of pulses can mark two paths perfectly while each three-level register separately looks random. This is a special realization of a known class of gauge waves.
+**Yes, and some fields also move correctly.** An [exact non-Abelian wave](geometry/beam.md) solves both the detector and source-free Yang–Mills equations on a region. Two pulses can mark two paths perfectly while each three-level register separately looks random. A [second wave](geometry/beam.md#6-can-the-same-method-reach-both-blocks-and-the-relative-phase) produces the full $S(U(2)\times U(3))$ group from transport in spacetime. Two field components at one event generate all 12 directions. This is an existence result within a known class of gauge waves.
 
 **Two fields can start exactly alike and accelerate differently.** In the [propagation test](geometry/propagation.md), a detector wave matches a vacuum gauge field on an entire initial patch and passes the vacuum equation at the center. Their electric signals still part ways. No regular choice of detector waves can reproduce these particular vacuum solutions beyond the initial slice. Singular choices remain open.
 
