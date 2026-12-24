@@ -11,6 +11,9 @@ Bump test, ordinary transport differences shrink by about 8 per halving
 Bump test, repeated transport differences shrink by about 4 per halving
 Rank 2 bounded travel: signed reconstruction and noisy stencils verified
 Rank 2 shared endpoint inside pulse: halving ratios approach 2^(7/2)
+Rank 2 multiscale weights and reconstruction verified for p=1, 3/2, infinity
 Rank 3 bounded travel: signed reconstruction and noisy stencils verified
 Rank 3 shared endpoint inside pulse: halving ratios approach 2^(7/2)
+Rank 3 multiscale weights and reconstruction verified for p=1, 3/2, infinity
+PASS two-path probabilities and affinity bound, 10000 arm quadruples
 PASS

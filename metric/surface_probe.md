@@ -1,8 +1,8 @@
 # Which hidden surfaces can an expansion test distinguish?
 
-The [rank-two ambiguity](torus.md#1-what-the-data-leave-open-locally) is tied to minimal surfaces in the Hopf four-sphere. The [torus readout](tilt.md) has a local extension. **For an analytic minimal immersion, a single suitable change of expansion distinguishes its associated angles up to congruence.** The signal is proportional to the difference of the squared radii of the surface's curvature ellipse. If the ellipse is a circle everywhere, the associated maps are already locally congruent.
+The [rank-two ambiguity](torus.md#1-what-the-data-leave-open-locally) is tied to minimal surfaces in the Hopf four-sphere. The [torus readout](tilt.md) has a local extension. **For an analytic minimal immersion, a single suitable change of expansion distinguishes its associated angles up to a common target isometry of the marked maps.** The signal is proportional to the difference of the squared radii of the surface's curvature ellipse. If the ellipse is a circle everywhere, the associated maps are already locally congruent.
 
-This is an active test with a known reference surface, new initial data and a marked point. We prove local existence of the required constrained data. The test assumes the supplied classical Einstein and Hopf action. It does not prescribe a physical procedure for changing an existing universe.
+This is an active test with a known reference surface, new initial data and a marked point. For angle recovery use a noncircular point and nonzero shear $m$ there. We take $\sigma>0,\ \gamma>0,\ \kappa>0$ and zero cosmological constant. We prove local existence of the required constrained data. The test assumes the supplied classical Einstein and Hopf action. It does not prescribe a physical procedure for changing an existing universe.
 
 ## 1. The family
 

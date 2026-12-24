@@ -289,6 +289,8 @@ The primitive is supported in the same interval of length $2h$ by the zero integ
 
 The $u$ travel within the interval is at most $2h$ and angular travel is at most $\sqrt{2h E_0}$ by Cauchy–Schwarz. Unitarity bounds the trace change by $O(h^{7/2})$ for every comparison in either block. The indistinguishability argument of section 6 with $h$ proportional to $\varepsilon^{2/7}$ gives the matching lower bound.
 
+The [statistical analysis](precision.md) extends the sharp exponent to other smoothness and speed bounds, then determines the cost of noise in individual quantum measurements.
+
 ## 9. Reproduction
 
 Run `python3 -I -B metric/check_wilson.py`. The [script](check_wilson.py) verifies the spin conventions, trace reconstruction, finite differences, coherent repetition and the bounded-travel estimates on representative examples. See the [recorded output](wilson_results.txt). The uniform bounds are the analytical arguments above.

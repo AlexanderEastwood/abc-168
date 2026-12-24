@@ -1,4 +1,6 @@
 """Read a moving Hopf frame from finite loop traces. Standard library only."""
+from fractions import Fraction as Q
+from itertools import product
 from functools import lru_cache
 from math import atan2, ceil, cos, exp, pi, sin, sqrt
 
@@ -229,7 +231,7 @@ def hidden_bump():
               ('repeated' if repeated else 'ordinary', factor))
 
 
-def bounded_trial(rank):
+def bounded_trial(rank, radius=.5):
     """Directly integrate smooth angular detours, including the dphi term."""
     theta, w, c = .53, 2.8, 1.6
     delta = w*sin(theta)
@@ -257,29 +259,32 @@ def bounded_trial(rank):
             return one
         return transport(lambda u: gen(alpha(u), 0, 0), 0, t, ceil(480*t))
 
-    def detour(t, h, sign):
+    def detour(t, h, sign, radius=radius):
         def rhs(u):
             f, df = profile((u-t)/h)
-            return gen(alpha(u), sign*c*sqrt(h)*f, sign*c*df/sqrt(h))
+            return gen(alpha(u), sign*c*h**radius*f, sign*c*df*h**(radius-1))
         V = transport(rhs, t-h, t+h, N)
         return mul(inv(baseline(t+h)), mul(V, baseline(t-h)))
 
     # Chronologically B then A then Z. Only the real parts of the specified
     # products enter tomography, with Re(ZAB) = Re(ABZ).
-    B = detour(.2, .2, 1)
-    A = detour(.6, .2, -1)
+    # Fixed-size references can use the same calibrated amplitudes for every p.
+    B = detour(.2, .2, 1, .5)
+    A = detour(.6, .2, -1, .5)
 
-    def estimate(h, noise):
+    def estimate(h, noise, return_axes=False):
         sh = lh = cost = 0.
         for r in range(N+1):
             f, df = profile(2*r/N-1)
-            a = c*sqrt(h)*f
+            a = c*h**radius*f
             weight = (1 if r in (0, N) else (4 if r % 2 else 2))*2/(3*N)
             sh += weight*sin(a)
             lh += weight*(cos(a)-1)
-            cost += weight*(c*df)**2
-        if rank == 3:
-            cost /= cos(theta)**2
+            speed_factor = abs(c*df)/(cos(theta) if rank == 3 else 1.)
+            if radius == 1:
+                cost = max(cost, speed_factor)
+            else:
+                cost += weight*speed_factor**(1/(1-radius))
         assert 0 < cost < 30
         speed = w if rank == 2 else delta
         sh *= h*speed/2
@@ -295,10 +300,32 @@ def bounded_trial(rank):
             axes.append((Paxis, Laxis))
         dP = scale(.5/h, sub(axes[2][0], axes[0][0]))
         Paxis, Laxis = axes[1]
+        if return_axes:
+            return (*Paxis, *Laxis, *dP)
+        return signed(Paxis, Laxis, dP)
+
+    def signed(Paxis, Laxis, dP):
         if rank == 2:
             return (-dot(dP, cross(Laxis, Paxis))-w)/cos(theta)
         return dot(dP, Laxis)
 
+    if radius != .5:
+        # Smooth example, test all powers below regularity s=2.1.
+        exponents = [1, 2] if radius in (0., 1.) else [2/3, 1, 4/3, 5/3, 2]
+        weights = [1.]
+        for exponent in exponents:
+            root = 2**(-exponent)
+            weights = [(a-root*b)/(1-root)
+                       for a,b in zip([0.]+weights, weights+[0.])]
+        assert abs(sum(weights)-1) < 1e-9
+        for exponent in exponents:
+            assert abs(sum(x*2**(-exponent*j) for j,x in enumerate(weights)))<1e-9
+        h = 1/16
+        values = [estimate(h/2**n,0., True) for n in range(len(weights))]
+        ans = add(*(scale(w,z) for w,z in zip(weights,values)))
+        improved = signed(ans[:3],ans[3:6],ans[6:])
+        assert abs(improved-alpha(target)) < .01*abs(estimate(h,0.)-alpha(target))
+        return
     for h in (1/32, 1/64, 1/128):
         clear = estimate(h, 0.)
         noisy = estimate(h, h**3.5)
@@ -341,6 +368,30 @@ def endpoint_test(rank):
     print('Rank %d shared endpoint inside pulse: halving ratios approach 2^(7/2)' % rank)
 
 
+def shots():
+    axes = [scale(sign,x) for sign in (1,-1) for x in basis]
+    choices = axes+[(Q(3,5),Q(4,5),0,0), (Q(1,2),)*4]
+    for u,v in product(choices, repeat=2):
+        p = Q(1+dot(u,v),2)
+        assert p==Q(dot(add(u,v),add(u,v)),4)
+        t = 2*p-1
+        # Orthogonal records. Entries indexed by the two readout signs.
+        law = {(x,y): Q(dot(add(u,scale(x*y,v)),add(u,scale(x*y,v))),8)
+               for x,y in product((1,-1),repeat=2)}
+        assert law[1,1]+law[1,-1] == Q(1,2)
+        assert law[1,1]+law[-1,-1] == p
+        for nu in (Q(0), Q(3,5), Q(1)):
+            re, im = t*nu*Q(3,5), t*nu*Q(4,5)
+            assert re**2+im**2 == nu**2*t**2
+        for a,b in product(choices, repeat=2):
+            q = Q(1+dot(a,b),2)
+            # Affinity >= Re inner product of two final purifications.
+            z = Q(dot(u,a)+dot(v,b),2)
+            s,t = p*q,(1-p)*(1-q)
+            assert z<=0 or s+t>=z*z or 4*s*t>=(z*z-s-t)**2
+    print('PASS two-path probabilities and affinity bound, 10000 arm quadruples')
+
+
 if __name__ == '__main__':
     check_spin()
     for rank in (2, 3):
@@ -350,4 +401,8 @@ if __name__ == '__main__':
     for degree in (2, 3):
         bounded_trial(degree)
         endpoint_test(degree)
-    print('PASS')
+        for rad in (0., 1/3, 1.):
+            bounded_trial(degree, rad)
+        print('Rank %d multiscale weights and reconstruction verified for p=1, 3/2, infinity' % degree)
+    shots()
+    print("PASS")
