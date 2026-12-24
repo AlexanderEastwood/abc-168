@@ -42,6 +42,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 **Which symmetries actually follow?** If two different Clifford angles solve the equations on the same spacetime and one family of light fronts follows constant settings, [the warped form is forced](metric/null.md) at zero or positive cosmological constant. The compact twisting solutions show why the light-front condition matters.
 
+**Moving sideways makes two arriving waves distinguishable.** With a fixed calibration, one observer can recover [the incoming shear profile](metric/pulse.md). A sideways component of velocity allows [two waves arriving together](metric/both.md) to be separated on a short interval, with both polarizations. At rest, exchanging the sides can give identical measurements.
+
 **Nine timed curvature measurements suffice** in the unperturbed [twisting or warped family](metric/nine.md). One falling observer can recover the normalized mass and twist without knowing the couplings or initial velocity. This is a finite, noiseless result.
 
 **Even matching the initial spatial metric and overall expansion leaves two geometries.** Two [compact twisting solutions](metric/nut.md) with identical detector histories differ in how fast each direction expands. In the separate [pulse experiment](metric/drift.md) one freely falling observer can recover the angle relative to the shear, both effective couplings and the background constants, even with unknown initial velocity and cosmological constant.

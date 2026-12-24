@@ -84,7 +84,7 @@ If $|\beta_*|=0$ no choice is needed. If $W\ne0$, a pre-contact limit from the s
 $$
 (\nabla_T\Pi)W=-|W|^2\operatorname{grad}\log a .
 $$
-Indeed this is the base projection of $\nabla_T W$, obtained directly from the warped metric. Evaluate the resulting covector on $n_-$ at contact to get $H_*(1-\beta_*)/2$. Nonzero angular momentum ensures $W$ stays nonzero. In this case no additional small-signal slopes are needed.
+Indeed this is the base projection of $\nabla_T W$, obtained directly from the warped metric. Divide the measured left side by $-|W|^2$ and lower the index. Evaluate the resulting covector on $n_-$ at contact to get $H_*(1-\beta_*)/2$. Nonzero angular momentum ensures $W$ stays nonzero. In this case no additional small-signal slopes are needed.
 
 The remaining case is a base observer with nonzero drift. Define the background time $x=\log(a/a_*)$, now using $x$ only as a time variable. Continue the homogeneous pre-contact functions into the short interval after onset by solving $dx/d\tau=H(x)>0$ using section 1 and $\omega=1$. Actual and continued trajectories agree to every order at onset by smoothness and equality to the left. Write $c=1/(1+2\ell^2/a^2)$ along this continued curve.
 
@@ -164,7 +164,7 @@ Choose a sequence from the observed data with
 $$
 \frac{\int\int d}{(\tau-\tau_*)\int d}\longrightarrow0 .
 $$
-Such a sequence exists. Otherwise the positive flat function $D_2=\int\int d$ would satisfy $D_2'/D_2\le C/(\tau-\tau_*)$, forcing a lower bound by a fixed power after integration. The integrals $\int d$ and $\int\int d$ are comparable respectively to $E_1,E_2$. Thus $E_2/E_1=o(x)$ on this sequence, and the inequality $E_1^2\le2 E E_2$ obtained by integrating $(E_1^2)'=2E_1 E$ gives $E_1/E=o(x)$ as well. Division in the four estimates proves the expansions used in section 3.
+Such a sequence exists. Otherwise the positive flat function $D_2=\int\int d$ would satisfy $D_2'/D_2\le C/(\tau-\tau_*)$, forcing a lower bound by a fixed power after integration. The integrals $\int d$ and $\int\int d$ are comparable respectively to $E_1,E_2$. Thus $E_2/E_1=o(x)$ on this sequence, and the inequality $E_1^2\le2 E E_2$ obtained by using nondecreasing $E$ and integrating $(E_1^2)'=2E_1 E$ gives $E_1/E=o(x)$ as well. Division in the four estimates proves the expansions used in section 3.
 
 ## 5. Recovering the launch radius
 
@@ -179,5 +179,7 @@ $$
 \int_{a_i}^{a_*}\frac{da}{a\sqrt{a^2+2\ell^2}} .
 $$
 Its right side decreases strictly as the lower endpoint increases. Thus the launch radius is unique. In the initial proper distance coordinate the front propagated a distance $\sqrt{f_i}\int_{a_i}^{a_*}da/f(a)$ on the cover. This does not determine the pulse shape far beyond the portion seen.
+
+The [profile inverse](pulse.md) recovers more of the incoming pulse after this calibration. [Simultaneous arrivals](both.md) require a different argument and assume a given calibration.
 
 Run `python3 -I -B metric/check_drift.py` for the [algebraic checks](check_drift.py) and [recorded results](drift_results.txt). The estimates for arbitrary smooth fronts are analytical.

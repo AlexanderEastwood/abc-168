@@ -1,0 +1,4 @@
+PASS 48 direct shear coefficient checks
+PASS 192 angular derivative inversions in changing frames
+PASS 62 finite triangular reconstruction steps
+PASS 144 angular trace and moving-observer inversions
