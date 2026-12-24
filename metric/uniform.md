@@ -23,7 +23,7 @@ Write $h=r-s$. The [period calculation](orbits.md) proves the result for $h=0$ b
 
 Project to $`X_{7,1,r}`$ by retaining only one digit of scale and all digits of direction. The uniform target projects to uniform, since each point has $7^{s-1}$ preimages. Each cycle average projects to the average on its projected cycle, possibly traversed repeatedly.
 
-A generic cycle has $`k=\nu_7(\det(z,Wz))=0`$. As in [the covering argument](orbits.md), it spends a third of its time on the axes. Cycles based on eigenlines ($k>0$) avoid them. The uniform target gives the axes one quarter, forcing total generic mass $3/4$ and eigenline mass $1/4$.
+A generic cycle has $`k=\nu_7(\det(z,Wz))=0`$. As in [the covering argument](orbits.md), it spends a third of its time on the axes. Cycles based on eigenlines ($`k>0`$) avoid them. The uniform target gives the axes one quarter, forcing total generic mass $3/4$ and eigenline mass $1/4$.
 
 Now fix a nonaxis slope $`\delta=Y/X\bmod 7`$. Each projected generic cycle visits all higher direction lifts equally at each base pair it meets. Subtracting their contributions from uniform leaves a combined eigenline contribution constant across the direction lifts at each scale. All eigenline cycles at $`\delta`$ give equal total weight to each of the three scales, since each step multiplies $X$ modulo seven by 2 or 4. Thus the remainder is constant across all lifts and all scales at $`\delta`$.
 
@@ -76,7 +76,7 @@ Summing gives the theorem. Equality requires every used cycle to saturate its we
 
 ## 4. How large an index must uniform sampling allow?
 
-The index is $`|D_W|=|\det(z,Wz)|`$ on the [lattice with coordinates $(q,m/2)$](orbits.md). Fix $s=1$. For every $`r\ge2`$, the smallest possible maximum index among all uniform mixtures, even with arbitrarily many encodings, is
+The index is $`|D_W|=|\det(z,Wz)|`$ on the [lattice](orbits.md) with coordinates $(q,m/2)$. Fix $s=1$. For every $`r\ge2`$, the smallest possible maximum index among all uniform mixtures, even with arbitrarily many encodings, is
 ```math
 46\cdot 7^{r-1}.
 ```

@@ -16,7 +16,7 @@ Measure $`R_a=2\mathrm{Ric}(V,F_a)`$, $a=1,2$, for velocity $V$ and the two para
 ```
 Use infinity if a pair cannot be distinguished. Only compare designs defined for every allowed input over the observation interval. Failure to supply a full record for these inputs cannot improve the guarantee.
 
-**Theorem.** For every $M>0$ there is a $`T_0(M)>0`$ such that for all $`0\lt T\lt T_0(M)`$ and every $`n\ge2`$, the axial unit boost uniquely minimizes $L$ up to symmetries of the square. Even replacing the denominator in that design by the maximum over just [its $n$ scheduled readings](flight.md#1-experiment-and-sharp-error-rate) beats every competing boost with a continuous record. The ratio of its amplification to any competitor's tends to zero uniformly in $n$ and in the competing boost.
+**Theorem.** For every $M>0$ there is a $`T_0(M)>0`$ such that for all $`0\lt T\lt T_0(M)`$ and every $`n\ge2`$, the axial unit boost uniquely minimizes $L$ up to symmetries of the square. Even replacing the denominator in that design by the maximum over just its $n$ [scheduled readings](flight.md#1-experiment-and-sharp-error-rate) beats every competing boost with a continuous record. The ratio of its amplification to any competitor's tends to zero uniformly in $n$ and in the competing boost.
 
 ## 2. High angular frequency cannot compensate for late onset
 

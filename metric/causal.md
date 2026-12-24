@@ -53,7 +53,7 @@ On the original angularly periodic quotient the deck transformations include
 ```math
  (u,v,X,Y)\mapsto(e^{-L}u,e^L v,X+L,Y),\qquad L=\sqrt2\pi .
 ```
-For any two events with positive $s$, a lift of the second can be chosen with $u$ larger than that of the first, and the reverse is also possible. The same holds for two negative $s$. Consequently **every point with $`s\ne0`$ lies on a closed timelike curve**, and each sign gives one mutually communicating class. There is no closed causal curve through $s=0$. Any lifted return there has $u=0$ throughout and hence $X,Y$ constant and $v$ strictly increasing, incompatible with the deck identifications. This conclusion about the two classes concerns nonzero waves. Even the zero wave on the full angularly periodic chart has closed timelike curves [at large $`|uv|`$](escape.md#1-finding-an-escaping-orbit).
+For any two events with positive $s$, a lift of the second can be chosen with $u$ larger than that of the first, and the reverse is also possible. The same holds for two negative $s$. Consequently **every point with $`s\ne0`$ lies on a closed timelike curve**, and each sign gives one mutually communicating class. There is no closed causal curve through $s=0$. Any lifted return there has $u=0$ throughout and hence $X,Y$ constant and $v$ strictly increasing, incompatible with the deck identifications. This conclusion about the two classes concerns nonzero waves. Even the zero wave on the full angularly periodic chart has [closed timelike curves](escape.md#1-finding-an-escaping-orbit) at large $`|uv|`$.
 
 ## 4. How much of a fall can be kept with a time function?
 

@@ -48,7 +48,7 @@ When $h=0$ divide $`24\cdot 7^{2s-2}`$ by the common period. When $h>0$ there ar
 
 Call $X=0$ and $Y=0$ modulo seven the two axes. For each word every matrix entry is nonzero modulo seven. Therefore neither axis is fixed or taken to the other, also true of the inverse. On the eight projective directions modulo seven there are two fixed eigenlines and two cycles of length three. Each length-three cycle contains exactly one axis.
 
-For $r>s$, a generic encoding ($k=0$) visits $`2\cdot 7^{r-1}`$ readings off the axes. An eigenline encoding ($k>0$) stays off the axes but visits at most $`3\cdot7^{r-2}`$ readings. There are $`18\cdot7^{s+r-2}`$ readings off the axes. Dividing gives a lower bound of **$`9\cdot7^{s-1}`$ encodings**, even if words can vary.
+For $r>s$, a generic encoding ($`k=0`$) visits $`2\cdot 7^{r-1}`$ readings off the axes. An eigenline encoding ($`k>0`$) stays off the axes but visits at most $`3\cdot7^{r-2}`$ readings. There are $`18\cdot7^{s+r-2}`$ readings off the axes. Dividing gives a lower bound of **$`9\cdot7^{s-1}`$ encodings**, even if words can vary.
 
 These nine seeds attain the bound for $s=1$ and every $r>1$. Pairs in the last column represent base readings up to sign.
 

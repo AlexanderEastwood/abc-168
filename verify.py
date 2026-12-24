@@ -261,11 +261,16 @@ def check_markdown_math():
     pattern = re.compile(r'```math\n([\s\S]*?)\n```|\$`([^\n$]*?)`\$|\$([^\n$]*)\$')
     for path in ROOT.rglob('*.md'):
         source = path.read_text(encoding='utf-8')
+        # GitHub can merge a linked formula with the following expression.
+        if re.search(r'\[[^\[\]\n]*\$[^\[\]\n]*\]\(', source):
+            raise SystemExit(f'{path.relative_to(ROOT)}: Keep math outside link labels.')
         for match in pattern.finditer(source):
             if re.search(r'<[a-zA-Z]', match[0]):
                 issue = r'Use \lt before letters in math, e.g. i\lt j.'
-            elif match[3] is not None and match.start() and source[match.start()-1] == '-':
-                issue = 'Protect math after hyphens with backticks, e.g. rank-$`k`$.'
+            elif match[3] is not None and (
+                    source[match.start()-1:match.start()] in ('-', '(')
+                    or source[match.end():match.end()+1] in (')', ':', "'")):
+                issue = 'Protect math beside punctuation with backticks, e.g. rank-$`k`$.'
             elif match[1] is None and re.match(r'(?:st|nd|rd|th)\b', source[match.end():]):
                 issue = 'Separate the ordinal suffix from math, e.g. $n$-th.'
             else:

@@ -17,7 +17,7 @@ d=(\Delta_2-\Delta_1)/\delta-1=K(2h_1+\delta)>0,\qquad
 ```
 The right side increases strictly from zero for $`h_1>0`$, with derivative at least one. This fixes $`h_1,K,\Lambda`$, thus all $t$ values and the momentum $L$ from the remaining observation.
 
-Seven elapsed-time integrals give seven zeros of the difference of the [two curves $G$](nine.md#2-an-equation-for-elapsed-time). When $`b_1=b_2`$ this already suffices by [the equal-twist argument](nine.md#3-why-eight-coincidences-force-an-identity). For $`b_1\lt b_2`$, follow the same differentiation and use $`x=t-b_2>0`$, $`q=b_2-b_1>0`$, $`B=b_2+L>0`$. Seven zeros give at least four after three derivatives and hence three after dividing by $`(t-b_2)^{-3/2}`$, differentiating and dividing by $f'$. The result is a constant plus a multiple of
+Seven elapsed-time integrals give seven zeros of the difference of the [two curves](nine.md#2-an-equation-for-elapsed-time) $G$. When $`b_1=b_2`$ this already suffices by [the equal-twist argument](nine.md#3-why-eight-coincidences-force-an-identity). For $`b_1\lt b_2`$, follow the same differentiation and use $`x=t-b_2>0`$, $`q=b_2-b_1>0`$, $`B=b_2+L>0`$. Seven zeros give at least four after three derivatives and hence three after dividing by $`(t-b_2)^{-3/2}`$, differentiating and dividing by $f'$. The result is a constant plus a multiple of
 ```math
 H(x)=\frac{(x+q)^{5/2}}{(x+B)^5}(3B-5x).
 ```

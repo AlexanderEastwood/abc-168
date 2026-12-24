@@ -8,7 +8,7 @@ The optimal pointwise root-mean-square error on this class has order
 ```math
 \boxed{N^{-s/\min\{2s+3,(1+2r)(s+2)\}}.}
 ```
-The area method improves the rate exactly when $`r<(s+1)/(2s+4)`$. For example, at $s=1$ the faster regime occurs for $`p<3/2`$. With only bounded angular variation ($p=1$) the exponent is $1/3$. Fixing one angular coordinate removes this advantage in the fixed-polar-angle experiment of [the earlier theorem](distance.md). A compact $v$ interval also removes it by enforcing an angular energy bound.
+The area method improves the rate exactly when $`r<(s+1)/(2s+4)`$. For example, at $s=1$ the faster regime occurs for $`p<3/2`$. With only bounded angular variation ($`p=1`$) the exponent is $1/3$. Fixing one angular coordinate removes this advantage in the fixed-polar-angle experiment of [the earlier theorem](distance.md). A compact $v$ interval also removes it by enforcing an angular energy bound.
 
 ## 1. How much information can a single comparison carry?
 

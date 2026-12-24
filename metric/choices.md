@@ -10,7 +10,7 @@ Fix the time budget $T>0$ and restrict to trajectories regular throughout $[0,T]
 
 Here is the idea. After two readings the possible models lie on surfaces. The observer chooses a third time to reduce each surface to curves, a fourth to reduce the curves to a countable list, and a fifth to separate every pair on that list. The time has to be chosen **before** knowing the next reading. We therefore need a reduction valid at every possible level of that reading.
 
-Use the [algebraic calibration](sampling.md#1-eleven-numbers-at-eight-known-times) on the first two events. It determines $`\Lambda,K,L,t(0)`$, the second radius variable and the orientation (increasing or decreasing $t$). Each subsequent $R$ is equivalent to a value of $t$. The remaining parameters are $b,m,J$. To include boundaries, represent
+Use the [algebraic calibration](sampling.md#1-eleven-numbers-at-eight-known-times) on the first two events. It determines $`\Lambda,K,L,t(0)`$, the second radius variable and the orientation (increasing or decreasing $`t`$). Each subsequent $R$ is equivalent to a value of $t$. The remaining parameters are $b,m,J$. To include boundaries, represent
 ```math
 b=\beta^2,\qquad J=\nu^2,\qquad \beta,\nu\in\mathbb R.
 ```

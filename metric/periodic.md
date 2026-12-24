@@ -12,7 +12,7 @@ A_i^r=R_i(r,z),\qquad A_i^z=Z_i(r,z)+w_i(r,x,y).
 ```
 Let bars denote averages over the $z$ circle. The linear mixed equations give $`\bar R=0`$ and $`f^2\bar Z'=b`$ for a fixed real two-component vector $b$. These follow directly by averaging $`\partial_z S=2HR`$ and $`\partial_r S=-2HZ`$ with $S,H$ from the mean calculation.
 
-At each **nonzero angular frequency**, average the even second-order equations in $z$. The same argument as in [the smooth periodic calculation](horizon.md#5-if-the-third-spatial-coordinate-is-periodic) applies, except that $b$ need not be zero. Products of two angularly constant terms never have this frequency. Products of $w$ and an angularly constant term involve just its $z$ average since $w$ is independent of $z$. The averaged base and scale modes paired with $w$ are odd under transverse reflection of the selected mode. Hence the [equations for $N$](singular.md#1-reduce-to-a-condition-on-the-first-variation) hold with the combined shift
+At each **nonzero angular frequency**, average the even second-order equations in $z$. The same argument as in [the smooth periodic calculation](horizon.md#5-if-the-third-spatial-coordinate-is-periodic) applies, except that $b$ need not be zero. Products of two angularly constant terms never have this frequency. Products of $w$ and an angularly constant term involve just its $z$ average since $w$ is independent of $z$. The averaged base and scale modes paired with $w$ are odd under transverse reflection of the selected mode. Hence the [equations](singular.md#1-reduce-to-a-condition-on-the-first-variation) for $N$ hold with the combined shift
 ```math
 w_* = w+\bar Z.
 ```

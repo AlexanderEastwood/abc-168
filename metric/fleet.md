@@ -4,9 +4,9 @@ For a sufficiently short observation, **one ideal observer taking one two-compon
 
 ## 1. The two experiments
 
-Compare different spacetime geometries with $p=1$, $Kp=1/2$, the primitive square torus, fixed boost in each geometry and the first $`n\ge2`$ positive nonuniform curl modes. All other profiles vanish. Use the same [coefficient disks of radius $M>0$](select.md#1-what-is-optimized) in a **common reference normalization**. Changing the observer does not change these input amplitudes.
+Compare different spacetime geometries with $p=1$, $Kp=1/2$, the primitive square torus, fixed boost in each geometry and the first $`n\ge2`$ positive nonuniform curl modes. All other profiles vanish. Use the same [coefficient disks](select.md#1-what-is-optimized) of radius $M>0$ in a **common reference normalization**. Changing the observer does not change these input amplitudes.
 
-* In the axial unit geometry, one observer launches normally from a marked point with $`ds/d\tau=1`$. Use the [two tidal components and $n$ times](tidal.md) over $`0\le\tau\le T`$.
+* In the axial unit geometry, one observer launches normally from a marked point with $`ds/d\tau=1`$. Use the [two tidal components](tidal.md) at $n$ times over $`0\le\tau\le T`$.
 * Competitors are inequivalent under square symmetries and must admit at least $n$ such modes. Give a competing geometry all launch points on the torus and all future unit normal launches with $`0\lt d=ds/d\tau\le D`$. Allow simultaneous continuous access to **every component of the Riemann tensor** in the respective parallel frames. At launch take the velocity, the perpendicular unit normal and the two marked angular axes. The readings are indexed by launch point, velocity and elapsed proper time. No coordinates along the flights are supplied.
 
 Here $`\tau`$ is proper time and $`D\ge1`$. The parameter $d$ is a null-coordinate factor, not a spatial speed. Initially $`dt/d\tau=1/(2d)`$. The Lorentz factor relative to the reference launch is $(d+d^{-1})/2$, so $`\log d`$ is a signed rapidity. The upper bound on $d$ leaves even arbitrarily negative rapidities available.

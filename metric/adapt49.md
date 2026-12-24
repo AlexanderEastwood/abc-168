@@ -50,7 +50,7 @@ Interchanging all variables with their partners preserves the zero equations. It
 | $X$ | $Y/X^6$ | $V/X^{43}$ | $U/X^{48}$ | $`A^*`$ | $XU$ | $YV$ | $`B_{8-j}`$, $`0\le j\le8`$ |
 | $Y$ | $U/Y^8$ | $X/Y^{41}$ | $V/Y^{48}$ | $B$ | $YV$ | $XU$ | $`C_{6-j}`$, $`0\le j\le6`$ |
 
-Since $`|Z|^{49}`$ is comparable to $D$, the three ratios are bounded. Indeed after division by $Z^{49}$ the generators $`M_1,L,N`$ equal $a,b,m$. Pass to limits denoted by the same letters. Substituting the table gives the full possible list of nonvanishing contributions after division by $Z^{49}$:
+Since $`|Z|^{49}`$ is comparable to $D$, the three ratios are bounded. Indeed after division by $Z^{49}$ the generators $`M_1,L,N`$ equal $a,b,m$. Pass to limits denoted by the same letters. Substituting the table gives the full possible list of nonvanishing contributions after division by $`Z^{49}`$:
 ```math
  M_j/Z^{49}=a^j,\qquad L/Z^{49}=b,\qquad
  N/Z^{49}=m,\qquad O/Z^{49}=ab .

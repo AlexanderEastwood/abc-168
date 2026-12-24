@@ -35,7 +35,7 @@ D(p^r)=\begin{cases}p^{r-1}(p+1)&p\text{ odd},\\2^{r-1}&p=2.\end{cases}
 
 In particular $`D\ge L/2`$. Every $L$ with $`D\le56`$ therefore occurs between 1 and 112. The reachable columns fill those charts, by the group argument below or directly by the traversal in [probe.py](probe.py).
 
-For a proposed probe, sum its transition probabilities over all output records above a given direction $v$. The result depends only on the simultaneous orbit of (input record, $v$). Even a probe on merged labels gives such a function by pulling its input back to full triples. If all scales above a fixed input direction are in one such orbit for every $v$, every scale induces the same output distribution. The information gain is zero. By transitivity a single input direction suffices.
+For a proposed probe, sum its transition probabilities over all output records above a given direction $v$. The result depends only on the simultaneous orbit of (input record, $`v`$). Even a probe on merged labels gives such a function by pulling its input back to full triples. If all scales above a fixed input direction are in one such orbit for every $v$, every scale induces the same output distribution. The information gain is zero. By transitivity a single input direction suffices.
 
 The program computes these orbits by applying all three moves simultaneously until no new pair appears. Of the 73 moduli with $`D\le56`$, only 49 and 98 admit a split. Both have $D=56$. Fifty outgoing directions give one class of scales and the other six give three classes. Parity of every component is fixed, so both moduli give identical actions.
 

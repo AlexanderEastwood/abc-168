@@ -67,7 +67,7 @@ For the incoming range $`r\le r_0`$ use the [integral equations at small radius]
 ```math
  j\le y^3,\qquad m\le3 y^3,\qquad \partial_xm\le9 y^3 ,
 ```
-by taking the maximum of each summand's multiplier $q^d y^q$ over $`q\ge3`$, $d=0,1,2$. This gives $`|p-p_b|=O(r^5)`$ uniformly. At each fixed $`0\lt r\le r_0`$ the iteration converges to the corresponding limiting solution by dominated convergence. The actual nodal trajectories reach every finite $t$: the threshold $j=3/2$ bounds $x$ above and the [signed barrier argument](barrier.md#2-a-sufficient-condition-in-one-direction) applies.
+by taking the maximum of each summand's multiplier $q^d y^q$ over $`q\ge3`$, $d=0,1,2$. This gives $`|p-p_b|=O(r^5)`$ uniformly. At each fixed $`0\lt r\le r_0`$ the iteration converges to the corresponding limiting solution by dominated convergence. The actual nodal trajectories reach every finite $`t`$: the threshold $j=3/2$ bounds $x$ above and the [signed barrier argument](barrier.md#2-a-sufficient-condition-in-one-direction) applies.
 
 For a finite highest weight the limiting profile is $`y^{q_+}`$ on every bounded set. Ordinary continuous dependence and the positive-root stable neighborhood then give the weak-wave formula exactly as in [the integral limit](lifetime.md#5-passing-the-estimates-through-the-endpoint). No derivative estimate in $A$ is needed here.
 

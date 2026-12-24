@@ -127,7 +127,7 @@ pulls the metric for $C$ back to the metric for $`\widetilde C`$, as one sees in
 
 ### Which maps can actually be isometries?
 
-For a nonzero profile, every isometry germ along the torus is the displayed coordinate map, allowing also an arbitrary $X$ translation. To see this, the projected angular bracket has image $`\mathbb R\partial_t`$ wherever $`C\ne0`$. This set is dense because the series is real analytic near zero, by the coefficient bound and $`k_j\le j+1`$ (shrink $`|s|`$ and allow a small complex strip in $Y$). Thus the null line extends intrinsically over the torus.
+For a nonzero profile, every isometry germ along the torus is the displayed coordinate map, allowing also an arbitrary $X$ translation. To see this, the projected angular bracket has image $`\mathbb R\partial_t`$ wherever $`C\ne0`$. This set is dense because the series is real analytic near zero, by the coefficient bound and $`k_j\le j+1`$ (shrink $`|s|`$ and allow a small complex strip in $`Y`$). Thus the null line extends intrinsically over the torus.
 
 Let $f$ be an isometry from the tilde metric to the other one and $F$ its restriction to the torus. As the other normal null line is preserved too, on the torus $`f_*\partial_s=\beta\,\partial_s`$ and $`f_*\partial_t=\beta^{-1}\partial_t`$ for some nonvanishing function $`\beta`$. The normal connection there satisfies
 ```math
