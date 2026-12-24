@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+**Can identical gravitational and gauge fields hide different physics?** In the [wave-speed test](metric/characteristics.md) two exact detector histories agree in the full gauge connection, spacetime geometry and stress throughout a region. A disturbance against the beam can carry 14 independent light-speed gauge amplitudes on one history and 13 on the other. Both admit locally causal evolution.
+
 **The detector can gravitate once Einstein gravity is supplied.** An [exact coupled solution](metric/beam.md) includes the energy of the settings and the gauge field made from them. It permits both gravitational tidal polarizations to change independently while the detector and gauge histories stay fixed. Its transverse surface is incomplete. A general bound rules out nonzero radiation with bounded or finite transverse gauge energy on complete fronts under the stated assumptions.
 
 The [metric reconstruction theorem](metric/reconstruction.md) gives a negative answer for a precise class of proposals. Two symmetry-preserving rules turn the same internal field into different light cones. More strongly, **no nonconstant smooth rule using only the curvature at one event gives an Einstein metric for every solution of the detector wave equation**. This includes rules defined only on an open set away from zero curvature.

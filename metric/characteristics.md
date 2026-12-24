@@ -1,0 +1,147 @@
+# Same gravity and gauge field, different wave speeds
+
+Two exact detector histories give **identical spacetime geometry, gauge transport around every loop, and stress throughout a region**. They even generate the full twelve-dimensional gauge algebra there. Yet a small disturbance travels differently in the two histories. One admits 14 independent light-speed gauge amplitudes against the beam, the other 13. Their slower modes have different speeds too.
+
+The difference can be measured mathematically by linear response. Both backgrounds have a locally well-posed wave equation. This does not establish that a physical detector has these degrees of freedom.
+
+## 1. Which waves are we testing?
+
+Take the [coupled action](beam.md#1-the-coupled-model) as given. The setting $q$ has 36 real components. The spacetime metric is dynamical. The gauge field is built from $q$, with [target curvature](../geometry/local.md) $B$ and phase coefficient $c$, possibly zero. Set
+
+$$
+X_\mu=\partial_\mu q,\qquad F_{\mu\nu}=B(X_\mu,X_\nu),
+\qquad L_\mu w=B(w,X_\mu).
+$$
+
+Stars on maps denote adjoints in the positive target and gauge metrics. For a covector $k$, write $k^2=g^{-1}(k,k)$ and $L_{k^\sharp}=k^\mu L_\mu$. To get the principal symbol of the **actual composite equation**, vary the derivatives by $k_\mu w$. The first curvature variation is $k\wedge L(w)$. The second one along this line vanishes by antisymmetry. The derivative Hessian of the negative matter Lagrangian therefore gives
+
+$$
+P(k)=k^2 G-\gamma L_{k^\sharp}^* L_{k^\sharp},
+\qquad G=\sigma I+\gamma L_\mu^* L^\mu .
+$$
+
+Indeed the norm contraction of the wedge contributes twice the difference inside the $\gamma$ term. Derivatives of the coefficient $B_q$ are lower order. We do **not** impose a separate vacuum gauge equation on perturbations. That [stronger test](../geometry/rays.md) would delete the shifted branches by killing the entire gauge contribution to $P(k)w$.
+
+* For timelike $k$, use its rest frame. Then $P(k)=k^2(\sigma I+\gamma\sum_i L_i^*L_i)$ is negative definite.
+* For a nonzero null $k$, $\ker P(k)=\ker L_{k^\sharp}$ has dimension at least 24, since the gauge algebra has dimension 12. These count setting amplitudes. Some can give zero leading gauge curvature.
+* When $G$ is invertible the rectangular determinant identity gives
+
+$$
+\det P(k)=\det(G)(k^2)^{24}
+\det\!\left(k^2 I_{12}-\gamma L_{k^\sharp} G^{-1}L_{k^\sharp}^*\right).
+$$
+
+It suffices to prove this away from $k^2=0$ and use polynomial continuity. Absence of timelike roots alone would say nothing about complex frequencies.
+
+## 2. A sufficient condition for causal evolution
+
+**Observer test.** Suppose some unit timelike observer $e_0$ satisfies
+
+$$
+\gamma\|L_0\|_{\rm op}^2<\sigma .
+$$
+
+Then there is a local symmetric hyperbolic reduction, with signals confined to the spacetime light cone. This is an open condition. It applies to the [two exact gravitating beams](beam.md), at any finite pulse strength.
+
+To see it, complete the observer to an orthonormal frame. Write
+
+$$
+P(k)=-M k_0^2+2 C_i k_0 k_i+S^{ij}k_i k_j,
+\quad M=\sigma I+\gamma\sum_i L_i^*L_i,\quad
+C_i=\tfrac\gamma2(L_0^*L_i+L_i^*L_0).
+$$
+
+Choose the symmetric block matrix $S$ by its quadratic form on **arbitrary** triples $w_i$,
+
+$$
+\sum_{i,j}\langle w_i,S^{ij}w_j\rangle
+=\sum_i(\sigma |w_i|^2-\gamma|L_0 w_i|^2)
++\gamma\sum_{i<j}|L_i w_j-L_j w_i|^2 .
+$$
+
+Testing $w_i=k_i w$ gives the required spatial coefficient. Both $M$ and $S$ are positive definite under the observer test. Use target coordinates, set $v=e_0 q,\ w_j=e_j q$ and take the principal equations
+
+$$
+M e_0 v-2C_i e_i v-S^{ij}e_i w_j=0,\qquad
+S^{ij}(e_0 w_j-e_j v)=0 .
+$$
+
+Lower terms restore the original field equation and the frame commutators in the derivative identities. The second equation and $e_0 q=v$ propagate the gradient constraints by commuting the derivatives. Locally the frame may depend smoothly on position and the metric. Its derivatives only introduce first derivatives of the metric. This construction uses the freedom to exchange mixed derivatives on compatible data.
+
+The time matrix is $\operatorname{diag}(M,S)$. All principal matrices are symmetric. At a covector $\tau$ with $\tau_0>0$ the Schur complement of $\tau_0 S$ is $-P(\tau)/\tau_0$. Hence every timelike conormal with this orientation works, and every null one is singular. The positive cone is convex, so it cannot extend through any null boundary point. The extra equation for $q$ preserves the same positive cone.
+
+In harmonic coordinates the reduced Einstein equations have metric wave principal part. Stress uses at most first derivatives of $q$. The setting equations use at most first derivatives of the metric. First-order reduction of both therefore gives separate principal blocks. With compatible smooth data satisfying the gravitational constraints and gauge conditions, this gives local evolution and finite propagation. The usual gauge constraints propagate by the contracted Bianchi identity and stress conservation from the setting equation. No global existence, decay or nonlinear stability estimate is implied.
+
+For context see [Beig and Schmidt on first-order reductions](https://arxiv.org/pdf/gr-qc/0211054#page=9), [Geroch on causal cones](https://arxiv.org/pdf/1005.1614#page=7) and [Wong's related Skyrme criterion, Theorem 14](https://arxiv.org/pdf/1011.3029#page=22). The calculation here uses the pullback and the specific positive terms above.
+
+**Application.** For a future null pair $\ell,N$ with $g(\ell,N)=-1$, use the observer $(a\ell+a^{-1}N)/\sqrt2$, $a>0$. Minimizing the triangle bound shows that
+
+$$
+2\gamma\|L_\ell\|_{\rm op}\|L_N\|_{\rm op}<\sigma
+$$
+
+suffices. If either map vanishes, take a finite boost sufficiently far in the appropriate direction. Both beams have $X_{\partial_v}=0$. Thus each point and a neighborhood of it pass. This also explains why a large detector rate in one frame need not indicate a failure.
+
+## 3. Two beams indistinguishable by background data
+
+Use the [paired solution](../geometry/beam.md#6-can-the-same-method-reach-both-blocks-and-the-relative-phase) with its $T,M,z,b$ and [gravitational metric](beam.md#both-blocks-in-the-coupled-model). Keep the same pulse. Replace $M$ in the first exponential by $M+H_1$ or $M+H_2$, where
+
+$$
+H_1=E_{45}+E_{54},\qquad
+H_2=\frac{-975(E_{44}-E_{55})+448i(E_{45}-E_{54})}{1073}.
+$$
+
+Both additions are traceless Hermitian with norm squared 2, commute with $T$ and kill the first two columns of the identity. The $u$ derivative in the adapted frame gains just $b'H_j$. Its block anti-Hermitian projection vanishes. The upper reference metric stays the same because $\exp(-b(M+H_j))$ fixes the first two basis vectors. Thus even the optional phase law gives the same connection in these frames. All comparisons of transport use the matching frames at the endpoints.
+
+The original $e^{-zT}Me^{zT}$ has zero submatrix on indices 4 and 5, for every complex $z$. Hence the added term is orthogonal to the old horizontal derivative and to both transverse derivatives. The setting tensor gains just $2(b')^2du^2$ in **both** cases. Relative to the unmodified beam one must recompute the metric profile $W$ with this increased source. The same new profile works for the two choices. The transverse wave-map proof is unchanged since all $u$ derivatives pair with $v$ derivatives. The gauge and Einstein equations hold as before. The equality of the two backgrounds covers a region and includes full holonomy and both stresses separately.
+
+## 4. Resolving the difference
+
+Work at $b=0,\ b'=1,\ y=0,\ \cos x=3/5,\ \sin x=4/5$. The prescribed transverse scale is one and $W=0$. Here $df=0$ so every $c$ gives the same first curvature map. In the adapted frame, $X_x=T$, $X_y=iT$, $X_v=0$ and
+
+$$
+X_u=C-\pi(C)-25iT/14+H_j,\qquad C=e^{-xT}Me^{xT}.
+$$
+
+Use $H_j=0$ for the original beam. Each $L_x,L_y$ has rank 7 and their stack has rank 14. The ranks of the triple stack $(L_x,L_y,L_u)$ are 25, 26, 25, respectively.
+
+For **every** real $\alpha,\beta$, $L_u+\alpha L_x+\beta L_y$ has rank 12 on all three beams. The [rational check](check_characteristics.py) exhibits a twelve-column minor for each. Eleven columns are unchanged by the transverse terms. The determinant is affine in $\alpha,\beta$ and has the same nonzero value at $(0,0),(1,0),(0,1)$. Thus there is no angular sampling assumption.
+
+If $\ell=k^\sharp$ is null and not parallel to $\partial_v$, its $u$ component is nonzero. Then $L_\ell$ has rank 12. On the 24 admissible setting amplitudes the leading gauge signal is $L(w)$ restricted to $\ell^\perp$ modulo the ray, equivalently the two transverse components. Projection of $\ell^\perp$ onto the $u,x,y$ coordinates is an isomorphism. Since $L_v=0$, the kernel of that signal is the kernel of the triple stack. Its visible rank is therefore the triple rank minus 12. On the parallel ray all 36 settings are allowed and the transverse stack alone is visible.
+
+| Generator | Visible parallel | Visible on every other null ray |
+|---|---:|---:|
+| $M$ | 14 | 13 |
+| $M+H_1$ | 14 | 14 |
+| $M+H_2$ | 14 | 13 |
+
+These are principal amplitudes at one event. They need not solve the additional independent vacuum transport conditions of the earlier study.
+
+### Speeds along the axis
+
+Set $du=(dt-dz_{\rm ax})/\sqrt2$, $dv=(dt+dz_{\rm ax})/\sqrt2$ in this local frame. For $k=-\omega\,dt+p\,dz_{\rm ax}$, $p\ne0$, one has $L_{k^\sharp}=(\omega-p)L_u/\sqrt2$ and $G=\sigma I+\gamma(L_x^*L_x+L_y^*L_y)$. Put
+
+$$
+Z=\gamma L_u G^{-1}L_u^*.
+$$
+
+There are 36 roots at $+1$, 24 at $-1$ and twelve axial phase speeds
+
+$$
+\frac{\omega}{p}=\frac{\lambda-2}{\lambda+2},\qquad
+\lambda\in\operatorname{spec}(Z).
+$$
+
+This follows by factoring $p^2-\omega^2-\lambda(\omega-p)^2/2$. All twelve $\lambda$ are positive. A shifted setting mode must give nonzero gauge curvature at principal order. Otherwise $k\wedge L(w)=0$ and the remaining equation $\sigma k^2w=0$ forces $w=0$.
+
+At $\sigma=\gamma=1$ the [exact certificates](characteristics_results.txt) give
+
+| Generator | $\operatorname{tr} Z$ | $\operatorname{tr}(Z^2)$ | Negative / positive shifted speeds |
+|---|---:|---:|---:|
+| $M$ | $10271/144$ | $1317329657/2073600$ | 2 / 10 |
+| $M+H_1$ | $11999/144$ | $1765209977/2073600$ | 2 / 10 |
+| $M+H_2$ | $11999/144$ | $1770048377/2073600$ | 3 / 9 |
+
+In particular the matched pair agrees in the first moment but differs in the second by **exactly $7/3$**. Each row uses thirteen rational cuts including 2 at which $\det(\lambda I-Z)$ strictly alternates in sign. This isolates all twelve roots by degree. The implementation pairs the output with a gauge basis, then includes its inverse Gram matrix when raising the output index.
+
+The signs are observer dependent. These are phase speeds, with no assumption of isotropic group velocity. The causal bound follows independently from section 2. The matched example rules out reconstructing the full local propagation law solely from the background metric, gauge connection and stresses, even using their derivatives throughout the region. An experiment sensitive to perturbations could distinguish histories that those background measurements miss **if** this action described the apparatus.

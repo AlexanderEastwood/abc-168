@@ -1,0 +1,12 @@
+rank Lx, Ly, stack: 7 7 14
+M all-angle minor -2401000/6561
+M stack 25 tr Z 10271/144 tr Z^2 1317329657/2073600
+12 isolated roots, shifted axial signs (-,+): 2 10
+M+H1 all-angle minor 768320/2187
+M+H1 stack 26 tr Z 11999/144 tr Z^2 1765209977/2073600
+12 isolated roots, shifted axial signs (-,+): 2 10
+M+H2 all-angle minor -14984641000/7553869569
+M+H2 stack 25 tr Z 11999/144 tr Z^2 1770048377/2073600
+12 isolated roots, shifted axial signs (-,+): 3 9
+Matched beams: second moment gap 7/3
+PASS

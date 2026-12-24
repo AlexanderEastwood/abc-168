@@ -1,5 +1,7 @@
 # Can the detector wave gravitate?
 
+The [perturbation test](characteristics.md) shows that both beam constructions have locally causal evolution under the composite action. It also gives a pair with identical gravitational and gauge backgrounds but different response to disturbances.
+
 **Yes, locally, if we supply Einstein gravity.** We give an exact solution in which the detector settings and the gauge curvature made from them both contribute stress. The same settings and the same gauge field also allow two freely adjustable gravitational tidal signals. Thus this construction leaves independent gravitational data to be specified.
 
 There is a cost. A familiar flat wave front fails as soon as the detector's own positive energy is included. A curved front works locally. Under the assumptions below a nonzero gauge wave cannot have both a complete front and bounded or finite transverse gauge energy.
