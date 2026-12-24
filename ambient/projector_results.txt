@@ -1,0 +1,3 @@
+Curvature span dimensions at rest [12, 12, 12, 12, 11, 9]
+Trace sums for the same moving projector [0, -140, 4, -136]
+PASS

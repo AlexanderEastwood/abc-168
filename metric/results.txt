@@ -1,0 +1,9 @@
+Round metric: Ric = 3g/L^2 at four points and three radii
+Opposite dualities, zero individual stresses, paired curvature rank 6
+Sizes 1 and 2 at origin: trace densities 48 and -3, sum 45
+Integrated charges with trace/(8 pi^2): +1, -1
+Invariant real symmetric forms: 78 unknowns, rank 77, one definite generator
+Six null rays force all 4 scalar derivatives and 6 field-strength components to zero
+Linearized Einstein benchmark: null 2, spacelike 0, timelike 0 after gauge quotient
+Proper-time scalar contribution at xi=0, 1/6, 1/3: +1, 0, -1 in cutoff^2/pi units
+PASS

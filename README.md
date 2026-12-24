@@ -11,6 +11,16 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 * All 72 real curvature components can be prescribed at a point, even on solutions of a chosen wave equation. An [exact integer calculation](geometry/check_geometry.py) certifies the key rank.
 * Across a region one of the apparent setting variables is invisible to the connection. A count of derivatives rules out generic field profiles. This model presupposes spacetime and its linear waves are scalars.
 
+The distinction between internal geometry and spacetime is essential. The original curvature identity does not involve a spacetime metric. Changing that metric alone leaves it intact. Three tests help separate the possibilities.
+
+| What changes? | What can be learned? |
+|---|---|
+| [The transport rule remembers the resting measurement](ambient/projector.md) | Two symmetry-compatible interactions give opposite signs for the trace sum on the same motion. Both leave the earlier path records intact. Full five-level equivariance forbids both corrections. |
+| [An independent internal connection gets a field equation](ambient/README.md) | A finite-energy solution on flat spacetime violates the old identity and marks two paths perfectly. In that example both registers separately look completely random. An integrated constraint remains on closed four-cycles. |
+| [A Hopf four-sphere supplies an induced metric](metric/README.md) | Its metric is Einstein, but the embedding has zero physical first-order metric perturbations at fixed scale. Its positive signature gives no time direction. |
+
+**Does gravity emerge?** These examples allow a curved internal field even on flat spacetime. The same signal also works for arbitrary conformal expansion histories in the aligned solution. An Einstein equation selects a history only when supplied separately. The Hopf example shows why finding one curved Einstein metric falls short of deriving a theory of gravitational waves.
+
 ## What if the detector moves too?
 
 **A joint measurement can respect the full symmetry and keep information in correlations.** The distinction is familiar from a double slit. When the paths leave distinguishable records, the interference disappears from the unsorted counts even if the detector is never read. The phase can survive in the combined state. In the ABC model a second issue arises because the symmetry itself can rotate one scale into another. With a completely symmetric detector and readout there is no absolute scale signal.

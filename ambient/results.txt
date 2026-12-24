@@ -1,0 +1,6 @@
+24 traceless unitary connection jets pass all splitting identities.
+Ambient, band and exact correction densities at unit initial data
+aligned (-24, -24, 0) mixed (0, -24, 24)
+Gauss, projector, field, energy and aligned stress checks pass.
+Timelike paths give unitary arms, relative trace 0 and relative cube I.
+PASS
