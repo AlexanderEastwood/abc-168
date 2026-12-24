@@ -2,6 +2,8 @@
 from fractions import Fraction as Q
 from pathlib import Path
 import sys
+if not __debug__:
+    raise SystemExit('Checks require Python without -O.')
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_characteristics import (settings, gauge, gram, transpose, dot, det,
                                    contraction, add, scale, eliminate)
@@ -105,7 +107,8 @@ def test_coefficients(rho):
 
 def response(U, rho, i, direction, z):
     # Direct inversion of the 36-state symbol and separate 12-state formula.
-    l = add(bases[i],*(scale(c,h) for c,h in zip(direction,lh)))
+    base = add(l0,y) if i == 3 else bases[i]
+    l = add(base,*(scale(c,h) for c,h in zip(direction,lh)))
     A = add(v,scale(rho,energy))
     symbol = add(scale(z,A),scale(-rho,gram_form(l)))
     raw = inner(p,inv(symbol),p)
@@ -146,7 +149,6 @@ def main():
         response(U,rho,i,direction,-Q(17,j))
     print("Off-grid recovery (2,-1,2)/3 at rho=2/3, five independent 36 vs 12 solves")
     # y-only tilts cannot distinguish the reflected pair.
-    bases.append(add(l0,y))
     ref = [direction[0],-direction[1],-direction[2]]
     assert response(U,rho,3,direction,-7) == response(U,rho,3,ref,-7)
     print("Reflection ambiguity checked on an additional timelike slice")

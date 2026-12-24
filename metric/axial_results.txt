@@ -1,0 +1,5 @@
+Four signed readouts and rank-two coupling: 3 ratios x 10 quadratic nodes
+Three compressed matrices at -1,-2,-4: gain ratio 7/5 has nullity eight
+Recovered visible block and all 12 roots by exact similarity
+Recovered signed direction (2,-1,2)/3 at coupling ratio 2/3
+PASS
