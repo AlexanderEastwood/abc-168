@@ -6,6 +6,8 @@ The two explicit six-pulse lists already separate in the first proper-time deriv
 
 ## 1. Measurement and guarantee
 
+For a complementary question in a curved target, see the [measurement of sectional curvature](section.md). There the pulse directions remain orthogonal while their internal geometry changes.
+
 Use the [commuting scalar sector](angles.md#1-where-the-arrows-live) with $d$ real components, unit directions $n_i$, $N\ge2$ and Gram matrix $G_{ij}=n_i\cdot n_j$. Write $\alpha=\kappa\sigma>0$. Prescribe $\phi=\epsilon\sum_i p_i(r)n_i$ on the outgoing null cone $U=0$, with area radius $r=V/2$. The nonzero real smooth $p_i$ have compact supports in disjoint ordered intervals inside $[a,b]$, $a>0$. Even sign-changing templates work. All shapes, their radial labels, the coupling and the positive strength are known.
 
 Use a future radial observer at constant area radius $R_*>b$, with proper time $\tau=0$ at the cone and unit velocity $T$. The observable is $\mathrm{Ric}(T,T)$ along this observer. For a sufficiently short time after zero, choose any open time interval in that window. An open dense set of choices of
@@ -98,7 +100,7 @@ Y(\tau,G)=\frac{16R_*^2}{\alpha^3\epsilon^6}\mathrm{Ric}(T,T)
 =\sum_{i,j} G_{ij}K_i(\tau/2)K_j(\tau/2)+O_{C^1(G)}(\epsilon^2).
 $$
 
-For the estimate on the entire parameter box use the coefficient expression $\alpha\mu\langle TF,TF\rangle_G$ before taking the expansion. This avoids choosing a differentiable factorization of singular Gram matrices.
+For the estimate on the entire parameter box use the coefficient expression $\alpha\mu\langle TF,TF\rangle_G$ before taking the expansion. Since $TF=0$ there at $\mu=0$, smooth dependence makes $TF$ equal to $\mu$ times a smooth function. This justifies division by $\epsilon^6$ and avoids choosing a differentiable factorization of singular Gram matrices.
 
 ## 4. Why the time record separates the angles
 

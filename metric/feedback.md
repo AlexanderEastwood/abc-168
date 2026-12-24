@@ -108,7 +108,7 @@ Repeat down to degree zero. All compatible derivatives of a free solution are sp
 
 ## 3. Removing the first response
 
-On a smaller convex cylinder, zero linearized curvature gives $h=\mathcal L_X\eta$. Indeed the linearized Christoffel symbols are closed in the first derivative index. Integrate once and then use lower-index symmetry to integrate again, obtaining $\Gamma'{}^\rho_{\mu\nu}=\partial_\mu\partial_\nu X^\rho$. The remaining constant metric variation is absorbed by an affine vector field.
+On a smaller convex cylinder, zero linearized curvature gives $h=\mathcal L_X\eta$. Indeed the linearized Christoffel symbols are closed in the first derivative index. Integrate once and then use lower-index symmetry to integrate again, obtaining $\Gamma'{}^\rho_{\mu\nu}=\partial_\mu\partial_\nu X^\rho$. The remaining constant metric variation is absorbed by an affine vector field. Thus $X$ is $C^4$. For each fixed small nonzero amplitude the pulled-back metric below is $C^3$, even though only the $C^2$ estimates need to be uniform.
 
 For a single chosen $f$, pull the metric and scalar back together by the time $-\epsilon$ flow of this $X$. The metric is now $\eta+p_\epsilon$, $p_\epsilon=o(\epsilon)$ in $C^2$. The scalar is
 

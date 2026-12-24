@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+**Can spacetime curvature tell us about the geometry inside the detector?** In a [two-pulse experiment](metric/section.md), every initial spacetime curvature component agrees while one tidal slope reads how strongly two generators fail to commute. Under ideal geodesic controls, weak experiments recover the local metric of an analytic wave-map target. Einstein gravity is supplied throughout. The gauge curvature is zero in this test.
+
 **Gravity must be allowed to change the wave.** A [local contradiction in the spacetime equations](metric/feedback.md) rules out a differentiable rule that assigns a metric to every weak free scalar wave while leaving the whole wave unchanged. The rule can know the entire future and can break rotation symmetry. The proof uses a single setting direction after testing the response to arbitrary wave shapes. Coupled evolution remains possible.
 
 **One exterior reading can reveal relative signs.** On an [outgoing light cone](metric/echo.md), changing the signs of separated spherical pulses leaves the mass profile unchanged. Their interaction with gravity gives an exterior observer a curvature signal that can distinguish every relative sign in a calibrated family. The required precision grows exponentially. This effect already occurs for an ordinary self-gravitating scalar.

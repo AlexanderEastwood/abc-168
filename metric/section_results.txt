@@ -1,0 +1,4 @@
+Exact brackets, Koszul rotation and sectional values -7/2, 1/2, 0 verified
+Direct integral and integrated form agree at four amplitudes including 12
+Weak-pulse proper-time slope ratio agrees with order eight within 1 of 256
+PASS
