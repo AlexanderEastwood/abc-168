@@ -1,0 +1,4 @@
+Two profiles: inverse, 16 Ricci and 256 Riemann identities
+Chiral shape at first order: 4(h' - i b')/r
+Six monomials select leading profile derivatives of orders 0 through 5
+Three incoming caps disjoint with Taylor margin, strict cone reaches past event

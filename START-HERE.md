@@ -34,6 +34,12 @@ The surprise is how much that little word **both** buys us. In the larger family
 
 We put space, time and a particular kind of field into this puzzle. We have no proof the triangle moves create any of them. We also have no experiment showing the whole puzzle describes nature.
 
+## Can we start with the ripples apart?
+
+Picture three ripples heading toward the same spot. While they’re apart, every rule in the comparison works. Now make them weaker and weaker. If we can follow them smoothly through the meeting, with the field and its rates of change settling back toward their quiet values, the math says [their first effects have to add](metric/preparation.md).
+
+That lets us [test the rules using only a light cone](metric/conformalphase.md). We can leave the speed of a clock undecided. Different clocks can still give different answers about gravity, even if they agree on every direction light can travel. We have a mathematical test for these rules. We do not know that any real device can make the required ripples.
+
 ## Back to the marbles
 
 We built [two mathematical worlds](metric/recordshadow.md) with matching clock readings at every chosen station, identical light travel times between stations and the same detector records. Yet if we release two marbles side by side halfway between stations, they can start drifting **apart** in one world and **together** in the other.

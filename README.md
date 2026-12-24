@@ -14,6 +14,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 ## What we found
 
+**Start the waves far enough apart.** A [stronger test](metric/conformalphase.md) starts with [separate incoming pulses](metric/preparation.md) and asks for smooth, real solutions through their meeting that approach the undisturbed background as the pulses weaken. This local requirement selects the Einstein action in the same analytic class even if we only specify which directions light can travel. Six differently shaped inputs with freely adjustable mixtures suffice. We still have to [choose which clock to use](metric/realscale.md). A separate [detector test](metric/wavescore.md) shows what the measurement assumptions can establish on their own.
+
 **What if we can turn on two weak waves together?** We found a [conditional route to the Einstein action](metric/waverigidity.md) that needs no comparison of detector scores. Every candidate in our analytic class allows the same [individual waves](metric/commonwave.md). Require a real spacetime and the freedom to combine their first effects near de Sitter space. Eight fixed wave families with freely varying mixtures are enough. The [simplest example](metric/wavepair.md) takes just two waves to rule out the determinant alternative. This argument starts with a stationary chiral field and a class of metric prescriptions. We have no derivation of those assumptions from ABC or information preservation.
 
 **The same arithmetic appears twice.** The middle triangle move acts on the sum of the legs and the hypotenuse by the matrix below. In [one gravitational wave model](metric/ladder.md), it also generates the allowed wave labels. The initial vectors differ.

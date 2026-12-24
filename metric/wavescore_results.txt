@@ -1,0 +1,5 @@
+ACAAAC gives the shear; CCAC cycles three lines; all three phase ratios nonreal
+120 settings: evaluation ranks 36 quadratic and 120 cubic
+Quadratic-only example: allowed failure eigenvalues, nonzero cubic
+Rank-one square-zero test: projected anticommutator is nonzero
+One-frame counterexample and sharp strengths 3/4, 15/16, 1

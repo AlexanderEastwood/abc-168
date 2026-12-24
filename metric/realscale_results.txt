@@ -1,0 +1,4 @@
+Null scalar symbol and six independent temporal responses verified
+Phase obstruction through order 200 and axial label swap verified
+625 invariant pairs, nonzero real Jacobian and distinct-root example
+208 anisotropic clock checks, Einstein before rescaling and unequal Ricci afterward

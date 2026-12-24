@@ -1,6 +1,6 @@
 # Two waves that work separately
 
-Imagine two knobs on a wave maker. With either knob alone the proposed theories all give the very same wave. Can we turn both knobs a little and at least add their **first effects**? For an entire family of alternatives the answer is no, if spacetime is required to stay real in the specified way.
+Imagine two knobs on a wave maker. With either knob alone the proposed theories all give the very same wave. Can we turn both knobs a little and at least add their **first effects**? For a suitable relative polarization and an entire family of alternatives the answer is no, if spacetime is required to stay real in the specified way.
 
 This is a local test of a smooth response to small changes. It never adds two exact metrics or requires waves to pass through each other without interacting. The [full argument for arbitrary analytic densities](waverigidity.md) uses more wave profiles. Here two suffice in a restricted family.
 

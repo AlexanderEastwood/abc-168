@@ -1,0 +1,5 @@
+5184 conformal gradient and cosine cancellations
+Nine polynomial profiles: leading derivative and second event verified
+All five phase transport data: 50 inverse and composition tests
+64 cubic null combinations and both phases of five traceless inputs
+Conjugating rotation for all three rays and phase check through degree 256

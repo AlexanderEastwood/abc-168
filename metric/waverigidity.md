@@ -4,6 +4,8 @@
 
 This route does **not** require the earlier [frozen wave bound](wavebound.md), a detector contrast comparison, a postulate about which two signals exist, or a reality propagation formula for a special polynomial family. The individual waves are exact solutions for **every** candidate. We test a sum only to first order. The finite fields can interact in any way consistent with the equations.
 
+**Follow-up.** A [separated pulse experiment](preparation.md) derives the addition property from a continuation assumption. One can [allow the scale to depend on conjugate curvature](realscale.md), or [drop the scale prescription altogether](conformalphase.md) by testing a neighborhood. A separate [measurement converse](wavescore.md) shows when a score is already fixed by detector assumptions.
+
 ## 1. What we assume
 
 Take the [normalized actions](nullscore.md#1-inputs-and-statement) near a nonzero scalar curvature matrix. Use a complex three-component connection $A$, curvature $F$, and the holomorphic stationary equation
