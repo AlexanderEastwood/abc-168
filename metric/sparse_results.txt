@@ -1,0 +1,5 @@
+denominator 1 spacing 1 positions 21
+denominator 2 spacing 2 positions 21
+denominator 7 spacing 3 positions 7
+denominator 49 spacing 21 positions 1
+PASS 256 moduli and direct rational rescaling checks

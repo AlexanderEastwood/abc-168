@@ -6,7 +6,7 @@ There is an inverse result too. Even if $S$ is known only to lie in
 $$
 \frac{38}{77}<S<\frac{20}{39},
 $$
-two such powers through order 16 force $S=1/2$ and that same boost up to square symmetries. Both endpoints are sharp.
+two such powers through order 16 force $S=1/2$ and that same boost up to square symmetries. Neither endpoint can be included without losing uniqueness. A [three-power test](spectrum.md) gives a wider interval. See also [how to measure the boost and vary the cover](transport.md) and [how fast a signal can disappear](detune.md).
 
 These statements concern the available exponents of the curl profile. A solution may omit any of them. Fast access to two different powers is an extra criterion. The field equations give no reason that nature has to optimize it.
 
@@ -67,6 +67,6 @@ Thus $N$ is 1 or 2, since 3 is no sum of two squares and 4 is imprimitive. The f
 
 These are actual parameters. For any $S>0$ one can choose $p=\kappa=1$, $\sigma=\gamma=S/2$ and $\Lambda=-3S/4$, then recover $a$ from either mode.
 
-Other hypotheses matter as well. Allow a uniform curl and $S=1/2$, $a=1/4$ permits $(q,m)=(2,0),(6,2)$ on an axis. On a fivefold cover in the frequency direction, $N$ in the formula is replaced by $1/25$ for that direction. With $S=1/2$, $a=3/25$ the pairs $(3,1),(5,5)$ work. Even with the original torus and coupling, $a=1/3$ gives $(3,1),(27,11)$ along an axis, allowing a different infinite sequence by the [nonsquare criterion](pell.md#4-which-fixed-rates-permit-unbounded-orders-of-curl).
+Other hypotheses matter as well. If the central leaf condition is dropped, $S=1/2$, $a=3$, $N=1$ admits $(q,m)=(1,1),(9,11)$ with powers zero and eight. Allow a uniform curl and $S=1/2$, $a=1/4$ permits $(q,m)=(2,0),(6,2)$ on an axis. On a fivefold cover in the frequency direction, $N$ in the formula is replaced by $1/25$ for that direction. With $S=1/2$, $a=3/25$ the pairs $(3,1),(5,5)$ work. Even with the original torus and coupling, $a=1/3$ gives $(3,1),(27,11)$ along an axis, allowing a different infinite sequence by the [nonsquare criterion](pell.md#4-which-fixed-rates-permit-unbounded-orders-of-curl).
 
 Run `python3 -I -B metric/check_early.py` for [exact checks](check_early.py) and [results](early_results.txt).

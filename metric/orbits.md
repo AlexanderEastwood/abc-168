@@ -82,7 +82,7 @@ Separately, odd $Y$ in an actual seed forces $D_W\equiv2,6\pmod8$ for BB, $D_W\e
 
 No prime 3 or 5 can divide the index. Otherwise the primitive seed gives an eigenline at that prime, impossible since the discriminant 32 is a nonsquare there. This leaves only $-41$. The nine seeds already attain the bound. By projection the same cutoff holds for every $X_{7,1,r}$ with $r>1$.
 
-The check compares these necessary congruences on every record with actual seed witnesses. The bounds match separately on all 168 records. With any number of encodings the cumulative counts change only as follows.
+The [exhaustive computational check](check_orbits.py) compares these necessary congruences on every record with actual seed witnesses. The bounds match separately on all 168 records. With any number of encodings the cumulative counts change only as follows.
 
 | Maximum index | 1 | 2 | 4 | 7 | 14 | 17 | 28 | 41 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -92,7 +92,7 @@ The check compares these necessary congruences on every record with actual seed 
 
 Choose an encoding with any probabilities, then sample uniformly along its finite cycle. At 168, uniform sampling of readings would put mass $1/4$ on the axes. Generic cycles place $1/3$ there, eigenline cycles zero. Thus a uniform mixture needs generic mass $3/4$ and eigenline mass $1/4$. A cycle of length $L$ can contribute at most $L/168$ under uniformity. This requires at least six generic cycles of length 21 and fourteen eigenline cycles of length three. A single fixed word with each cycle weighted by its length divided by 168 attains **twenty**.
 
-If all indices are coprime to seven, the axis event gives total variation distance at least $1/12$ from uniform. This is sharp. Mix the 42 generic cycles equally. The fixed slopes $Y/X$ for BB, AAC, ACA, CAA, ACC, CAC, CCA respectively are
+If all indices are coprime to seven, the axis event gives total variation distance at least $1/12$ from uniform. This is sharp. Mix the 42 generic cycles equally. The fixed slopes $Y/X$ modulo seven for BB, AAC, ACA, CAA, ACC, CAC, CCA respectively are
 $$
 (3,4),\ (2,3),\ (2,5),\ (4,5),\ (4,6),\ (1,6),\ (1,3).
 $$

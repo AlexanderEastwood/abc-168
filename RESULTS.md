@@ -68,6 +68,8 @@ A [family with curl](metric/pell.md) admits unbounded orders of vanishing at an 
 
 With the boost free, [two sufficiently early powers](metric/early.md) force the recurrence in a sharp interval of couplings. Its [eight simplest triangle encodings](metric/words.md) cover 105 of 168 readings. Allowing larger lattice indices, [nine encodings cover all 168 and twenty can sample them uniformly](metric/orbits.md).
 
+[Three observed powers](metric/spectrum.md) can fix the full list. [Infinitely many scattered matches](metric/sparse.md) force periodic spacing. [Loop measurements](metric/transport.md) fix the boost up to sign. Under a small change to the boost, [signals can disappear faster than any power](metric/detune.md) even when infinitely many solutions remain.
+
 ### Reading curvature on a falling clock
 
 **Moving sideways makes two arriving waves distinguishable.** With a fixed calibration, one observer can recover [the incoming shear profile](metric/pulse.md). A sideways component of velocity allows [two waves arriving together](metric/both.md) to be separated on a short interval, with both polarizations. With a bound on the first derivative of the shear, the best worst-case error scales as the square root of the measurement error. At rest, exchanging the sides can give identical measurements.

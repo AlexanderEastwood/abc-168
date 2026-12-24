@@ -1,0 +1,4 @@
+PASS transport spectra and polarization, including opposite and zero logs
+PASS sheared cover, middle sequence and obstruction modulo three
+PASS coupling elimination and nearby nonsquare resonances
+PASS absence of extra frequencies in tested further covers

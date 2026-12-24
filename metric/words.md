@@ -1,6 +1,8 @@
 # Seven words, eight encodings and 105 records
 
-A tempting count fails. The [hidden waves](ladder.md) admit eight simple ways to turn successive modes into successive triangles. Each one visits 21 records. Multiplying gives 168, **but the records overlap and 63 are missing**. Here is a classification and a count at every higher precision.
+A tempting count fails. The [hidden waves](ladder.md) admit exactly eight encodings of lattice index at most two up to shift and sign, giving eight ways to turn successive modes into successive triangles. Each one visits 21 records. Multiplying gives 168, **but the records overlap and 63 are missing**. Here is a classification and a count at every higher precision.
+
+[Relaxing the index restriction](orbits.md) allows full coverage with nine encodings.
 
 ## 1. What is being counted?
 
@@ -47,7 +49,7 @@ Two unimodular solutions for a word differ on the right by an integral unimodula
 $$
  R=\begin{pmatrix}1&2\\1&1\end{pmatrix},\qquad R^2=T.
 $$
-This gives row 2 from row 1. For each of rows 3 through 5 the second row of the map has both entries odd, so multiplication by $R$ gives even $y$ and fails. In $(q,m/2)$ the commuting matrices have rows $(a,8b),(b,a)$. Norm minus one is impossible modulo eight, and every norm one solution is $\pm T_0^k$ by the same descent with $m=2b$. This finishes the classification.
+This gives row 2 from row 1. For each of rows 3 through 5 the second row of the map has both entries odd, so multiplication by $R$ makes the coefficient of $q$ even. Since $m$ is even this gives even $y$ and fails. In $(q,m/2)$ the commuting matrices have rows $(a,8b),(b,a)$. Norm minus one is impossible modulo eight, and every norm one solution is $\pm T_0^k$ by the same descent with $m=2b$. This finishes the classification.
 
 ## 4. The exact overlap at every precision
 
@@ -57,7 +59,7 @@ $$
 $$
 For a triple modulo seven this is always five eighths of the full record, however many direction digits are retained. At $s=r=2$ it is 153 out of 1,176.
 
-**Proof.** A triple modulo $7^s$ specifies a pair up to sign, and the change to $(x,y)$ is invertible there. Each row has full pair period and direction period $3\cdot7^{r-1}$ modulo $7^r$ by the [valuation calculation](ladder.md#3-why-seven-and-forty-nine-occur-together-here). Hence every visited triple at level $s$ occurs with all $7^{r-s}$ finer directions over it, including in a row where it is shared. It suffices to count triples at $s=r$.
+**Proof.** A triple modulo $7^s$ specifies a pair up to sign, and the change to $(x,y)$ is invertible there. Each row has full pair period and direction period $3\cdot7^{r-1}$ modulo $7^r$ by the [valuation calculation](ladder.md#3-why-seven-and-forty-nine-occur-together-here). The pair period is odd so no iterate reaches the negative of the initial pair. Dividing the period at $r$ by the period at $s$ gives exactly the number of direction lifts. Hence every visited triple at level $s$ occurs with all $7^{r-s}$ finer directions over it, including in a row where it is shared. It suffices to count triples at $s=r$.
 
 Modulo seven, direct evaluation on the three steps gives twelve triples that occur once, plus the following repetitions, displayed by pair representatives up to sign.
 

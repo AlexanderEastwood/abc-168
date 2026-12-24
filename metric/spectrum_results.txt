@@ -1,0 +1,3 @@
+PASS 16248 pairs, 1162 integral t, 86 regular triples
+Only exception (x, y, z, t, b) (3, 172, 1017, 845, 7533) fails the next power
+PASS rescalings, neighboring coprimality and exact defect identity

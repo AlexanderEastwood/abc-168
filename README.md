@@ -44,6 +44,8 @@ For one [specific choice of boundary conditions and couplings](metric/pell.md), 
 
 On the primitive square torus at a fixed coupling, [requiring two nonuniform waves to appear as early as possible](metric/early.md) forces that recurrence even with the boost left free. There are [seven possible forward words](metric/words.md) advancing its modes. Eight minimal encodings visit 21 records each, but overlap leaves only **105 distinct records**. [Full coverage takes nine encodings, and uniform sampling takes twenty](metric/orbits.md) under the stated rules.
 
+[Three powers can identify an entire sequence](metric/spectrum.md) over a range of couplings. Any model in this family sharing infinitely many powers with the middle recurrence [takes every $e$th entry for some fixed integer $e$](metric/sparse.md). Even then the spatial labels can differ.
+
 ## What if the detector moves too?
 
 **A joint measurement can respect the full symmetry and keep information in correlations.** The distinction is familiar from a double slit. When the paths leave distinguishable records, the interference disappears from the unsorted counts even if the detector is never read. The phase can survive in the combined state. In the ABC model a second issue arises because the symmetry itself can rotate one scale into another. With a completely symmetric detector and readout there is no absolute scale signal.

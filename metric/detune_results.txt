@@ -1,0 +1,3 @@
+PASS bounded axial and tilted searches
+PASS 80 exact equality cases in each of three rows, all with nonsquare coefficient
+PASS exact two-mode norm tests, including equality and strict inequality
