@@ -1,0 +1,4 @@
+Graph instances including parallel slots: 842
+Exact decoder and forest counts, original and doubled: 5 9
+Exact decoder and forest counts, original and doubled: 15 65
+Exact decoder and forest counts, original and doubled: 16 81

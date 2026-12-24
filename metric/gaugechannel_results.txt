@@ -1,0 +1,4 @@
+Timelike probe decomposition and singlet effect X/48: 81
+Exact filter, overlap and trace-distance tests: 2352
+Total-count distributions and separate exact probabilities: 1092
+Universal three-site code, all orbit matrices: 165

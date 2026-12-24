@@ -1,0 +1,2 @@
+150 spectral checks, both wedge signs
+Trace-free Ricci rank from 12 transverse modes: 9

@@ -1,0 +1,3 @@
+Balanced frames, Gram identities and bisector tests: 125
+Minimal response spread identities: 98
+All 27 patterns of signed and null response axes

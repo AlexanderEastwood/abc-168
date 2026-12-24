@@ -28,6 +28,10 @@ The first three wave pairs are $(3,2)$, $(17,12)$ and $(99,70)$. The identity he
 
 **Two fields can agree in every plane.** In the [gauge interference experiment](metric/gaugesky.md), measuring two loops separately can miss the difference. Measuring them in sequence reveals a sign. If every planar reading for a smooth SU(2) field equals a squared area for one positive metric across a region, that metric must satisfy the Einstein condition. This is a condition on the internal geometry. The area rule is an extra assumption, and the spacetime metric remains separate. Try **Can two gauge fields look identical?** in the explorer.
 
+**Which records become permanent matters.** Run the same [three-mode quantum experiment](metric/gaugechannel.md) many times. If the instrument responds differently to different modes, keeping each outcome separately limits the protected input to one qubit per use. Keeping only a total count while the alternatives stay coherent allows nearly the full three-level rate. Once the records are classical, a different question arises. How many labels preserve all evidence about a control setting? For four binary readings the answer can be [5, 15 or 16](metric/flagcost.md). Try **How many records tell the same story?** in the explorer.
+
+**An area reading leaves the time scale open.** Even complete gauge transport and the light cones can agree in an expanding and a contracting spacetime. If we impose the Einstein equation with known coupling and the gauge stress is nonzero somewhere, [two clock rates suffice](metric/gaugelight.md) to fix the labelled metric under the exact data assumptions. This result uses the gravitational law as an input.
+
 **A pair can remember what each part forgets.** In one [two-path experiment](geometry/beam.md), neither register alone reveals which path was taken. Together they reveal it perfectly. The experiment supplies the detector coupling.
 
 **Two gravity laws can agree on every original solution.** Write $G$ for the Einstein tensor, $S$ for the original matter stress and $`L_0`$ for the original Lagrangian. One example of an alternative law is

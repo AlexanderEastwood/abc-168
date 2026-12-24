@@ -547,6 +547,45 @@ footer .muted{font-weight:400}
   #gauge .gauge-tilt{gap:.5rem}
   #gauge .switch button,#gauge .gauge-row,#gauge .gauge-control{font-size:.75rem}
 }
+#flag-jump{color:#91decd;text-decoration:underline;text-underline-offset:.25em}
+#flag-jump:hover{color:white}
+#flags{margin-top:0;border-color:#49716e;border-bottom:0}
+#flags summary{color:#91decd;text-wrap:balance}
+#flags summary span,#flags strong{color:var(--paper)}
+#flags[open] summary:after{background:#91decd;border-color:#91decd;color:var(--ink)}
+#flags .comm-copy{color:#d8e7e3}
+#flags .comm-content{padding-top:.5rem}
+#flags .comm-demo{padding:1rem 1.15rem;background:#102829;border:1px solid #49716e;border-radius:.7rem}
+#flags .switch{background:#203f41}
+#flags .switch button{color:#d8e7e3}
+#flags .switch button:not(.is-active):hover{background:#315356}
+#flags .switch button.is-active{background:#91decd;color:var(--ink);font-weight:600}
+#flags .comm-note{color:#bfd6d1;margin-top:.72rem}
+
+#flags .switch{grid-template-columns:repeat(3,minmax(0,1fr))}
+#flag-graph{display:block;margin:.86rem auto .5rem;width:min(100%,385px);height:auto}
+#flag-graph text{font:600 15px var(--mono);text-anchor:middle}
+#flag-graph .flag-tally{font-size:20px}
+#flags .flag-key{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;font-size:.8rem;color:#91decd}
+#flags .flag-key span+span{color:#ffc2a4}
+#flag-strings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.27rem;margin:.72rem 0}
+#flag-strings button{border-radius:.3rem;background:#1a383b;border:1px solid #335558;color:#c8dfdb;font:500 .92rem/1 var(--mono);letter-spacing:.15em;text-align:center;min-height:2.05rem}
+#flag-strings .flag-peer{border:2px solid #91decd;color:#91decd}
+#flag-strings button:hover{background:#345858}
+#flag-strings button[aria-pressed=true]{background:#91decd;border-color:#91decd;color:var(--ink);font-weight:700}
+#flag-strings button:focus-visible{outline-offset:1px;outline-color:#ffc2a4}
+#flag-explain{font-size:.81rem;line-height:1.45;text-wrap:balance;text-align:center;min-height:2.9em;color:#d8e7e3;margin-top:.76rem}
+#flags .flag-cost{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid #49716e;margin:1rem 0;padding-block:.6rem;font-size:.8rem;text-align:center;color:#c5deda}
+#flags .flag-cost b{display:block;font:400 1.75rem/1.25 var(--serif);color:#91decd}
+#flags .flag-cost span+span{border-left:1px solid #49716e}
+#flags .flag-cost span+span b{color:#ffc2a4}
+@media(max-width:760px){#flags .comm-demo{grid-row:3}#flags .comm-note,#flags .flag-cost{margin:0}}
+@media(max-width:430px){
+  #flags .comm-demo{padding:.65rem .7rem .8rem}
+  #flags .switch button,#flags .flag-key{font-size:.75rem}
+  #flag-strings button{font-size:.86rem;min-height:2.25rem}
+}
+@media(forced-colors:active){#flag-strings button[aria-pressed=true]{outline:3px solid Highlight}}
 </style>
 </head>
 <body>
@@ -1105,7 +1144,7 @@ footer .muted{font-weight:400}
           <p>Now compare two loops in sequence, keeping the paths coherent. Tilt the second loop through 0°. When the loops share a direction, the joint test misses the difference. When they span four dimensions, the sign gives it away.</p>
           <p class="comm-note">In oriented Euclidean unit axes, the loops use (e₀, e₁) and (cos θ e₀ + sin θ e₂, e₃). The dial shows the rotating side. Both loops have unit area after normalization. Subtracting the individual trace changes from the combined change gives leading cross coefficients −sin θ / 4 and +sin θ / 4.</p>
           <p class="comm-note">If a smooth SU(2) field gives exact squared areas for a positive metric throughout a four-dimensional region, its Ricci curvature is proportional to the metric (the Einstein condition). If two such fields agree on every plane but differ in their cross terms throughout the region, the metric has constant nonzero sectional curvature. This Riemannian geometry describes internal transport. Deriving Lorentzian gravity remains open.</p>
-          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/gaugesky.md">See the gauge field proof ↗</a></div>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/gaugesky.md">See the gauge field proof ↗</a><button id="flag-jump" aria-controls="flags" type="button">Group the readings ↓</button></div>
         </div>
         <figure class="comm-demo">
           <div class="switch" role="group" aria-label="Gauge measurement">
@@ -1133,6 +1172,42 @@ footer .muted{font-weight:400}
             <div class="gauge-row">Field −<i aria-hidden="true"><span></span></i><b>+0.250</b></div>
           </div>
           <figcaption aria-live="polite" aria-atomic="true"><b id="gauge-result">Opposite signs</b><span id="gauge-why"></span></figcaption>
+        </figure>
+      </div>
+    </details>
+    <details class="wrap comm" id="flags">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M19 3 34 17 19 31 4 17Z"/>
+          <g fill="#142f31"><circle cx="19" cy="3.5" r="2.7"/><circle cx="19" cy="30.5" r="2.7"/>
+          <g stroke="#ffc2a4"><circle cx="4" cy="17" r="3"/><circle cx="34" cy="17" r="3"/></g></g>
+        </svg>
+        <span>How many records tell the same story?</span>
+        <small>Group the readings</small>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Four detectors each flash + or −. All respond to one hidden setting. We want to keep <strong>all the evidence about that setting</strong> so we can reproduce the distribution of readings. We can forget which exact string occurred.</p>
+          <p>Pick a string. Each numbered arrow points to the response it recorded. The circles count arriving arrows. Strings with identical counts share a label because their odds relative to each other stay fixed as the setting changes.</p>
+          <div class="flag-cost" aria-live="polite" aria-atomic="true">
+            <span><b id="flag-count">15</b>labels for 16 strings</span>
+            <span><b id="flag-price">5.86</b>ATG cost · bit × length</span>
+          </div>
+          <p class="comm-note" id="flag-takeaway"></p>
+          <p class="comm-note">At a fixed setting the draws are independent. Each outcome has a straight-line probability curve. Divide each curve by its value at a reference setting, then draw one circle per distinct curve. The number of labels equals the number of edge subsets without a cycle, including the empty set.</p>
+          <p class="comm-note">Sharing one label among three stations on a unit equilateral triangle costs 1.5 × log₂(number of labels) in the arithmetic tensor geometry model.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/flagcost.md">Why count forests? ↗</a></div>
+        </div>
+        <figure class="comm-demo">
+          <div class="switch" role="group" aria-label="Detector layout">
+            <button type="button" data-flags="repeat" aria-pressed="false">Repeated</button>
+            <button type="button" data-flags="square" aria-pressed="true" class="is-active">Square</button>
+            <button type="button" data-flags="apart" aria-pressed="false">Separate</button>
+          </div>
+          <svg id="flag-graph" viewBox="0 0 360 200" role="img" aria-label="Four detector readings"></svg>
+          <div class="flag-key"><span>+ Rising response</span><span>− Falling response</span></div>
+          <div id="flag-strings" role="group" aria-label="Choose four outcomes in detector order"></div>
+          <figcaption id="flag-explain" aria-live="polite" aria-atomic="true"></figcaption>
         </figure>
       </div>
     </details>
@@ -1654,6 +1729,104 @@ footer .muted{font-weight:400}
     angle.addEventListener('input',update);
     update();
   }
+  function mountFlags(){
+    const graph=byId('flag-graph'),grid=byId('flag-strings');
+    const modes=byId('flags').querySelectorAll('[data-flags]');
+    const xs=[51,137,223,309];
+    // Endpoints 0..k-1 represent increasing normalized probabilities.
+    // For example take distinct positive slopes a and negative slopes -b.
+    // Each incident draw then has positive outcome probability b(1+az)/(a+b).
+    const layouts={
+      repeat:{
+        nodes:[[180,25],[180,175]],
+        edges:[[0,1],[0,1],[0,1],[0,1]],
+        note:'All four draws use the same two response curves. Counting plus signs alone gives five possible totals, from zero to four.'
+      },
+      square:{
+        nodes:[[180,24],[180,176],[315,100],[45,100]],
+        edges:[[0,2],[1,2],[1,3],[0,3]],
+        note:'Only −+−+ and +−+− share a label. They trace opposite circuits around the square, leaving one arrow at each circle.'
+      },
+      apart:{
+        nodes:[...xs.map(x=>[x,25]),...xs.map(x=>[x,175])],
+        edges:xs.map((x,i)=>[i,i+4]),
+        note:'Each arrow has its own pair of response curves. Any change to a string changes the evidence, even with a single hidden setting.'
+      }
+    };
+    let layout=layouts.square,chosen=5;
+    const histories=Array.from({length:16},(_,i)=>i.toString(2).padStart(4,'0'));
+    const signs=bits=>[...bits].map(b=>b==='1'?'+':'−').join('');
+    const spoken=bits=>[...bits].map(b=>b==='1'?'plus':'minus').join(', ');
+    const buttons=histories.map((bits,i)=>{
+      const b=document.createElement('button');
+      b.type='button';
+      b.textContent=signs(bits);
+      b.addEventListener('click',()=>{chosen=i;draw()});
+      grid.appendChild(b);
+      return b;
+    });
+    function counts(bits){
+      const result=layout.nodes.map(()=>0);
+      layout.edges.forEach(([plus,minus],i)=>result[bits[i]==='1'?plus:minus]++);
+      return result;
+    }
+    const mint='#91decd',peach='#ffc2a4',ink='#102829';
+    function draw(){
+      const keys=histories.map(bits=>counts(bits).join(','));
+      const n=new Set(keys).size;
+      const peers=histories.filter((bits,i)=>keys[i]===keys[chosen]&&i!==chosen);
+      buttons.forEach((b,i)=>{
+        const same=keys[i]===keys[chosen]&&i!==chosen;
+        b.classList.toggle('flag-peer',same);
+        b.setAttribute('aria-pressed',String(i===chosen));
+        b.setAttribute('aria-label',spoken(histories[i])+(same?', same label as selection':''));
+      });
+      byId('flag-count').textContent=n;
+      byId('flag-price').textContent=(1.5*Math.log2(n)).toFixed(2);
+      byId('flag-takeaway').textContent=layout.note;
+      const bits=histories[chosen],values=counts(bits);
+      byId('flag-explain').textContent=peers.length===0?
+        'Only '+signs(bits)+' gives these counts. It needs its own label.':
+        peers.length===1?'The outlined string '+signs(peers[0])+' gives the same counts. Select it to reverse the circuit.':
+        'These '+(1+peers.length)+' highlighted strings give the same counts and share one label.';
+      let svg='';
+      layout.edges.forEach(([u,v],i)=>{
+        const plus=bits[i]==='1',color=plus?mint:peach;
+        const [x,y]=layout.nodes[plus?v:u], [X,Y]=layout.nodes[plus?u:v];
+        const mid=(x+X)/2,offset=layout===layouts.repeat?xs[i]-mid:0;
+        // A quadratic arc through the midpoints keeps the parallel draws distinct.
+        const cx=mid+2*offset,cy=(y+Y)/2;
+        const t=.5+26/Math.hypot(X-x,Y-y);
+        const ax=x+(X-x)*t+4*t*(1-t)*offset,ay=y+(Y-y)*t;
+        const angle=Math.atan2(Y-y,X-x+4*(1-2*t)*offset)*180/Math.PI;
+        svg+='<g data-flag-edge="'+(i+1)+'" data-to="'+(plus?u:v)+'">'+
+          '<path d="M'+x+' '+y+' Q'+cx+' '+cy+' '+X+' '+Y+'" fill="none" stroke="'+color+'" stroke-width="2" opacity=".78"/>'+
+          '<path transform="translate('+ax+' '+ay+') rotate('+angle+')" d="M8 0 -6 -7 -4 0 -6 7Z" fill="'+color+'"/>'+
+          '<circle cx="'+(mid+offset)+'" cy="'+cy+'" r="12" fill="'+ink+'" stroke="'+color+'"/>'+
+          '<text x="'+(mid+offset)+'" y="'+(cy+5)+'" fill="'+color+'">'+(i+1)+'</text></g>';
+      });
+      layout.nodes.forEach(([x,y],i)=>{
+        const rising=i<values.length/2,color=rising?mint:peach;
+        const tx=x+(x<180?-19:19),ty=y-12;
+        svg+='<g><circle cx="'+x+'" cy="'+y+'" r="19" fill="'+color+'"/>'+
+          '<text class="flag-tally" x="'+x+'" y="'+(y+7)+'" fill="'+ink+'">'+values[i]+'</text>'+
+          '<circle cx="'+tx+'" cy="'+ty+'" r="9" fill="'+ink+'" stroke="'+color+'"/>'+
+          '<text x="'+tx+'" y="'+(ty+5)+'" fill="'+color+'">'+(rising?'+':'−')+'</text></g>';
+      });
+      graph.innerHTML=svg;
+      graph.setAttribute('aria-label','Outcomes '+spoken(bits)+'. Rising counts '+values.slice(0,values.length/2).join(', ')+'. Falling counts '+values.slice(values.length/2).join(', ')+'.');
+    }
+    modes.forEach(b=>b.addEventListener('click',()=>{
+      layout=layouts[b.dataset.flags];
+      modes.forEach(item=>{
+        item.setAttribute('aria-pressed',String(item===b));
+        item.classList.toggle('is-active',item===b);
+      });
+      draw();
+    }));
+    draw();
+  }
+  mountFlags();
   mountGauge();
   mountScanner();
   mountExplorer();
@@ -1787,7 +1960,7 @@ footer .muted{font-weight:400}
   for(const button of choices)button.addEventListener('click',()=>choose(Number(button.dataset.records)));
   choose(10);
   function reveal() {
-    if(!['#messages','#deadline','#fringes','#tides','#scanner','#feedback','#gauge'].includes(location.hash))return;
+    if(!['#messages','#deadline','#fringes','#tides','#scanner','#feedback','#gauge','#flags'].includes(location.hash))return;
     const panel=byId(location.hash.slice(1));
     if(!panel.open){
       panel.open=true;
@@ -1803,6 +1976,13 @@ footer .muted{font-weight:400}
   });
   byId('feedback').querySelector('a[href="#gauge"]').addEventListener('click',()=>{
     byId('gauge').open=true;
+  });
+  byId('flag-jump').addEventListener('click',()=>{
+    const panel=byId('flags');
+    panel.open=true;
+    if(location.hash==='#flags')panel.scrollIntoView({block:'start'});
+    else location.hash='flags';
+    panel.querySelector('summary').focus({preventScroll:true});
   });
   window.addEventListener('hashchange',reveal);
   reveal();

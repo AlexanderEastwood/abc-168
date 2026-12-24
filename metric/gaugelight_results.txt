@@ -1,0 +1,4 @@
+Algebraic kernel dimensions: 0, 1 timelike, 1 spacelike, 2 weak
+Transverse null directions complete the linear system
+40 exact Hessian curl and null comparison tests passed
+Both radiation branches and six independent vacuum rates verified

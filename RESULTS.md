@@ -6,6 +6,14 @@ Start with [the experiment and its assumptions](README.md). The links below lead
 
 * [Twenty fixed planar measurements](metric/gaugesky.md) recover all leading planar losses at an event for a smooth SU(2) field in four dimensions. If they fit a positive area metric throughout a region, that metric is Einstein. If two fields fit and differ in their mixed products throughout the region, the metric has constant nonzero sectional curvature. One joint comparison then resolves the two local choices. The metric is Riemannian. Unitary transport alone does not enforce the area condition.
 
+* [Calibrated quantum paths](metric/gaugechannel.md) give a sharp test for the area law via preservation of a full three-level state to leading order. Exact block coding can remove this restriction if only the total click count becomes classical. The [adjustable detector](metric/gaugeframe.md) also treats indefinite curvature and finds a fair-coin exception.
+* [Nearly perfect readings](metric/gaugestability.md) can hide arbitrary trace-free Ricci curvature at one point, even with exact first derivatives and source-free Yang–Mills fields. A bound using two derivatives controls the defect.
+* [Two clock rates](metric/gaugelight.md) recover the Lorentzian metric from exact cones and gauge data if we impose the Einstein equation with known coupling and nonzero gauge stress somewhere. Without that stress the worst case takes five rates for a known cosmological term and six otherwise.
+
+## How many records preserve the evidence?
+
+* [Count forests of a graph](metric/flagcost.md) to price exact statistical summaries of independent binary observations conditioned on common settings with affine probabilities. The result applies even to randomized summaries with private randomness. Recovering the actual outcome string is a stronger requirement.
+
 ## Can a light beam read out curvature?
 
 * **Choose the next direction from the data.** [Feedback](metric/skyfeedback.md) lowers the ideal count from 16 to 10. Thirteen directions give uniform linear accuracy for bounded intensity errors on an amplitude band away from zero. The last direction in the ideal two-stage experiment needs [nine menu entries](metric/skymenu.md) on the specified second meridian and [even with the whole sky available](metric/freemenu.md), keeping the same first meridian. With a different initial layout, [twelve adaptive queries](metric/secant.md) attain the sharp square-root rate for intensity errors. Four follow-ups in the noise-controlled test can share [a pool of seven](metric/skyfeedback.md#in-degree-four-a-pool-of-seven-suffices-for-the-four-follow-ups).
