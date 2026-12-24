@@ -1,0 +1,3 @@
+Opposite determinant paths, two centered zeros, common endpoint mean verified
+Four timelike velocity transitions, 164 exact speed and acceleration checks
+PASS

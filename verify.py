@@ -53,6 +53,8 @@ CASES = (
     ('metric/check_collision.py', 'collision_results.txt'),
     ('metric/check_event.py', 'event_results.txt'),
     ('metric/check_observers.py', 'observers_results.txt'),
+    ('metric/check_parity.py', 'parity_results.txt'),
+    ('metric/check_lines.py', 'lines_results.txt'),
     ('metric/check_inverse.py', 'inverse_results.txt'),
     ('metric/check_shear.py', 'shear_results.txt'),
     ('metric/check_cover.py', 'cover_results.txt'),

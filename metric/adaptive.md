@@ -4,6 +4,8 @@ There is a distinction between fixing every direction in advance and choosing on
 
 This is a mathematical adaptive measurement at one event. It can be interpreted as querying a stored local tensor. It does not allow sending messages between spacelike points, or physically changing an observer's velocity in response to data collected at that same event. Physically predeploying every possible fourth observer could cost more than the six fixed observers.
 
+A [sequential version](parity.md) moves the samples apart in time and allows a processing delay before the last turn.
+
 ## 1. Choose three directions
 
 Write $a_i=Ev_i,b_i=Fv_i$. Choose three timelike directions in the cone such that
