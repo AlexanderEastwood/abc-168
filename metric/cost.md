@@ -66,4 +66,6 @@ For the lower bound restrict inputs to records equal within each group and fix t
 
 The arithmetic argument selects a minimum summary for specified controls. ATG prices sharing it in a specified layout. The layout, control rule and rotations are inputs. This test leaves the extra information modulo 49 unnecessary.
 
+When controls can overlap, [the sharp count](overlap.md) depends on which combinations of controls can act on a slot.
+
 Run **python3 -I -B metric/check_cost.py** for [finite checks](check_cost.py) and [results](cost_results.txt). The all-block bound uses the proof above.

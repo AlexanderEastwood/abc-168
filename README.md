@@ -94,6 +94,8 @@ Put the stations at the corners of a unit equilateral triangle. Arithmetic tenso
 
 This is a cost for reproducing a tensor. It depends on the layout and which moves are possible. Two independently movable records need 64 labels. If they always move together, the spinor signs cancel and a single label suffices.
 
+**Even knowing the size of every pairwise overlap can miss 42 bits.** In [two examples](metric/overlap.md#6-five-controls-identical-pair-counts), five controls act on fifteen records. Each control affects the same number in both examples, and each pair shares exactly four records. A deterministic label needs three bits in one case and 45 in the other. Which controls meet three or more at a time matters.
+
 ### Where the same matrix appears in a wave equation
 
 In [one fixed model of waves near a torus](metric/pell.md), the allowed powers and frequencies follow [the recurrence in the middle triangle move](metric/ladder.md). The third wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. The model assumes Einstein gravity and specific couplings.

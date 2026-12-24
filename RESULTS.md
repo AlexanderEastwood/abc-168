@@ -46,6 +46,8 @@ A [second-moment calculation](metric/arrows.md) gives a signed area detectable a
 
 [Sharing the spinor correction](metric/cost.md) requires exactly $8^n$ labels for $n$ independently movable records. With three stations at unit separation the optimal ATG rate is $9/2$ per record in the stated tensor model. Jointly controlled pairs show why independent operation matters.
 
+[Overlapping controls](metric/overlap.md) have a sharp minimum determined by the available membership patterns. Even the complete table of pair counts can be compatible with both extremes at five controls.
+
 ## Does gravity emerge?
 
 [Allowing rotation of the detector relative to the spatial axes](metric/noncommuting.md) gives a ten-variable Hessian test for extra exact solutions. It detects every nonzero analytic correction built from the two stated commutator invariants, including examples invisible to diagonal histories and formal perturbations.

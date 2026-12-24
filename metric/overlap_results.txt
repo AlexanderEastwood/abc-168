@@ -1,0 +1,7 @@
+All 49 upper and 49 lower shear parameters recovered by commutators
+Inclusion-exclusion verified on all types through seven controls
+All 65536 functions tested on the two-control cube, exactly 32 admissible
+Five controls, 15 slots, identical counts: exact minima k = 15 and 1
+Matched schedules, m = 5, 9, ..., 41: basis versus one column
+Odd m = 3, 5, ..., 41: adding one shared record cancels every sign
+Four controls: all 15 shortest distinct cancellations are binary 3-spaces without zero

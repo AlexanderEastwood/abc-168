@@ -150,6 +150,7 @@ CASES = (
     ('metric/check_noncommuting.py', 'noncommuting_results.txt'),
     ('metric/check_spinlift.py', 'spinlift_results.txt'),
     ('metric/check_cost.py', 'cost_results.txt'),
+    ('metric/check_overlap.py', 'overlap_results.txt'),
     ('metric/check_cutoff.py', 'cutoff_results.txt'),
     ('metric/check_fold.py', 'fold_results.txt'),
     ('metric/check_flash.py', 'flash_results.txt'),
