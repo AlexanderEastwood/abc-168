@@ -1,0 +1,5 @@
+Same trace at mean 17, second-moment gap 1148
+Distinct four-mode mixtures with identical moments: (Fraction(1, 1), Fraction(174, 1), Fraction(85757, 1))
+Twelve rational limiting orbit and inverse tests passed
+Algebraic tidal versus angular acceleration checks: 64
+Positive transverse coefficients on first four Pell rungs

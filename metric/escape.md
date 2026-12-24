@@ -190,6 +190,8 @@ $$
 $$
 Adjacent Pell weights have ratio tending to $3+2\sqrt2$. The gap in this ideal endpoint measurement thus shrinks in proportion to $1/q$. This uses the asymptotic limit at unbounded tides. It gives no finite-precision protocol for taking a measurement at the endpoint.
 
+For a mixture the trace can imitate a single mode. [A second component](stretch.md) tests purity for common negative slopes.
+
 ### The large-boost limit reverses the impression
 
 For a pure $q=2$ sine with coefficient $b\ne0$, use the [joint-budget scaling](joint_budget.md#1-uniform-control-for-the-two-earliest-powers), writing $\sigma=\alpha\tau$, $\mathcal X=\alpha X$, $\mathcal U=\alpha u$, $\mathcal V=\alpha v$. At $1/\alpha=0$ the nodal metric has zero $d\mathcal U^2$ coefficient and the angular one-form has $X$ component $-2b\mathcal U e^{2\mathcal X}$. Consequently $\mathcal U=\sigma$ and

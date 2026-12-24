@@ -93,6 +93,8 @@ See [the geometry guide](RESULTS.md#can-a-changing-geometry-lift-the-curvature-r
 
 **Does the wave make a physical difference in the model?** Release two clocks where the same sinusoid crosses zero in opposite directions. [One clock has infinite future proper time. The other encounters unbounded tidal forces in finite time.](metric/escape.md#3-the-observer-launched-from-the-central-torus) All scalar polynomial curvature invariants can agree throughout. This assumes the full continuation of the wave, which also permits closed timelike curves on the compact quotient.
 
+A wave at label 17 and a mixture of labels 3 and 99 can give the same leading divergence in the tidal trace. With negative slopes at a common zero, [one more tidal component](metric/stretch.md) distinguishes every pure wave from every mixture in this class. Both readings are ideal limits.
+
 ### What could a falling clock learn?
 
 In the [clock experiment](metric/crossings.md) the observer measures three numbers describing spacetime curvature. The graph follows two different models at the same curvature levels. Each white circle marks a time when all three numbers match. The orange point marks a place where one extra reading would expose the difference.

@@ -2,7 +2,7 @@
 
 Take seven stations and keep their **mean** stretch and shear at each chosen time. The first two wave modes each have an unknown amplitude and phase. How many times must we look?
 
-**Four fixed times suffice and every fixed choice of three fails**, even with perfect readings. Sampling at $T/4,T/2,3T/4,T$ also achieves the [sharp error law](mean_noise.md), up to constants. The price of averaging remains severe. An error of order $T^{117}$ can still hide a fixed change of phase.
+For sufficiently short durations **four fixed times suffice and every fixed choice of three fails**, even with perfect readings. Sampling at $T/4,T/2,3T/4,T$ also achieves the [sharp error law](mean_noise.md), up to constants. The price of averaging remains severe. An error of order $T^{117}$ can still hide a fixed change of phase.
 
 ## 1. Result and scope
 
@@ -176,7 +176,7 @@ This is negative definite for short times since $A<0$ and $4AC-B^2>0$. A small n
 
 Use $T/3,2T/3$ first. The key is that **only finitely many candidates** can give any pair of readings, counting station shifts separately. Once this is shown, take any two of the candidates that are inequivalent. Their exact mean histories are different by [ring recovery](ring.md#5-recovering-a-mixture-at-seven). They are real analytic, so their coincidence set in the last third of the interval has empty interior. A finite union of these closed sets cannot cover that interval. Pick the first rational fraction in a fixed enumeration in the last third separating every such pair. This existential choice uses exact data and gives no stability bound.
 
-Here is the finiteness argument. Scale by $T/3$ instead of $T$, so sample at $t=1,2$ and use speed parameter $\mu=(T/3)^2$. Complexify the scaled charged coordinates and their conjugates as independent variables $x=i(a,b)$ and $y=-i(c,d)$ near zero. Take the holomorphic extensions of twice the real part and $2i$ times the imaginary part of the scaled mean times $t^2$ at both times. We show the simultaneous zero is isolated on a fixed complex ball, uniformly as $\mu\to0$.
+The analytic dependence argument works on any fixed compact time interval, in particular $[0,3]$, by the same finite subdivision about the zero wave. Here is the finiteness argument. Scale by $T/3$ instead of $T$, so sample at $t=1,2$ and use speed parameter $\mu=(T/3)^2$. Complexify the scaled charged coordinates and their conjugates as independent variables $x=i(a,b)$ and $y=-i(c,d)$ near zero. Take the holomorphic extensions of twice the real part and $2i$ times the imaginary part of the scaled mean times $t^2$ at both times. We show the simultaneous zero is isolated on a fixed complex ball, uniformly as $\mu\to0$.
 
 If this fails, take nonzero solutions tending to zero with $\mu\to0$. Use conjugation symmetry to assume $\|x\|\ge\|y\|$, and divide by
 $$

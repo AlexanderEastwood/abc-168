@@ -80,6 +80,8 @@ On the primitive square at the central coupling [one boost minimizes every power
 
 The [leading precision constant](metric/condition.md) resolves tied powers. [Varying the couplings](metric/coupling.md) can switch the best design when a third mode is added. The [covering degree](metric/degree.md) also matters. Eight sheets first allow powers one and two together.
 
+[Two tidal limits](metric/stretch.md) give the mean and second moment of a distribution on the allowed modes when they share a node with all slopes negative. Its variance detects mixtures. A neighboring launch has a growing infinitesimal separation with an explicit exponent in the fixed model.
+
 [Two normal launches at opposite nodes](metric/escape.md) give finite and infinite lifetimes in the same sinusoidal wave. Almost every finite mixture admits both incomplete null and timelike geodesics. The proof uses the full polynomial continuation of the spacetime.
 
 [Seven normal launches with only their mean retained](metric/ring.md) determine the wave up to cyclic shifts, despite exact cancellation of most modes in the linear response.
