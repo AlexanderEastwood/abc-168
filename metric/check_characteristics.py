@@ -40,7 +40,7 @@ def det(a):
     return F(determinant([[int(d*v) for v in row] for row in a]), d**len(a))
 
 
-# All 5 by 5 frame operations use small exact Gaussian integers.
+# The frame calculations use small exact integer and half-integer entries.
 def dot(x, y):
     z = trace(mul(adj(x), y)).real
     assert z == int(z) and abs(z) < 10**10

@@ -1,5 +1,7 @@
 # Same gravity and gauge field, different wave speeds
 
+The [active probe](probe.md) extends the hidden circle to a sphere and recovers it from one scalar response without resolving characteristic roots or internal colors.
+
 An entire family of exact detector histories gives **identical spacetime geometry, gauge transport around every loop, and stress throughout a region**. They even generate the full twelve-dimensional gauge algebra there. Yet at a specified event one admits 14 independent light-speed gauge amplitudes against the beam, another 13. Their slower modes reveal a continuous parameter for every positive choice of couplings.
 
 The difference can be measured mathematically by linear response. Both backgrounds have a locally well-posed wave equation. This does not establish that a physical detector has these degrees of freedom.

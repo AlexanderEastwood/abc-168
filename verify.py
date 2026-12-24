@@ -37,6 +37,7 @@ CASES = (
     ('metric/check_first_order.py', 'first_order_results.txt'),
     ('metric/check_beam.py', 'beam_results.txt'),
     ('metric/check_characteristics.py', 'characteristics_results.txt'),
+    ('metric/check_probe.py', 'probe_results.txt'),
     ('metric/check_cosmology.py', 'cosmology_results.txt'),
     ('extension/check_extension.py', 'results.txt'),
 )

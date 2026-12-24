@@ -1,0 +1,6 @@
+Cubic operator identity and direct curvature source verified
+Three tilts x five ratios: leading terms, isotropic quadratic, linear rows pass
+rho=1 response rows: [['-7/15', '-7/50', '16/25'], ['-7/15', '7/50', '-16/25'], ['-7/15', '123/50', '-77/75']]
+Off-grid recovery (2,-1,2)/3 at rho=2/3, five independent 36 vs 12 solves
+Reflection ambiguity checked on an additional timelike slice
+PASS
