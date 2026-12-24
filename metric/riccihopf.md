@@ -10,7 +10,7 @@ Use the [Ricci tensor action test](riccilaw.md) with setting $`q\in S^4`$, $X=dq
 ```math
  P=L_0+\tfrac12 B[\mathcal E,\mathcal E]+O(|\mathcal E|^3)
 ```
-where $`\mathcal E`$ is the symmetric Einstein equation residual. At each event the Hessian $B=B(g,q,X)$ is a symmetric bilinear form on the ten components of the residual. Assume it is invariant under the target rotations and has rank at most six everywhere. There is no definiteness assumption.
+where $`\mathcal E`$ is the symmetric Einstein equation residual. At each event the Hessian $B=B(g,q,X)$ is a symmetric bilinear form on the ten components of the residual. Assume it is invariant under the target rotations and has rank at most six everywhere. There is no definiteness assumption. Analyticity holds on the full connected space of setting gradients, including zero.
 
 If $B$ is nonzero somewhere, some local analytic original solution admits an additional nonzero local analytic perturbation in the competing equations. In the converse direction, if $B=0$ throughout, all original and competing linearized equations agree on all original solutions by second variation. The [second proof](blocks.md) removes the rank restriction by considering expanding three-spheres. Six is the rank of the linearized Einstein symbol at a timelike covector.
 

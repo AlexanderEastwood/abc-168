@@ -1,0 +1,7 @@
+Monomials fixed by every two-sign flip counted through degree 14
+Nonzero exponent differences on the integer box of radius 5
+Axis exchange and fixed latitude: 1944 tests
+Sufficient count at degree 0 : 100
+Sufficient count at degree 2 : 705
+Sufficient count at degree 4 : 7905
+Sufficient count at degree 6 : 35425

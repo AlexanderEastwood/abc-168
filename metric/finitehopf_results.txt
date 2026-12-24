@@ -1,0 +1,4 @@
+All 80 derivative tests for the cyclic orbit passed
+All 1920 signed rotations and a full-rank power-sum derivative verified
+Dimension excess at degree 84: 21450
+Shift interpolation, order gap and 85 finite difference identities verified

@@ -40,6 +40,10 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 In the Ricci class, full target rotation symmetry on the Hopf four-sphere forces every nonzero analytic quadratic correction in the Einstein residual to allow a new linearized solution somewhere. [An algebraic proof](metric/riccihopf.md) covers up to six independent directions. [A test on expanding spheres](metric/blocks.md) removes the rank restriction. The statement concerns all local linearized solutions, including modes with no claim of stability.
 
+[Prescribed backgrounds](metric/family.md) reveal every such analytic quadratic correction on all sufficiently late members of one sequence. [A construction for every finite subgroup](metric/finitehopf.md) shows how weakening the symmetry can defeat this test on the very same sphere.
+
+[Exact equality of solution sets](metric/exactlaw.md) excludes every nonzero analytic correction depending only on the residual endomorphism. With a moving Hopf detector it also excludes arbitrary mixtures with detector scalars under an additional independent rotation and boost symmetry. The latter assumption excludes terms comparing the principal axes of the two tensors.
+
 [All twenty components of curvature](metric/riemannlaw.md) are permitted if fourth metric derivatives are excluded from the metric equation. This leaves the same local equations up to a constant factor. Testing derivative order only on the original histories admits additional terms cubic or higher in the residual. Testing just the solutions to the linearized equations can miss [a quadratic term](metric/riccimodes.md) even with all original backgrounds and all perturbation orders.
 
 [The full Ricci tensor test](metric/riccilaw.md) allows arbitrary smooth dependence on the ten Ricci components. Matching all original solutions forces any new terms, after normalization and closed forms, to vanish at least quadratically in the Einstein equation residual. Eliminating fourth metric derivatives on all histories removes those terms too.

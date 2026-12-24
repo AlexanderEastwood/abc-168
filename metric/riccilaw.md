@@ -20,6 +20,8 @@ For context, [Sushkov, equations 7–10](https://arxiv.org/pdf/0910.0980#page=3)
 
 A [full curvature test](riemannlaw.md) extends the derivative restriction. A [counterexample with 36 settings](riccimodes.md) shows what can go undetected when we test only the solutions of the linearized equations.
 
+If we demand equality of the solution sets, an [exact test](exactlaw.md) eliminates the remainder for two classes of analytic corrections.
+
 ## 1. Remove the part invisible on original solutions
 
 Taylor-expand in $G$ at $Z(w)$ using the integral remainder. This gives

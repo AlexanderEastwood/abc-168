@@ -4,6 +4,8 @@
 
 Keep exactly the [hypotheses and normalization](riccihopf.md#1-which-actions-and-disturbances) except for the rank bound. This is a test of all local linearized solutions around all original backgrounds. It assumes Einstein gravity, the chosen Hopf reduction, analyticity and target $SO(5)$ symmetry. It is compatible with [hidden cubic changes](riemannlaw.md#8-requiring-only-a-test-on-small-disturbances) and with the [quadratic counterexample on a different target](riccimodes.md).
 
+All three couplings $`\kappa,\sigma,\gamma`$ are positive. The [same sequence of backgrounds](family.md) works for all these competitors. Requiring only a [finite group of rotations](finitehopf.md) leaves counterexamples.
+
 ## 1. Test one shift and one shear
 
 Use the [block decomposition and analytic permutation argument](riccihopf.md#2-symmetry-blocks-and-the-role-of-analyticity). If all the paired blocks vanish, only the four diagonal directions remain, already covered. Otherwise the generic paired rank is one or two. Focus on the pair $(01,23)$.
