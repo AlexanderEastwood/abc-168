@@ -75,7 +75,7 @@ $$
 
 It vanishes through order three at the other samples and is nonzero at $p$. Choose the polynomial to be the Taylor expansion of the desired local initial data divided by $W_p$, in these local sine coordinates, through order two for position and order one for velocity. Sum over $p$. Exponentiating gives analytic setting data on a compact spatial manifold, of finite energy. Local analytic solutions in target charts patch by uniqueness, and compactness gives a common short time interval. Different samples need not share the same values of $F,G$.
 
-This is an existence statement with no fixed energy budget. It says why finitely many successful checks on a time slice need not identify the law that controls the next slice. It is compatible with the [restriction on higher derivatives](README.md#5-a-restriction-that-survives-over-a-region).
+One can even keep the exact same samples while reducing the [total setting energy](energy.md) arbitrarily by concentrating the initial data. A fixed-volume average obeys a different bound. Finitely many successful checks on a time slice need not identify the law that controls the next slice. This is compatible with the [restriction on higher derivatives](README.md#5-a-restriction-that-survives-over-a-region).
 
 ## 4. Two pulses that agree separately and disagree when combined
 

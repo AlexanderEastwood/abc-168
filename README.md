@@ -10,6 +10,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 **Matching a field and its slope does not determine the force law.** The [wave-map theorem](geometry/current.md) shows that either five-level comparison can fit the curvature and all first covariant derivatives consistent with the Bianchi identity at finitely many simultaneous points. At the same curvature the effective current can take any value. Requiring every unconstrained wave solution to yield a vacuum field would force the comparison to be flat.
 
+**Measurement resolution matters.** In the continuum model, exact point samples can cost arbitrarily little total setting energy. A [fixed-volume measurement](geometry/energy.md) instead has a quantitative energy bound. The added phase changes which calibration data are needed.
+
 **At one point, yes. Across a whole region, a restriction survives in the simplest metric model.** Let the detector's five internal states have a varying positive inner product as well as a moving division into two bands. Under a specified comparison law the [pointwise theorem and its limit](geometry/README.md) give two complementary results.
 
 * All 72 real curvature components can be prescribed at a point, even on solutions of a chosen wave equation. An [exact integer calculation](geometry/check_geometry.py) certifies the key rank.

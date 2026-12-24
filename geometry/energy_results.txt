@@ -1,0 +1,11 @@
+Central squared curvature norm 8 energy density 2
+Independent Fourier checks for m = 1, 2, 3, 4
+m    mean energy     m^(3/2) times mean
+   1 0.1025390625    0.10253906
+   4 0.0160950611    0.12876049
+  16 0.0021701479    0.13888946
+  64 0.0002770196    0.14183403
+ 256 0.0000348149    0.14260179
+1024 0.0000043578    0.14279582
+Squared phase-area coefficient after removing sinh(s): 8/9
+PASS
