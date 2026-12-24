@@ -1,0 +1,6 @@
+One spatial patch: three curvature matrices generate rank 12 modulo 101
+Sign reversal: same scalar and gauge stresses, opposite trace-square signs
+Six scaled examples: energy filled exactly, positive observer margin
+Three full 36-variable acceleration solves and all nine momentum derivatives pass
+Neck: scalar curvature, proper volume, positive mean curvature and energy pass
+PASS

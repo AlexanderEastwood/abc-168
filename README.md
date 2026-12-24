@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+**A snapshot misses signs that the next instant reveals.** The [long interior construction](metric/interior.md) fits arbitrarily many fixed-size signed gauge experiments inside the same exterior mass and radius by increasing proper volume. For each arrangement all sign choices give identical initial spacetime curvature. Its first time derivative reads them locally. The construction assumes the Einstein equations and makes no claim of access from infinity.
+
 **A local recipe fails an energy test.** The [long-range bound](metric/tail.md) covers detector formulas of every finite derivative order near flat rest. A compact disturbance with positive energy needs a gravitational tail reaching arbitrarily far. Even unlimited causal memory fails under the response bounds in the note. This leaves room for independent geometry and genuinely nonlocal constructions.
 
 **Can gravity alone reveal what the detector hides?** In the [gravitational initial-data test](metric/gravity.md), one change of the surrounding geometry works for a whole sphere of hidden settings. The starting spatial geometry, its velocity and the spacetime curvature tensor at the event agree across the family. Three components of the second derivative of scalar curvature distinguish the settings. This is an exact local result under a supplied Einstein action and a specific preparation.
