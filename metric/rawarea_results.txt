@@ -1,0 +1,2 @@
+12 orders, 78 extrapolation identities and 36 pulse moment cancellations
+Nine exact leading beam coefficients

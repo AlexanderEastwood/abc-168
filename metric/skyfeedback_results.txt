@@ -1,0 +1,6 @@
+16 candidates, rank 9 -> 9, test choices [1, 2, 3, 4]
+8 candidates, rank 8 -> 9, test choices [1, 2, 3, 4]
+4 candidates, rank 7 -> 9, test choices [1, 2, 3, 4]
+2 candidates, rank 6 -> 9, test choices [1, 2, 3, 4]
+1 candidates, rank 5 -> 9, test choices [1, 2, 3, 4]
+72 exact quadratic changes with no first-order change

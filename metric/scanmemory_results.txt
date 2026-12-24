@@ -1,0 +1,7 @@
+168 principal congruences, quotient counts: 1 8 24 56 168
+Synchronized pair: 720 labels on 28224 inputs, all three updates
+Character projections through six controls and depth five: 20856
+Exact local diagonal factorizations: 399
+Joint sign and scan optimizations for three controls: 5940
+Common two-pass readout tested on 1 through 32 moving representatives
+Common reset versus separate starts: 539 exact counts

@@ -120,6 +120,8 @@ For a given finite layout, scale the sites into a common small analytic ball and
 
 A triangle gives a useful contrast **inside this harmonic family**. Put three noncollinear unit-rate stations in the optical plane with the closed triangle in the coordinate patch. Suppose an initially parallel beam keeps its area without a focus on each straight side. Then $`w_0''=0`$ on each side. The endpoint values $`w_0=1`$ make $F=1$ on the whole boundary. Harmonicity makes $F=1$ throughout the triangle by the maximum principle, and analyticity extends that equality on the connected patch. Uniqueness for the analytic initial value problem gives a flat neighborhood. This conclusion exploits the particular plane data above.
 
+Allowing a curved optical plane changes the conclusion. [A full triangle of links](beamtriangle.md) can then be indistinguishable from flat space in all of these beam tests.
+
 ## 6. Any four rays in a one-sided vacuum
 
 A stronger counterexample uses a characteristic initial value theorem. Its domain matters. We obtain a smooth metric near the vertex that is Ricci-flat **on and inside the local future null cone**. Vacuum outside that region is not asserted. The static examples above hold in a full open vacuum neighborhood.

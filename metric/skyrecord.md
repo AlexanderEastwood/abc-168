@@ -4,6 +4,8 @@
 
 This is a conditional design theorem. We choose the experiment, including the two meridians, control rule and memory requirements. The triangle moves supply a control sequence. We separately assume the vacuum equation and how the controls steer the instrument. [Changing the number of laps](#allowing-one-more-lap-makes-12-states-optimal) keeps the direction count at sixteen and reduces the optimum from **168 to 12**.
 
+See [adaptive measurements](skyfeedback.md) when the controller can use earlier readings and [the joint memory theorem](scanmemory.md) when several controls share a device.
+
 ## 1. What is being counted
 
 Work in four-dimensional Ricci-flat spacetime at a single event in an oriented observer frame. For a direction with complex stereographic coordinate $z$, launch an infinitesimal initially parallel light bundle. Normalize its null tangent to unit energy at launch. From the [screen curvature formula](nullsky.md) the datum is

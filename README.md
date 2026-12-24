@@ -24,6 +24,8 @@ The first three wave pairs are $(3,2)$, $(17,12)$ and $(99,70)$. The identity he
 
 **A beam scanner can need exactly 168 records.** To read curvature at one event, aim along two arcs on the sky. A [sixteen-direction experiment](metric/skyrecord.md) works with the word CCCCCCAB repeated twice. At one stop, changing the stored direction from modulo 7 to modulo 49 lets the scanner tell two visits apart. The remaining uncertainty is a rotation between the electric and magnetic parts of curvature. Change the rule from one lap to two per arc and [12 records suffice for the same task](metric/skyrecord.md#allowing-one-more-lap-makes-12-states-optimal). The number 168 depends on how the scanner operates. Try **What can one extra digit reveal?** in the explorer.
 
+**Let the first nine beams decide where the next one goes.** Reading curvature up to phase takes [16 fixed directions or 10 with feedback](metric/skyfeedback.md). To guarantee that reconstruction error falls at least as fast as the error in the measured coefficients, [13 adaptive directions are necessary and sufficient](metric/skyfeedback.md#3-linear-accuracy-requires-extra-directions) on a fixed range of nonzero curvature amplitudes. These counts refer to the leading change in beam area over short distances. The [cost of measuring those coefficients](metric/rawarea.md) depends on how quickly curvature varies. Try the feedback experiment in the explorer.
+
 **A pair can remember what each part forgets.** In one [two-path experiment](geometry/beam.md), neither register alone reveals which path was taken. Together they reveal it perfectly. The experiment supplies the detector coupling.
 
 **Two gravity laws can agree on every original solution.** Write $G$ for the Einstein tensor, $S$ for the original matter stress and $`L_0`$ for the original Lagrangian. One example of an alternative law is
@@ -87,6 +89,8 @@ Here $S=A^{-1}B$ and $D=B^{-1}C$ compare the branches using inverse moves. A til
  \widehat S\widehat D=\widehat D\widehat S .
 ```
 
+**Which part of the record does the beam scanner actually need?** If it may forget the base triangle, the [one-lap scanner needs 56 states](metric/scanmemory.md). Those same states can correct the internal spinor signs. Two independently controlled scans then need 3,136 states. With a common control they can share 56.
+
 ### What does arithmetic tensor geometry add?
 
 [The three-station calculation](metric/cost.md) starts with a precise task. Each station needs a shared label that lets it apply the spinor correction. It then updates its label by A, B or C. With $n$ independently movable records, the smallest such label has $8^n$ possible values. Coding the records together cannot reduce this count.
@@ -144,6 +148,8 @@ Send a pulse around three stations in both directions and average the elapsed ti
 **What if the clock readings have errors?** Under [specified smoothness bounds](metric/finiteclock.md), 45 well-placed clocks can estimate the tidal matrix from averages. With 46, keeping the two directions separately improves how the error falls as timing precision improves. These experiments allow the spacing to change with the error bound.
 
 In a changing vacuum, [five beams can test for curvature at their source](metric/nullsky.md). Four can miss it even over a whole flight. To recover curvature along a ray, [four specially prepared beams](metric/polarwaves.md) can provide the transverse part from the way their areas change. This requires reference axes and a calibrated affine parameter along the ray.
+
+**What if all three sides of a triangle look flat?** In a [static vacuum construction](metric/beamtriangle.md), the clocks, travel times, beam shapes and even parallel transport agree with flat space along all three sides. One small tidal component can still change independently at each vertex. A nondegenerate tetrahedron supplies a third line at each corner and rules out that particular ambiguity.
 
 ### Where the same matrix appears in a wave equation
 

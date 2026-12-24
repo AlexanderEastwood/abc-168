@@ -1,0 +1,4 @@
+Rational menu dimension and grid inequalities passed
+Convex octagon: all eight cyclic index shifts
+Eight-entry menus from 1..13, arrangements I and II: 1275 12
+All 16 conjugate splittings checked on 34 menus

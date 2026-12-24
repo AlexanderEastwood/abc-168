@@ -474,6 +474,45 @@ footer .muted{font-weight:400}
   #scanner .switch button,.scan-title,.scan-title b,#scanner label,#scan-value{font-size:.75rem}
   .scan-track span{font-size:.8rem}
 }
+
+/* Compare the actual normalized intensities of two Weyl quartics. */
+#feedback{margin-top:0;border-color:#49716e;border-bottom:0}
+#feedback summary{color:#91decd;text-wrap:balance}
+#feedback summary span,#feedback strong{color:var(--paper)}
+#feedback[open] summary:after{background:#91decd;border-color:#91decd;color:var(--ink)}
+#feedback .comm-copy{color:#d8e7e3}
+#feedback .comm-content{padding-top:.5rem}
+#feedback .comm-demo{padding:1rem 1.15rem;background:#102829;border:1px solid #49716e;border-radius:.7rem}
+#feedback .switch{background:#203f41}
+#feedback .switch button{color:#d8e7e3}
+#feedback .switch button:not(.is-active):hover{background:#315356}
+#feedback .switch button.is-active{background:#91decd;color:var(--ink);font-weight:600}
+#feedback .feedback-pairs{grid-template-columns:repeat(3,minmax(0,1fr))}
+#feedback-key{display:flex;align-items:center;justify-content:space-between;gap:.4rem;font-size:.78rem;flex-wrap:wrap}
+#feedback-key{margin:.42rem 0 .25rem;justify-content:center;gap:1.1rem}
+#feedback-key span{display:flex;align-items:center;gap:.4rem}
+#feedback-key span:before{content:"";display:inline-block;width:.78rem;height:.78rem;border:2px solid #91decd;border-radius:50%}
+#feedback-key span+span:before{width:.47rem;height:.47rem;background:#ffab85;border:0}
+#feedback-chart{width:100%;height:auto;display:block;margin:0 0 .58rem}
+#feedback-chart text{font:500 12px var(--mono);fill:#c5dcd7}
+#feedback-chart .fdec{fill:#ffc2a4}
+#feedback figcaption{font-size:.82rem;text-align:center;text-wrap:balance;line-height:1.48;margin-top:.7rem}
+#feedback figcaption b{color:#ffc2a4;display:block;font-size:.93rem}
+#feedback .feedback-form{font:.87rem/1.5 var(--serif);text-align:center;margin:.8rem 0 0;color:#c9e0da}
+#feedback .comm-note{margin-top:.7rem}
+#feedback .feedback-counts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.4rem;margin-top:1.1rem;padding:.62rem 0;border-block:1px solid #49716e;font-size:.76rem;color:#bad6d0;line-height:1.45;text-align:center}
+.feedback-counts b{display:block;font:400 1.64rem/1.25 var(--serif);color:var(--paper)}
+.feedback-counts span+span{border-left:1px solid #49716e}
+@media(max-width:760px){
+  #feedback .comm-demo{grid-row:3}
+  #feedback .comm-content{padding-bottom:1.3rem}
+  #feedback .feedback-counts,#feedback .comm-note{margin:0}
+}
+@media(max-width:430px){
+  #feedback .comm-demo{padding:.66rem .7rem .8rem}
+  #feedback .switch button,#feedback-key{font-size:.75rem}
+  #feedback .feedback-counts{font-size:.72rem}
+}
 </style>
 </head>
 <body>
@@ -943,7 +982,7 @@ footer .muted{font-weight:400}
           <p>Multiply the slopes in each row. For this pair of meridians, recovery requires eight distinct slopes per row and different products. In fine mode, try a slope between 2 and 8.</p>
           <p class="comm-note">The scanner keeps the triangle modulo 7 and uses one lookup table for both passes. With one lap through the eight coarse directions on each meridian, the scanner needs the extra direction digit modulo 49. That gives 168 reachable records. The scan visits only 16. Two laps per meridian permit a 12-record design using moduli 3 and 9.</p>
           <p class="comm-note">A successful scan with ideal data recovers the Weyl spinor polynomial encoding vacuum curvature. One phase remains unknown. It mixes the electric and magnetic parts of curvature.</p>
-          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/skyrecord.md">The two-pass proof ↗</a></div>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/skyrecord.md">The two-pass proof ↗</a><a href="#feedback">Aim with feedback ↓</a></div>
         </div>
         <figure class="comm-demo">
           <div class="switch" role="group" aria-label="Memory available to the scanner">
@@ -962,6 +1001,57 @@ footer .muted{font-weight:400}
             <span id="scan-ratio">Product ratio · 9 to 1</span>
             <b id="scan-result">Recovery up to phase</b>
             <span id="scan-detail">One record changes the first slope from 1 to 9. The rows now have different products.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </details>
+    <details class="wrap comm" id="feedback">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.45">
+          <path d="M2 17H18L31 5M18 17L31 29"/>
+          <circle cx="5" cy="17" r="3.5" fill="#102829"/>
+          <circle cx="18" cy="17" r="3.5" fill="#102829"/>
+          <circle cx="31" cy="5" r="3.5" fill="#102829"/>
+          <circle cx="31" cy="29" r="3.5" fill="#ffa17e" stroke="#ffa17e"/>
+        </svg>
+        <span>Where should the tenth beam go?</span>
+        <small>Try feedback</small>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Nine beams aimed along one meridian give the same readings for two different curvatures. Each amber dot sits inside a green ring. <strong>Can another beam tell them apart?</strong></p>
+          <p>Switch pairs and watch the tenth beam. With feedback, the scanner uses the first nine readings to choose among nine slopes on a second meridian. It picks the largest gap between predictions for this example.</p>
+          <div class="feedback-counts" aria-label="Fewest directions needed in the general vacuum problem">
+            <span><b>16</b>Fixed · exact</span><span><b>10</b>Adaptive · exact</span><span><b>13</b>Adaptive · noisy</span>
+          </div>
+          <p class="comm-note">These counts guarantee recovery up to a common phase for general vacuum curvature at one event. With noise, 13 directions guarantee error proportional to the reading error when curvature strength stays between two positive bounds. Each direction can require many readings.</p>
+          <p class="comm-note">The first nine slopes run from −2 to 2 in half steps. The two polynomials differ only in the sign of <i>i</i>. The chart shows normalized intensity |<i>p</i>(<i>z</i>)|² / (1 + |<i>z</i>|²)⁴.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/skyfeedback.md">Why 10 and 13? ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/skymenu.md">Why nine options? ↗</a></div>
+        </div>
+        <figure class="comm-demo">
+          <div class="switch feedback-pairs" role="group" aria-label="Example curvature pair">
+            <button type="button" data-feed-pair="0" aria-pressed="true" class="is-active">Pair 1</button>
+            <button type="button" data-feed-pair="1" aria-pressed="false">Pair 2</button>
+            <button type="button" data-feed-pair="2" aria-pressed="false">Pair 3</button>
+          </div>
+          <div class="feedback-form" id="feedback-form"></div>
+          <div id="feedback-key" aria-label="Tenth beam predictions"><span><i>−i</i><b id="feedback-low"></b></span><span><i>+i</i><b id="feedback-high"></b></span></div>
+          <svg id="feedback-chart" viewBox="0 0 350 167" role="img" aria-label="Predicted intensities for ten beam directions">
+            <rect x="282" y="4" width="64" height="157" fill="#213f3e" rx="7"/>
+            <g stroke="#49716e" stroke-width="1">
+              <path d="M29 24H341M29 78H341" stroke-dasharray="3 4"/>
+              <path d="M29 132H341"/>
+            </g>
+            <g text-anchor="end"><text x="21" y="28">1</text><text x="21" y="82">.5</text><text x="21" y="136">0</text></g>
+            <g id="feedback-marks"></g>
+          </svg>
+          <div class="switch" role="group" aria-label="Aim of the tenth beam">
+            <button type="button" data-feed-mode="straight" aria-pressed="false">Same meridian</button>
+            <button type="button" data-feed-mode="adaptive" aria-pressed="true" class="is-active">Use feedback</button>
+          </div>
+          <figcaption aria-live="polite" aria-atomic="true">
+            <b id="feedback-result">Two distinct predictions</b>
+            <span id="feedback-why"></span>
           </figcaption>
         </figure>
       </div>
@@ -1378,6 +1468,68 @@ footer .muted{font-weight:400}
     draw();
   }
 
+  function mountFeedback() {
+    // p(z) = ((z+a)/sqrt(1+a²))³ (z ± i), a in {0,1,2}.
+    // On the real meridian the factor containing ±i has identical modulus.
+    const options=[.25,.5,.75,1,1.25,1.5,2,2.5,3];
+    const candidates=all('#feedback [data-feed-pair]');
+    const modes=all('#feedback [data-feed-mode]');
+    const marks=byId('feedback-marks');
+    let pair=0, adaptive=true;
+    function intensity(a,x,y,sign) {
+      const norm=1+x*x+y*y;
+      return (((x+a)**2+y*y)/((1+a*a)*norm))**3*(x*x+(y+sign)**2)/norm;
+    }
+    function predict(a,t,turn) {
+      const x=turn?5*t/13:t, y=turn?12*t/13:0;
+      return [-1,1].map(sign=>intensity(a,x,y,sign));
+    }
+    function add(type,attributes,text) {
+      const e=document.createElementNS('http://www.w3.org/2000/svg',type);
+      for(const [name,value] of Object.entries(attributes))e.setAttribute(name,value);
+      if(text!==undefined)e.textContent=text;
+      marks.appendChild(e);
+    }
+    function draw(){
+      choose(candidates,b=>Number(b.dataset.feedPair)===pair);
+      choose(modes,b=>(b.dataset.feedMode==='adaptive')===adaptive);
+      const real=Array.from({length:9},(_,i)=>i/2-2);
+      const readings=real.map(t=>intensity(pair,t,0,-1));
+      // The first meridian fixes which of the three example families is possible.
+      const a=[0,1,2].find(v=>real.every((t,i)=>intensity(v,t,0,-1)===readings[i]));
+      const gap=t=>{
+        const [low,high]=predict(a,t,true);
+        return high-low;
+      };
+      const slope=adaptive?options.reduce((best,t)=>gap(t)>gap(best)?t:best):2.5;
+      const last=predict(a,slope,adaptive);
+      const points=real.map(t=>predict(a,t,false)).concat([last]);
+      marks.replaceChildren();
+      points.forEach(([low,high],i)=>{
+        const x=i===9?314:40+i*28;
+        const y1=132-108*low, y2=132-108*high;
+        add('line',{x1:x,x2:x,y1:132,y2:y1,stroke:'#49716e','stroke-width':1.5});
+        if(y1!==y2)add('line',{x1:x,x2:x,y1,y2,stroke:'#91decd','stroke-dasharray':'3 3'});
+        add('circle',{cx:x,cy:y1,r:6.5,fill:'#102829',stroke:'#91decd','stroke-width':2});
+        add('circle',{cx:x,cy:y2,r:3.2,fill:'#ffab85'});
+        add('text',{x,y:155,'text-anchor':'middle',class:i===9?'fdec':''},i+1);
+      });
+      const formula=['z³','((z + 1) / √2)³','((z + 2) / √5)³'][a];
+      show('feedback-form','p(z) = '+formula+' (z ± i)');
+      const low=last[0].toFixed(3),high=last[1].toFixed(3);
+      show('feedback-low',low);
+      show('feedback-high',high);
+      show('feedback-result',adaptive?'The tenth beam separates the pair':'All ten readings match');
+      show('feedback-why',adaptive
+        ?'At slope '+slope+' on the second meridian, the candidates predict '+low+' and '+high+'.'
+        :'At slope '+slope+' on the first meridian, both candidates predict '+low+'.');
+      byId('feedback-chart').setAttribute('aria-label','The first nine predicted beam intensities agree. '+byId('feedback-why').textContent);
+    }
+    for(const b of candidates)b.addEventListener('click',()=>{pair=Number(b.dataset.feedPair);draw()});
+    for(const b of modes)b.addEventListener('click',()=>{adaptive=b.dataset.feedMode==='adaptive';draw()});
+    draw();
+  }
+  mountFeedback();
   mountScanner();
   mountExplorer();
   mountModels();
@@ -1510,7 +1662,7 @@ footer .muted{font-weight:400}
   for(const button of choices)button.addEventListener('click',()=>choose(Number(button.dataset.records)));
   choose(10);
   function reveal() {
-    if(!['#messages','#deadline','#fringes','#tides','#scanner'].includes(location.hash))return;
+    if(!['#messages','#deadline','#fringes','#tides','#scanner','#feedback'].includes(location.hash))return;
     const panel=byId(location.hash.slice(1));
     if(!panel.open){
       panel.open=true;
@@ -1520,6 +1672,9 @@ footer .muted{font-weight:400}
   }
   byId('tides').querySelector('a[href="#scanner"]').addEventListener('click',()=>{
     byId('scanner').open=true;
+  });
+  byId('scanner').querySelector('a[href="#feedback"]').addEventListener('click',()=>{
+    byId('feedback').open=true;
   });
   window.addEventListener('hashchange',reveal);
   reveal();

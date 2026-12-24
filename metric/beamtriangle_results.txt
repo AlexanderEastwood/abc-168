@@ -1,0 +1,3 @@
+Planar constraint and nine overlapping jets: 60 corners
+Screen cancellation and rank-five length/shift controls: 250 cases
+Second-normal boundary correction: 14 exact polynomials
