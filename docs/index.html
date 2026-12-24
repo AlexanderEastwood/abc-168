@@ -607,6 +607,35 @@ footer .muted{font-weight:400}
 #marble-chart{display:block;width:100%;height:auto;margin:.9rem auto .3rem}
 .intro a.story-start{display:inline-block;margin-top:.95rem;color:#076d60;font-weight:600;font-size:.94rem;text-underline-offset:4px}
 @media(max-width:760px){#marbles .comm-demo{padding:.75rem}#marbles .comm-note{margin:0}}
+#contrast{margin-top:0;border-color:#49716e;border-bottom:0}
+#contrast summary{color:#91decd;text-wrap:balance}
+#contrast summary span,#contrast strong{color:var(--paper)}
+#contrast[open] summary:after{background:#91decd;border-color:#91decd;color:var(--ink)}
+#contrast .comm-copy{color:#d8e7e3}
+#contrast .comm-content{padding-top:.5rem}
+#contrast .comm-demo{padding:1rem 1.15rem;background:#102829;border:1px solid #49716e;border-radius:.7rem}
+#contrast .switch{background:#203f41}
+#contrast .switch button{color:#d8e7e3}
+#contrast .switch button:not(.is-active):hover{background:#315356}
+
+#contrast .switch button.is-active{background:#91decd;color:var(--ink);font-weight:600}
+#contrast .comm-note{color:#c2dbd5;font-size:.94rem}
+#contrast .comm-copy{font-size:1rem}
+
+#contrast label{display:flex;justify-content:space-between;gap:.5rem;font-size:1rem;align-items:baseline;margin-top:.85rem;color:var(--paper)}
+#contrast output{font-variant-numeric:tabular-nums;color:#ffbf9d}
+#contrast input{display:block;width:100%;accent-color:#91decd;min-height:32px;margin:.2rem 0 .6rem;cursor:pointer}
+#contrast .testrow{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;text-align:center;border-block:1px solid #517473;padding:.8rem 0}
+#contrast .testrow>div{font-size:.9rem;color:#dae8e6}
+#contrast .testrow b{display:block;font:400 clamp(1.5rem,3vw,2.2rem)/1.2 var(--serif);color:var(--paper);font-variant-numeric:tabular-nums}
+#contrast .lamps{display:flex;justify-content:center;align-items:center;gap:7%;padding:1rem 0}
+#contrast .lamps i{display:block;width:22%;aspect-ratio:1;border-radius:50%;background:#416460;box-shadow:inset 0 0 0 1px #9cbeb8}
+#contrast .lamps .lit{background:radial-gradient(circle at 45% 40%,#fff7dd 5%,#ffc09c 62%,#d78053);opacity:var(--light);box-shadow:0 0 var(--spread) #ffac7960}
+#contrast .lossbar{width:100%;height:5px;background:#294648;border-radius:4px;overflow:hidden;margin:.6rem auto .2rem}
+#contrast .lossbar i{display:block;height:100%;width:100%;background:#91decd}
+#contrast figcaption{text-align:center;line-height:1.5;font-size:1rem;margin:.8rem 0 .2rem;color:var(--paper);text-wrap:balance}
+#contrast .switch button{font-size:.9rem}
+@media(max-width:760px){#contrast .comm-demo{padding:.75rem}#contrast .comm-note{margin:0}#contrast .switch button{padding-inline:.35rem}}
 </style>
 </head>
 <body>
@@ -1244,7 +1273,7 @@ footer .muted{font-weight:400}
           <p>Now look halfway between the clocks. Release two tiny marbles side by side with no motion relative to each other. Does the gap between them start growing or shrinking?</p>
           <p class="comm-note">These are two mathematical worlds. One obeys Einstein’s gravity with a radiation field. In the other, a wave in the local scale of spacetime changes the pull between the marbles. Both obey the same simpler rule for that scale. We can add more clocks and construct a wave that still evades any finite set of fixed stations.</p>
           <p class="comm-note">We found a way to score how well a detector restores a quantum signal. If we require tiny changes in the field to leave the total score unchanged to first order, the math gives a geometry Einstein studied. That geometry treats all four directions like space. We still need a reason for the rule and a way to explain time.</p>
-          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/START-HERE.md">Read the short story</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/recordshadow.md">Check the two worlds</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/recordaction.md">See the scoring rule</a></div>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/START-HERE.md">Read the short story</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/recordshadow.md">Check the two worlds</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/recordaction.md">See the scoring rule</a><a href="#contrast">Compare three lights</a></div>
         </div>
         <figure class="comm-demo">
           <div class="switch" role="group" aria-label="Choose a world">
@@ -1269,6 +1298,34 @@ footer .muted{font-weight:400}
           </svg>
           <button class="marble-button" id="marble-measure" type="button" aria-pressed="false">Measure the pull</button>
           <figcaption id="marble-reading" aria-live="polite">Can you tell the worlds apart using the clocks alone?</figcaption>
+        </figure>
+      </div>
+    </details>
+<details class="wrap comm" id="contrast">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="17" r="4" fill="#ffbf9d" stroke="#ffbf9d"/><circle cx="19" cy="17" r="4"/><circle cx="32" cy="17" r="4"/></svg>
+        <span>Does it matter which lights get brighter?</span>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Three lights stand for three ways a detector can respond. Turn up one light. Start over and turn up the other two by the same amount. <strong>Does the cost of restoring the signal change?</strong></p>
+          <p>Switch between two candidate rules. Both allow two wave patterns along each of three light directions in the mathematical test. Only the square-root rule gives the same loss on both sides. Slide toward zero and the difference gets very small. The first clue is in the cube of the brightness change.</p>
+          <p class="comm-note">For a specific family of field theories, requiring both wave patterns on every nearby test background and this agreement through cubic order picks out Einstein’s action near equal brightness. We supply a light cone and assume that the same formula describes the detector and the field. Why nature would do that remains open.</p>
+          <p class="comm-note">These numbers are calculated loss scores in common units. The bars compare the scores at the selected brightness. Stronger settings exaggerate a difference that the proof tests near zero.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/nullscore.md">Read the two tests</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/phaseaction.md">Try a clock instead</a></div>
+        </div>
+        <figure class="comm-demo">
+          <div class="switch" role="group" aria-label="Loss rule">
+            <button type="button" data-loss="root" aria-pressed="true" class="is-active">Square root</button>
+            <button type="button" data-loss="det" aria-pressed="false">Determinant</button>
+          </div>
+          <label for="contrast-step">Extra brightness <output id="contrast-level" for="contrast-step">+80%</output></label>
+          <input type="range" min="0" max="150" step="5" value="80" id="contrast-step">
+          <div class="testrow">
+            <div>One brighter<div class="lamps" aria-hidden="true"><i class="lit"></i><i></i><i></i></div><b id="loss-one"></b><div class="lossbar"><i id="bar-one"></i></div></div>
+            <div>Two brighter<div class="lamps" aria-hidden="true"><i></i><i class="lit"></i><i class="lit"></i></div><b id="loss-two"></b><div class="lossbar"><i id="bar-two"></i></div></div>
+          </div>
+          <figcaption id="contrast-result" aria-live="polite" aria-atomic="true"></figcaption>
         </figure>
       </div>
     </details>
@@ -2047,8 +2104,42 @@ footer .muted{font-weight:400}
     renderPair();
   })();
 
+  (() => {
+    const panel = byId('contrast'), slider = byId('contrast-step');
+    const controls = panel.querySelectorAll('[data-loss]');
+    const show = (id, text) => { byId(id).textContent = text; };
+    let rule = 'root';
+    function compare() {
+      const percent = Number(slider.value), t = 1 + percent / 100;
+      const z = Math.cbrt(t), rootLoss = 4/3 * (Math.sqrt(t)-1)**2;
+      const a = rule === 'root' ? rootLoss : (z-1)**2*(z+2);
+      const b = rule === 'root' ? rootLoss : (z-1)**2*(2*z+1);
+      controls.forEach(button => {
+        const on = button.dataset.loss === rule;
+        button.setAttribute('aria-pressed',String(on));
+        button.classList.toggle('is-active',on);
+      });
+      show('contrast-level','+' + percent + '%');
+      slider.setAttribute('aria-valuetext',percent + ' percent brighter');
+      panel.style.setProperty('--light',String(0.62+0.38*percent/150));
+      panel.style.setProperty('--spread',(4+percent/10)+'px');
+      panel.querySelectorAll('.lamps i').forEach((lamp,i) => lamp.classList.toggle('lit',percent>0 && [0,4,5].includes(i)));
+      show('loss-one',a.toFixed(6));
+      show('loss-two',b.toFixed(6));
+      const max = Math.max(a,b) || 1;
+      byId('bar-one').style.width=(100*a/max)+'%';
+      byId('bar-two').style.width=(100*b/max)+'%';
+      show('contrast-result',percent === 0 ? 'All three lights are equal. Both rules give zero.' :
+        rule === 'root' ? 'The scores match. Switch to Determinant to see them separate.' :
+        'Two brighter lights cost ' + (b-a).toFixed(6) + ' more. Lower the brightness to watch the gap shrink.');
+    }
+    controls.forEach(button => button.addEventListener('click',()=>{rule=button.dataset.loss;compare()}));
+    slider.addEventListener('input',compare);
+    compare();
+  })();
+
   function reveal() {
-    if(!['#messages','#deadline','#fringes','#tides','#scanner','#feedback','#gauge','#flags','#marbles'].includes(location.hash))return;
+    if(!['#messages','#deadline','#fringes','#tides','#scanner','#feedback','#gauge','#flags','#marbles','#contrast'].includes(location.hash))return;
     const panel=byId(location.hash.slice(1));
     if(!panel.open){
       panel.open=true;

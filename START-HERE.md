@@ -2,7 +2,7 @@
 
 Imagine two tiny marbles floating side by side in space. Gravity can pull them closer together or stretch the gap between them. **Could we predict what the marbles will do just by knowing what a detector remembers?**
 
-[Try the two worlds](https://abc-168.awake-rose-7336.chatgpt.site/#marbles) · [Begin with the triangle](https://abc-168.awake-rose-7336.chatgpt.site/)
+[Compare three lights](https://abc-168.awake-rose-7336.chatgpt.site/#contrast) · [Try the two worlds](https://abc-168.awake-rose-7336.chatgpt.site/#marbles) · [Begin with the triangle](https://abc-168.awake-rose-7336.chatgpt.site/)
 
 ## First, a game with triangles
 
