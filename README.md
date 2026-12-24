@@ -106,6 +106,8 @@ A wave at label 17 and a mixture of labels 3 and 99 can give the same leading di
 
 On the tuned fall, [a tiny cloud repeatedly focuses in one direction](metric/focus.md). The time gaps shrink geometrically. For the lowest pure wave, each late gap is about 14.63% of the previous one. A [timing rule](metric/focus.md#choosing-the-window-from-readings-with-timing-error) relates those gaps to the measured rotation without knowing when the fall ends. It assumes infinitesimal separations and correctly identified events.
 
+Allowing slopes of both signs changes what the clock can identify. [A pure wave and a mixture](metric/impostor.md) can give the same lifetime, tidal limits and focusing ratios. Even the geometry at launch and on the limiting orbit can agree to any chosen finite order.
+
 ### What could a falling clock learn?
 
 In the [clock experiment](metric/crossings.md) the observer measures three numbers describing spacetime curvature. The graph follows two different models at the same curvature levels. Each white circle marks a time when all three numbers match. The orange point marks a place where one extra reading would expose the difference.

@@ -84,6 +84,8 @@ The [leading precision constant](metric/condition.md) resolves tied powers. [Var
 
 [A shared node](metric/barrier.md) forces a finite end in at least one direction with arbitrary signed, even infinite, Pell mixtures on the full chart. Independent fair signs on an infinite tail give two finite ends almost surely. [One adjustment of the launch angle](metric/stability.md) preserves a singular fall under small profile changes near finite mixtures with all slopes negative. Missing the angle gives a power law for the tidal trace at departure.
 
+[A mixed-sign counterexample](metric/impostor.md) matches the lifetime and leading focusing and tidal statistics of a pure wave. Matching the marked geometry through order $d$ on the limiting orbit requires at least $d+2$ distinct weights across two different scaled lists, and this suffices for $d\ge2$.
+
 [Two tidal limits](metric/stretch.md) give the mean and second moment of a distribution on the allowed modes when they share a node with all slopes negative. Its variance detects mixtures. A neighboring launch has a growing infinitesimal separation with an explicit exponent in the fixed model.
 
 [Two normal launches at opposite nodes](metric/escape.md) give finite and infinite lifetimes in the same sinusoidal wave. Almost every finite mixture admits both incomplete null and timelike geodesics. The proof uses the full polynomial continuation of the spacetime.

@@ -2,7 +2,7 @@
 
 The [finite fall](escape.md#3-the-observer-launched-from-the-central-torus) has an unexpected feature. The leading divergence of the tidal trace identifies the mode when a single sinusoid is present. Yet a mixture can imitate the same trace coefficient perfectly.
 
-**One additional tidal component decides whether the signal is pure.** In fact these two endpoint readings give exactly the first two moments of a probability distribution on the allowed ladder weights. Every finite distribution can occur. The weights describe the wave at the limiting orbit, so they depend on the amplitudes as well as the frequencies.
+**At a common node with negative slopes, one additional tidal component decides whether the signal is pure.** [Mixed signs can defeat this test](impostor.md). In fact these two endpoint readings give exactly the first two moments of a probability distribution on the allowed ladder weights. Every finite distribution can occur. The weights describe the wave at the limiting orbit, so they depend on the amplitudes as well as the frequencies.
 
 In the fixed Pell model a neighboring launch also has a growing infinitesimal separation field. We obtain its exact growth exponent. Everything below concerns the full continuation of the prescribed Einstein–Hopf metric. A finite experiment cannot observe the singular limit exactly.
 

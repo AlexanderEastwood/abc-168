@@ -1,0 +1,5 @@
+Weights [3, 17, 99, 577] perturbation ['-1/771456', '1/642880', '-1/3762816', '1/153648320']
+Sixteen Pell quadruples: identical zeroth to second moments, third changes
+Scaled constraint and monotone derivative checks: 48 jets
+Radial stiffness offset: 1/2
+Orbit derivative cancellations: 158 through metric orders 2 to 10
