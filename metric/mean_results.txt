@@ -1,0 +1,2 @@
+PASS 10 mixed Einstein and horizontal trace-free identities via four-dimensional Ricci
+PASS 60 indicial and low-series checks

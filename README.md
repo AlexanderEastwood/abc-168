@@ -91,6 +91,8 @@ Even continuous monitoring has a [precision limit](metric/window.md) under bound
 
 In a [global orthogonal chart](metric/one.md), a single torus on which the metric coefficients are independent of the angles forces that symmetry throughout the connected region. A [boost around a cycle](metric/boost.md) can hide tidal waves when the chart only works locally. With equal setting strains, [angular twists allowed by the linear approximation](metric/harmonic.md) can fail the second-order equations.
 
+On the [expanding branch with three periodic spatial coordinates](metric/periodic.md), second-order consistency excludes angular variation at first order even if the perturbation grows without bound toward the simple horizon. This requires the equations all the way up to that open end, or an additional regularity condition.
+
 The [full guide](RESULTS.md#does-gravity-emerge) covers these assumptions, [wave measurements](metric/both.md), [hidden information in spin comparisons](metric/spins.md) and the limits of reconstructing gravity from the detector.
 
 ## Reproduce

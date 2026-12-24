@@ -2,6 +2,8 @@
 
 The [doubled harmonic obstruction](harmonic.md) assumes finite first-order angular support. Here we can remove that assumption if the first variation has zero angular average and is regular at a simple horizon. We also give a separate corollary for formal expansions.
 
+To drop smoothness at the endpoint see the [singular endpoint argument](singular.md), the [test for finite longitudinal spectra](mean.md) and [all smooth periodic variations](periodic.md).
+
 ## 1. The horizon theorem
 
 Use the same assumptions on the setting, couplings, torus and field equations through order two as in [the finite test](harmonic.md#1-statement-and-first-order-classification). Suppose $f(r_0)=0$ and $a=f'(r_0)\ne0$ with $r_0>0$. Work in the regular chart $2dr\,dZ+f\,dZ^2+r^2Q$ around the horizon. Require smooth variations in that chart. **If the first variation has zero angular average, it is a pure coordinate change along the setting fibers.** The second variation may have arbitrary angular support and nonzero average. No analyticity is required.

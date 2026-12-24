@@ -56,6 +56,8 @@ Two detector histories can agree on the field, its slope and the vacuum gauge eq
 
 **The linear approximation permits extra waves.** With both setting strains kept equal, [arbitrary finite sums of angular twists](metric/harmonic.md) solve the first-order equations. Every nonzero such sum fails the second-order test. The [horizon argument](metric/horizon.md) covers infinite sums under additional hypotheses.
 
+Three stronger tests allow singular behavior toward a simple horizon. They treat [zero angular means of the shifts](metric/singular.md), [a finite longitudinal spectrum for those means](metric/mean.md) and [full spatial periodicity](metric/periodic.md). The conclusion is about the first variation of a family obeying the equations through second order.
+
 **When do the symmetries persist?** In the orthogonal model on a full angular torus, [small smooth changes](metric/near.md) to a warped solution cannot break its translation symmetries while satisfying the equations. Two [sign tests](metric/tests.md) apply even to large changes.
 
 **How much symmetry is too much?** Two commuting translations along the setting fibers are [impossible under a causality and growth condition](metric/fibers.md), including periodic geometries of the stated kind. With all coefficients varying along one setting axis, even a [small patch is impossible](metric/transverse.md).

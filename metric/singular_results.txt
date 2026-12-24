@@ -1,0 +1,3 @@
+PASS 100 mode, energy and singular-coefficient identities
+PASS 2401 rotated mode pairs and transport contractions
+PASS moment log-convexity and product bounds through order 40
