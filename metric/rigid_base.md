@@ -4,6 +4,8 @@ The [expanding torus](torus.md) uses two spatial translations. **Within a larger
 
 This is a restriction on solutions of given Einstein and Hopf equations. It leaves open more general metrics with cross terms or angle-dependent transverse scale.
 
+With angular variation of the scale, see the [sign tests](tests.md) and [local rigidity near warped solutions](near.md).
+
 An [alternative theorem](null.md) allows angular variation of the scale and cross terms in exchange for a hypothesis on one family of light fronts.
 
 ## 1. Assumptions and the missing symmetry

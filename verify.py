@@ -89,6 +89,8 @@ CASES = (
     ('metric/check_geodesic.py', 'geodesic_results.txt'),
     ('metric/check_criterion.py', 'criterion_results.txt'),
     ('metric/check_rigid_base.py', 'rigid_base_results.txt'),
+    ('metric/check_near.py', 'near_results.txt'),
+    ('metric/check_tests.py', 'tests_results.txt'),
     ('metric/check_gap.py', 'gap_results.txt'),
     ('metric/check_angle.py', 'angle_results.txt'),
     ('metric/check_tilt.py', 'tilt_results.txt'),

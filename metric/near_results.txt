@@ -1,0 +1,3 @@
+PASS 48 linearized base, mixed and angular Ricci tests
+PASS 192 adjugate identities including null and zero gradients
+PASS 12 double-root identities and both interpolation balances
