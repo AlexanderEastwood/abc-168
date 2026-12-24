@@ -1,0 +1,2 @@
+125 positive inverse metrics: six scalar coefficients and momentum pivots
+81 constant data pairs: exact constraints, axes, mixed term

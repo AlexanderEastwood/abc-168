@@ -1,0 +1,4 @@
+Closure rank 12, temporal symbol rank 6, all exterior-product signs checked
+Hermitian opposite block checked on all 21 pair-symmetric basis tensors
+Three-dyad invariant formulas, rotation and Jacobian 32 verified
+Polarization degrees 2 through 7, pure and mixed null derivatives recover time

@@ -3,3 +3,4 @@ Minimal polynomial volumes and 60 anisotropic determinant metrics checked
 Axis response after doubling, square root and determinant: -3/16 -1/4
 Hidden deformation: 4 rays, 36 samples, 72 cubic jets, distinct fifth ray
 Determinant model: canonical constraint, spatial metric and both evolutions
+66 anisotropic metrics: full effective Ricci equation and non-Einstein test

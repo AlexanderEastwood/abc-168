@@ -197,3 +197,34 @@ def canonical():
 
 if __name__ == '__main__':
     canonical()
+
+
+
+def four_dimensional():
+    count = 0
+    for k in range(10, 21):
+        a, b = Q(k+1, k), Q(k+2, k+1)
+        for x in permutations((a, b, 1/(a*b))):
+            s = sum(x)
+            assert prod(x) == 1
+            dx = [(s-3*t)*t for t in x]
+            H = [(s-t)/2 for t in x]
+            dH = [(sum(dx)-t)/2 for t in dx]
+            R00 = -sum(d+h*h for d, h in zip(dH, H))
+            T00 = sum((d/t)**2 for d, t in zip(dx, x))
+            V = sum(1/t for t in x)
+            assert R00-T00/4 == -V
+            for i in range(3):
+                j, l = (i+1)%3, (i+2)%3
+                Rii = dH[i]+sum(H)*H[i]
+                Tii = -2*(x[j]-x[l])**2/prod(x)
+                assert Rii-Tii/4 == V
+                assert 4*(R00+Rii) == 4*(x[j]-x[l])**2+6*(x[i]-x[j])*(x[i]-x[l])
+                if x[i] in (max(x), min(x)):
+                    assert R00+Rii > 0
+            count += 1
+    print(count, "anisotropic metrics: full effective Ricci equation and non-Einstein test")
+
+
+if __name__ == "__main__":
+    four_dimensional()

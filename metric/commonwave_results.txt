@@ -1,0 +1,4 @@
+Exact Laurent identities: inverse, 16 Ricci and 256 Riemann components
+General profile: first variation and its first two retarded-time derivatives
+At the central event the two frame coefficients vanish, slopes -t and 0
+25 nilpotent blocks, 125 minimal polynomial metric checks

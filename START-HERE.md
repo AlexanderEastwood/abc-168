@@ -26,11 +26,13 @@ Imagine three lights. Turn up one of them a little. Then start over and turn up 
 
 That comparison alone leaves many possible laws. In one mathematical family, also requiring room for two independent wave patterns along three light directions on every nearby test background [leaves the formula used for Einstein gravity](metric/nullscore.md). We had to supply the light directions to ask the question. We still have to explain why nature would follow both rules.
 
-## Can two small changes happen together?
+## What if two waves meet?
 
-Picture two knobs. Turn either one alone and a particular reading stays at zero. Turn them together and the reading changes. We found [one mathematical example](metric/metricreality.md) of that effect in Einstein gravity. For the other rules left after our wave test, that same reading has to stay zero if the spacetime they describe is real in a specific sense.
+Imagine a machine with two knobs. One makes a tiny ripple in space from the left. The other makes a ripple from the right. Every rule we tested can make either ripple alone. Turn one pattern by 45 degrees. Now a rival rule says the machine cannot even start making both ripples at once in the ordinary smooth way. [Einstein’s rule can.](metric/wavepair.md)
 
-This gives us a sharper question. Can both changes occur together in nature? We have a calculation showing what to look for. We have no experimental answer yet.
+The surprise is how much that little word **both** buys us. In the larger family of rules, we found [eight ripple settings](metric/waverigidity.md) whose first effects must be free to mix in any amounts. Only Einstein’s rule passes. This concerns the very start of a change. Big waves can still change each other.
+
+We put space, time and a particular kind of field into this puzzle. We have no proof the triangle moves create any of them. We also have no experiment showing the whole puzzle describes nature.
 
 ## Back to the marbles
 

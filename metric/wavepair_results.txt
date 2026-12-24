@@ -1,0 +1,2 @@
+405 rational rotations and amplitude pairs, time and space readings verified
+45 degrees with unit amplitudes: imaginary spatial Hessian -64, separately zero

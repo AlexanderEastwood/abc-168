@@ -1,6 +1,6 @@
 # A local test of whether a real spacetime can carry the signal
 
-Start at a point where the curvature wedge matrix is scalar and nonzero. Measure how the **imaginary part of its normalized squared spread** grows along a spatial direction. In the one-parameter family left by the [wave test](nullscore.md), a nonzero second derivative on a real vacuum solution singles out the Einstein member. This uses a spatial variation of the field instead of changing the brightness of detector modes. We give real initial data realizing the distinction.
+Start at a point where the curvature wedge matrix is scalar and nonzero. Measure how the **imaginary part of its normalized squared spread** grows along a spatial direction. In the one-parameter family left by the [wave test](nullscore.md), a nonzero second derivative of that imaginary part on a real vacuum solution singles out the Einstein member. This uses a spatial variation of the field instead of changing the brightness of detector modes. We give real Einstein initial data realizing the distinction. The [two-wave test](wavepair.md) uses waves that each competitor also admits individually.
 
 The input is the [metric reality condition of Krasnov and Mitsou, equation (5.66)](https://arxiv.org/pdf/2012.05706#page=29). Their identity expresses a restriction on evolution, beyond checking reality at one instant. Here we extract a scalar readout and an explicit local example. We do not need a general claim about how many solutions survive the reality conditions.
 
@@ -200,6 +200,6 @@ Move a parameter distance $s$ along a curve with initial tangent $v$. Let the er
  O\left(s+\frac{\delta}{s}+\frac{\delta^2}{s^2}\right).
 ```
 
-In particular $o(s)$ error in $W$ suffices for consistency. The [independent accepted pairing probes](complexloops.md#6-what-precision-costs) give $`\delta=O(h+1/(h^4\sqrt N))`$ at fixed confidence with $N$ copies per setting and path scale $h$. For fixed absolute Hessian tolerance on a bounded smooth family, use $`h=\eta s`$ with sufficiently small fixed $`\eta`$ and $`N=\lceil K s^{-10}\rceil`$ with sufficiently large fixed $K$. This is a sufficient count conditional on successful filters and the scalar-center promise. It omits the cost of locating that center and gives no optimality guarantee.
+In particular $o(s)$ error in $W$ suffices for consistency. The [independent accepted pairing probes](complexloops.md#6-what-precision-costs) give $`\delta=O(h+1/(h^4\sqrt N))`$ at fixed confidence with $N$ copies per setting and path scale $h$. For fixed absolute Hessian tolerance on a bounded smooth family, take sufficiently small $s$ and use $`h=\eta s`$ with sufficiently small fixed $`\eta`$ and $`N=\lceil K s^{-10}\rceil`$ with sufficiently large fixed $K$. This is a sufficient count conditional on successful filters and the scalar-center promise. It omits the cost of locating that center and gives no optimality guarantee.
 
 Run [the exact checks](check_metricreality.py) for the [results](metricreality_results.txt). They verify the local algebra and spatial curvature derivatives. The field identity and the existence argument supply the continuum steps.

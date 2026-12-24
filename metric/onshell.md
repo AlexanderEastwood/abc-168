@@ -166,6 +166,36 @@ One explicit parameterization takes positive constants $`d_i`$ near one with pro
 
 Differentiating the product gives trace three, $`g_*=e^{-s}u'`$ and $`w_i'=g_*-w_i`$. This supplies the claimed solution independently of inverting the gradient graph.
 
+**Independent four-dimensional check.** Use an orthonormal frame and denote proper time derivatives by $`\dot f=N^{-1}df/ds`$. Put $`x_i=1/w_i`$, $`S=\sum_i x_i`$, $`H_i=\dot l_i/l_i`$. Then $`\prod_i x_i=1`$ and
+
+```math
+ N=1/S,\qquad \dot x_i=(S-3x_i)x_i,\qquad
+ H_i=(S-x_i)/2,\qquad \sum_i H_i=S.
+```
+
+Compute the Ricci tensor directly from the diagonal metric. Its off-diagonal components vanish, and the remaining components are
+
+```math
+ R_{00}=-\sum_i(\dot H_i+H_i^2),\qquad
+ R_{ii}=\dot H_i+S H_i .
+```
+
+Compare with the trace reversal of [equation (4.65)](https://arxiv.org/pdf/2012.05706#page=17), which gives $`R_{ab}=T_{ab}/4+\eta_{ab}V`$ here. Use the shifted pre-Hamiltonian $`1+\det\psi_*`$, so $`\psi_*=-\mathrm{diag}(x_i)`$, its normalized Hamiltonian derivative is $`M=\mathrm{diag}(1/x_i)`$ and $`\Delta=1`$. In [equation (4.57)](https://arxiv.org/pdf/2012.05706#page=16) the coefficients $`(\lambda_E,\lambda_S,\lambda_B)=(0,-1,0)`$ give $`V=\sigma_2(x)`$. Write $`T_{ab}=\mathrm{tr}(M D_a\psi_* M D_b\psi_*)`$. Time differentiation is diagonal. In spatial direction $i$ the connection acts by $`i\,a_i/l_i`$ times the generator in the complementary plane. Thus $T$ is diagonal with
+
+```math
+ T_{00}=\sum_i (S-3x_i)^2,\qquad
+ T_{ii}=-2(x_j-x_k)^2.
+```
+
+Here the factor $`a_i^2/(l_i^2 x_j x_k)`$ is one. Substituting into the two independent calculations gives
+
+```math
+ R_{00}-T_{00}/4=-\sigma_2(x),\qquad
+ R_{ii}-T_{ii}/4=\sigma_2(x).
+```
+
+For unequal $`x_i`$ the real metric is not even Einstein. For example $`R_{00}+R_{ii}=\big[4(x_j-x_k)^2+6(x_i-x_j)(x_i-x_k)\big]/4`$ is strictly positive when $`x_i`$ is a strict extremum. This check uses the published effective equations only to cross-check the solution already constructed.
+
 ## 3. One expansion factor can identify the law
 
 Fix any $`s_*>0`$ and $`q=e^{-s_*}`$. Suppose two candidate laws give the same shape at $`s_*`$ from **every** nearby diagonal starting shape. Then they agree locally after normalization. In fact $`T=Z_2\circ D_1`$ satisfies $T(qz)=qT(z)$ on traceless diagonal inputs and $T'(0)=I$. Iterating gives $`T(z)=\lim_{n\to\infty}q^{-n}T(q^nz)=z`$. Thus the gradients agree on trace-three tangent directions. The values agree at $I$, so integration, rotation invariance and homogeneity prove the claim. Without normalization a common rescaling and a trace term are invisible.
