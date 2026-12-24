@@ -17,6 +17,8 @@ Each conditional test also requires that every permutation have positive probabi
 
 There is also a bound beyond the table. At $25k$ or more letters, $`k\ge1`$, every conditional mean has Frobenius norm below $100^{-k}$. Indeed split into $k$ independent segments of length at least 25. Given all their permutations, the conditional mean of the product is the product of the conditional means. Use submultiplicativity of the norm. Given just the final permutation, the answer is a convex mixture of those products.
 
+[Two arrows](arrows.md) still remember a signed area at 25 steps, even when all the records return. A second-moment test gives a different threshold.
+
 ## 1. A recurrence that keeps track of the entire permutation
 
 Use the [finite group](densehopf.md#4-a-random-walk-using-only-forward-moves) $K$ of pair matrices modulo 49 with determinant $`\pm1`$, identifying opposite signs. Its order is $m=115248$. Put
@@ -52,7 +54,7 @@ The [Python check](check_walkmix.py) verifies all the comparisons by squaring po
 
 ## 3. Regenerating the certificate
 
-The [C++17 enumerator](walkmix.cpp) is part of the computation. It lists all allowed pair matrices up to sign and checks that each of the three inverse maps permutes them. For a predecessor matrix the inverse moves on its two rows $(r,s)$ are $(r,s-2r)$, $(s-2r,r)$ and $(2r-s,r)$, respectively. The largest absolute intermediate numerator is at most $`3(15+8)(L_*+235)`$, well within signed 64-bit range. Before squaring, each matrix entry is checked to be strictly below 600 million in magnitude, so the sum of 25 squares is below $`9\cdot10^{18}`$. Run from the repository root with assertions enabled.
+The [C++17 enumerator](walkmix.cpp) is part of the computation. It lists all allowed pair matrices up to sign and checks that each of the three inverse maps permutes them. For a predecessor matrix the inverse moves on its two rows $(r,s)$ are $(r,s-2r)$, $(s-2r,r)$ and $(2r-s,r)$, respectively. The largest absolute intermediate numerator is at most $`3(15+8)(L_*+235)`$, well within signed 64-bit range. Squaring is needed only at steps 22 through 47. At those steps, before squaring, each matrix entry is checked to be strictly below 600 million in magnitude, so the sum of 25 squares is below $`9\cdot10^{18}`$. Run from the repository root with assertions enabled.
 
 ```sh
 c++ -O3 -std=c++17 metric/walkmix.cpp -o /tmp/abc168-walkmix

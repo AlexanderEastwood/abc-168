@@ -186,3 +186,18 @@ for _ in range(64):
     B=[[2*d*(int(i==j)-Q(1,3)) for j in range(3)]+[b[i]] for i in range(3)]
     assert det(B+[b+[sample()]])==-4*d*d*sum(b)**2/3
 print("Hopf mixed Hessian and exceptional coupling: 64 trials, changed determinants:",changed)
+
+# Mixed residual projections at the fixed equator.
+for r in (1,2,3):
+    for x in combinations(range(1,8),3):
+        B=[[Q(t)**(2*j) for j in range(1,r+1)] for t in x]
+        K=times(A,B)
+        gram=times(list(zip(*B)),K)
+        assert gram[0][0]==-2*sum((i*j)**2 for i,j in combinations(x,2))
+        assert det(gram)<0
+        reduced=[[2*t for t in a]+[-t for t in k] for a,k in zip(A,K)]
+        reduced.extend([[-t for t in row]+[0]*r for row in zip(*K)])
+        assert det(reduced)==2**3*det(A)*Q(-1,2)**r*det(gram)
+        u=[1,1,1]
+        assert all(dot(u,c)<0 for c in zip(*K))
+print("Mixed velocity tests at the equator: 105 exact blocks across ranks 1, 2, 3")

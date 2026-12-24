@@ -1,0 +1,5 @@
+Invariant divergence, constraint rows and curvature controls: 64 metric trials
+Spatial curvature to commutator determinant: -1440
+Rank-six Schur cancellation: 32 exact velocity blocks
+Binary Hessian and quarter-turn trials: 128
+Degree-six coefficient at vanishing gradient: 8 exact determinants

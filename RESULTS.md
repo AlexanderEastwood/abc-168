@@ -40,7 +40,11 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 [Two outer children](metric/densehopf.md) define a rational rotation assignment with dense image even on words that fix every arithmetic record. The same word gives [asymptotically independent rotations](metric/independent.md) for any finite list of distinct parents. The [finite group and moment bounds](metric/ratehopf.md) include an exact forward diameter of 13. With equal probabilities, [the 25-step calculation](metric/walkmix.md) controls the conditional mean for the root assignment. The separate C++17 program regenerates its rounding certificate.
 
+A [second-moment calculation](metric/arrows.md) gives a signed area detectable after the initial mean has nearly disappeared. The norm threshold of 0.01 holds for all permutations from step 37.
+
 ## Does gravity emerge?
+
+[Allowing rotation of the detector relative to the spatial axes](metric/noncommuting.md) gives a ten-variable Hessian test for extra exact solutions. It detects every nonzero analytic correction built from the two stated commutator invariants, including examples invisible to diagonal histories and formal perturbations.
 
 In the Ricci class, full target rotation symmetry on the Hopf four-sphere forces every nonzero analytic quadratic correction in the Einstein residual to allow a new linearized solution somewhere. [An algebraic proof](metric/riccihopf.md) covers up to six independent directions. [A test on expanding spheres](metric/blocks.md) removes the rank restriction. The statement concerns all local linearized solutions, including modes with no claim of stability.
 

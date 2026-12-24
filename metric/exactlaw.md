@@ -190,4 +190,55 @@ It follows that $H$ depends on $Y$ only through its trace $`4\Lambda+\kappa\sigm
 
 This result uses a stronger experimental requirement than agreement of every perturbation. It excludes any additional analytic history, however distant from the original ones. The theorem leaves open corrections that correlate the principal directions of the two tensors.
 
+## 6. A test that compares the axes of the two tensors
+
+Here is a complementary result that permits genuinely mixed contractions. Replace the independent conjugation assumption of section 5 by a specified list of measurements. On the round Hopf sphere require the competing scalar to be invariant under all target isometries, including reflections. Normalize $c=1$. Write
+```math
+ M=g^{-1}Q,\qquad f_j=\mathrm{tr}(M^jY),\qquad 1\le j\le r,\qquad 1\le r\le3 .
+```
+Add a real analytic scalar $U(g,q,X;f)$ to $`L_0`$ with $`U=U_f=0`$ at $f=0$. Coefficients may depend on the gradient. The $f$ variables are the only way $Y$ enters the correction.
+
+**If the Hessian $`U_{ff}`$ is nonsingular anywhere at a diagonal gradient with $v=0$, $`x_i>0`$, the law admits extra local analytic solutions.** The test of the Hessian allows arbitrary real inputs $f$. For example this detects every nonzero correction $`a(\mathrm{tr}(MY))^n`$ with constant $`a\ne0`$, $`n\ge2`$, and sums of separate powers of the first two or all three measurements with nonzero coefficients and exponents at least two. An interaction that vanishes whenever the detector has rank at most three can evade this particular test.
+
+### Freezing the latitude
+
+Use the same homogeneous setting as section 5 with $`\chi=\pi/2`$ identically. Reflection in the equator fixes this entire setting and reverses the only possible component of its equation. Thus the setting equation is automatic even for a moving metric. The original reduced Hopf Lagrangian has this reflection symmetry since its gauge term uses the ordinary norm on bivectors. The metric equations still reduce to the three logarithmic scale factors and lapse.
+
+Now the three $`x_i=e^{-z_i}`$ can be prescribed freely at launch. Take them pairwise distinct by a small perturbation. Write $B$ for the three-by-$r$ matrix with entries $`B_{ij}=x_i^{2j}`$. Then
+```math
+ f=B^\top(C+A a),\qquad C=(C_1,C_2,C_3)^\top .
+```
+The matrix $B$ has independent columns by the Vandermonde determinant and the positivity of the $`x_i`$. Consequently $f$ can be varied independently at fixed metric and rates. The symmetric matrix $`B^\top A B`$ is invertible, since $A$ has signature $(-++)$ and the first column of $B$ has strictly negative squared length
+```math
+ -2\sum_{i<j} x_i^2 x_j^2 .
+```
+Any subspace containing this vector is the orthogonal sum of that line and a positive definite space.
+
+### The auxiliary variables and the lapse
+
+At these fixed $`x_i`$ choose $`f\ne0`$ arbitrarily small with $`U_{ff}`$ invertible. Such choices exist by analyticity of the determinant and its nonzero value somewhere in the same fiber. Then $`\lambda=U_f`$ is arbitrarily small. Work in a local inversion patch in $`(z,\lambda)`$ and put $`V=\lambda\cdot f-U`$, so $`V_\lambda=f`$ at the inverse. Replace $U$ in the reduced Lagrangian by
+```math
+ \lambda\cdot B^\top(C+Aa)-V(z,\lambda).
+```
+The $`\lambda`$ equation restores the original expression, including in the lapse variation. Integrate the acceleration term by parts in proper time, writing $K=AB$. Since $K$ depends only on $z$, the added expression including the volume factor becomes
+```math
+ w(\lambda\cdot B^\top C-V)-u^\top D(wK)\lambda-wu^\top K D\lambda .
+```
+In the original Einstein term the acceleration contribution $`2w\sum_i a_i`$ integrates to $`-2w(\sum_i u_i)^2`$ up to an endpoint term. The original kinetic term is therefore $`w u^\top A u`$. The remaining original terms are independent of rates at fixed latitude.
+
+The first-order Lagrangian now has velocity Hessian, in $`(u,D\lambda)`$,
+```math
+ w\begin{pmatrix}
+ 2A+O(|\lambda|)&-K\\
+ -K^\top&0
+ \end{pmatrix}.
+```
+The estimate follows directly from the two terms linear in $`\lambda`$ that involve $u$. There are no derivatives of the inverse map in this Hessian. At $`\lambda=0`$ the Schur complement of $2A$ is $`-B^\top A B/2`$, invertible. Thus the velocity matrix is regular for sufficiently small chosen $`\lambda`$ even if the inversion patch itself excludes zero.
+
+Choose $u$ with $`u^\top K\ne0`$. The lapse equation is the zero-energy condition for this first-order action. Its row on $`D\lambda`$ is $`-wu^\top K`$, since the only term involving this velocity is bilinear in the two velocities. We may therefore satisfy the condition at launch. Local analytic ordinary differential evolution exists, preserves zero energy and remains in the inversion patch on a sufficiently short interval. The resulting history has the chosen nonzero $f$ initially and is an additional solution.
+
+This proof also works for other lists of linear residual contractions on this sector that give the same displayed form for $f$ with an invertible Gram matrix $`B^\top A B`$. Sections 5 and 6 use different assumptions. Neither covers unrestricted simultaneous tensor dependence.
+
+The [noncommuting test](noncommuting.md) addresses changes that vanish whenever the two tensors commute.
+
 Run **python3 -I -B metric/check_exactlaw.py** for [rational checks](check_exactlaw.py) and [recorded output](exactlaw_results.txt). They test the event construction, Hessian alternatives, lapse equation exceptional reduction and mixed Hessian. The exhaustive argument is the proof above. It does not guarantee that initial data for the additional histories are physically accessible.

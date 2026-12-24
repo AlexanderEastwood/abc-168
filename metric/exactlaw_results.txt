@@ -2,3 +2,4 @@ Homogeneous event data and lapse: 256 trials, regular cubic blocks: 212
 Multiaffine dual singularities: 336 and all exceptional principal blocks
 Exceptional quadratic, total derivative and isotropic Hessian: 256 trials
 Hopf mixed Hessian and exceptional coupling: 64 trials, changed determinants: 60
+Mixed velocity tests at the equator: 105 exact blocks across ranks 1, 2, 3

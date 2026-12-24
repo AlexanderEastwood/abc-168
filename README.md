@@ -71,6 +71,8 @@ A useful next test would be an independently specified physical system with the 
 
 Choose each move with probability one third, starting from the root assignment. [After 25 moves](metric/walkmix.md), even knowing the entire permutation, the average rotation matrix has Frobenius norm below 0.01 for every possible permutation. At 24 moves this fails. This measures only the average. Each individual rotation preserves all lengths and angles.
 
+[Two arrows retain a signal](metric/arrows.md) that the mean of one arrow misses. After 25 steps conditioned on a complete return, their mean projected signed area exceeds 0.022 in a particular plane. The uniform rotation average is zero. The full second moment first comes within 0.01 of its uniform value for every permutation at step 37, in the stated norm.
+
 ### Where the same matrix appears in a wave equation
 
 In [one fixed model of waves near a torus](metric/pell.md), the allowed powers and frequencies follow [the recurrence in the middle triangle move](metric/ladder.md). The third wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. The model assumes Einstein gravity and specific couplings.
