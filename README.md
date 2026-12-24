@@ -75,6 +75,13 @@ Choose each move with probability one third, starting from the root assignment. 
 
 **The [spinor sign](metric/spinlift.md) needs only eight directions.** Two operations that commute on triangles can differ by a minus sign on a spinor of the internal rotation space when their order is reversed. A phase controlled by direction modulo seven cancels that sign exactly. This is the smallest compatible summary of the 168 records for this task. It gives no reason to retain the finer direction modulo 49.
 
+Here $S=A^{-1}B$ and $D=B^{-1}C$ compare the branches using inverse moves. A tilde denotes the spinor operation alone. A hat includes the record and its controlled phase.
+
+```math
+ SD=DS,\qquad \widetilde S\widetilde D=-\widetilde D\widetilde S,\qquad
+ \widehat S\widehat D=\widehat D\widehat S .
+```
+
 ### Where the same matrix appears in a wave equation
 
 In [one fixed model of waves near a torus](metric/pell.md), the allowed powers and frequencies follow [the recurrence in the middle triangle move](metric/ladder.md). The third wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. The model assumes Einstein gravity and specific couplings.
@@ -177,6 +184,14 @@ In the specified wave, [one ray returns](metric/fold.md) just before a cloud of 
 
 Now keep track of which way the light leaves and returns using the same frame for two flashes. [Those four directions and the two frequency changes](metric/axis.md) rule out every imitation with a common parallel lightlike vector, including the one we constructed. Other geometries remain possible.
 
+For flash $i$, let $`o_i`$ and $`h_i`$ be the outgoing and received propagation directions, and let $`F_i`$ be the frequency gain. Define two rows $`D_i`$ and their matrix of dot products $M$.
+
+```math
+ D_i=o_i-F_i h_i,\qquad b_i=1-F_i,\qquad M_{ij}=D_i\cdot D_j.
+```
+
+When the rows are independent, a common parallel lightlike vector requires $`b^{\mathsf T}M^{-1}b\le 1`$. The falling clock gives a value **above one** for sufficiently late returns. The excess shrinks as the clock falls, making the ideal test increasingly sensitive to errors.
+
 ### What could a falling clock learn?
 
 In the [clock experiment](metric/crossings.md) the observer measures three numbers describing spacetime curvature. The graph follows two different models at the same curvature levels. Each white circle marks a time when all three numbers match. The orange point marks a place where one extra reading would expose the difference.
@@ -210,6 +225,8 @@ python3 verify.py
 ```
 
 The runner executes each study, compares its output with the committed results and checks both diagrams against their generators. Exact checks cover the finite actions, partitions, commutants, comparison measurement, curvature ranks and trace identity. Numerical checks include response rates, actuator amplitudes and products of moving projectors. No network, account or external data are needed.
+
+For the rotation experiments the Python tests check bounds using the saved integer tables. The [first moment](metric/walkmix.md) and [second moment](metric/arrows.md) notes include C++17 commands to regenerate the tables independently.
 
 For an independent worksheet in Maxima, start in the repository root and run
 

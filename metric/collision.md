@@ -77,7 +77,7 @@ There is a time $`s_*`$ arbitrarily close above $d-R$ with $`a<0<b`$. To see thi
 (D_R(s,0))_{kk}=\frac{W}{s}\frac{d}{ds}(s^2m_k(s)).
 ```
 
-The first moment is zero at $d-R$ and strictly negative for $`d-R<s<d`$ because the active cap has $`\omega_1>0`$ and $`s\omega_1<d`$. Hence the first derivative in this formula is negative at some arbitrarily early point of overlap. For $k=2$ the moment is $`s\fint\omega_2^2 H(|s\omega-de_1|)d\omega`$. On the cap just after contact $H$ decreases with radius and $`\partial_s|s\omega-de_1|<0`$ because $`s^2<d^2-R^2`$. Thus $`s^2m_2(s)`$ has strictly positive derivative there. Choose a single such $`s_*<d-R+\eta`$ for the whole chain, close enough that no third ball enters any measurement cone. The theorem first fixes this time and only then takes the limits of section 2.
+The first moment is zero at $d-R$ and strictly negative for $`d-R<s<d`$ because the active cap has $`\omega_1>0`$ and $`s\omega_1<d`$. Hence the first derivative in this formula is negative at some arbitrarily early point of overlap. For $k=2$ the moment is $`\frac{s}{4\pi}\int_{S^2}\omega_2^2 H(|s\omega-de_1|)d\omega`$. On the cap just after contact $H$ decreases with radius and $`\partial_s|s\omega-de_1|<0`$ because $`s^2<d^2-R^2`$. Thus $`s^2m_2(s)`$ has strictly positive derivative there. Choose a single such $`s_*<d-R+\eta`$ for the whole chain, close enough that no third ball enters any measurement cone. The theorem first fixes this time and only then takes the limits of section 2.
 
 ## 4. One midpoint reveals relative parity
 
