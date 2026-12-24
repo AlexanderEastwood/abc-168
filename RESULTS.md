@@ -2,10 +2,14 @@
 
 Start with [the experiment and its assumptions](README.md). The links below lead to individual derivations, counterexamples and checks. Each result uses the particular measurement rule and equations stated in its own note.
 
+## Can gauge interference determine geometry?
+
+* [Twenty fixed planar measurements](metric/gaugesky.md) recover all leading planar losses at an event for a smooth SU(2) field in four dimensions. If they fit a positive area metric throughout a region, that metric is Einstein. If two fields fit and differ in their mixed products throughout the region, the metric has constant nonzero sectional curvature. One joint comparison then resolves the two local choices. The metric is Riemannian. Unitary transport alone does not enforce the area condition.
+
 ## Can a light beam read out curvature?
 
-* **Choose the next direction from the data.** [Feedback](metric/skyfeedback.md) lowers the ideal count from 16 to 10. Thirteen directions give uniform linear accuracy for bounded intensity errors on an amplitude band away from zero. The last direction in the ideal two-stage experiment needs [nine menu entries](metric/skymenu.md) on the specified second meridian. Four follow-ups in the noise-controlled test can share [a pool of seven](metric/skyfeedback.md#in-degree-four-a-pool-of-seven-suffices-for-the-four-follow-ups).
-* **Estimate from raw areas.** With $r$ bounded derivatives of screen curvature, [the sharp uniform rate](metric/rawarea.md) from absolute area error $`\eta`$ is $`\eta^{r/(r+4)}`$ on the stated band. The direction lower bound in section 4 uses a weaker field assumption.
+* **Choose the next direction from the data.** [Feedback](metric/skyfeedback.md) lowers the ideal count from 16 to 10. Thirteen directions give uniform linear accuracy for bounded intensity errors on an amplitude band away from zero. The last direction in the ideal two-stage experiment needs [nine menu entries](metric/skymenu.md) on the specified second meridian and [even with the whole sky available](metric/freemenu.md), keeping the same first meridian. With a different initial layout, [twelve adaptive queries](metric/secant.md) attain the sharp square-root rate for intensity errors. Four follow-ups in the noise-controlled test can share [a pool of seven](metric/skyfeedback.md#in-degree-four-a-pool-of-seven-suffices-for-the-four-follow-ups).
+* **Estimate from raw areas.** With $r$ bounded derivatives of screen curvature, [the sharp uniform rate](metric/rawarea.md) from absolute area error $`\eta`$ is $`\eta^{r/(r+4)}`$ on the stated band. [Thirteen directions are minimal even in smooth vacuum](metric/conestrip.md) for this rate when $`r\ge2`$, with the same observation length and potentially varying neighborhood thickness.
 * **Share the controller.** [Overlapping sets of controls](metric/scanmemory.md) govern which fine directions have to be available as well as which spinor signs need correction. The limiting tensor cost can depend on whether all copies are reset together.
 * **Test a whole triangle.** [Three static clocks](metric/beamtriangle.md) can miss independent tides despite matching all link times, directions, infinitesimal beam evolution and full parallel transport. The static vacuum can even be curved when all three corner tides vanish.
 

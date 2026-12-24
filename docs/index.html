@@ -513,6 +513,40 @@ footer .muted{font-weight:400}
   #feedback .switch button,#feedback-key{font-size:.75rem}
   #feedback .feedback-counts{font-size:.72rem}
 }
+#gauge{margin-top:0;border-color:#49716e;border-bottom:0}
+#gauge summary{color:#91decd;text-wrap:balance}
+#gauge summary span,#gauge strong{color:var(--paper)}
+#gauge[open] summary:after{background:#91decd;border-color:#91decd;color:var(--ink)}
+#gauge .comm-copy{color:#d8e7e3}
+#gauge .comm-content{padding-top:.5rem}
+#gauge .comm-demo{padding:1rem 1.15rem;background:#102829;border:1px solid #49716e;border-radius:.7rem}
+#gauge .switch{background:#203f41}
+#gauge .switch button{color:#d8e7e3}
+#gauge .switch button:not(.is-active):hover{background:#315356}
+#gauge .switch button.is-active{background:#91decd;color:var(--ink);font-weight:600}
+#gauge .comm-note{color:#bfd6d1;margin-top:.72rem}
+#gauge .gauge-tilt{display:grid;grid-template-columns:minmax(78px,30%) minmax(0,1fr);align-items:center;gap:.9rem;margin-top:1rem}
+#gauge .gauge-tilt svg{width:100%;max-width:150px;justify-self:center}
+#gauge .gauge-control{display:flex;justify-content:space-between;align-items:center;margin:0 0 .2rem;color:var(--paper);font-size:.85rem}
+#gauge-angle{width:100%;display:block;min-height:32px;margin:0;accent-color:#91decd;cursor:pointer}
+#gauge-degrees{color:#91decd;font:600 .9rem var(--mono)}
+#gauge .gauge-scale{display:flex;justify-content:space-between;font:.72rem var(--mono);color:#c5deda}
+#gauge-chart{margin-top:1rem;border-block:1px solid #49716e;padding:.8rem 0 1rem}
+#gauge-title{text-align:center;color:#d8e7e3;font-size:.8rem;margin-bottom:.7rem}
+#gauge .gauge-row{display:grid;grid-template-columns:4.5em minmax(0,1fr) 4.5em;align-items:center;gap:.5rem;font:600 .86rem var(--mono);color:#91decd}
+#gauge .gauge-row+.gauge-row{margin-top:.7rem;color:#ffc2a4}
+#gauge .gauge-row b{text-align:right}
+#gauge .gauge-row i{display:block;position:relative;height:12px;background:#244548;border-radius:2px}
+#gauge .gauge-row i:after{content:'';position:absolute;left:var(--origin,50%);inset-block:-5px;border-left:1px solid var(--paper)}
+#gauge .gauge-row i span{position:absolute;height:100%;background:currentColor;border-radius:2px}
+#gauge figcaption{font-size:.83rem;color:#c5deda;text-align:center;line-height:1.5;margin-top:.8rem}
+#gauge figcaption b{display:block;color:#ffc2a4;font-size:.92rem}
+@media(max-width:760px){#gauge .comm-note{margin:0}}
+@media(max-width:430px){
+  #gauge .comm-demo{padding:.66rem .7rem .8rem}
+  #gauge .gauge-tilt{gap:.5rem}
+  #gauge .switch button,#gauge .gauge-row,#gauge .gauge-control{font-size:.75rem}
+}
 </style>
 </head>
 <body>
@@ -1026,7 +1060,7 @@ footer .muted{font-weight:400}
           </div>
           <p class="comm-note">These counts guarantee recovery up to a common phase for general vacuum curvature at one event. With noise, 13 directions guarantee error proportional to the reading error when curvature strength stays between two positive bounds. Each direction can require many readings.</p>
           <p class="comm-note">The first nine slopes run from −2 to 2 in half steps. The two polynomials differ only in the sign of <i>i</i>. The chart shows normalized intensity |<i>p</i>(<i>z</i>)|² / (1 + |<i>z</i>|²)⁴.</p>
-          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/skyfeedback.md">Why 10 and 13? ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/skymenu.md">Why nine options? ↗</a></div>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/skyfeedback.md">Why 10 and 13? ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/skymenu.md">Why nine options? ↗</a><a href="#gauge">Compare gauge fields ↓</a></div>
         </div>
         <figure class="comm-demo">
           <div class="switch feedback-pairs" role="group" aria-label="Example curvature pair">
@@ -1056,11 +1090,57 @@ footer .muted{font-weight:400}
         </figure>
       </div>
     </details>
+    <details class="wrap comm" id="gauge">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.5">
+          <ellipse cx="19" cy="17" rx="18" ry="7" transform="rotate(-37 19 17)"/>
+          <ellipse cx="19" cy="17" rx="18" ry="7" transform="rotate(37 19 17)" stroke="#ffc2a4"/>
+        </svg>
+        <span>Can two gauge fields look identical?</span>
+        <small>Compare loops</small>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Take two short steps in opposite orders and compare the paths. For a tiny loop, the leading interference loss gives a reading for its plane. <strong>In this example, two different SU(2) fields give identical squared areas in every plane.</strong></p>
+          <p>Now compare two loops in sequence, keeping the paths coherent. Tilt the second loop through 0°. When the loops share a direction, the joint test misses the difference. When they span four dimensions, the sign gives it away.</p>
+          <p class="comm-note">In oriented Euclidean unit axes, the loops use (e₀, e₁) and (cos θ e₀ + sin θ e₂, e₃). The dial shows the rotating side. Both loops have unit area after normalization. Subtracting the individual trace changes from the combined change gives leading cross coefficients −sin θ / 4 and +sin θ / 4.</p>
+          <p class="comm-note">If a smooth SU(2) field gives exact squared areas for a positive metric throughout a four-dimensional region, its Ricci curvature is proportional to the metric (the Einstein condition). If two such fields agree on every plane but differ in their cross terms throughout the region, the metric has constant nonzero sectional curvature. This Riemannian geometry describes internal transport. Deriving Lorentzian gravity remains open.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/gaugesky.md">See the gauge field proof ↗</a></div>
+        </div>
+        <figure class="comm-demo">
+          <div class="switch" role="group" aria-label="Gauge measurement">
+            <button type="button" data-gauge="single" aria-pressed="false">Separate loops</button>
+            <button type="button" data-gauge="joint" aria-pressed="true" class="is-active">Joint test</button>
+          </div>
+          <div class="gauge-tilt">
+            <svg aria-hidden="true" viewBox="0 -12 132 100" fill="none">
+              <path d="M12 67 A54 54 0 0 1 120 67 M66 13 V67 M6 67 H126" stroke="#7ba8a3" stroke-width="1.5"/>
+              <g font-size="14" font-family="serif" fill="#d8e7e3"><text x="60" y="2">e₀</text><text x="107" y="83">e₂</text><text x="9" y="83">−e₂</text></g>
+              <path id="gauge-drop" stroke="#91decd" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <line id="gauge-needle" x1="66" y1="67" x2="120" y2="67" stroke="#ffc2a4" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="66" cy="67" r="3.5" fill="#f9f4e7"/>
+              <circle id="gauge-tip" cx="120" cy="67" r="5" fill="#ffc2a4"/>
+            </svg>
+            <div>
+              <div class="gauge-control"><label for="gauge-angle">Loop tilt θ</label><output id="gauge-degrees" for="gauge-angle">90°</output></div>
+              <input type="range" id="gauge-angle" min="-90" max="90" value="90" step="1">
+              <div class="gauge-scale" aria-hidden="true"><span>−90°</span><span>0°</span><span>+90°</span></div>
+            </div>
+          </div>
+          <div id="gauge-chart">
+            <p id="gauge-title">Cross coefficient · ±0.250 scale</p>
+            <div class="gauge-row">Field +<i aria-hidden="true"><span></span></i><b>−0.250</b></div>
+            <div class="gauge-row">Field −<i aria-hidden="true"><span></span></i><b>+0.250</b></div>
+          </div>
+          <figcaption aria-live="polite" aria-atomic="true"><b id="gauge-result">Opposite signs</b><span id="gauge-why"></span></figcaption>
+        </figure>
+      </div>
+    </details>
   </section>
   <section class="wrap limits" aria-labelledby="scope">
     <h2 id="scope">What stays open</h2>
     <div>
-      <p>These are conditional mathematical results from exploratory, AI-assisted research. The 168-state candidate was known before the tests were designed. The models assume specific rotations, measurement rules and, for the gravity examples, Einstein’s field equation.</p>
+      <p>These are conditional mathematical results from exploratory, AI-assisted research. The 168-state candidate was known before the tests were designed. The models assume specific rotations and measurement rules. The vacuum spacetime tests assume Einstein’s equation. The gauge test infers an Einstein condition for a positive metric under a separate area assumption.</p>
       <p>They do not establish that nature selects 168 states or derive the Standard Model or gravity. No experimental confirmation, peer review or priority is claimed.</p>
       <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/RESULTS.md">Proofs and checks ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/paper/ABC-168.pdf">Research summary (PDF) ↗</a></div>
     </div>
@@ -1530,6 +1610,51 @@ footer .muted{font-weight:400}
     draw();
   }
   mountFeedback();
+
+  function mountGauge(){
+    const angle=byId('gauge-angle');
+    const choices=byId('gauge').querySelectorAll('[data-gauge]');
+    const rows=byId('gauge-chart').querySelectorAll('.gauge-row');
+    let joint=true;
+    function update(){
+      const degrees=Number(angle.value);
+      const label=String(degrees).replace('-', '−')+'°';
+      byId('gauge-degrees').textContent=label;
+      angle.setAttribute('aria-valuetext',label);
+      const radians=degrees*Math.PI/180;
+      const volume=Math.sin(radians);
+      const x=66+54*volume, y=67-54*Math.cos(radians);
+      byId('gauge-needle').setAttribute('x2',x);
+      byId('gauge-needle').setAttribute('y2',y);
+      byId('gauge-tip').setAttribute('cx',x);
+      byId('gauge-tip').setAttribute('cy',y);
+      byId('gauge-drop').setAttribute('d','M'+x+' '+y+' V67');
+      byId('gauge-title').textContent=joint?'Cross coefficient · ±0.250 scale':'Squared area per loop · 0 to 1';
+      byId('gauge-chart').style.setProperty('--origin',joint?'50%':'0%');
+      rows.forEach((row,i)=>{
+        const v=joint?(i===0?-volume:volume)/4:1;
+        const bar=row.querySelector('i span');
+        bar.style.left=(joint?50+Math.min(v,0)*200:0)+'%';
+        bar.style.width=(joint?Math.abs(v)*200:100)+'%';
+        row.querySelector('b').textContent=(v<0?'−':joint&&v>0?'+':'')+Math.abs(v).toFixed(3);
+      });
+      byId('gauge-result').textContent=!joint?'Identical readings':!degrees?'Both signals vanish':'Opposite signs';
+      byId('gauge-why').textContent=!joint?'Tilting leaves both areas unchanged. Try the joint test.':
+        !degrees?'The planes share one axis. Tilt away from zero to separate the fields.':
+        degrees>0?'Field + gives a negative cross term. Reverse the tilt to flip both signs.':'Field + now gives a positive cross term. The two loop areas are unchanged.';
+    }
+    for(const button of choices)button.addEventListener('click',()=>{
+      joint=button.dataset.gauge==='joint';
+      for(const item of choices){
+        item.classList.toggle('is-active',item===button);
+        item.setAttribute('aria-pressed',String(item===button));
+      }
+      update();
+    });
+    angle.addEventListener('input',update);
+    update();
+  }
+  mountGauge();
   mountScanner();
   mountExplorer();
   mountModels();
@@ -1662,7 +1787,7 @@ footer .muted{font-weight:400}
   for(const button of choices)button.addEventListener('click',()=>choose(Number(button.dataset.records)));
   choose(10);
   function reveal() {
-    if(!['#messages','#deadline','#fringes','#tides','#scanner','#feedback'].includes(location.hash))return;
+    if(!['#messages','#deadline','#fringes','#tides','#scanner','#feedback','#gauge'].includes(location.hash))return;
     const panel=byId(location.hash.slice(1));
     if(!panel.open){
       panel.open=true;
@@ -1675,6 +1800,9 @@ footer .muted{font-weight:400}
   });
   byId('scanner').querySelector('a[href="#feedback"]').addEventListener('click',()=>{
     byId('feedback').open=true;
+  });
+  byId('feedback').querySelector('a[href="#gauge"]').addEventListener('click',()=>{
+    byId('gauge').open=true;
   });
   window.addEventListener('hashchange',reveal);
   reveal();

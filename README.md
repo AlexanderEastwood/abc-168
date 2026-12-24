@@ -26,6 +26,8 @@ The first three wave pairs are $(3,2)$, $(17,12)$ and $(99,70)$. The identity he
 
 **Let the first nine beams decide where the next one goes.** Reading curvature up to phase takes [16 fixed directions or 10 with feedback](metric/skyfeedback.md). To guarantee that reconstruction error falls at least as fast as the error in the measured coefficients, [13 adaptive directions are necessary and sufficient](metric/skyfeedback.md#3-linear-accuracy-requires-extra-directions) on a fixed range of nonzero curvature amplitudes. These counts refer to the leading change in beam area over short distances. The [cost of measuring those coefficients](metric/rawarea.md) depends on how quickly curvature varies. Try the feedback experiment in the explorer.
 
+**Two fields can agree in every plane.** In the [gauge interference experiment](metric/gaugesky.md), measuring two loops separately can miss the difference. Measuring them in sequence reveals a sign. If every planar reading for a smooth SU(2) field equals a squared area for one positive metric across a region, that metric must satisfy the Einstein condition. This is a condition on the internal geometry. The area rule is an extra assumption, and the spacetime metric remains separate. Try **Can two gauge fields look identical?** in the explorer.
+
 **A pair can remember what each part forgets.** In one [two-path experiment](geometry/beam.md), neither register alone reveals which path was taken. Together they reveal it perfectly. The experiment supplies the detector coupling.
 
 **Two gravity laws can agree on every original solution.** Write $G$ for the Einstein tensor, $S$ for the original matter stress and $`L_0`$ for the original Lagrangian. One example of an alternative law is

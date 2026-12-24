@@ -1,0 +1,4 @@
+351 timelike pairs give rank 20. One mixed comparison gives rank 21.
+80 definite non-scalar triples give Bianchi map rank 12.
+40 transformed pairs match the partner formula and inferred area metric.
+Exact quaternion series recover squared norm, mixed product and signed determinant.

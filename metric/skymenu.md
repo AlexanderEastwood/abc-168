@@ -115,7 +115,7 @@ The lower bound pertains to **one fixed rotated meridian** for the final beam. I
 
 ## 4. If the last direction may be anywhere
 
-For an unrestricted off-line menu the same proof gives a narrower conclusion. **At least eight entries are necessary and nine suffice.** Whether eight unrestricted positions suffice is left open here.
+For an unrestricted off-line menu the same proof gives a narrower conclusion. **At least eight entries are necessary and nine suffice.** A [separate proof](freemenu.md) rules out eight unrestricted positions as well.
 
 To see the lower bound, fold the off-line positions into the upper half-plane. A collision at a reflected position gives a collision at the original position by conjugating both polynomials' coefficients. For a root $r=u+iv$ with $v>0$ now use $q=(1,-2u,u^2+v^2)/v$, and use the bilinear form of section 2 with $c=1$. At a sample $z=x+iy$ define
 ```math

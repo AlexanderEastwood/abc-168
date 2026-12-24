@@ -1,0 +1,4 @@
+Nonreal cross ratios: 126
+Six active evaluations, real rank tests: 84
+Four dark nodes, mixed determinants and individual real rank tests: 2016 504
+Fiber bound and sufficient number of triples: 70 42001

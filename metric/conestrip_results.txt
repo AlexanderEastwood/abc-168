@@ -1,0 +1,4 @@
+3 noncommuting trace-free profiles, exact series through degree 20
+Jacobi normalization, Wronskian, angular metric, shape operator: OK
+Affine Raychaudhuri after clearing denominators: OK
+Spacetime existence and vacuum extension rely on the proof.

@@ -1,0 +1,3 @@
+Eight-point lemma: witnesses for all 24698 sign tables
+16 exact reflection tests, each covering all eight positions
+At most 12 values per position across 2,048 intensity evaluations

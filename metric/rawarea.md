@@ -6,7 +6,7 @@ The [feedback theorem](skyfeedback.md) treats the leading area coefficient as on
 ```math
  \boxed{\eta^{r/(r+4)}}.
 ```
-Even recording the entire area curve in every direction cannot improve this rate in general. A separate lower bound in section 4 explains when twelve directions are insufficient under a weaker field assumption.
+Even recording the entire area curve in every direction cannot improve this rate in general. A separate lower bound in section 4 explains when twelve directions are insufficient under a weaker field assumption. The [vacuum extension](conestrip.md) proves the same obstruction for metrics vacuum on an open neighborhood of the observed cone.
 
 ## 1. Observations and hypotheses
 
@@ -80,6 +80,6 @@ At each queried ray the two component screen matrices are Frobenius-orthogonal b
 
 The estimates in section 3 apply to these symmetric matrix pulses since the cancellation uses only the scalar moments. The first variation of $J$ is $O(h^{r+2})$ uniformly and the nonlinear remainder is $O(h^{2r+3})$. Thus determinants change by at most $O(h^{2r+3})$ throughout. Choosing $h$ a sufficiently small multiple of $`\eta^{1/(2r+3)}`$ gives the same allowed replies for both metrics. This proves the obstruction.
 
-This last argument makes no assertion of full vacuum on a common fixed neighborhood. The [characteristic theorem](nullsky.md#6-any-four-rays-in-a-one-sided-vacuum) is local. Its separate application to each narrowing pulse would not alone establish a uniform vacuum radius. Section 3 needs no such theorem because the plane waves are explicit on an open slab.
+This last argument makes no assertion of full vacuum on a common fixed neighborhood. The [extension](conestrip.md) holds the affine length fixed and allows the open neighborhood to vary. The [characteristic theorem](nullsky.md#6-any-four-rays-in-a-one-sided-vacuum) is local. Its separate application to each narrowing pulse would not alone establish a uniform vacuum radius. Section 3 needs no such theorem because the plane waves are explicit on an open slab.
 
 Run **python3 -I -B metric/check_rawarea.py** for [algebra checks](check_rawarea.py) and [results](rawarea_results.txt). The rate estimates rest on the proof. No experimental or priority claim is made.
