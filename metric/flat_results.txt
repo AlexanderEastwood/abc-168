@@ -1,0 +1,5 @@
+Rational sphere, antipodal and interior comparisons: 256 pairs in R^5
+Residual angular comparison checked at 1536 numerical parameter pairs
+Antipodal polygon bound tested for half-polygons with 2 to 64 sides
+Crossing fractions and squared shortfall comparison: 47 rational quadrilaterals
+Discrete comparison sequence and control profile: 360 exact rational recurrences

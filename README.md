@@ -108,6 +108,10 @@ Suppose we encode records as pure quantum states and allow different labels to o
 
 If the auxiliary system [can move independently of the record](metric/approx.md), the same signs can be corrected in four dimensions for this example. That system has no obligation to follow the 512 labels. This distinction matters when interpreting any proposed minimum.
 
+### Can sharing costs reveal the shape of a detector?
+
+Imagine turning three sensors together and measuring the cost of sharing one bit. In the [calibrated spectral model](metric/flat.md), average the cost over all orientations. If it reaches half the triangle’s straight-line perimeter in calibrated units, [one triangle fixes the cost between every pair of settings](metric/costsphere.md#what-a-single-rotating-triangle-can-certify-without-pair-symmetry). The settings then bound a flat five-dimensional ball in the space of information costs. A lower reading can stay constant while individual distances change. The result describes the detector. It leaves the dynamics of spacetime open.
+
 ### Where the same matrix appears in a wave equation
 
 In [one fixed model of waves near a torus](metric/pell.md), the allowed powers and frequencies follow [the recurrence in the middle triangle move](metric/ladder.md). The third wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. The model assumes Einstein gravity and specific couplings.

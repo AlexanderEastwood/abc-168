@@ -155,6 +155,8 @@ CASES = (
     ('metric/check_qproj.py', 'qproj_results.txt'),
     ('metric/check_decode.py', 'decode_results.txt'),
     ('metric/check_approx.py', 'approx_results.txt'),
+    ('metric/check_flat.py', 'flat_results.txt'),
+    ('metric/check_costsphere.py', 'costsphere_results.txt'),
     ('metric/check_cutoff.py', 'cutoff_results.txt'),
     ('metric/check_fold.py', 'fold_results.txt'),
     ('metric/check_flash.py', 'flash_results.txt'),

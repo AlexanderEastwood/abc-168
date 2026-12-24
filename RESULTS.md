@@ -52,6 +52,8 @@ A [second-moment calculation](metric/arrows.md) gives a signed area detectable a
 
 [Reading the label](metric/decode.md) separates confident guesses from conclusive measurements. [Free auxiliary systems](metric/approx.md) have a separate exact dimension formula and quantitative error bounds for imperfect interferometer tests.
 
+[Calibrated detector distances](metric/flat.md) have a sharp chord bound under the stated rotation symmetry. Equality at any nonzero angle forces a flat ball. [Rotating one triangle](metric/costsphere.md) gives an average test even without assuming pair symmetry. In the flat model, ten triple costs recover the ten distances among five settings. Testing all groups of seven suffices to check consistency on a four-sphere, even with an unknown radius.
+
 ## Does gravity emerge?
 
 [Allowing rotation of the detector relative to the spatial axes](metric/noncommuting.md) gives a ten-variable Hessian test for extra exact solutions. It detects every nonzero analytic correction built from the two stated commutator invariants, including examples invisible to diagonal histories and formal perturbations.

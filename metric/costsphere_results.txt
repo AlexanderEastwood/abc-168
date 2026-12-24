@@ -1,0 +1,7 @@
+One-reading bound: 2240 triples with calibration parameters, including equality.
+Five stations: both inverses on 10 basis vectors each, sharp error factor 14/3.
+Four stations: equal readings, unequal distances, both sphere Gram matrices positive.
+Equal distances: six fit a unit four-sphere, seven require affine dimension six.
+Five-anchor reflection: unique unit candidate on 16 test vectors.
+Orientation +1: first pair 31/20, sharing cost 9/4.
+Orientation -1: first pair 29/20, sharing cost 9/4.
