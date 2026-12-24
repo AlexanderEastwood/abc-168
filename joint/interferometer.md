@@ -23,6 +23,8 @@ These operations can entangle the orientation, the record and the flags. A neutr
 
 For a finite experiment the continuous register is convenient but optional. After $m$ steps only functions polynomial in entries of $R,\bar R$ of degrees at most $m$ in each are reached. These lie in a finite-dimensional left-invariant span. At each step the specified unitary on inputs of degree at most $m-1$ maps isometrically into the degree-$m$ span. It extends there to a commuting unitary by completing the complementary spaces representation by representation. This construction uses a separate programmed step for each clock value.
 
+For an extension with kinetic energy, the [rotor experiment](rotor.md) derives the fastest possible alignment with a moving reference. The [memory calculation](storage.md) shows which superpositions survive when only the rotor remains accessible.
+
 ## Two noncommuting cycles
 
 Here we assume access to large motions beyond the local assumption of the [loop calculation](README.md). Keep $e_5$ fixed. Move the other coarse unit vector $n$ along three quarter great circles

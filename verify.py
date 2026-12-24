@@ -19,6 +19,8 @@ CASES = (
     ('reference/check_reference.py', 'results.txt'),
     ('gauge/check_gauge.py', 'results.txt'),
     ('joint/check_joint.py', 'results.txt'),
+    ('joint/check_rotor.py', 'rotor_results.txt'),
+    ('joint/check_storage.py', 'storage_results.txt'),
     ('geometry/check_geometry.py', 'results.txt'),
     ('geometry/check_local.py', 'local_results.txt'),
     ('geometry/check_plane.py', 'plane_results.txt'),

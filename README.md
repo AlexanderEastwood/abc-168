@@ -49,6 +49,8 @@ Two detector histories can agree on the field, its slope and the vacuum gauge eq
 | [Moving frames](gauge/README.md) | Comparing complete frames alone gives trivial closed loops. Projecting onto moving subspaces can give rotations whose order matters. | A physical rule for transport. |
 | [A joint space with two coarse and three fine states](joint/README.md) | Closed cycles generate the group below. An explicit curvature constraint rules out general independent gauge fields. | A dual detector, a symmetry-preserving sector, freely variable settings with nonzero first-order mixing, and frequent two-outcome measurements. |
 | [A detector that remembers the order of two changes](joint/interferometer.md) | The two paths can become perfectly distinguishable even with a finite number of steps. In the ideal limit neither half of the detector pair alone can tell them apart. | A programmed sequence, a conjugate reference and coherent record keeping. |
+| [An orientation with quantum kinetic energy](joint/rotor.md) | A three-level system can line up with the reference every time. A passive classical reference driving unitary rotations gives one hit in three. A sharp speed limit bounds the difference at short times. | A kinetic gap, an entangled pair and controlled interactions with just one member. |
+| [Losing part of the detector](joint/storage.md) | The rotor alone can store eight quantum amplitudes. Together with either member of the pair it retains all nine. Three fixed directions suffice for full control in this model. | Access to the reference as a quantum memory and a choice of timed couplings. |
 
 The paired rotations produced by the moving two-band measurement form
 
