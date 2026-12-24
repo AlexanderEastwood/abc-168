@@ -1,0 +1,9 @@
+Local area, torsion and normal field tests passed
+Direct Christoffel-to-Ricci checks: 69
+Period 5: 3 labelled, 2 with relabelling
+Period 7: 1 labelled, 1 with relabelling
+Period 49: 1 labelled, 1 with relabelling
+Period 65: 9 labelled, 5 with relabelling
+Period 15625: 13 labelled, 7 with relabelling
+Spin signs, connection rotation and class counts: 303 periods
+PASS
