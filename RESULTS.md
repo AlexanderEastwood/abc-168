@@ -80,6 +80,8 @@ On the primitive square at the central coupling [one boost minimizes every power
 
 The [leading precision constant](metric/condition.md) resolves tied powers. [Varying the couplings](metric/coupling.md) can switch the best design when a third mode is added. The [covering degree](metric/degree.md) also matters. Eight sheets first allow powers one and two together.
 
+[Focusing events](metric/focus.md) accumulate geometrically on tuned clock trajectories. Their spacing, the peaks between events, the tidal trace and the gyroscope drift obey a common relation. The error bound for nearby trajectories uses finite angle offsets.
+
 [A shared node](metric/barrier.md) forces a finite end in at least one direction with arbitrary signed, even infinite, Pell mixtures on the full chart. Independent fair signs on an infinite tail give two finite ends almost surely. [One adjustment of the launch angle](metric/stability.md) preserves a singular fall under small profile changes near finite mixtures with all slopes negative. Missing the angle gives a power law for the tidal trace at departure.
 
 [Two tidal limits](metric/stretch.md) give the mean and second moment of a distribution on the allowed modes when they share a node with all slopes negative. Its variance detects mixtures. A neighboring launch has a growing infinitesimal separation with an explicit exponent in the fixed model.
@@ -93,6 +95,8 @@ The [joint limit for covering degree and duration](metric/joint_budget.md) quant
 [A ring of 49](metric/orbit49.md) resolves a phase ambiguity at proper-time order 138 when the first two modes are present and the third is unknown. The full mean recovers every smooth profile in the family. The first three modes require Taylor order 831 in the worst case, even with unknown higher modes. The [two-mode error law](metric/noise49.md) has exponent 1/49.
 
 [A prepared moving reference](metric/device.md) changes the optimal accuracy of smooth cyclically invariant instruments. The bound depends on where the error enters. A continuous readout with a corner at zero evades the smooth limit.
+
+[One bit of feedback](metric/binary.md) saves a sample with no loss in the optimal error powers at seven stations. Two modes require three adaptive readings and three modes require four. For two modes a continuous rule for the final time can fail even on exact data.
 
 [Four fixed readings or three adaptive ones](metric/few.md) are optimal for the first two modes at seven stations with exact data. The four evenly spaced readings retain the error orders of the full history. Adding the third mode raises the fixed count to five.
 

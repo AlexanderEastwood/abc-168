@@ -6,6 +6,8 @@ A normal launch in the [negative-slope direction](escape.md#3-the-observer-launc
 
 There is also a consequence for clocks missing that angle. A known exponent controls how fast tidal forces grow as the launch angle approaches the tuned value. We give two-sided estimates at departure. We leave open the ultimate fate of a clock after it leaves the neighborhood, including whether it ever returns.
 
+For the focusing times and gyroscope drift on these trajectories see [the conjugate-point calculation](focus.md).
+
 ## 1. Experiment and estimates
 
 Work in the [fixed Pell model](pell.md#2-one-fixed-model-with-unbounded-orders) with $\alpha=1$, a fixed finite set of positive modes and no harmonic term in the metric. Use the full continuation of the profiles as in [the finite fall](escape.md), including the same qualifications concerning causality and the supplied gravitational dynamics. The starting profile is nonzero. Its occupied modes all vanish at $Y=0$ with negative slopes. The reference clock is the normal launch at that node.

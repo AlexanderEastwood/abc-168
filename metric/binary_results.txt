@@ -1,0 +1,13 @@
+Basic coefficients A,B,C,E mod 3137 = 1880 1741 3031 2612
+Modes 2
+Symmetric kernel K entries mod 3137 = 823 1178 2042
+No common imaginary zero at time 3 rank 14/14
+No common imaginary zero at time 4 rank 14/14
+same real directions rank 18/18, nonreal directions rank 196/196
+paired real directions rank 18/18, nonreal directions rank 196/196
+Modes 3
+Symmetric kernel K entries mod 3137 = 1696 2921 874
+No common imaginary zero at time 4 rank 14/14
+No common imaginary zero at time 5 rank 14/14
+same real directions rank 18/18, nonreal directions rank 196/196
+paired real directions rank 18/18, nonreal directions rank 196/196

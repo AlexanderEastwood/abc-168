@@ -1,0 +1,7 @@
+Fixed-point jets: 72 characteristic evaluations: 504
+q=3 ratio in (14630,14631)/100000, log-count coefficient in (44741,44742)/100000
+q=17 ratio in (43507,43508)/100000, log-count coefficient in (36468,36469)/100000
+q=99 ratio in (70571,70572)/100000, log-count coefficient in (33664,33665)/100000
+q=577 ratio in (86530,86531)/100000, log-count coefficient in (32575,32576)/100000
+q=3363 ratio in (94181,94182)/100000, log-count coefficient in (32136,32137)/100000
+Angular error balance and gyroscope consistency identities passed

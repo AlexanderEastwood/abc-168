@@ -8,7 +8,7 @@ In the fixed Pell model a neighboring launch also has a growing infinitesimal se
 
 ## 1. Two readings
 
-Use only the normal launch at a shared node $Y=0$ where **all occupied slopes are negative**, with finitely many modes, arbitrary allowed boost $\alpha>0$, known metric normalization and $B=0$. Keep the notation of [the launch calculation](escape.md#3-the-observer-launched-from-the-central-torus).
+Use only the normal launch at a shared node $Y=0$ where **all occupied slopes are negative**, with finitely many modes, a fixed known boost $\alpha>0$, known metric normalization and $B=0$. Allowed weights are the integers $q\ge2$ with $\alpha q>1$ whose frequencies $k_q=\sqrt{\alpha^2 q^2-1}$ fit the given periodic quotient. Keep the notation of [the launch calculation](escape.md#3-the-observer-launched-from-the-central-torus).
 $$
  a=\alpha^2,\quad j_q=-\alpha f'_q(0)s^q,\quad
  j=\sum j_q,\quad m=\sum qj_q,\quad n_2=\sum q^2j_q .

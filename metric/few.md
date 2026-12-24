@@ -4,6 +4,8 @@ Take seven stations and keep their **mean** stretch and shear at each chosen tim
 
 For sufficiently short durations **four fixed times suffice and every fixed choice of three fails**, even with perfect readings. Sampling at $T/4,T/2,3T/4,T$ also achieves the [sharp error law](mean_noise.md), up to constants. The price of averaging remains severe. An error of order $T^{117}$ can still hide a fixed change of phase.
 
+For sharp adaptive counts and bounded readout errors see [one timing decision](binary.md).
+
 ## 1. Result and scope
 
 Use the [same experiment, disks and error metric](mean_noise.md#1-experiment-and-result). Each sample is one complex mean. Times are fixed before the data arrive. We allow any known finite subset of the ladder. Let $s$ count its neutral modes and $h$ its charged modes, as defined for $L=3,5,7$ stations in the [ring calculation](ring.md). Suppose $h\ge 1$.

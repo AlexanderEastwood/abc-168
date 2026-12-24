@@ -54,7 +54,7 @@ For the seven-station average, **halving the worst-case error scale can cost a f
 
 With [49 observers](metric/orbit49.md), the average loses 20 of every 21 modes at linear order. Exact nonlinear data still determine the whole wave up to shifting the stations, even with infinitely many modes and arbitrary gaps.
 
-For the first two wave modes at seven stations, [four evenly spaced snapshots suffice](metric/few.md). Every fixed list of three fails. With perfect data, **three suffice if the third time is chosen after seeing the first two readings**.
+For the first two wave modes at seven stations, [four evenly spaced snapshots suffice](metric/few.md). Every fixed list of three fails. [One timing decision](metric/binary.md) saves a reading even with bounded noise. Read at one quarter and one half of the interval, then choose between three quarters and the end.
 
 With just the first two modes allowed, the [optimal error scales](metric/noise49.md) for 49 stations depend on the 49th root of the error in the mean. Even a perfect inverse can be a poor instrument.
 
@@ -98,6 +98,8 @@ See [the geometry guide](RESULTS.md#can-a-changing-geometry-lift-the-curvature-r
 A wave at label 17 and a mixture of labels 3 and 99 can give the same leading divergence in the tidal trace. With negative slopes at a common zero, [one more tidal component](metric/stretch.md) distinguishes every pure wave from every mixture in this class. Both readings are ideal limits.
 
 **Can the other modes cancel the danger?** If all waves share a zero, [the clock launched there has a finite past or future](metric/barrier.md) in every nonzero global Pell wave, even with infinitely many modes. Arbitrarily many derivatives at launch can agree while future lifetimes differ. Near a finite mixture with all slopes negative, [adjusting one launch angle](metric/stability.md) keeps the singular fall even when the shared zero disappears.
+
+On the tuned fall, [a tiny cloud repeatedly focuses in one direction](metric/focus.md). The time gaps shrink geometrically. For the lowest pure wave, each late gap is about 14.63% of the previous one. The calculation uses infinitesimal separations, and the clocks must resolve increasingly short intervals.
 
 ### What could a falling clock learn?
 
