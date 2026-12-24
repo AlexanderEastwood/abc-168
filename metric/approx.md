@@ -11,7 +11,7 @@ A request applies one of $A,S,D$ on every slot of a specified subset. The group 
 
 For comparison, in the deterministic model each retained direction contributes a single outer product $vv^T$ with $v$ the incidence column of its slot. The [overlap result for summaries](overlap.md) minimizes the number $k$ of available columns needed to sum to $M$, giving $8^k$ labels. Always $`r\le k`$ by matrix rank. A third option is a [pure label that updates with each record](qproj.md). The minima address different experiments. The free system need only supply the cancelling operators.
 
-There are quantitative versions using only the requested rows. Section 2 gives a sharp error cost under a one-sided exactness condition. Section 3 lets every tested relation have error and gives sufficient thresholds. Section 4 gives a sharp threshold for one pair. Assume $r>0$ for these tests.
+There are quantitative versions using only the requested rows. Section 2 gives an error bound under a one-sided exactness condition, sharp when the chosen minor is the identity. Section 3 lets every tested relation have error and gives sufficient thresholds. Section 4 gives a sharp threshold for one pair. Assume $r>0$ for these tests.
 
 ## 1. The exact problem
 

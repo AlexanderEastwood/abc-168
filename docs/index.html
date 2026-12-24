@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fbfaf5">
+  <meta name="description" content="Explore the ABC-168 research notes through right triangles, quantum memory, measurement and two returning light rays.">
+  <title>ABC-168 · From triangles to measurement</title>
+  <style>
+:root{
+  --paper:#fbfaf5;
+  --ink:#142f31;
+  --muted:#506968;
+  --teal:#08796e;
+  --deep:#075e55;
+  --fog:#e7f2ec;
+  --orange:#cd4b24;
+  --line:#cfdbd5;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:"Avenir Next","Segoe UI",Arial,sans-serif;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+  color-scheme:light;
+  font:17px/1.58 var(--sans);
+  color:var(--ink);
+  background:var(--paper);
+  font-synthesis:none;
+  -webkit-font-smoothing:antialiased;
+  scroll-behavior:smooth;
+}
+*{box-sizing:border-box}
+::selection{background:#f8c8aa;color:#122d2b}
+body,h1,h2,h3,p,figure{margin:0}
+button,summary,a{touch-action:manipulation}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:none;padding:0;text-align:inherit}
+button:disabled{cursor:default;opacity:.43}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:5px}
+a{color:var(--deep);text-decoration-thickness:1px;text-underline-offset:.25em}
+a:hover{color:#a63718}
+em,var{font-family:var(--serif);font-style:italic}
+em{color:var(--teal)}
+strong,b{font-weight:600}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.051em;text-wrap:balance}
+h2{font-size:clamp(2.45rem,4.2vw,3.35rem);line-height:1.07}
+p{max-width:65ch}
+p+p{margin-top:1em}
+svg{display:block}
+.wrap{width:min(1180px,89%);margin-inline:auto}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{display:block;padding:.9rem 6%}
+.muted{color:var(--muted)}
+header{border-bottom:1px solid var(--line)}
+.mast,.brand,nav,.repo,.history,.choose,.direction-row,.triple,.refs,footer .wrap,.plate figcaption,.eyebrow,.flash figcaption{display:flex;align-items:center}
+.mast{height:82px;justify-content:space-between;gap:1rem}
+.mast a,footer a{text-decoration:none;color:var(--ink)}
+.mast a:hover,footer a:hover{color:var(--teal)}
+.brand{font:600 1.22rem/1 var(--sans);letter-spacing:-.044em}
+.brand svg{width:36px;margin-right:.6rem}
+.brand span{color:var(--teal)}
+nav{gap:clamp(1.15rem,3vw,2.6rem)}
+nav a,.repo,footer{font-size:.81rem;font-weight:500}
+nav a{padding:.6rem 0;position:relative}
+nav a:after{content:"";position:absolute;bottom:.33rem;left:0;right:0;height:1.5px;background:var(--teal);transform:scaleX(0);transform-origin:left;transition:transform .2s}
+nav a:hover:after{transform:scaleX(1)}
+.repo{gap:.4rem;font-weight:600}
+.repo span{font-size:1.08rem;color:var(--teal)}
+.hero,.chapter,.context,.limits{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);align-items:center;column-gap:clamp(2.6rem,6.8vw,6.25rem)}
+.hero{padding-block:clamp(3.5rem,5.3vw,5rem);align-items:center}
+.eyebrow,.tiny,.plate figcaption>span:first-child,.count,.prep-label{font:500 .68rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.11em}
+.eyebrow{gap:.85rem;color:var(--deep);margin-bottom:1.25rem}
+.eyebrow span{color:var(--orange);display:inline-flex;align-items:center;gap:.85rem;font-weight:700}
+.eyebrow span:after{content:"";width:2.4rem;height:1px;background:currentColor;opacity:.65}
+h1{font-size:clamp(3.2rem,5.65vw,4.75rem);line-height:1.025;margin:0 -.04em;white-space:nowrap}
+.standfirst,.copy p,.limits p,.context p{color:#324c4e}
+.standfirst{margin-top:1.3rem;max-width:47ch;font-size:1.045rem;line-height:1.59}
+.choose{justify-content:space-between;margin-top:1.9rem;margin-bottom:.7rem}
+.choose strong{font-size:.86rem}
+.count{letter-spacing:.07em;color:var(--muted)}
+.count b{color:var(--ink)}
+.branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.68rem}
+.branches button{border:1px solid #95b7ad;background:#fffef9;border-radius:.45rem;min-height:92px;display:flex;flex-direction:column;justify-content:space-between;gap:.55rem;padding:.69rem .9rem .75rem;transition:transform .18s}
+.branches button span{display:flex;align-items:center;width:100%;justify-content:space-between;font:400 1.85rem/1.15 var(--serif)}
+.branches svg{width:21px;fill:none;stroke:var(--teal);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.branches small{font:500 clamp(.61rem,.98vw,.78rem)/1.32 var(--mono);color:var(--deep);overflow-wrap:anywhere}
+.branches button:not(:disabled):hover,.branches button:not(:disabled):focus-visible{background:var(--deep);color:white;border-color:var(--deep);transform:translateY(-2px)}
+.branches button:not(:disabled):is(:hover,:focus-visible) small{color:#e1faf3}
+.branches button:not(:disabled):is(:hover,:focus-visible) svg{stroke:#b4eadf}
+.branches button:not(:disabled):active{transform:translateY(1px)}
+.history{gap:.95rem;min-height:2.5rem;margin-top:.25rem;color:var(--muted)}
+.history>div{flex:1;min-width:0;line-height:1.3;overflow-wrap:anywhere}
+.history .tiny{margin-right:.38rem}
+#path{font:500 .75rem var(--mono);color:var(--ink)}
+.history button{display:flex;align-items:center;gap:.26rem;min-height:43px;font-size:.77rem;font-weight:500}
+.history button:not(:disabled):hover{color:var(--teal)}
+.history svg{width:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.plate{position:relative;overflow:hidden;background-color:#e9f3ee;border:1px solid #c4d9d1;border-radius:.7rem;isolation:isolate}
+.plate:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(90deg,#0578700b 1px,transparent 1px),linear-gradient(#0578700b 1px,transparent 1px);background-size:22px 22px;background-position:50% 54%}
+.plate figcaption{justify-content:space-between;gap:.3rem;padding:1.27rem 1.5rem 0;line-height:1}
+.plate figcaption>span:first-child{color:var(--deep);display:flex;gap:.48rem;align-items:center}
+.dot{display:inline-block;width:7px;height:7px;flex:none;border-radius:50%;background:var(--orange)}
+.formula{font:italic 1.12rem var(--serif);color:var(--teal)}
+#triangle-svg{width:100%;height:auto;overflow:visible}
+.svg-side{font:600 16px var(--mono);fill:var(--ink);paint-order:stroke;stroke:#e9f3ee;stroke-width:5px;stroke-linejoin:round}
+#leg-z{fill:#a33917}
+.readout{background:#fffefa;border-top:1px solid #c4d9d1;padding:.95rem 1.5rem 1.24rem}
+.triple{gap:.56rem;flex-wrap:wrap;justify-content:space-between;line-height:1.35;padding:.12rem 0 .9rem;border-bottom:1px solid var(--line)}
+.triple .tiny{color:var(--muted)}
+.triple>div{display:flex;align-items:baseline;gap:.5rem;min-width:0;max-width:100%}
+.digits{font:500 1.06rem var(--mono);letter-spacing:-.035em;overflow-wrap:anywhere}
+.direction-row{justify-content:space-between;gap:.85rem;padding-top:1rem;flex-wrap:wrap}
+.direction-row>span{font-size:.83rem;font-weight:600}
+#direction{font:600 .85rem var(--mono);color:#ae3919;display:inline-block;margin-left:.35rem;cursor:help}
+.direction-row .muted{font-size:.74rem;font-weight:400}
+#directions{display:flex;align-items:center;gap:clamp(.23rem,.45vw,.45rem);justify-content:space-between}
+#directions span{display:grid;place-items:center;aspect-ratio:1;width:clamp(1.56rem,2.5vw,2.04rem);background:var(--fog);color:var(--deep);border-radius:50%;font:500 .84rem var(--mono);transition:box-shadow .14s}
+#directions span:last-child{font:1.22rem var(--serif)}
+#directions .is-active{color:white;background:#b9451d;box-shadow:0 0 0 3px #fae4d6}
+.context,.limits{grid-template-columns:minmax(0,.66fr) minmax(0,1.34fr);align-items:start;padding-block:2.45rem 2.8rem;border-top:1px solid var(--line)}
+.context h2,.limits h2{font-size:2.05rem;letter-spacing:-.035em}
+.equation{color:var(--muted);font:400 1.6rem/1.4 var(--serif);margin-top:.5rem}
+.equation span{color:var(--teal)}
+.equation strong{font-weight:400;color:var(--ink)}
+.context p,.limits p{font-size:.98rem}
+summary{color:var(--deep);cursor:pointer;font-weight:600;font-size:.82rem;width:fit-content;margin-top:.72rem;padding-block:.18rem}
+summary:hover{text-decoration:underline;text-underline-offset:.25em}
+.rules{padding:1.2rem;margin-top:.6rem;background:var(--fog);border-radius:.4rem}
+.rules div{font:500 .85rem/1.85 var(--mono);padding-block:.7rem}
+.rules b{color:var(--deep)}
+.rules b+b{margin-left:.55rem}
+.rules p{font-size:.88rem}
+.chapter{padding-block:clamp(4rem,7vw,6.6rem);border-top:1px solid var(--line)}
+.copy h2{margin-bottom:1.15rem}
+.copy p{line-height:1.65;max-width:48ch}
+.copy strong{color:var(--ink)}
+.refs{flex-wrap:wrap;gap:.45rem 1.25rem;margin-top:1.4rem;font-size:.825rem;font-weight:600}
+.instrument{border:1px solid #cbdad3;background:#fffefa;border-radius:.7rem;padding:1.5rem;min-width:0}
+.switch{display:grid;grid-template-columns:repeat(3,1fr);gap:.2rem;background:#edf2ee;padding:.25rem;border-radius:.48rem}
+.switch button{text-align:center;padding:.45rem .3rem;min-height:42px;font-weight:500;font-size:.82rem;border:1px solid transparent;border-radius:.34rem;transition:background .2s,color .2s}
+.switch button:not(.is-active):hover{color:var(--deep);background:#d8e8e0}
+.switch button.is-active{background:var(--deep);color:white}
+.viz{max-width:460px;margin:1rem auto}
+.viz svg{width:100%;height:auto;display:block}
+.metric-grid{display:grid;grid-template-columns:1fr 1fr;text-align:center;align-items:start;border-block:1px solid var(--line);padding-block:1rem}
+.metric-grid>div{display:grid;gap:.03rem;min-width:0;padding-inline:.28rem}
+.metric-grid>div+div{border-left:1px solid var(--line)}
+.metric-grid span,.metric-grid small{font-size:.79rem;color:var(--muted)}
+.metric-grid strong{font:400 2.8rem/1.12 var(--serif);font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.046em;color:var(--teal)}
+.metric-grid>div+div strong{color:#b3401c}
+.metric-grid small{font-family:var(--mono)}
+.metric-grid b{font-weight:400}
+.caption{margin-top:1.2rem}
+.caption h3{font-size:1.03rem;font-weight:600;line-height:1.32;margin-bottom:.3rem}
+.caption p{font-size:.9rem;color:var(--muted);line-height:1.55}
+.math{font:.78rem/1.5 var(--mono);color:var(--deep);margin-top:.6rem;overflow-wrap:anywhere}
+.prep-label{font-size:.7rem;letter-spacing:.075em;text-align:center;color:var(--muted);margin-bottom:.85rem}
+.probability .metric-grid{border:none;padding-block:1.4rem 0}
+.probability .metric-grid strong{font-size:clamp(1.65rem,3.1vw,2.47rem)}
+.probability .caption{border-top:1px solid var(--line);padding-top:1rem}
+#gravity{background:var(--ink);color:#fffdf5}
+#gravity .chapter{border:none}
+#gravity :is(p,figcaption){color:#d8e7e3}
+#gravity :is(em,a,.eyebrow){color:#91decd}
+#gravity a:hover{color:white}
+#gravity .eyebrow span{color:#ffa17e}
+.flash svg{width:100%;height:auto}
+.flash figcaption{gap:.6rem;font:normal .74rem/1.5 var(--mono);margin-top:1.1rem;justify-content:center;text-align:center}
+.flash .dot{background:#ffa17e}
+.limits{border:none;padding-block:4.5rem}
+footer{border-top:1px solid var(--line)}
+footer .wrap{justify-content:space-between;gap:1rem;padding-block:1.65rem}
+footer .muted{font-weight:400}
+@media(max-width:1080px){
+  .wrap{width:92%}
+  .hero,.chapter{column-gap:4vw}
+  .direction-row{gap:.65rem}
+  #directions span{width:clamp(1.5rem,2.72vw,1.8rem)}
+  .instrument,.readout{padding:1.15rem}
+  .branches button{padding-inline:.65rem}
+  .triple{gap:.42rem}
+  .digits{font-size:.93rem}
+  .standfirst,.copy p{font-size:.974rem}
+}
+@media(max-width:900px){
+  .hero,.chapter{grid-template-columns:1fr 1fr}
+  h1{font-size:5.8vw}
+  .branches{gap:.4rem}
+  .branches button{padding:.48rem;min-height:82px}
+  .branches small{font-size:.64rem}
+  .branches svg{width:17px}
+  .plate figcaption{padding:1rem 1rem 0}
+  .direction-row{display:grid;grid-template-columns:1fr}
+  #directions span{width:min(3.6vw,2rem)}
+
+  .switch button{font-size:.74rem}
+  .context,.limits{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)}
+  .instrument{padding:.9rem}
+  .metric-grid span{font-size:.72rem}
+}
+@media(max-width:760px){
+  .wrap{width:min(90%,560px)}
+  .mast{flex-wrap:wrap;height:auto;padding-top:.85rem;gap:.45rem}
+  .brand{font-size:1.12rem}
+  .brand svg{width:30px}
+  nav{order:3;width:100%;justify-content:space-between;gap:0}
+  nav a{font-size:.765rem}
+  .hero,.chapter,.context,.limits{grid-template-columns:minmax(0,1fr);row-gap:1.55rem}
+  .hero{padding-block:1.72rem 2.25rem;row-gap:.75rem}
+  h1{font-size:clamp(2.35rem,11.45vw,4rem)}
+  .eyebrow{margin-bottom:.85rem}
+  .standfirst{margin-top:1rem;font-size:.955rem;line-height:1.5}
+  .choose{margin-top:1.25rem;margin-bottom:.5rem}
+  .branches{gap:.48rem}
+  .branches button{padding:.5rem .66rem;min-height:77px;gap:.32rem}
+  .branches button span{font-size:1.55rem}
+  .branches small{font-size:clamp(.59rem,2.82vw,.77rem)}
+  .history{margin-top:.12rem}
+  #directions span{width:min(8vw,2.14rem)}
+  .plate{display:flex;flex-direction:column}
+  .plate figcaption{padding:.92rem 1.14rem 0}
+  .readout{order:-1;border-top:none;border-bottom:1px solid #c4d9d1;padding:.85rem 1rem}
+  .triple{padding-bottom:.8rem}
+  .digits{font-size:clamp(.82rem,3.56vw,1.02rem)}
+  .direction-row{padding-top:.7rem;gap:.5rem}
+  .chapter,.limits{padding-block:3.2rem}
+  .context{row-gap:1rem;padding-block:2rem}
+  .copy h2{font-size:clamp(2rem,9vw,2.9rem);margin-bottom:.9rem}
+  .copy p,.limits p,.context p{font-size:.94rem;line-height:1.57}
+  .refs{margin-top:1rem}
+  .instrument{padding:1rem}
+  .switch button{font-size:clamp(.7rem,3.1vw,.84rem)}
+  .metric-grid strong{font-size:2.3rem}
+  .probability .metric-grid strong{font-size:clamp(1.32rem,6.55vw,2.12rem)}
+  .metric-grid span{font-size:.74rem}
+  .flash figcaption{font-size:.66rem}
+}
+@media(max-width:470px){
+  #triangle-svg{width:83%;margin-inline:auto}
+  .svg-side{font-size:19px}
+}
+@media(max-width:390px){
+  :root{font-size:16px}
+  .wrap{width:92%}
+  .instrument{padding:.72rem}
+  .switch button{font-size:.695rem;padding:.35rem .12rem}
+  .branches button{padding-inline:.45rem}
+  .readout{padding:.75rem}
+  .triple{gap:.35rem}
+  .formula{font-size:1rem}
+  .history{gap:.62rem}
+  .branches svg{width:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  :root{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+}
+@media print{
+  :root{font-size:12pt;background:white}
+  nav,.skip,.history{display:none}
+  .hero,.chapter,.limits,.context{break-inside:avoid;padding:1.5rem 0}
+  #gravity{print-color-adjust:exact}
+  .instrument,.plate{break-inside:avoid}
+}
+
+/* Shared-index cost at the three adjustable sites. */
+.wire svg{font-family:var(--mono);text-anchor:middle;user-select:none;-webkit-user-select:none}
+.wire-distance{font-size:19px;fill:var(--ink);paint-order:stroke;stroke:#fffefa;stroke-width:7px;stroke-linejoin:round}
+.stations circle{fill:var(--deep)}
+.stations text{fill:white;font:600 20px var(--sans);pointer-events:none}
+#station-c{touch-action:none;cursor:grab;outline:none}
+#station-c:active{cursor:grabbing}
+#station-c .handle{stroke:#cd4b24;stroke-dasharray:3 4;stroke-width:2;fill:#fff7ea}
+#station-c .puck{fill:#b9401a}
+#station-c .target{fill:transparent}
+#station-c:focus-visible .handle,#station-c:hover .handle{stroke:var(--ink);stroke-dasharray:none}
+#wire-perim{font-family:var(--mono);font-size:.95em;color:var(--deep)}
+@media(max-width:380px){nav a{font-size:.70rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the experiment</a>
+<header>
+  <div class="wrap mast">
+    <a class="brand" href="#triangles" aria-label="ABC-168 home">
+      <svg viewBox="0 0 42 40" aria-hidden="true"><path d="M3 35V5L37 35Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M3 26H12V35M3 35L18 18" fill="none" stroke="#08796e" stroke-width="2"/><circle cx="18" cy="18" r="4.5" fill="#cd4b24"/></svg>
+      ABC<span>–</span>168
+    </a>
+    <nav aria-label="Experiments">
+      <a href="#triangles">Triangles</a><a href="#memory">Memory</a><a href="#measurement">Measurement</a><a href="#atg">ATG</a><a href="#gravity">Gravity</a>
+    </nav>
+    <a class="repo" href="https://github.com/AlexanderEastwood/abc-168">GitHub <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main">
+  <section id="triangles" aria-labelledby="title" class="wrap hero">
+    <div class="intro">
+      <div class="eyebrow"><span>01</span> The triangle tree</div>
+      <h1 id="title">Three moves.<br><em>Eight directions.</em></h1>
+      <p class="standfirst">Start with a 3–4–5 triangle. Each move makes another right triangle with whole-number sides. Can you reach the ∞ direction in two moves?</p>
+      <div class="choose"><strong>Choose a branch</strong><span class="count">Depth <b id="depth">0</b></span></div>
+      <div class="branches" role="group" aria-label="Choose a child triangle">
+        <button data-step="A" type="button">
+          <span>A <svg viewBox="0 0 30 26" aria-hidden="true"><path d="M24 22 7 5m0 12V5h12"/></svg></span>
+          <small id="child-A">5 · 12 · 13</small>
+        </button>
+        <button data-step="B" type="button">
+          <span>B <svg viewBox="0 0 30 26" aria-hidden="true"><path d="M15 24V2M6 11l9-9 9 9"/></svg></span>
+          <small id="child-B">21 · 20 · 29</small>
+        </button>
+        <button data-step="C" type="button">
+          <span>C <svg viewBox="0 0 30 26" aria-hidden="true"><path d="M6 22 23 5m0 12V5H11"/></svg></span>
+          <small id="child-C">15 · 8 · 17</small>
+        </button>
+      </div>
+      <div class="history">
+        <div><span class="tiny">Path</span> <span id="path">Root</span></div>
+        <button type="button" id="undo" disabled><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4 3 9l5 5M3 9h8q6 0 6 7"/></svg>Undo</button>
+        <button type="button" id="reset"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 8a6.5 6.5 0 1 1 1 6M3 3v6h6"/></svg>Reset</button>
+      </div>
+    </div>
+    <figure class="plate" aria-labelledby="live-label">
+      <figcaption id="live-label"><span><i class="dot"></i> Current triangle</span><span class="formula">a² + b² = c²</span></figcaption>
+      <svg id="triangle-svg" viewBox="0 0 480 300" role="img" aria-label="Right triangle drawn to scale with its hypotenuse across the diameter of a circle">
+        <defs>
+          <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+            <rect width="6" height="6" fill="#ccebe1" fill-opacity=".76"/><path d="M0 0v6" stroke="#69b7a6" stroke-width="1"/>
+          </pattern>
+          <g id="tick-five"><path d="M240 21v8" stroke-width="1.2"/><path d="M240 22v4" transform="rotate(5 240 150)"/><path d="M240 22v4" transform="rotate(10 240 150)"/></g>
+          <g id="tick-quarter"><use href="#tick-five"/><use href="#tick-five" transform="rotate(15 240 150)"/><use href="#tick-five" transform="rotate(30 240 150)"/><use href="#tick-five" transform="rotate(45 240 150)"/><use href="#tick-five" transform="rotate(60 240 150)"/><use href="#tick-five" transform="rotate(75 240 150)"/></g>
+          <g id="cross"><path d="M-5 0H5M0-5V5" stroke-width="1.2"/></g>
+        </defs>
+        <g fill="none" stroke="#7da89f" opacity=".82">
+          <use href="#cross" x="40" y="38"/><use href="#cross" x="440" y="38"/><use href="#cross" x="40" y="262"/><use href="#cross" x="440" y="262"/>
+          <path d="M12 150H468M240 8V292" stroke-dasharray="3 5" opacity=".78"/>
+          <circle cx="240" cy="150" r="111" stroke="#458a80" stroke-width="1.2"/>
+          <circle cx="240" cy="150" r="135" stroke-dasharray="1.5 5.5" opacity=".7"/>
+          <use href="#tick-quarter"/><use href="#tick-quarter" transform="rotate(90 240 150)"/><use href="#tick-quarter" transform="rotate(180 240 150)"/><use href="#tick-quarter" transform="rotate(270 240 150)"/>
+        </g>
+        <polygon id="triangle-fill" points="173.4,238.8 173.4,61.2 306.6,238.8" fill="url(#hatch)" stroke="#08796e" stroke-width="2.8" stroke-linejoin="round"/>
+        <path id="triangle-right" d="M173.4 224.8h14v14" fill="none" stroke="#08796e" stroke-width="1.7"/>
+        <circle cx="240" cy="150" r="4" fill="#cd4b24" stroke="#fbfaf5" stroke-width="1.5"/>
+        <g text-anchor="middle" class="svg-side">
+          <text id="leg-x" x="240" y="262">3</text>
+          <text id="leg-y" x="151" y="153">4</text>
+          <text id="leg-z" x="262" y="140">5</text>
+        </g>
+      </svg>
+      <div class="readout" aria-live="polite" aria-atomic="true">
+        <div class="triple">
+          <div><span class="tiny">Sides</span>
+          <span class="digits">(<span id="a-value">3</span>, <span id="b-value">4</span>, <span id="c-value">5</span>)</span>
+          </div><div><span class="tiny">Pair</span>
+          <span class="digits">(<span id="pair-u">1</span>, <span id="pair-v">3</span>)</span></div>
+        </div>
+        <div class="direction-row">
+          <span>Direction <span class="muted">mod 7 =</span><span id="direction">3</span></span>
+          <div id="directions" aria-hidden="true">
+            <span data-direction="0">0</span><span data-direction="1">1</span><span data-direction="2">2</span><span data-direction="3" class="is-active">3</span><span data-direction="4">4</span><span data-direction="5">5</span><span data-direction="6">6</span><span data-direction="inf">∞</span>
+          </div>
+        </div>
+      </div>
+    </figure>
+    <noscript><p>Enable JavaScript to make moves and compare experiments. The explanations and proof links below work without it.</p></noscript>
+  </section>
+  <div class="wrap context">
+    <div>
+      <h2>Why 168?</h2>
+      <div class="equation" aria-label="Eight times seven times three equals one hundred and sixty-eight"><span>8</span> × 7 × 3 = <strong>168</strong></div>
+    </div>
+    <div>
+      <p>A, B and C are the classical Berggren moves. The pair <var>(u, v)</var> generates the triangle. Its direction is the ratio <var>v/u</var> in arithmetic modulo 7, with ∞ when <var>u</var> is divisible by 7. Each of the eight directions has seven finer positions modulo 49. Keeping three possible scales as well gives 168 records.</p>
+      <details>
+        <summary>See the three moves and the two-step solution</summary>
+        <div class="rules">
+          <p>From the initial pair (1, 3), update both entries at once.</p>
+          <div><b>A</b> (u, 2u + v) <b>B</b> (v, u + 2v) <b>C</b> (v, 2v − u)</div>
+          <p>The two legs are uv and (v² − u²)/2. The hypotenuse is (u² + v²)/2.</p>
+          <p>Try <strong>B then B</strong> or <strong>B then C</strong>. After the first B, the pair is (3, 7). Either next move puts 7 in the first position, so the direction becomes ∞. <a href="https://github.com/AlexanderEastwood/abc-168/blob/main/arithmetic/README.md">Read the arithmetic proof ↗</a></p>
+        </div>
+      </details>
+    </div>
+  </div>
+  <section id="memory" aria-labelledby="memory-heading" class="wrap chapter">
+    <div class="copy">
+      <div class="eyebrow"><span>02</span> Memory</div>
+      <h2 id="memory-heading">What does a sign <em>cost?</em></h2>
+      <p>For our chosen rotation rule, compare the reversible moves A⁻¹B and B⁻¹C. Switching their order gives the same triangle but opposite signs on a spinor, an object used here to represent rotations. Let the phase depend on direction and the sign cancels. Under these rules, all eight directions are necessary.</p>
+      <p>Now give each record a spinor. If two records always move together, their minus signs cancel. Change which records can move together and the memory requirement changes too.</p>
+      <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/spinlift.md">The spinor sign ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/overlap.md">Label counts ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/qproj.md">Quantum dimensions ↗</a></div>
+      <details class="pricing">
+        <summary>Where does arithmetic tensor geometry enter?</summary>
+        <div class="rules">
+          <p>Suppose three stations at the corners of a unit equilateral triangle need the same classical label. In the shared-index model, the target cost is half the perimeter times log₂(number of labels). Nine bits give 13.5 units. This is a geometric cost for reproducing a tensor. It does not measure energy. <a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/cost.md">See the cost calculation ↗</a></p>
+        </div>
+      </details>
+    </div>
+    <div class="instrument" aria-label="Memory requirements">
+      <div class="switch" role="group" aria-label="Control arrangement">
+        <button type="button" data-mode="independent" aria-pressed="false">Independent</button>
+        <button type="button" data-mode="paired" aria-pressed="false">Paired</button>
+        <button type="button" data-mode="overlap" aria-pressed="true" class="is-active">Overlapping</button>
+      </div>
+      <div id="mode-diagram" class="viz"></div>
+      <div class="metric-grid" aria-live="polite">
+        <div><span>Classical labels</span><strong id="mode-values">512</strong><small><b id="mode-bits">9</b> bits</small></div>
+        <div><span>Quantum dimensions</span><strong id="mode-dimension">256</strong><small><b id="mode-qubits">8</b> qubits</small></div>
+      </div>
+      <div class="caption">
+        <h3 id="mode-title">Two overlapping controls</h3>
+        <p id="mode-description">Three records share two controls. Their 512 direction triples fit into 256 quantum dimensions because some states overlap.</p>
+        <div class="math" id="mode-formula"></div>
+      </div>
+    </div>
+  </section>
+  <section id="measurement" aria-labelledby="measurement-heading" class="wrap chapter">
+    <div class="copy">
+      <div class="eyebrow"><span>03</span> Measurement</div>
+      <h2 id="measurement-heading">How sure is <em>sure?</em></h2>
+      <p>Take the 512 equally likely labels from the overlapping case. For this encoding, prepare the same unknown label independently several times and measure the systems together.</p>
+      <p><strong>Best guess</strong> always names a label and may be wrong. An <strong>error-free answer</strong> must be correct whenever it names a label, but it may pass. Compare the chance each method succeeds.</p>
+      <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/decode.md">Read the measurement proof ↗</a></div>
+    </div>
+    <div class="instrument probability">
+      <div class="prep-label">Independent preparations of one label</div>
+      <div class="switch" role="group" aria-label="Number of preparations">
+        <button type="button" data-preps="1" aria-pressed="false">One</button>
+        <button type="button" data-preps="2" aria-pressed="true" class="is-active">Two</button>
+        <button type="button" data-preps="3" aria-pressed="false">Three</button>
+      </div>
+      <div class="metric-grid" aria-live="polite">
+        <div><span>Best guess</span><strong id="probability">99.78%</strong></div>
+        <div><span>Error-free answer</span><strong id="unambiguous">0%</strong></div>
+      </div>
+      <div class="viz" id="prob-chart"></div>
+      <div class="caption"><p id="prob-description">With two preparations, the best guess almost always works. A measurement that can never be wrong still has to pass every time.</p></div>
+    </div>
+  </section>
+  <section id="atg" class="wrap chapter" aria-labelledby="wire-heading">
+    <div class="copy">
+      <div class="eyebrow"><span>04</span> Arithmetic tensor geometry</div>
+      <h2 id="wire-heading">How far must a label <em>travel?</em></h2>
+      <p>Imagine three stations that need the same label. Each station then applies its own move. In arithmetic tensor geometry (ATG), the cost of sharing that label depends on the distances between stations.</p>
+      <p><strong>Cost = half the perimeter × log₂(label count).</strong> Compare the eight directions needed for one spinor correction with all 168 records. This triangle shows where the stations sit. You can move C without changing the right triangle at the top of the page.</p>
+      <p>The cost measures weighted wire length in a tensor model. It does not give a physical energy or travel time.</p>
+      <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/cost.md">The three-wire proof ↗</a></div>
+    </div>
+    <div class="instrument wire">
+      <div class="switch" role="group" aria-label="Station placement">
+        <button type="button" data-site="near" aria-pressed="false">Low</button>
+        <button type="button" data-site="equal" aria-pressed="true" class="is-active">Equilateral</button>
+        <button type="button" data-site="far" aria-pressed="false">Offset</button>
+      </div>
+      <div class="viz">
+        <svg id="wire-map" viewBox="0 0 460 274" role="group" aria-label="Wire lengths for three stations">
+          <defs><pattern id="wireGrid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#c6d7ce"/></pattern></defs>
+          <rect width="460" height="274" rx="8" fill="url(#wireGrid)"/>
+          <path id="wire-loop" d="M124 226L230 42.4L336 226Z" stroke="#08796e" fill="#b9ddd3" fill-opacity=".46" stroke-width="2.5" stroke-linejoin="round"/>
+          <g class="wire-distance" aria-hidden="true"><text x="230" y="255">1.00</text><text id="wire-left" x="145" y="131">1.00</text><text id="wire-right" x="315" y="131">1.00</text></g>
+          <g class="stations">
+            <circle cx="124" cy="226" r="19"/><text x="124" y="233">A</text>
+            <circle cx="336" cy="226" r="19"/><text x="336" y="233">B</text>
+            <g id="station-c" tabindex="0" role="button" aria-label="Station C. Move with arrow keys. Press Enter to reset." aria-describedby="wire-help" transform="translate(230 42.4)">
+              <circle r="32" class="target"/><circle r="26" class="handle"/><circle r="19" class="puck"/><text y="7">C</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <div class="metric-grid" aria-live="polite" aria-atomic="true">
+        <div><span>8 directions</span><strong id="wire-eight">4.50</strong></div>
+        <div><span>168 records</span><strong id="wire-full">11.09</strong></div>
+      </div>
+      <div class="caption"><h3>Perimeter <span id="wire-perim">3.00</span></h3>
+        <p id="wire-help">Drag station C, use its arrow keys or choose a layout. A and B stay one unit apart.</p>
+      </div>
+    </div>
+  </section>
+  <section id="gravity" aria-labelledby="gravity-heading">
+    <div class="wrap chapter">
+      <div class="copy">
+        <div class="eyebrow"><span>05</span> Gravity</div>
+        <h2 id="gravity-heading">Two flashes.<br><em>Four directions.</em></h2>
+        <p>In one model of a gravitational wave, a falling clock sends out a light ray. When it returns, the clock immediately sends another. For late starts, a second geometry can match five readings on each trip, including travel time, frequency gain and the angle between the two directions.</p>
+        <p>Keep both frequency gains and compare all four directions in one parallel frame carried by the clock. Now the match breaks. The late readings rule out models with one common parallel null vector along the clock and both light rays.</p>
+        <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/fit.md">Matching the readings ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/axis.md">The four-direction test ↗</a></div>
+      </div>
+      <figure class="flash">
+        <svg viewBox="0 0 500 280" role="img" aria-label="Two consecutive return paths share a clock event. Each arc has an emission direction and a reception direction. Schematic only.">
+          <defs>
+            <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#78abaa" opacity=".5"/></pattern>
+            <marker id="tip" markerWidth="8" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7Z" fill="#ffa17e"/></marker>
+          </defs>
+          <rect width="500" height="280" fill="url(#dots)"/>
+          <g fill="none" stroke="#87d6c7">
+            <path d="M20 206H480" stroke-width="1.3"/>
+            <path d="M54 206C96 1 231 1 275 206C305 58 408 58 441 206" stroke-width="2.3"/>
+            <path d="M54 206 275 206 441 206" stroke="#fbfaf5" stroke-width="2"/>
+          </g>
+          <g stroke="#ffa17e" stroke-width="2.7" marker-end="url(#tip)" fill="none">
+            <path d="M54 206 66 147"/><path d="M262 147 275 206"/><path d="M275 206 287 147"/><path d="M428 147 441 206"/>
+          </g>
+          <g stroke="#f5f8ed" stroke-width="2" fill="#142f31"><circle cx="54" cy="206" r="5"/><circle cx="275" cy="206" r="5"/><circle cx="441" cy="206" r="5"/></g>
+          <g text-anchor="middle" fill="#edf5ef" font-size="14" font-family="sans-serif"><text x="164" y="33">First return</text><text x="358" y="74">Second return</text><text x="54" y="235">Emit</text><text x="275" y="235">Receive + emit</text><text x="441" y="235">Receive</text></g>
+        </svg>
+        <figcaption><span class="dot"></span> Two trips on one clock · schematic</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="wrap limits" aria-labelledby="scope">
+    <h2 id="scope">What stays open</h2>
+    <div>
+      <p>These are conditional mathematical results from exploratory, AI-assisted research. The 168-state candidate was known before the tests were designed. The models assume specific rotations, measurement rules and, for the wave example, Einstein gravity.</p>
+      <p>They do not establish that nature selects 168 states or derive the Standard Model or gravity. No experimental confirmation, peer review or priority is claimed.</p>
+      <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/RESULTS.md">Proofs and checks ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/paper/ABC-168.pdf">Research summary (PDF) ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>ABC–168 <span class="muted">/ Research notes</span></span><a href="#triangles">Back to the tree ↑</a></div></footer>
+<script>
+/* ABC-168. See arithmetic/README.md and metric/{overlap,qproj,decode}.md. */
+(() => {
+  'use strict';
+
+  const byId = id => document.getElementById(id);
+  const all = selector => [...document.querySelectorAll(selector)];
+  const show = (id, text) => { byId(id).textContent = text; };
+  const attr = (node, attrs) => {
+    for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
+    return node;
+  };
+
+  function choose(buttons, test) {
+    buttons.forEach(button => {
+      const selected = test(button);
+      button.classList.toggle('is-active', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    });
+  }
+
+  // Preserve the order of the two legs even if the first one is longer.
+  const moves = {
+    A: (u, v) => [u, 2n * u + v],
+    B: (u, v) => [v, 2n * v + u],
+    C: (u, v) => [v, 2n * v - u]
+  };
+  const triple = (u, v) => [u * v, (v * v - u * u) / 2n, (v * v + u * u) / 2n];
+
+  function direction(u, v) {
+    // [u:v] maps to v/u in F_7, with infinity when u is zero modulo 7.
+    const inverses = [0, 1, 4, 5, 2, 3, 6];
+    const x = Number(u % 7n);
+    return x === 0 ? 'inf' : String(Number(v % 7n) * inverses[x] % 7);
+  }
+
+  function drawTriangle(a, b, c) {
+    // Divide before converting to a float so even huge integers plot safely.
+    const length = leg => Number(222000000n * leg / c) / 1e6;
+    const w = length(a), h = length(b);
+    const left = 240 - w / 2, right = 240 + w / 2;
+    const top = 150 - h / 2, bottom = 150 + h / 2;
+    const mark = Math.min(14, w / 3, h / 3);
+    const point = (x, y) => x.toFixed(3) + ',' + y.toFixed(3);
+    attr(byId('triangle-fill'), {
+      points: [point(left, top), point(left, bottom), point(right, bottom)].join(' ')
+    });
+    attr(byId('triangle-right'), {
+      d: 'M' + point(left, bottom - mark) +
+         ' L' + point(left + mark, bottom - mark) + ' L' + point(left + mark, bottom)
+    });
+
+    const labels = [a, b, c].map((v, i) => String(v).length <= 6 ? String(v) : 'abc'[i]);
+    const place = (id, text, x, y) => {
+      show(id, text);
+      attr(byId(id), { x: x.toFixed(2), y: y.toFixed(2), 'text-anchor': 'middle' });
+    };
+    place('leg-x', labels[0], 240, bottom + 25);
+    place('leg-y', labels[1], left - 14 - 5 * labels[1].length, 155);
+    const offset = 22 + 5 * labels[2].length * h / 222;
+    place('leg-z', labels[2], 240 + offset * h / 222, 155 - offset * w / 222);
+    byId('triangle-svg').setAttribute('aria-label',
+      'Right triangle with horizontal leg ' + labels[0] + ', vertical leg ' +
+      labels[1] + ' and hypotenuse ' + labels[2] + '.');
+  }
+
+  function mountExplorer() {
+    const steps = all('button[data-step]');
+    const markers = all('#directions [data-direction]');
+    const undo = byId('undo'), reset = byId('reset');
+    let u = 1n, v = 3n;
+    const path = [];
+
+    function render() {
+      const sides = triple(u, v);
+      ['a-value', 'b-value', 'c-value'].forEach((id, i) => show(id, sides[i]));
+      show('pair-u', u);
+      show('pair-v', v);
+      show('depth', path.length);
+      show('path', path.length
+        ? 'Root → ' + (path.length > 12 ? '…' : '') + path.slice(-12).join('')
+        : 'Root');
+      byId('path').title = ['Root', ...path].join(' → ');
+      undo.disabled = reset.disabled = !path.length;
+
+      const t = direction(u, v);
+      show('direction', t === 'inf' ? '∞' : t);
+      byId('direction').title = 'Pair modulo 7 = (' + (u % 7n) + ', ' + (v % 7n) + '). ' +
+        (t === 'inf' ? 'The first coordinate is zero.' : 'Dividing v by u modulo 7 gives ' + t + '.');
+      for (const marker of markers) {
+        const active = marker.dataset.direction === t;
+        marker.classList.toggle('is-active', active);
+        if (active) marker.setAttribute('aria-current', 'true');
+        else marker.removeAttribute('aria-current');
+      }
+      drawTriangle(...sides);
+
+      for (const button of steps) {
+        const name = button.dataset.step;
+        const next = triple(...moves[name](u, v)).map(String);
+        const target = byId('child-' + name);
+        target.textContent = next.map(s => s.length > 6 ? s.slice(0, 3) + '…' : s).join(' · ');
+        target.title = next.join(' · ');
+      }
+    }
+
+    for (const button of steps) {
+      button.addEventListener('click', () => {
+        const name = button.dataset.step;
+        [u, v] = moves[name](u, v);
+        path.push(name);
+        render();
+      });
+    }
+    undo.addEventListener('click', () => {
+      // Invert the last move without keeping a stack of large integers.
+      const step = path.pop();
+      if (step === 'A') v -= 2n * u;
+      if (step === 'B') [u, v] = [v - 2n * u, u];
+      if (step === 'C') [u, v] = [2n * u - v, u];
+      render();
+    });
+    reset.addEventListener('click', () => {
+      u = 1n;
+      v = 3n;
+      path.length = 0;
+      render();
+    });
+    render();
+  }
+
+  const color = {
+    ink: '#142f31', teal: '#08796e', orange: '#cd4b24', paper: '#fbfaf5', line: '#cfdbd5'
+  };
+  function svgChild(parent, tag, attrs, content) {
+    const item = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    attr(item, attrs);
+    if (content != null) item.textContent = content;
+    parent.appendChild(item);
+    return item;
+  }
+  function figure(id, height, label) {
+    const target = byId(id);
+    target.replaceChildren();
+    const svg = svgChild(target, 'svg', {});
+    attr(svg, {
+      viewBox: '0 0 396 ' + height, width: '100%', role: 'img',
+      'aria-label': label, 'font-family': 'inherit', fill: color.ink
+    });
+    svg.style.display = 'block';
+    svg.style.height = 'auto';
+    return svg;
+  }
+  function label(svg, x, y, text, options = {}) {
+    return svgChild(svg, 'text', {
+      x, y, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 600, ...options
+    }, text);
+  }
+
+  const modes = {
+    independent: {
+      sets: [[1], [2]],
+      title: 'Two independent moves',
+      description: 'Either slot can move on its own. The memory must preserve every pair of directions. Eight choices per slot give 64 combinations.'
+    },
+    paired: {
+      sets: [[1, 2]],
+      title: 'Two slots move together',
+      description: 'One control always moves both slots. Each spinor contributes a minus sign when the order is reversed. The signs cancel, so the correction needs no stored bit.'
+    },
+    overlap: {
+      sets: [[1, 3], [2, 3]],
+      title: 'One slot belongs to both controls',
+      description: 'Control 1 moves slots 1 and 3. Control 2 moves slots 2 and 3. All 512 direction triples matter, yet overlapping quantum states fit into 256 dimensions.'
+    }
+  };
+
+  // For these one- and two-control examples store the diagonal parities
+  // and the cross parity in three bits. Enumerate every set of columns.
+  function costs(sets) {
+    const slots = [...new Set(sets.flat())];
+    const cols = slots.map(slot => sets.reduce((v, set, j) =>
+      v | (set.includes(slot) ? 1 << j : 0), 0));
+    const types = [...new Set(cols)];
+    const gram = vectors => vectors.reduce((m, v) => m ^ (v === 3 ? 7 : v), 0);
+    const target = gram(cols);
+    let bits = Infinity, qubits = Infinity, k = 0, r = 0;
+    for (let mask = 0; mask < 1 << types.length; mask++) {
+      const selected = types.filter((_, j) => mask & (1 << j));
+      if (gram(selected) !== target) continue;
+      const span = new Set([0]);
+      for (const v of selected) {
+        for (const value of [...span]) span.add(value ^ v);
+      }
+      const rank = Math.log2(span.size);
+      bits = Math.min(bits, 3 * selected.length);
+      if (2 * selected.length + rank < qubits) {
+        k = selected.length;
+        r = rank;
+        qubits = 2 * k + r;
+      }
+    }
+    return { bits, qubits, k, r };
+  }
+
+  function drawControls(sets) {
+    const summary = sets.map((s, i) =>
+      'Control ' + (i + 1) + (s.length > 1 ? ' moves slots ' : ' moves slot ') +
+      s.join(' and ')).join('. ');
+    const svg = figure('mode-diagram', 198, summary + '.');
+    const controlX = sets.length === 1 ? [198] : [90, 306];
+    const slots = [...new Set(sets.flat())];
+    // Place the shared slot centrally so none of the control paths cross.
+    const slotX = slots.length === 2 ? [0, 90, 306] : [0, 66, 330, 198];
+    const inks = [color.teal, color.orange];
+    sets.forEach((set, j) => {
+      const x = controlX[j];
+      for (const slot of set) {
+        const end = slotX[slot] + (slot === 3 ? (j === 0 ? -12 : 12) : 0);
+        svgChild(svg, 'path', {
+          d: 'M' + x + ' 46 C' + x + ' 79 ' + end + ' 76 ' + end + ' 112',
+          fill: 'none', stroke: inks[j], 'stroke-width': 2.4, 'stroke-linecap': 'round'
+        });
+      }
+    });
+    controlX.forEach((x, j) => {
+      svgChild(svg, 'rect', { x: x - 61, y: 8, width: 122, height: 38, rx: 8,
+        fill: color.paper, stroke: inks[j], 'stroke-width': 1.8 });
+      svgChild(svg, 'circle', { cx: x - 44, cy: 27, r: 4, fill: inks[j] });
+      label(svg, x + 8, 32, 'Control ' + (j + 1));
+    });
+    for (const slot of slots) {
+      const x = slotX[slot];
+      const connections = sets.map((set, j) => set.includes(slot) ? inks[j] : null).filter(Boolean);
+      svgChild(svg, 'circle', { cx: x, cy: 132, r: 27, fill: color.paper,
+        stroke: color.line, 'stroke-width': 1.2 });
+      for (let i = 0; i < 8; i++) {
+        const theta = Math.PI * (i + 0.5) / 4;
+        svgChild(svg, 'circle', {
+          cx: x + 19 * Math.sin(theta), cy: 132 - 19 * Math.cos(theta),
+          r: 3, fill: connections.length === 1 ? connections[0] : inks[i < 4 ? 1 : 0]
+        });
+      }
+      label(svg, x, 137, slot);
+      label(svg, x, 185, slot === 3 ? 'Shared slot' : 'Slot ' + slot, { 'font-size': 14 });
+    }
+  }
+
+  function mountModels() {
+    const buttons = all('button[data-mode]');
+    const superscript = '⁰¹²³';
+    function select(mode) {
+      const model = modes[mode];
+      const { bits, qubits, k, r } = costs(model.sets);
+      choose(buttons, b => b.dataset.mode === mode);
+      show('mode-title', model.title);
+      show('mode-description', model.description);
+      show('mode-values', 2 ** bits);
+      show('mode-bits', bits);
+      show('mode-dimension', 2 ** qubits);
+      show('mode-qubits', qubits);
+      show('mode-formula', '8' + superscript[bits / 3] + ' = ' + (2 ** bits) +
+        '   ·   4' + superscript[k] + ' × 2' + superscript[r] + ' = ' + (2 ** qubits));
+      drawControls(model.sets);
+    }
+    buttons.forEach(b => b.addEventListener('click', () => select(b.dataset.mode)));
+    select('overlap');
+  }
+
+  // The three-slot Gram spectrum. Guess success is the square of the mean
+  // square-root eigenvalue. Error-free success is the smallest eigenvalue.
+  function probabilities(h) {
+    const z = (-1 / 343) ** Math.floor(h / 2);
+    const spectrum = h % 2
+      ? [[1 - z, 256], [1 + z, 256]]
+      : [1, 3, 3, 1].map((n, j) => [1 + z * (-1) ** j * 7 ** (3 - j), n * 7 ** j]);
+    const meanRoot = spectrum.reduce((s, [value, count]) =>
+      s + count * Math.sqrt(Math.max(0, value)), 0) / 512;
+    return [meanRoot ** 2, Math.max(0, Math.min(...spectrum.map(([v]) => v)))];
+  }
+
+  const percent = p => Number((100 * p).toFixed(p > 0.99995 && p < 1 ? 4 : 2)) + '%';
+  const explanations = {
+    1: 'One preparation gives a correct guess half the time. A test that forbids mistakes must always say “inconclusive.”',
+    2: 'Two preparations make guessing highly reliable. One linear dependence among the 512 states remains, so a test that forbids mistakes must still say “inconclusive” every time.',
+    3: 'With three preparations, the 512 states become linearly independent. The best error-free test gives the right label 342 times out of 343 on average and reports “inconclusive” for the rest.'
+  };
+
+  function drawProbabilities(values) {
+    const names = ['Best guess', 'Error-free answer'];
+    const inks = [color.teal, color.orange];
+    const svg = figure('prob-chart', 145, names.map((name, i) =>
+      name + ' success ' + percent(values[i])).join('. '));
+    values.forEach((value, i) => {
+      const y = 21 + 57 * i;
+      label(svg, 8, y, names[i], { 'text-anchor': 'start' });
+      label(svg, 388, y, percent(value), {
+        'text-anchor': 'end', id: i === 0 ? 'guess-rate' : 'conclusive-rate',
+        'font-family': 'ui-monospace, Menlo, monospace'
+      });
+      const track = { x: 8, y: y + 11, width: 380, height: 14, rx: 4 };
+      svgChild(svg, 'rect', { ...track, fill: color.line });
+      svgChild(svg, 'rect', { ...track, width: 380 * value, fill: inks[i] });
+      for (let j = 1; j <= 3; j++) {
+        svgChild(svg, 'path', { d: 'M' + (8 + 95 * j) + ' ' + track.y + 'v14',
+          stroke: color.paper, 'stroke-width': 1.5 });
+      }
+    });
+    [0, 25, 50, 75, 100].forEach((v, i) =>
+      label(svg, 8 + 95 * i, 130, v + '%', {
+        'font-size': 13, 'font-weight': 500, 'text-anchor': i === 0 ? 'start' : i === 4 ? 'end' : 'middle'
+      }));
+  }
+
+  function mountReadout() {
+    const buttons = all('button[data-preps]');
+    function select(h) {
+      const values = probabilities(h);
+      choose(buttons, b => Number(b.dataset.preps) === h);
+      show('probability', percent(values[0]));
+      show('unambiguous', percent(values[1]));
+      show('prob-description', explanations[h]);
+      drawProbabilities(values);
+    }
+    buttons.forEach(b => b.addEventListener('click', () => select(Number(b.dataset.preps))));
+    select(2);
+  }
+
+  mountExplorer();
+  mountModels();
+  mountReadout();
+})();
+
+/* Sharing the same label among three stations. See metric/cost.md. */
+(() => {
+  'use strict';
+  const el = id => document.getElementById(id);
+  const map = el('wire-map'), point = el('station-c');
+  const layouts = {near:[230,160],equal:[230,226-106*Math.sqrt(3)],far:[409,33]};
+  const controls = [...document.querySelectorAll('[data-site]')];
+  const clamp = (v,min,max) => Math.max(min,Math.min(max,v));
+  let x, y, dragging = null;
+  function update(px,py) {
+    x=clamp(px,34,426);
+    y=clamp(py,32,162);
+    point.setAttribute('transform','translate('+x+' '+y+')');
+    el('wire-loop').setAttribute('d','M124 226L'+x+' '+y+'L336 226Z');
+    let perimeter=1;
+    for (const [id,bx,sign] of [['wire-left',124,-1],['wire-right',336,1]]) {
+      const label=el(id), dx=x-bx, dy=226-y, len=Math.hypot(dx,dy);
+      label.setAttribute('x',clamp((x+bx)/2+sign*41*dy/len,32,428));
+      label.setAttribute('y',clamp((y+226)/2+sign*41*dx/len+6,24,260));
+      label.textContent=(len/212).toFixed(2);
+      perimeter+=len/212;
+    }
+    for(const button of controls){
+      const preset=layouts[button.dataset.site];
+      const active=Math.hypot(x-preset[0],y-preset[1])<.01;
+      button.classList.toggle('is-active',active);
+      button.setAttribute('aria-pressed',String(active));
+    }
+    el('wire-perim').textContent=perimeter.toFixed(2);
+    el('wire-eight').textContent=(1.5*perimeter).toFixed(2);
+    el('wire-full').textContent=(Math.log2(168)*perimeter/2).toFixed(2);
+  }
+  for (const button of controls) button.addEventListener('click',()=>update(...layouts[button.dataset.site]));
+  point.addEventListener('pointerdown',e=>{
+    if(e.button!==0 || dragging!==null) return;
+    dragging=e.pointerId;
+    point.setPointerCapture(dragging);
+    e.preventDefault();
+  });
+  point.addEventListener('pointermove',e=>{
+    if (dragging!==e.pointerId) return;
+    const p = new DOMPoint(e.clientX,e.clientY).matrixTransform(map.getScreenCTM().inverse());
+    update(p.x,p.y);
+  });
+  for(const event of ['lostpointercapture','pointercancel','pointerup']){
+    point.addEventListener(event,e=>{if(e.pointerId===dragging)dragging=null;});
+  }
+  point.addEventListener('keydown',e=>{
+    const step=e.shiftKey ? 24:6;
+    const delta={ArrowLeft:[-step,0],ArrowRight:[step,0],ArrowDown:[0,step],ArrowUp:[0,-step]}[e.key];
+    if (delta) update(x+delta[0],y+delta[1]);
+    else if (['Enter',' ','Home'].includes(e.key)) update(...layouts.equal);
+    else return;
+    e.preventDefault();
+  });
+  update(...layouts.equal);
+})();
+</script>
+</body>
+</html>

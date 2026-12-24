@@ -2,6 +2,8 @@
 
 [Read the three-page summary (PDF)](paper/ABC-168.pdf) · [LaTeX source](paper/ABC-168.tex) · [Proofs and checks](RESULTS.md)
 
+**[Download the interactive explorer](https://raw.githubusercontent.com/AlexanderEastwood/abc-168/main/docs/index.html)** · Save [the single HTML file](docs/index.html) and open it in a browser. Try the triangle moves, compare detector memory, test your readout and drag a station to change its sharing cost. All experiments run offline.
+
 **Can three moves on right triangles tell us anything about physics?** The arithmetic gives a precise way to keep track of 168 states. Two proposed experiments favor that record. The harder question is what a detector can learn about a system while both of them move.
 
 This is an exploratory, AI-assisted research note with reproducible checks. The 168-state candidate was known before these tests were designed. The results are conditional mathematical statements. They carry no claim of experimental confirmation, peer review or priority.
