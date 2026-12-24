@@ -1,0 +1,6 @@
+605 exact scalar constraint checks
+121 spatial curvature jets, 25 discriminant parameters
+Single profiles: 0 0
+Mixed profiles: 32 -32
+Only c = 3/4 passes the nonzero mixed reading on this grid
+Scalar-center potential 3, shared signs and 100 quadratic noise checks

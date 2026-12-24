@@ -4,6 +4,11 @@ Start with [the experiment and its assumptions](README.md). The links below lead
 
 ## Can a physical principle select the gravitational law?
 
+* **Test actual solutions.** [Spatially homogeneous solutions](metric/onshell.md) of each candidate realize every nearby diagonal shape. Real disturbances can test stationarity on these backgrounds. A finite list of such histories can still hide another law.
+* **Ask whether short waves remain bounded.** In the [frozen equations after removing the gauge freedom](metric/wavebound.md), losing one of the two amplitudes produces growth proportional to frequency at fixed time along a sequence of modes. The resulting stability requirement leaves one parameter free.
+* **Combine two small disturbances.** Under a specific reality prescription, [one mixed spatial curvature reading](metric/metricreality.md) would fix that parameter to the Einstein value, independently of the detector comparison. We construct real local Einstein data giving this signal. Candidates with different parameters still admit special real homogeneous solutions.
+* **Reverse the filter.** [Equal joint failure for a filter and its adjoint](metric/contrasttest.md) forces the brightness difference to vanish through fourth order under strict verification. A fifth-order difference is possible. The implication uses the verifier model and leaves the choice of action open.
+
 * **Count possible wave amplitudes.** In a family of analytic chiral connection theories, [two amplitudes in three null directions on every nearby test background](metric/nullscore.md) plus one cubic brightness comparison uniquely select the square-root action near isotropy. The comparison measures a known polynomial discriminant within this model. Both assumptions are needed.
 * **Protect a clock.** With a fixed reference and a programmed phase, [suppressing quadratic visibility loss](metric/phaseaction.md) against enough weak disturbances is equivalent to stationarity. Two different phase laws have the same local resource scaling and disagree on a Lorentzian field.
 * **Use finite ABC controls.** The [four-letter shift CCAC](metric/encodingtest.md) in independent random arithmetic frames selects the entanglement fidelity score under the encoding comparison. Every unitary that implements the comparison entangles at least 441 of the 576 pairs of model rays.

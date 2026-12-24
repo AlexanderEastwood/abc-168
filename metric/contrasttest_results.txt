@@ -1,0 +1,4 @@
+120 orientation and verifier pairs, linearized multipliers and complementary costs
+15 exact spherical averages, derivative at theta=0 divided by alpha: -2/315
+Reciprocal fourth-order improvement divided by alpha: 1/3780
+Reciprocal fifth-order contrast divided by alpha: -43/748440

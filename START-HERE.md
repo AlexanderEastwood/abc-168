@@ -26,6 +26,12 @@ Imagine three lights. Turn up one of them a little. Then start over and turn up 
 
 That comparison alone leaves many possible laws. In one mathematical family, also requiring room for two independent wave patterns along three light directions on every nearby test background [leaves the formula used for Einstein gravity](metric/nullscore.md). We had to supply the light directions to ask the question. We still have to explain why nature would follow both rules.
 
+## Can two small changes happen together?
+
+Picture two knobs. Turn either one alone and a particular reading stays at zero. Turn them together and the reading changes. We found [one mathematical example](metric/metricreality.md) of that effect in Einstein gravity. For the other rules left after our wave test, that same reading has to stay zero if the spacetime they describe is real in a specific sense.
+
+This gives us a sharper question. Can both changes occur together in nature? We have a calculation showing what to look for. We have no experimental answer yet.
+
 ## Back to the marbles
 
 We built [two mathematical worlds](metric/recordshadow.md) with matching clock readings at every chosen station, identical light travel times between stations and the same detector records. Yet if we release two marbles side by side halfway between stations, they can start drifting **apart** in one world and **together** in the other.

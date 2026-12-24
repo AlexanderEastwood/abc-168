@@ -6,6 +6,8 @@ Neither test is enough alone. The two-amplitude condition allows a determinant a
 
 These are tests of a proposed law. We assume a stationary action, a Lorentzian sector, a specific type of field and a link between what we score and what we vary. The wave test concerns the **principal symbol** at a point, before imposing differential reality or initial-value constraints. It counts independent amplitudes, without asserting that they integrate to physical waves. We derive neither time nor a rule that requires nature to run either test.
 
+**Follow-up tests.** The backgrounds can be realized on [solutions of each candidate theory](onshell.md). The amplitude count is equivalent to [a short-wave bound in the frozen reduced equations](wavebound.md). Two routes then fix the last parameter. One uses a [reciprocal verifier](contrasttest.md) and links its score to the field. The other uses [a specific mixed spatial disturbance](metricreality.md) and reality of the reconstructed metric. Neither shows that nature must meet these requirements.
+
 ## 1. Inputs and statement
 
 Take a complex three-component connection with internal group $`SO(3,\mathbb C)`$, curvature $F$ and a nonvanishing real oriented four-volume $`\nu`$. Use the normalized symmetric matrix

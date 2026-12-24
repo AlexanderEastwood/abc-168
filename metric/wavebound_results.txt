@@ -1,0 +1,3 @@
+24 exact scalar compressions, three axial directions and one oblique
+12 split compressions give nonzero resonant growth
+Analytic slopes at isotropy: root 1/4, determinant 0
