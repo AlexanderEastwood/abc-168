@@ -1,0 +1,7 @@
+Normalized (a,h) at the two radii: ('-355246/14943', '339920/14943') ('-3999698/73959', '3924860/73959')
+Full linear rank 8, unequal rank-two kernel singular values verified
+Six future-timelike velocities, rank 6 and cubic kernel identity verified
+Uniform exclusion bounds verified for both chord types at t = 10^-12
+Explicit menu: 953 future timelike directions, rank 8 and polynomial conditions verified
+Adaptive triple: independent images, all six angles differ, ranks [4, 16, 34, 56]
+PASS

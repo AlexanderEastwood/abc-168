@@ -8,6 +8,8 @@ Can one observer recover the twist between two waves? In the [calibrated Hopf co
 
 These statements concern classical waves in a specified Einstein model. The six numbers are real measurements with calibrated axes and ideal resolution. They are neither six bits nor six arbitrary components. No source of gravity or quantum measurement law is derived here.
 
+[Six carefully chosen observer velocities](observers.md) also work with one scalar contraction each. For adaptive access to a stored tensor, [four queries are sufficient and necessary](adaptive.md).
+
 ## 1. Choosing the observation event
 
 Use the [preparation and convergence proof](collision.md#2-a-controlled-limit-through-the-collision) with ball radius $R$, half-separation $d>R$ and scaled time $s$ fixed just above $d-R$. Let $r_i,e_i$ be the distance and unit vector **from** center $i$ to the observer in the limiting Euclidean chart, $i=R,L$ denoting right and left. Take noncollinear directions, with $z$ the unit normal to their plane. Use the corresponding initial spatial frames on the round slice, adapted to reflection in the great two-sphere through the centers and the observer. Parallel transport the frames along the normal observers. Coordinates $0$ and $z$ refer to proper time and this spatial normal.

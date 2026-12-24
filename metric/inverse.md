@@ -7,9 +7,9 @@ For a known spacetime metric and its Ricci tensor in the supplied Einstein model
 | Available data | Guarantee for $Q$ |
 |---|---|
 | Gravity alone, $e\le1$ | Unique, at every rank |
-| Gravity alone, any energy | At most two possibilities |
-| Gravity plus magnitude of either topological density, $e\le2$ | Unique |
-| Gravity plus one gauge intensity difference, any energy | Unique |
+| Gravity alone, strict regime | At most two possibilities |
+| Gravity plus magnitude of either topological density, strict regime and $e\le2$ | Unique |
+| Gravity plus one gauge intensity difference, strict regime | Unique |
 
 **Both energy thresholds are sharp.** The two possible geometries can give the same entire spacetime curvature tensor across a closed spatial slice. Even the first derivative can agree. At full rank on a connected region, recovering $Q$ recovers the setting up to a single rigid motion of the target sphere. We give an extension across some rank changes in [section 6](#6-from-distances-to-the-setting).
 
@@ -212,7 +212,7 @@ The Einstein spatial equations then fix the same metric derivatives through thir
 
 ### Why a common moment of geometric rest excludes a matched slope in this ansatz
 
-For any unequal strict branches in this same homogeneous ansatz, $b=c$ and the shared midpoint kernel has direction $(p,1,1,-r)$ in $m$, with $0<p=D_1/D_0<1$ and $r=2+p=R^2/L^2$. Parametrize the two candidates by $\xi=\pm e_0$ with $e_0>0$ and
+For any unequal **full-rank strict** branches in this same homogeneous ansatz, $b=c$ and the shared midpoint kernel has direction $(p,1,1,-r)$ in $m$, with $0<p=D_1/D_0<1$ and $r=2+p=R^2/L^2$. Parametrize the two candidates by $\xi=\pm e_0$ with $e_0>0$ and
 
 $$
 a=a_*-p\xi,\qquad b=b_*+\xi,\qquad d=d_*-r\xi.
@@ -226,7 +226,9 @@ $$
 \binom{2D-(3-p)b}{-(1+p)D-(3-p)d}.
 $$
 
-The vector on the right is affine in $\xi$ with derivative $(3+p)(-1,2)$, and twice its first component plus the second equals $3-p>0$. Therefore the two vectors at $\pm e_0$ are linearly independent. The slopes cannot match for any choices of the signs of the two velocities. This excludes a shared open development through a simultaneous zero-expansion slice in this ansatz.
+The vector on the right is affine in $\xi$ with derivative $(3+p)(-1,2)$, and twice its first component plus the second equals $3-p>0$. Therefore the two vectors at $\pm e_0$ are linearly independent. The slopes cannot match for any choices of the signs of the two velocities. This excludes a shared open development through a simultaneous zero-expansion slice under these full-rank hypotheses.
+
+**Rank loss gives an exception to the slope test.** In the rank-three and rank-two family of section 5, $\dot\chi_+=0$ and $\chi_-=0$ make both $C$ values zero. At $x=y=0$ choose $\kappa\sigma=(\ell^2/R^2)/\rho>0$. Then $\dot b=\dot d=\dot\rho=0$ in both, so $\dot a=\dot U=\dot V=0$ as well. Thus the pressure slopes match at geometric rest.
 
 ## 5. Extra gauge measurements
 

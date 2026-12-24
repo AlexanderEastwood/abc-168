@@ -2,7 +2,7 @@
 
 Two different Hopf maps can give the [same curvature and curvature slope](inverse.md) over a whole closed spatial slice. In that homogeneous experiment **the next derivative always separates unequal pullback metrics**. The obstruction is a sign. Continued agreement would require more Ricci curvature in the two spherical directions than along the circle. Einstein’s equations require the opposite ordering. This holds for every choice of positive couplings and either sign of each setting velocity.
 
-More precisely, impose the supplied Einstein equations and the same Kantowski–Sachs ansatz on both solutions,
+More precisely, take positive $\kappa,\sigma,\gamma$. Impose the supplied Einstein equations and the same Kantowski–Sachs ansatz on both solutions,
 
 $$
 g=-dt^2+L^2 d\theta^2+R^2 d\Omega_2^2,\qquad

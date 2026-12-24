@@ -60,6 +60,8 @@ def thresholds():
         plus,minus,E,G = pair(p,b/2,b/2)
         assert plus==(0,b,b,1+p) and minus==(-p*b,0,0,(p+3)/(p*p+2*p-1))
         assert E[3]==G[3]==0 and 2<E[1]<2+12*h
+        for m in (plus,minus):
+            assert prod(m)==0 and slopes(m,0,0,0)==(0,0)
         B = b/2+h**4
         a = (1-p)*(p+2)*(1+2*B)/2-B
         assert b/4<a/p<B
