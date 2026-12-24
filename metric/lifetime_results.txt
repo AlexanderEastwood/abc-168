@@ -1,0 +1,3 @@
+Signed clock, constraint and weighted identity: 108 algebraic jets
+Incoming coefficients, contraction margins and barrier inequalities passed
+Wave-free solution, kernel and logarithmic derivative identities passed

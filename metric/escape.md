@@ -17,6 +17,8 @@ Here we use the prescribed full chart, which contains closed timelike curves on 
 
 For arbitrary signs and infinite lists see [when at least one end must be finite](barrier.md). For small perturbations that remove a shared zero see [retuning the launch](stability.md).
 
+The [infinite series argument](global_wave.md) removes the finite cutoff under the regularity assumption on the zero level of $V$. The [lifetime calculation](lifetime.md) gives strong and weak wave limits.
+
 ## 1. Finding an escaping orbit
 
 On $s>0$ write

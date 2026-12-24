@@ -8,6 +8,8 @@ $$
  C(s,Y)=-\sum_i \frac{b_i}{k_i}s^{q_i-1}\sin(k_i Y),\qquad
  k_i^2=q_i^2-1 .
 $$
+The launch derivatives use the original coordinates. Section 4 compares the limiting orbits in coordinates centered separately at each orbit.
+
 Use finitely many positive Pell weights $q_i\ge3$. The independent variable $s$ here is a coordinate. The clock measures proper time $\tau$.
 
 ## 1. Matching the endpoint
@@ -67,6 +69,8 @@ $$
  \tau_*(\theta,h(\theta))=\tau_*(0,h_0).
 $$
 All sufficiently small nonzero $\theta$ give mixtures of four modes. At each fixed $h_0$, these physical profiles are small perturbations of the pure profile, so [the focusing theorem](focus.md) applies to the normal nodal launches using a common sufficiently late section. The angular growth exponent is still the positive root of $p(p+1)=J$. In the separation experiment this follows also by continuity of the nonzero expanding projection for the pure launch.
+
+For the other amplitude limit see [detecting a weak wave by the clock lifetime](lifetime.md).
 
 ## 3. What this equality covers
 

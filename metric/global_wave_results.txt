@@ -1,0 +1,3 @@
+Upper bound on total excluded length: 425/56
+Three-weight variation tests: 816
+Twice the reduced acceleration equals the winding field: 48 jets
