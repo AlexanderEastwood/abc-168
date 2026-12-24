@@ -69,6 +69,8 @@ For every fixed finite arrangement the duration can grow proportionally to $A$. 
 
 ## 4. A gauge measurement sees the missing integer
 
+A [closed cosmological solution](crossing.md) also gives a complete signed unit of the spacetime integral between constant maps.
+
 On the initial slice define a coarse electric derivative one-form $e$ by
 
 $$
@@ -95,7 +97,7 @@ This short-time integral need not be an integer. The integer belongs to the init
 
 ## 5. A finite change of the apparatus also reads the directions
 
-For a second experiment start at the same setting with adapted frame $G=I$. Give its initial horizontal velocity the extra Hermitian part $wD$, where $w\ne0$ is constant and $D=\operatorname{diag}(3,3,-2,-2,-2)$. The skew part $X$ still represents $V n$ and has lower-left block $\beta_T$. This experiment changes the initial data. Use $K=\nu h_{\rm space}$ with $\nu^2=5\kappa\sigma w^2$ to supply the additional energy $15\sigma w^2$. Indeed the extrinsic contribution to the scalar constraint is $6\nu^2$. The gauge curvature and spatial gradients still vanish on the slice. Small enough $|w|$ preserves strict hyperbolicity.
+For a second experiment start at the same setting with adapted frame $G=I$. Give its initial horizontal velocity the extra Hermitian part $wD$, where $w\ne0$ is constant and $D=\operatorname{diag}(3,3,-2,-2,-2)$. The skew part $X$ still represents $V n$ and has lower-left block $\beta_T$. This experiment changes the initial data. Use $K=\nu h_{\rm space}$ with $\nu^2=5\kappa\sigma w^2$ to supply the additional energy $15\sigma w^2$. Indeed the extrinsic contribution to the scalar constraint is $6\nu^2$. The gauge curvature and spatial gradients still vanish on the slice. The strict observer test on this initial slice is unchanged for every finite $w$. Indeed $B(W,D)=0$ for any variation, since a commutator with $D$ has zero block diagonal and $df=0$ at rest. To retain the uniform duration argument under dilation, hold $Aw$ fixed.
 
 Use Gaussian time and horizontal temporal gauge. With $Z=G^{-1}\partial_t G=X+wD$ initially, the local setting equation on this slice is
 

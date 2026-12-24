@@ -1,0 +1,7 @@
+Full 36-direction symbol: block polynomials, 28 light modes and the double zero pass
+log(1/h0)=14  y*=2.689544  complete passages=4  signed sum=0
+log(1/h0)=26  y*=4.689554  complete passages=7  signed sum=1
+log(1/h0)=38  y*=6.689554  complete passages=10  signed sum=0
+log(1/h0)=50  y*=8.689554  complete passages=13  signed sum=1
+Constraint, step refinement, logarithmic passage law and scale exponent pass
+PASS

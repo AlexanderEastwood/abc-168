@@ -6,7 +6,7 @@ There are two geometries. Spacetime carries Einstein gravity, which we supply. T
 
 ## 1. The coupled equations
 
-Assume a Riemannian target with a wave map $q$, and $\mathrm{Ric}_{\mu\nu}=\alpha\langle\partial_\mu q,\partial_\nu q\rangle$ with $\alpha>0$. For context see [Schimming and Gad on coupled Einstein and wave-map systems](https://arxiv.org/abs/1305.2110). Section 4 gives a consistent sector of the [five-level action](beam.md#1-the-coupled-model) with $\alpha=\kappa\sigma$. Its gauge curvature vanishes. This isolates the effect of the target geometry.
+Assume a Riemannian target with a wave map $q$, and $\mathrm{Ric}_{\mu\nu}=\alpha\langle\partial_\mu q,\partial_\nu q\rangle$ with $\alpha>0$. For context see [Schimming and Gad on coupled Einstein and wave-map systems](https://arxiv.org/abs/1305.2110). Assume the coupling is known and the geodesics used below exist over the prescribed excursions. The explicit left-invariant example is complete. Section 4 gives a consistent sector of the [five-level action](beam.md#1-the-coupled-model) with $\alpha=\kappa\sigma$. Its gauge curvature vanishes. This isolates the effect of the target geometry.
 
 Use spherical symmetry and switch from the [double-null experiment](echo.md#2-exact-transfer-on-one-cone) to retarded time $U$ and area radius $r$. Set
 
