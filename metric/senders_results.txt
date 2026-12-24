@@ -1,0 +1,2 @@
+Sender-limited deterministic allocations: 20514 integer budgets.
+Rate budgets, excluded / all pairs fit / one pair small: 7224 9611 3165

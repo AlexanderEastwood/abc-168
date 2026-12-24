@@ -1,0 +1,4 @@
+Three-valued star corrections and sparse cycle filters verified at 3 to 7 stations.
+All 56 adaptive branches checked exactly for 3, 4 and 5 stations.
+8568 explicit split budgets for 3 to 9 stations and 1 to 48 bits.
+59832 weighted three-station comparisons with variable accepted overlap.

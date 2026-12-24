@@ -62,6 +62,8 @@ A [second-moment calculation](metric/arrows.md) gives a signed area detectable a
 
 [Classical messages](metric/messages.md) make a perfect coherent label possible. [Pricing reliable preparation](metric/price.md) interpolates between the semiperimeter and the shortest spanning tree. The [individual-edge theorem](metric/frontier.md) gives the exact leading success exponent with all three capacities and the communication budget fixed.
 
+[More than three stations](metric/many.md) gives the minimum spanning tree cost for certain preparation and a tradeoff with success and accuracy on the complete graph. For three stations, [separate sender budgets](metric/senders.md) change what can be prepared, even at a fixed total communication allowance.
+
 ## Does gravity emerge?
 
 [Allowing rotation of the detector relative to the spatial axes](metric/noncommuting.md) gives a ten-variable Hessian test for extra exact solutions. It detects every nonzero analytic correction built from the two stated commutator invariants, including examples invisible to diagonal histories and formal perturbations.

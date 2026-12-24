@@ -116,6 +116,8 @@ A [quantum preparation test](metric/filter.md) asks how often those algebraic ma
 
 **What changes if the stations can talk?** For one independent sign record, [three classical bits](metric/messages.md) and [six units of pair capacity](metric/price.md) suffice for a perfect coherent label every time. Both totals are necessary at unit separation. For ten such records the totals are 30 and 60. With a restricted message budget even [the weakest pair](metric/frontier.md) can set the success rate.
 
+**Who sends the correction matters.** Suppose only the middle station shares pairs with the other two. If it cannot send a message, [even unlimited messages from the ends](metric/senders.md) leave at most a one-in-eight chance of making one perfect coherent sign label. If the middle station sends three bits, it can succeed every time with two eight-dimensional pairs.
+
 ### Can sharing costs reveal the shape of a detector?
 
 Imagine turning three sensors together and measuring the cost of sharing one bit. In the [calibrated spectral model](metric/flat.md), average the cost over all orientations. If it reaches half the triangle’s straight-line perimeter in calibrated units, [one triangle fixes the cost between every pair of settings](metric/costsphere.md#what-a-single-rotating-triangle-can-certify-without-pair-symmetry). The settings then bound a flat five-dimensional ball in the space of information costs. A lower reading can stay constant while individual distances change. The result describes the detector. It leaves the dynamics of spacetime open.

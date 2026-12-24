@@ -166,6 +166,8 @@ CASES = (
     ('metric/check_messages.py', 'messages_results.txt'),
     ('metric/check_price.py', 'price_results.txt'),
     ('metric/check_frontier.py', 'frontier_results.txt'),
+    ('metric/check_many.py', 'many_results.txt'),
+    ('metric/check_senders.py', 'senders_results.txt'),
     ('metric/check_cutoff.py', 'cutoff_results.txt'),
     ('metric/check_fold.py', 'fold_results.txt'),
     ('metric/check_flash.py', 'flash_results.txt'),
