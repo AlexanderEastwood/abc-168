@@ -38,7 +38,7 @@ Permuting the axes makes these independent of the pair and $c$ real. Positivity 
 ```math
  a\sum_j|\mathrm{tr}L_j|^2
  +(b+c)\,\mathrm{tr}E
- -c\sum_{i<k,j}|(L_j)_{ik}-(L_j)_{ki}|^2 .
+ -c\sum_{i\lt k,j}|(L_j)_{ik}-(L_j)_{ki}|^2 .
 ```
 
 **The optimum is attained by the single map $`\sqrt E`$.** Undo the isometric factor of the branch on its range and complete the decoder arbitrarily on the orthogonal complement. To prove optimality including the case $`c<0`$, diagonalize $E$ by a real orthogonal change of axes. Let $`d_i`$ be the norm of the list of diagonal entries $`(L_j)_{ii}`$ over $j$ and $`r_i`$ the norm of the remaining entries in column $i$ over all $j$. Then
@@ -47,7 +47,7 @@ Permuting the axes makes these independent of the pair and $c$ real. Positivity 
  (\mathrm{tr}\sqrt E)^2-\sum_j|\mathrm{tr}L_j|^2
  &\ge \left(\sum_i\sqrt{d_i^2+r_i^2}\right)^2-\left(\sum_i d_i\right)^2\\
  &\ge\left(\sum_i r_i\right)^2\\
- &\ge\sum_{i<k,j}|(L_j)_{ik}-(L_j)_{ki}|^2 .
+ &\ge\sum_{i\lt k,j}|(L_j)_{ik}-(L_j)_{ki}|^2 .
  \end{aligned}
 ```
 The first two steps use triangle inequalities. In the last expansion the sum of squares contributes $`\sum_i r_i^2`$ and the cross terms for each pair are bounded by $`2r_i r_k`$. Since $`a\ge |c|`$, no advantage from antisymmetric entries can exceed the loss in the first term.
@@ -61,7 +61,7 @@ The two examples above have $a=1/9$ and $a=1/15$ respectively, the latter from $
 ```math
  \boxed{\lim_{h\to0}\frac{48}{a h^4}\mathcal L_h
    =\mathcal D(X)
-   =\sum_{i<j}(\sqrt{x_i}-\sqrt{x_j})^2,}
+   =\sum_{i\lt j}(\sqrt{x_i}-\sqrt{x_j})^2,}
 ```
 where $`x_i`$ are the eigenvalues of $X$. For the maximally entangled example, the joint probability of a click and passing the test is $`h^4(\mathrm{tr}\sqrt X)^2/432+O(h^5)`$, directly exhibiting the square-root expression. Both outcomes have been counted. There is no division by a small click probability.
 
