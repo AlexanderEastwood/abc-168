@@ -1,0 +1,2 @@
+Shift, shear and matter kinetic coefficients: 256 exact trials
+Invertible trials for elimination and axis exchange: 251

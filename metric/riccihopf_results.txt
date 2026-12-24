@@ -1,0 +1,3 @@
+Diagonal identity on 256 inputs and full-rank block exceptions verified
+Rank-two plane tests: 3120 pairs, 72 paired-plane cases
+All three complex axis interchanges checked on exact unit phases

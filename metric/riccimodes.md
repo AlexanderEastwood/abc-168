@@ -9,6 +9,8 @@
 
 The construction is deliberately engineered. It uses high degree and very strong smoothness control. It supplies a counterexample to a selection rule based on small disturbances. It still uses the assumed gravitational theory to design the action. It does not obey the [off-shell restriction on fourth derivatives](riccilaw.md#4-forbidding-fourth-derivatives-only), and we make no general well-posedness claim about the additional solutions.
 
+The [fully rotation-invariant Hopf model](blocks.md) has the opposite property. Every genuine analytic quadratic change in this Ricci class affects the linearized solutions somewhere.
+
 ## 1. The equation for an additional linear disturbance
 
 Use the [Ricci tensor classification](riccilaw.md), normalized to $c=1$, dropping closed terms. All statements are local. The metric signature is $(-+++)$ and $w=(g,q,X)$ with $q$ the setting and $X=dq$. Suppress the common factor $`1/(2\kappa)`$ in the action. Write $`S_0`$ for the original action with scalar integrand $`L_0`$, and $`\mathcal E_{ij}=G_{ij}+\Lambda g_{ij}-\kappa S_{ij}`$ for its Einstein equation residual, where $`S_{ij}`$ is the matter stress. In particular its metric variation on arbitrary histories is

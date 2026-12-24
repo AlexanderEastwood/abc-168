@@ -155,6 +155,8 @@ Suppose there are at most two unknown modes. [Three fixed strengths always suffi
 
 **How much freedom is left in the law of gravity?** Allow a candidate law to use [all twenty curvature components](metric/riemannlaw.md). If it accepts every original solution and its metric equation never needs fourth derivatives of the metric, only the original local dynamics survive in this class, apart from the case of no dynamics. Testing only which small disturbances are possible can miss [even a quadratic change](metric/riccimodes.md) in the action. Both results assume the original Einstein model as the test.
 
+**Can the symmetry of the detector make a hidden change visible?** Yes, in the [Hopf four-sphere model](metric/blocks.md). Assume its full rotation symmetry and analytic dependence on the Ricci tensor and detector data. Every genuine quadratic change in the Einstein residual then permits an extra linear disturbance on some original background. Cubic changes can still escape this test.
+
 ### What could a falling clock learn?
 
 In the [clock experiment](metric/crossings.md) the observer measures three numbers describing spacetime curvature. The graph follows two different models at the same curvature levels. Each white circle marks a time when all three numbers match. The orange point marks a place where one extra reading would expose the difference.
