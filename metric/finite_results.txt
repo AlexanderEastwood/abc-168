@@ -1,0 +1,4 @@
+s = 8 preconditioned Lipschitz error below 909/1000
+s = 16 preconditioned Lipschitz error below 49/200
+Projection identities, finite resolvent remainder and normalized rows verified
+PASS

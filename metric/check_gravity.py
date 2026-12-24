@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_probe import (add, scale, mul, col, trace, transpose, det, inv, eye, inner,
-                         zero, coordinates, cx, cy, p, v, vi, wi, w, x, y, energy,
+                         zero, coordinates, cx, cy, p, v, vi, wi, w, x, y, energy, p_op,
                          bases, lh, gram_form, settings, T, dot, h, xu)
 
 C,D = coordinates(cx), coordinates(cy)
@@ -17,6 +17,7 @@ slopes = [A, J, add(A, scale(-1,B))]
 
 
 def constraints():
+    assert all(zero(mul(g,p_op)) for g in lh)
     assert all(trace(s) == 0 and s == transpose(s) for s in slopes)
     assert all(sum(s[i][j] for i,s in enumerate(slopes)) == 0 for j in range(3))
     # Curl of twice the change of K. Axes E, F, N.

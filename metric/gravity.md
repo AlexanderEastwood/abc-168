@@ -1,10 +1,12 @@
 # One gravitational preparation reveals the hidden sphere
 
-**A local result with no new fields.** Take a family of detector states that produce identical spacetime geometry, gauge field and stress on an open region. Change only gravitational initial data, in exactly the same way for every member. In one resulting solution, **three components of the Hessian of the spacetime scalar curvature determine the hidden state within this family**. The response is exact at finite preparation strength. No gauge-field readout, extra coupling, wave-speed measurement or high-frequency limit is required.
+**A local result with no new fields.** Take a family of detector states that produce identical spacetime geometry, gauge field and stress on an open region. Change only gravitational initial data, in exactly the same way for every member. With the known family, marked event and aligned preparation, **three components of the Hessian of the spacetime scalar curvature determine the hidden state in one resulting solution**. The response is exact at finite preparation strength. No gauge-field readout, extra coupling, wave-speed measurement or high-frequency limit is required.
 
 The distinction between initial geometry and its evolution matters. All members have identical gravitational initial data after the change. Even the spacetime curvature tensor at the chosen event agrees across the family. Derivatives of that curvature separate them.
 
 We assume the [Einstein and detector action](beam.md#1-the-coupled-model), a known family and access to local initial data. This is a mathematical identifiability result. It supplies neither an origin for Einstein gravity nor a way to manufacture these data from a distance.
+
+The construction can use smooth initial data. At unit coupling ratio the [finite estimates](#6-a-smaller-finite-choice) certify the choices $s=8$ and $s=16$.
 
 ## 1. The family and the observing frame
 
@@ -89,6 +91,27 @@ In an analytic orthonormal frame, choose a spatial coordinate with conormal $N^\
 
 This uses the idea of solving one constraint algebraically, as in [Rácz, equation 4.17](https://arxiv.org/pdf/1508.01810#page=11). The noncharacteristic analytic argument here does not need a smooth hyperbolic constraint solver. The same $K'$ works for **all** $n$. The resulting data evolve locally by the [causal reduction](characteristics.md#2-a-sufficient-condition-for-causal-evolution), since the setting derivatives and metric on the slice are unchanged and the beam passes the observer test. Einstein constraints propagate by stress conservation. No common large domain or global extension is claimed.
 
+### A smooth version with a different initial slice
+
+The same test works without analyticity. To ensure smooth local solvability of the constraints, bend the original slice to have $K=\operatorname{diag}(\lambda,-2\lambda,\lambda)$ at the event in the $(E,Y,N)$ frame. This is again free choice of the graph Hessian. Every displayed slope is trace-free and orthogonal to this $K$, hence gives zero change in the differentiated Hamiltonian constraint. The divergence check is unchanged.
+
+Folate the initial three-surface locally by two-surfaces with normal $N$ at the event. Write $t_2$ for the tangential trace of $K'$, $w$ for its trace-free tangential part, $v$ for its two mixed components, and $l$ for its normal component. Prescribe $w$ freely. Then
+
+$$
+l=\frac{2\kappa\mathcal E-R^{(3)}-t_2^2/2+2|v|^2+|w|^2}{2t_2}.
+$$
+
+At our point $t_2=-\lambda$, $l=\lambda$. In an adapted orthonormal frame the momentum equations solve for normal derivatives of $(t_2,v)$. Their tangential principal matrix at a covector $\xi$, putting the spatial derivatives on the right, is
+
+$$
+\begin{pmatrix}0&\xi^\top\\ c\xi&\xi d^\top\end{pmatrix},
+\qquad c=1/2+\partial_{t_2}l=-l/t_2>0,\qquad d=\partial_v l=2v/t_2 .
+$$
+
+Here prescribed derivatives of $w$ are sources. Left multiplication by
+$\left(\begin{smallmatrix}c&d^\top\\d&I+dd^\top/c\end{smallmatrix}\right)$
+makes this matrix symmetric. The multiplier is positive by completing the square. Thus this is a local symmetric hyperbolic constraint system in the sign regime of [Rácz, Theorem 4.3](https://arxiv.org/pdf/1508.01810#page=14). Prescribe the compatible tangential derivatives on the initial two-surface and the free derivatives of $w$ as above. The normal derivatives are forced to be the desired ones. Sections 3 through 6 use only the matched value of $K$ and the prescribed change in its slopes, so the same proof applies.
+
 ## 3. What the curvature measures
 
 Let $R$ denote the spacetime Ricci scalar. The exact trace equation is
@@ -146,6 +169,8 @@ $$
 $$
 
 These are geometric contractions at the specified initial point, with no subtraction of an unobserved reference solution. The spatial derivative argument is exact. The full Riemann tensor at the event is common by Gauss, Codazzi and the common Ricci equation. Reading these components requires the calibrated normal and spatial frame of the preparation.
+
+Even $\epsilon$ can be read from curvature for the [prescribed beam profile](beam.md#both-blocks-in-the-coupled-model) without added harmonic terms. The reference $R_{TEEN}$ vanishes, since $T,E,N$ have no $y$ component and $W,W_y$ vanish along $y=0$. With $R^a{}_{bcd}=\partial_c\Gamma^a_{db}-\partial_d\Gamma^a_{cb}+\cdots$, Codazzi gives the change $\mathcal D_N\Delta K_{EE}-\mathcal D_E\Delta K_{EN}=\epsilon/2$. The three unknown-dependent readings are in addition to the geometric calibration data.
 
 ## 4. Decode the readings
 
@@ -209,4 +234,34 @@ $$
 
 Choose any finite $s$ making $b<1$. The processed map $M^{-1}(Y-c_0)$ then separates Euclidean distances on the sphere by at least $1-b$. For instance at $\rho=1$, $\|M^{-1}\|_F<5$, $|t|^2=237/100$ and **$s=512$ gives $b<1/3$**. This is a conservative sufficient choice. Invert the exact finite map, for example by minimizing the distance between predicted and measured triples on the unit sphere. Compactness gives a minimum and injectivity gives a unique noiseless answer.
 
-The stability estimate is for **rescaled** readings. The subtractions and powers of $s$ can greatly amplify error in the original curvature data. Measuring a curvature Hessian already asks for local derivatives of high order. We claim no practical sensitivity. See the [recorded checks](gravity_results.txt) for direct setting-acceleration and reduced-operator comparisons. They verify the algebra. The existence and constraint arguments are analytic.
+The commutator bound used above follows by duality. On a gauge matrix $Z$, $L^*Z$ is the horizontal projection of $[X_k^\dagger,Z]$. Diagonalize the skew-Hermitian $Z$ and bound its largest eigenvalue gap by $\sqrt2|Z|$.
+
+The stability estimate is for **rescaled** readings. The subtractions and powers of $s$ can greatly amplify error in the original curvature data. At $\rho=1$ the multiplier on errors in $\chi_A$ is $s^6$, which is $2^{54}$ at $s=512$ and $2^{18}$ at $s=8$. Measuring a curvature Hessian already asks for local derivatives of high order. We claim no practical sensitivity. See the [recorded checks](gravity_results.txt) for direct setting-acceleration and reduced-operator comparisons. They verify the algebra. The existence and constraint arguments are analytic.
+
+## 6. A smaller finite choice
+
+At $\rho=1$ we can certify much smaller $s$ by centering the inverse near the actual matrix. This also quantifies the error of the linear part of the decoder. Write $K(n)=K_c$ in this section. Define $K_*$ as $L_0 U L_0^*+L_{H_1}L_{H_1}^*$ with $L_0$ the unmodified tilted contraction and $H_i$ the three coordinate generators of the hidden sphere. On the gauge space let $\Pi$ project onto the span of $iH_i$. Let $P_n$ be projection onto the line of $iH(n)$ and $P_1$ the first coordinate line. Then
+
+$$
+\Delta(n)=K(n)-K_*=\sum_i n_i C_i+4(P_1-P_n),\quad
+C_i=L_0 L_{H_i}^*+L_{H_i} L_0^* .
+$$
+
+Indeed the quadratic term on the three-dimensional subspace is $4(\Pi-P_n)$ by the two-by-two commutator. Off that subspace it is independent of $n$. The [certificate](check_finite.py) checks the full quadratic identity coefficient by coefficient and verifies $(\operatorname{tr} C_i C_j)<100 I$ as quadratic forms. Thus $\Delta$ has norm and Lipschitz constant at most 14, using $\|P_n-P_m\|\le|n-m|$.
+
+Put $R_*=(I+\delta K_*)^{-1}$, $R_n=(I+\delta K(n))^{-1}$, $w=R_*t$. Subtract the response of $K_*$, then linearly recombine the three readings using vectors $u_j$ in the span of $R_*v_i$ such that $\langle w,C_i u_j\rangle=\delta_{ij}$. The corresponding three-by-three matrix is inverted exactly. The resolvent identity twice gives each processed component as
+
+$$
+n_j+4\langle w,(P_1-P_n)u_j\rangle
+-\delta\langle\Delta(n)w,R_n\Delta(n)u_j\rangle .
+$$
+
+For any vector $b$ set $p_b=|\Pi b|$ and
+$a_b=4p_b+\sqrt{\lambda_{\max}((\langle C_i b,C_k b\rangle)_{ik})}$.
+Then $\Delta(n)b$ has norm and Lipschitz constant at most $a_b$. Since the inverse has norm at most one and Lipschitz constant at most $14\delta$, the error of component $j$ has Lipschitz constant at most
+
+$$
+4p_w p_{u_j}+\delta a_w a_{u_j}(2+14\delta).
+$$
+
+The [rational bounds](finite_results.txt) on the Euclidean norm of this list are **less than 0.909 at $s=8$ and 0.245 at $s=16$**. The script rounds square roots upward and uses positive leading minors to bound the largest eigenvalues. Both bounds are strictly below one, proving injectivity of the finite response on the whole sphere.
