@@ -1,13 +1,13 @@
 # One falling gradiometer versus an array around the whole torus
 
-For a sufficiently short observation, **one ideal observer taking one two-component tidal reading per mode can beat a whole array recording the full curvature continuously** in every competing geometry in the [fixed square comparison](select.md). More instruments cannot compensate for a signal that starts at a later power of proper time under this noise model. Changing the launch velocities can overturn the comparison. We find the exact power of the time budget that separates the two regimes.
+For a sufficiently short observation, **one ideal observer taking one two-component tidal reading per mode can beat a whole array recording the full curvature continuously** in every competing geometry in the [fixed square comparison](select.md). More instruments cannot compensate for a signal that starts at a later power of proper time under this noise model. Giving only the competing array a growing launch advantage can overturn the comparison. We find the exact power of the time budget that separates the two regimes.
 
 ## 1. The two experiments
 
 Compare different spacetime geometries with $p=1$, $Kp=1/2$, the primitive square torus, fixed boost in each geometry and the first $n\ge2$ positive nonuniform curl modes. All other profiles vanish. Use the same [coefficient disks of radius $M>0$](select.md#1-what-is-optimized) in a **common reference normalization**. Changing the observer does not change these input amplitudes.
 
 * In the axial unit geometry, one observer launches normally from a marked point with $ds/d\tau=1$. Use the [two tidal components and $n$ times](tidal.md) over $0\le\tau\le T$.
-* Give a competing geometry all launch points on the torus and all future unit normal launches with $0<d=ds/d\tau\le D$. Allow simultaneous continuous access to **every component of the Riemann tensor** in the respective parallel frames. At launch take the velocity, the perpendicular unit normal and the two marked angular axes. The readings are indexed by launch point, velocity and elapsed proper time. No coordinates along the flights are supplied.
+* Competitors are inequivalent under square symmetries and must admit at least $n$ such modes. Give a competing geometry all launch points on the torus and all future unit normal launches with $0<d=ds/d\tau\le D$. Allow simultaneous continuous access to **every component of the Riemann tensor** in the respective parallel frames. At launch take the velocity, the perpendicular unit normal and the two marked angular axes. The readings are indexed by launch point, velocity and elapsed proper time. No coordinates along the flights are supplied.
 
 Here $\tau$ is proper time and $D\ge1$. The parameter $d$ is a null-coordinate factor, not a spatial speed. Initially $dt/d\tau=1/(2d)$. The Lorentz factor relative to the reference launch is $(d+d^{-1})/2$, so $\log d$ is a signed rapidity. The upper bound on $d$ leaves even arbitrarily negative rapidities available.
 
@@ -73,7 +73,7 @@ This tends to zero uniformly over $Q\ge18$ for $D=o(T^{-1/18})$, by the ratio te
 
 ## 4. The launch threshold is sharp
 
-Fix $n$. The same argument works for every $D=o(T^{-\gamma_n})$, since $Q\ge Q_*$ gives $Q-b\ge\gamma_n Q$. In the other direction, if $D T^{\gamma_n}\to\infty$, **one competing observer can beat even a full array with $d\le1$ in the axial unit geometry**. The comparison again holds for positive noise until the better experiment saturates. The launch advantage given to the competitor is essential.
+Fix $n$ and $M$. The duration threshold can depend on these and on $D(T)$. The same argument works for every $D=o(T^{-\gamma_n})$, since $Q\ge Q_*$ gives $Q-b\ge\gamma_n Q$. In the other direction, if $D T^{\gamma_n}\to\infty$, **one competing observer can beat even a full array with $d\le1$ in the axial unit geometry**. The comparison again holds for positive noise until the better experiment saturates. The launch advantage given to the competitor is essential.
 
 To prove this choose a fixed geometry attaining $Q_*$ and set
 $$

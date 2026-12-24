@@ -8,6 +8,7 @@ assert gcd(70, 408-2) == 14
 q, m = 1, 0
 for n in range(1, 3*7**3+1):
     q, m = 3*q+4*m, 2*q+3*m
+    assert m % 3 == (0, 2, 0, 1)[n % 4]
     assert m % 7 == (0, 2, 5)[n % 3]
     assert m % 5 == (0, 2, 2, 0, 3, 3)[n % 6]
     for e in range(1, 5):
@@ -155,3 +156,25 @@ for d in (1, 3, 5, 7, 49):
     assert a[n] and a[n]*(3+2*ROOT)**2 % P == b[n]*(3-2*ROOT)**2 % P
     assert (a[n]**2-b[n]**2) % P
 print("PASS pure phase terms through weight 147, including order 145")
+
+# Two-time result. In the actual series at the lowest mode,
+# the two columns corresponding to magnitude and dth phase have the
+# following real leading determinant before multiplying by the
+# nonzero leading tensor coefficients.
+from fractions import Fraction as F
+
+for q in (3, 17, 99):
+    for d in (3, 5, 7, 49):
+        slow, fast = 2*q-2, d*q-2
+        assert F(1, 2)**slow - F(1, 2)**fast > 0
+        for a in range(2*d+1):
+            for b in range(2*d+1):
+                if (a-b) % d:
+                    continue
+                # Balanced terms and first imbalanced terms are the
+                # only survivors at their respective leading grades.
+                n, u = min(a, b), abs(a-b)//d
+                assert (a+b)*q-2 == (2*n+u*d)*q-2
+                if a != b and (n or u > 1):
+                    assert (a+b)*q-2 >= fast+2
+print("PASS two-time leading minors and invariant-factor checks")

@@ -1,0 +1,4 @@
+PASS nine transverse bends and mixed timing obstructions
+PASS delayed cosine shapes, constant-rate correction and straight sine ray
+PASS matched two different nonlinear records by a nontrivial clock through order 39
+Jet checks use rational coefficients reduced modulo 1000003

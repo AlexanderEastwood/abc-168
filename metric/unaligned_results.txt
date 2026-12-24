@@ -1,0 +1,3 @@
+PASS 15 direct velocity expansions through cubic shape order, up to degree 296
+PASS nine delayed-cosine shape coefficients
+PASS positive polynomial check on q=3 through 50

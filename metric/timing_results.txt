@@ -1,0 +1,4 @@
+PASS strict separation, main > 0.088, all others < 0.083
+PASS weighted rate and absolute timing windows on 25 successive powers
+PASS cosine deficit and nonlinear longitudinal forcing on the reference path
+PASS endpoint constraints and rate factor in the leading-power example

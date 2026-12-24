@@ -35,6 +35,8 @@ $$
 $$
 In the count the additive constant can depend on $T,M,\rho$ and the chosen error factor, taken large enough for the upper guarantee. The count assumes exact timing. The readings crowd together near $T$. This theorem gives no noise bound for the single-scalar experiment.
 
+[Clock errors](timing.md) can hide a second mode even with perfect curvature readings. Most profiles can nevertheless [reveal their own clock](selftime.md) with exact data.
+
 ## 2. What the moving frame measures
 
 Use the [geodesic equations](phase.md#2-the-geodesic-and-the-proper-time-powers) with $\mu=1$. Set $K=\partial_v$, $E_i=\partial_{x^i}+A_i K$ and $B_{ia}=g(E_i,F_a)$. Directly from the metric,

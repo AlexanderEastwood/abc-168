@@ -112,4 +112,33 @@ With just the lowest mode, the first phase information for seven stations has or
 
 The array geometry, equal weighting, launch convention and gravity equations are supplied. The exact computation distinguishes a three-step return of spatial labels from a choice of which labels are physically stored. It gives no dynamical law selecting seven stations or 168 states.
 
+### Does recoverability single out seven stations?
+
+No. At three and five stations all signed spatial labels are also zero or $\pm 2$ modulo the ring size. Indeed the sequences starting at $m_0=0$ repeat the blocks $(0,2,0,-2)$ and $(0,2,2,0,-2,-2)$ respectively by the same recurrence. Repeat the proof of section 5 with $L=3$ or $5$ in place of seven. The first possible nonzero total charge now occurs at $Lq_*$, still odd and below the next ladder weight since $q_{n+1}>5q_n$ for $n\ge1$. The same quadratic argument aligns the coefficients provisionally. The pure term of section 4 at $Lq_*$ then leaves just a station shift. Thus all three rings admit the exact recovery theorem. They exhaust the odd sizes above one with this particular residue pattern, since $m_2=12$ must reduce to $0,2$ or $-2$. This does not rule out recovery by a different argument on larger rings.
+
+### Two samples and a sharp error law for a single mode
+
+Fix one known mode, a ring with odd $d=L/\gcd(L,m)>1$, and a disk $|z|\le M$ with $M>0$. Measure error by the shortest distance between coefficients after allowing the $d$ station shifts acting on this mode. For all sufficiently short durations $T>0$, **two mean samples are necessary and sufficient** for deterministic exact recovery on this disk. With arbitrary error of norm at most $\varepsilon$ in each complex reading, the optimal deterministic worst-case error is
+$$
+ \asymp\ \min\!\left(M,\left(\frac{\varepsilon}{T^{dq-2}}\right)^{1/d}\right).
+$$
+Constants and the duration threshold may depend on the fixed mode, ring and amplitude bound. The upper bound uses only $T/2$ and $T$. The lower bound allows a continuous history.
+
+To see this, write $x=|z|^2$ and $y=z^d$. The mean is analytic in these invariants and the time near launch, with an expansion of the form
+$$
+ \overline Z(t)=t^{2q-2}\big(c_0 x+t^2 A(t,x)\big)
+      +t^{dq-2}\big(H(y)+t^2 B(t,x,y)\big).
+$$
+The bar here denotes the mean. By sections 3 and 4, $c_0<0$ is real and $H$ is an invertible real-linear map of the complex plane. The functions $A,B$ and their first derivatives are bounded for short times and the whole invariant range, with $B(t,x,0)=0$. Indeed for a single mode the rescaled equations are analytic in $t^q z,t^q\bar z,t^2$ near zero. Their solutions remain near the zero-parameter trajectory on the rescaled unit interval. The convergent series retains only monomials $z^a\bar z^b$ with $d\mid(a-b)$. Factor them as $x^{\min(a,b)}$ times the appropriate power of $y$ or its conjugate. Absolute convergence with first derivatives follows on any fixed bounded set of the invariants by choosing the time small enough. Every phase-dependent monomial after the leading pair has at least two more powers of time. The same holds for the phase-independent terms after $c_0 x$.
+
+For two inputs put $X=T^{2q-2}\Delta x$, $Y=T^{dq-2}\Delta y$. The two sample differences at fractions $s=1/2,1$ of $T$ are
+$$
+ s^{2q-2}c_0 X+s^{dq-2}H(Y)+O(T^2)(|X|+|Y|).
+$$
+The leading map has a bounded left inverse because the two time powers differ. Absorb the remainder for short durations. A consistent fit to noisy samples then has $|\Delta y|\lesssim\varepsilon/T^{dq-2}$. The orbit distance is at most $|\Delta y|^{1/d}$, by factoring the difference of the two $d$th powers into the product of the $d$ shifted differences.
+
+For the matching lower bound take $z=r$ and $z'=r\exp(i\pi/d)$ with $r$ a sufficiently small fixed multiple of the displayed rate. Their orbit distance is $2r\sin(\pi/(2d))$. Their $x$ values agree, so the full mean histories differ by at most a constant times $r^d T^{dq-2}$. The midpoint history fits both models within the error allowance.
+
+Finally, a single positive sample at any sufficiently small time cannot be injective. Divide by its time factor $t^{2q-2}$ and take the real part. On the annulus $M/3\le |z|\le 2M/3$ this function is uniformly close in first derivatives and values to $c_0 |z|^2$. Thus the level $c_0 M^2/4$ is attained at a unique radius depending continuously on each phase modulo shifts. On that circle the imaginary part is a continuous real function, so two distinct phases give the same value. A time-zero sample is constant.
+
 Run `python3 -I -B metric/check_ring.py` for [checks](check_ring.py) and [results](ring_results.txt).

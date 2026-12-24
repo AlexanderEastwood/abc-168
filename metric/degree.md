@@ -58,6 +58,8 @@ A primitive sum of two squares is either odd with $J\equiv1\bmod4$, or twice an 
 
 Let $d_0$ be the last row's chosen denominator. The next eligible denominator is at most $2d_0$, so $D<2d_0$. This eliminates every candidate with $u\sqrt J\ge8$. For $d_0\ge32$ the next eligible denominator is at most $d_0+16$, so $D/d_0<3/2<\sqrt{10}/2$. The $J=10$ candidate cannot improve on $4/d_0$ in this case. Below 32 its only possible denominators are 20 and 28. Both compete with $d_0=16$. Only 28 wins, proving the exceptional row.
 
+The [joint limit](joint_budget.md) also controls increasing budgets when the time interval shrinks sufficiently quickly.
+
 ## 4. Increasing the budget without a limit
 
 All winning designs still have unbounded allowed powers. For the first four rows this follows directly from the [nonsquare criterion](pell.md#4-which-fixed-rates-permit-unbounded-orders-of-curl) applied to $a d^2/(2J)$ or its reciprocal. In the last row

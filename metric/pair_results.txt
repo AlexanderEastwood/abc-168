@@ -1,0 +1,7 @@
+PASS first 250 exact irrational congruences and strict gap at 3/8
+PASS missed modes for all reduced denominators through 256
+prefix 1 grid maximum distance 1/2
+prefix 2 grid maximum distance 8571/20000
+prefix 3 grid maximum distance 8333/20000
+prefix 4 grid maximum distance 2073/5000
+PASS 100 finite placements, including a seventh of a turn for two modes

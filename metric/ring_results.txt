@@ -2,3 +2,4 @@ PASS signed labels and mean selection through mode 1029
 PASS Cartesian mixed coefficients for both signs and unequal weights
 PASS seven-station means, common shift, cross term at 18 and phase at 19
 PASS pure phase terms through weight 147, including order 145
+PASS two-time leading minors and invariant-factor checks

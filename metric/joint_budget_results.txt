@@ -1,0 +1,2 @@
+PASS exact runner-up frequency bounds, budgets 32 to 512
+PASS scaled signal factors and late-mode ratio bound

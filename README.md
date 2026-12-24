@@ -54,6 +54,8 @@ With [two tidal readings per sample](metric/tidal.md), a single falling observer
 
 **What if seven observers share only the average?** [A seven-station ring](metric/ring.md) loses two out of every three modes in the linear response. Its exact nonlinear average still identifies the wave up to cyclic relabeling. For the lowest mode alone, phase first appears at order 19.
 
+**Can the wave tell time?** In the [two-component experiment](metric/selftime.md), the shape of the curve usually reveals the missing timestamps. [Two launches a seventh of a turn apart](metric/pair.md) give optimal protection against the straight-line ambiguity for the first two modes. That placement can miss the third.
+
 ## What if the detector moves too?
 
 **A joint measurement can respect the full symmetry and keep information in correlations.** The distinction is familiar from a double slit. When the paths leave distinguishable records, the interference disappears from the unsorted counts even if the detector is never read. The phase can survive in the combined state. In the ABC model a second issue arises because the symmetry itself can rotate one scale into another. With a completely symmetric detector and readout there is no absolute scale signal.
