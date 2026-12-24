@@ -1,6 +1,6 @@
 # How many clock readings suffice, and what happens with noise?
 
-In the [freely falling observer experiment](nine.md) on the unperturbed expanding branch, **eight distinct proper times suffice**. Even if the observer records all three scalars every time, **any prescribed six times can fail to tell an untwisted geometry from a twisting one**, already with zero cosmological constant. This leaves seven times open. These claims concern the specified Ricci scalars along one observer. Other measurements can give different counts.
+In the [freely falling observer experiment](nine.md) on the unperturbed expanding branch, **eight distinct proper times suffice**. Even if the observer records all three scalars every time, **any prescribed six times can fail to tell an untwisted geometry from a twisting one**, already with zero cosmological constant. The [sharp threshold proof](seven.md) closes the gap at seven times and retains the stability conclusion. These claims concern the specified Ricci scalars along one observer. Other measurements can give different counts.
 
 On each compact regular class the eight-time inverse is Lipschitz in the squared normalized twist, normalized mass and the other observable parameters. Near zero twist this gives a sharp square-root law for the magnitude of the twist itself.
 

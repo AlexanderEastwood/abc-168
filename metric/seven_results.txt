@@ -1,0 +1,2 @@
+PASS rational cover 1269 boxes, maximum depth 18
+PASS 96 exact elimination and coefficient checks

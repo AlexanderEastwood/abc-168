@@ -82,6 +82,7 @@ CASES = (
     ('metric/check_nut.py', 'nut_results.txt'),
     ('metric/check_nine.py', 'nine_results.txt'),
     ('metric/check_sampling.py', 'sampling_results.txt'),
+    ('metric/check_seven.py', 'seven_results.txt'),
     ('metric/check_transverse.py', 'transverse_results.txt'),
     ('metric/check_fibers.py', 'fibers_results.txt'),
     ('metric/check_null.py', 'null_results.txt'),

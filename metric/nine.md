@@ -9,7 +9,7 @@ R,\qquad \operatorname{Ric}_{ab}\operatorname{Ric}^{ab},\qquad
 $$
 In fact the Ricci square is needed only at the first three times and $\operatorname{Ric}(T,T)$ only once. This gives 13 scalar values and eight elapsed times. No gyroscope, spatial directions, derivatives of curvature, initial velocity estimate or knowledge of the torus periods is needed. Access to Ricci is an ideal local gravity measurement, beyond simply reading a wristwatch. As in [geometric matter reconstruction](https://arxiv.org/abs/1503.06311), a matter model is specified.
 
-The [sharper sampling test](sampling.md) lowers this to eleven numbers at eight known times, gives stability bounds and shows why six times can fail.
+The [sharper sampling test](sampling.md) lowers this to eleven numbers at eight known times, gives stability bounds and shows why six times can fail. The [final threshold](seven.md) is ten numbers at seven times.
 
 ## 1. The observable parameters
 
