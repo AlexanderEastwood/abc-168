@@ -1,0 +1,3 @@
+PASS 6 exact four-dimensional second-order Ricci expansions with arbitrary radial jets
+PASS exact residual coefficients in both local solutions, including the exceptional parameters
+PASS 27 independent radial elimination checks

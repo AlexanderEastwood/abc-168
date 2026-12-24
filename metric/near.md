@@ -6,6 +6,8 @@ Around a constant-radius background we prove the same conclusion with $C^9$ clos
 
 For the nonconstant background the closeness condition below is strong. It controls seven derivatives in a prescribed chart on a slightly larger base patch, and requires a full angular torus. We do not conclude stability in time, an estimate in a physical energy norm, or rigidity for metrics with cross terms.
 
+For a [second-order test allowing cross terms](harmonic.md), the linearized solution space is strictly larger.
+
 ## 1. Precise statement
 
 Use the same positive couplings, fixed $\Lambda$, [Clifford setting and field equations](rigid_base.md#1-assumptions-and-the-missing-symmetry). Fix a smooth warped solution $b_*+a_*^2(dx^2+dy^2)$ on a connected base patch times the angular torus, with $a_*$ nonconstant. This includes every such background at $\Lambda\ge0$. Take a compact set $K$ in the base and a larger relatively compact open neighborhood $U$ of $K$. Consider smooth exact solutions

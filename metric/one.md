@@ -111,4 +111,12 @@ For $k\ge4$ take the pure $u^{j+2}$ coefficient in the angular expansion. The tw
 
 A [counterexample with periodic cross terms](boost.md) has a torus on which even arbitrarily many prescribed orders of derivatives agree with a locally product solution. Its orthogonal chart fails to close around the torus.
 
+## 6. A gap in a uniformly regular class
+
+There is a consequence for finite-accuracy checks **if uniform bounds are given in advance**. Fix the coordinates, setting and constants on a connected product patch, and a compact set of base points inside the patch. Consider exact solutions as above with uniform bounds on the components of the metric and its inverse and on all their derivatives on each compact subpatch. There is some positive threshold, depending on these bounds, such that if the largest angular oscillation of any metric component on any single torus in that set is below the threshold, then the entire solution has the translations. Here the oscillation is maximum minus minimum on that torus. The threshold is existential and coordinate dependent.
+
+Otherwise take a sequence without the translations and base points in the compact set with oscillations tending to zero. Pass to a subsequence with convergent points and locally smooth metric limit, by uniform bounds and diagonal compactness on a countable exhaustion. The inverse bounds prevent degeneracy, so the limit satisfies the same equations. The limiting torus is symmetric. The theorem makes the limiting metric warped throughout. On a small base disk the sequence is now sufficiently close to that fixed warped metric for [local rigidity](near.md) to make each sufficiently late member symmetric there. Applying the theorem to any torus inside this disk contradicts the choice of each member.
+
+This is a uniform assertion over the whole bounded class. If coefficients have known uniform angular derivative bounds, sample oscillations on a mesh plus twice the product of the derivative bound and the mesh covering radius control the full oscillations. A uniform bound on each value error adds twice that bound. Actual use would also require a quantitative estimate of the threshold.
+
 Run `python3 -I -B metric/check_one.py` for [independent Ricci checks](check_one.py) and [results](one_results.txt). They cover the low mixed order and pure coefficients. The induction, Fourier argument and smooth continuation are analytical.

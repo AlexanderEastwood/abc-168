@@ -91,6 +91,8 @@ CASES = (
     ('metric/check_criterion.py', 'criterion_results.txt'),
     ('metric/check_rigid_base.py', 'rigid_base_results.txt'),
     ('metric/check_near.py', 'near_results.txt'),
+    ('metric/check_horizon.py', 'horizon_results.txt'),
+    ('metric/check_harmonic.py', 'harmonic_results.txt'),
     ('metric/check_turn.py', 'turn_results.txt'),
     ('metric/check_one.py', 'one_results.txt'),
     ('metric/check_boost.py', 'boost_results.txt'),

@@ -1,0 +1,2 @@
+PASS 12 exact two-shift Ricci corrections including both mixed directions
+PASS 40 horizon coefficients and positive integral discriminants

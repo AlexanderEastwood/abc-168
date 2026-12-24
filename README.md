@@ -44,6 +44,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 **One symmetric torus can settle the entire question.** In an orthogonal product chart the metric coefficients on [one full torus](metric/one.md) force translation symmetry throughout, even without derivative data. When going around a circle applies a boost, [waves can hide from any finite number of derivatives](metric/boost.md). That example requires a negative cosmological constant.
 
+**The linear approximation permits extra waves.** With both setting strains kept equal, [arbitrary finite sums of angular twists](metric/harmonic.md) solve the first-order equations. Every nonzero such sum fails the second-order test. The [horizon argument](metric/horizon.md) covers infinite sums under additional hypotheses.
+
 **When do the symmetries persist?** In the orthogonal model on a full angular torus, [small smooth changes](metric/near.md) to a warped solution cannot break its translation symmetries while satisfying the equations. Two [sign tests](metric/tests.md) apply even to large changes.
 
 **How much symmetry is too much?** Two commuting translations along the setting fibers are [impossible under a causality and growth condition](metric/fibers.md), including periodic geometries of the stated kind. With all coefficients varying along one setting axis, even a [small patch is impossible](metric/transverse.md).
