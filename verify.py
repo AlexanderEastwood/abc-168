@@ -125,6 +125,8 @@ CASES = (
     ('metric/check_adapt49.py', 'adapt49_results.txt'),
     ('metric/check_menu49.py', 'menu49_results.txt'),
     ('metric/check_lifetail.py', 'lifetail_results.txt'),
+    ('metric/check_scan.py', 'scan_results.txt'),
+    ('metric/check_curve.py', 'curve_results.txt'),
     ('metric/check_subleading.py', 'subleading_results.txt'),
     ('metric/check_robust49.py', 'robust49_results.txt'),
     ('metric/check_contact.py', 'contact_results.txt'),

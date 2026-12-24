@@ -114,6 +114,8 @@ With arbitrary phases, [singular falls persist for a generic wave](metric/global
 
 **What gives the imitation away?** [A small oscillation](metric/subleading.md) distinguishes the matched waves. A clock can time how long the tide takes to pass between two specified levels. [Varying the wave strength](metric/lifetail.md) can reveal the spacing from the middle matrix in the leading lifetime change for one choice of amplitudes. Other choices can hide infinitely many modes.
 
+At a shared zero with all slopes negative, [one limiting tidal number at each wave strength](metric/curve.md) recovers the wave shape. A lifetime calibration fixes the scale. This assumes access to repeated experiments with precisely controlled strengths.
+
 ### What could a falling clock learn?
 
 In the [clock experiment](metric/crossings.md) the observer measures three numbers describing spacetime curvature. The graph follows two different models at the same curvature levels. Each white circle marks a time when all three numbers match. The orange point marks a place where one extra reading would expose the difference.

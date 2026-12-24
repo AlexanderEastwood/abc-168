@@ -4,6 +4,8 @@ In the [single-mode experiment](lifetime.md) the weak-wave exponent is $1/q$. Wh
 
 **With all slopes negative at the common zero, the highest occupied weight sets the weak-wave exponent, and the lowest sets the strong-wave exponent.** With infinitely many occupied weights the deficit in proper time tends to zero more slowly than every positive power of the amplitude. In this limit the rescaled trajectories follow a universal reflection law. It fixes the leading numerical constant, independently of how rapidly the wave coefficients decrease.
 
+See [what the lifetime can identify under coefficient bounds](scan.md) and [how a tidal curve can recover the whole profile](curve.md).
+
 ## 1. Result and assumptions
 
 Use the normal clock of [the full-chart model](barrier.md#1-the-scope-of-the-result) at $Y=0$, with boost one, $\dot u(0)=1$ and the prescribed Einstein–Hopf equations. For a fixed entire series
@@ -79,7 +81,7 @@ $$
 $$
 Indeed this is the zero-profile solution on $x<0$. We will show that the limiting motion thereafter is confined to $x\le0$ with elastic reflection of $W$ at zero.
 
-**Uniform bounds.** We have $\delta\ge0$ by $\delta'=mj+(m-c)\delta$ and the incoming condition. For $h>0$ the homogeneous integrating factor for this linear equation along the solution is proportional to $r$ at the incoming end, and $\delta=O(r^6)$. For the limiting null pure profiles the assertion follows from [the sign argument](lifetime.md#4-the-limiting-orbit-and-the-sign-of-the-correction).
+**Uniform bounds.** We have $\delta\ge0$ by $\delta'=mj+(m-c)\delta$ and the incoming condition. For $h>0$ a positive homogeneous solution for this linear equation along the solution is proportional to $r$ at the incoming end, and $\delta=O(r^6)$. For the limiting null pure profiles the assertion follows from [the sign argument](lifetime.md#4-the-limiting-orbit-and-the-sign-of-the-correction).
 
 For all sufficiently small $h$ we have $c>7/10$ on $t\ge-1$. Here are details to handle the nonzero speed term. At $t=-1$ put
 $$
@@ -201,4 +203,4 @@ By section 6 the left side is $\limsup_{L\to\infty}(M_1-M_2)$. Choose an active 
 
 **Even completely different tails can agree.** Give both spectra the same first mode $q_1=3$ with coefficient one. For $n\ge2$ use $b_{q_n}=n^{-q_n}$, retaining just even indices in the first and just odd ones in the second. Both series are entire. At an omitted index $n$ sufficiently large, interpolate the neighboring costs $q_{n\pm1}\log(n\pm1)$. Dividing by $q_n$ gives a convex combination of the two logarithms, at most $\log n+O(1/n)$. At a retained index the cost divided by the weight is exactly $\log n$. Hence at each active weight of either spectrum the other boundary exceeds its cost by at most $o(q_n)$. The first inequality of the proof in both directions gives $D_2/D_1\to1$. The strong-wave lifetimes agree to leading order too. No shared tail is necessary.
 
-**When the spacing is detectable.** For the full Gaussian choice in section 6 the lower boundary at each $q$ is $q^2$ by convexity. If another profile satisfies $b_q\le\exp(-q^2)$ and omits an unbounded list of weights, its boundary at each sufficiently large missing $q$ lies at least $(q-a)(b-q)$ above $q^2$, where $a,b$ are the two nearest ladder neighbors. The line through $(a,a^2),(b,b^2)$ lies below every other allowed point. Since $(q-a)(b-q)=4q^2-8$, the ratio of the full to sparse deficits is unbounded. Conversely for the even spectrum with the insertions of section 6 the coefficient 5 in the exponent is sharp. Replacing it by any fixed $0<\gamma<5$ at infinitely many odd weights gives $M_{\rm added}\le(\gamma+1)q+8/q$ at $L=ab$ where $M_{\rm even}=6q$. The ratio of the augmented to even deficits is unbounded as well.
+**When the spacing is detectable.** For the full Gaussian choice in section 6 the lower boundary at each $q$ is $q^2$ by convexity. If another infinite profile satisfies $b_q\le\exp(-q^2)$ and omits an unbounded list of weights, its boundary at each sufficiently large missing $q$ lies at least $(q-a)(b-q)$ above $q^2$, where $a,b$ are the two nearest ladder neighbors. The line through $(a,a^2),(b,b^2)$ lies below every other allowed point. Since $(q-a)(b-q)=4q^2-8$, the ratio of the full to sparse deficits is unbounded. Conversely for the even spectrum with the insertions of section 6 the coefficient 5 in the exponent is sharp. Replacing it by any fixed $0<\gamma<5$ at infinitely many odd weights gives $M_{\rm added}\le(\gamma+1)q+8/q$ at $L=ab$ where $M_{\rm even}=6q$. The ratio of the augmented to even deficits is unbounded as well.

@@ -86,6 +86,8 @@ The [leading precision constant](metric/condition.md) resolves tied powers. [Var
 
 [Arbitrary phases on the full chart](metric/global_wave.md) generically allow singular falls even for infinite mixtures. [The pure-mode lifetime](metric/lifetime.md) decreases strictly near both extremes of the amplitude range. The first weak-wave correction has exponent $1/q$.
 
+[A curve of limiting tidal measurements](metric/curve.md) across wave strengths determines every positive profile up to dilation, including infinite mixtures. [A single lifetime test per high mode](metric/scan.md) detects its presence asymptotically under coefficient bounds with a sharp threshold in the leading formula.
+
 [An infinite spectrum](metric/lifetail.md) can imprint the middle matrix recurrence on a family of clock lifetimes. A convex boundary gives an exact test for matching leading weak-wave deficits. Two spectra can agree at that precision with no shared high modes.
 
 [Late oscillations](metric/subleading.md) distinguish the matched example. Even a schedule of timed threshold crossings is sufficient for pairwise identification under stated conditions. Extrapolating to unvisited regions can be unstable.

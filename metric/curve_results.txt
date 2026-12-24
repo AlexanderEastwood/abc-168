@@ -1,0 +1,2 @@
+Radius differential and inverse identities: 88
+Dilation verified through the second moment at 27 test points
