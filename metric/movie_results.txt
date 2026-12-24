@@ -1,0 +1,5 @@
+All 15 integrated coefficients agree before and after integration by parts
+Orders 0 to 14 give rank 15 modulo 1009 and 10007
+The two six-pulse lists coincide at order zero and separate at order one
+Mixed polynomial value at (1,1/16): 552825/8388608
+PASS

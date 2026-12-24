@@ -121,6 +121,8 @@ give two planar unit lists with identical measurements. The common first block s
 
 ## 6. A way to recover the angles
 
+If the observer can also measure the change in time, [one weak preparation suffices](movie.md) without adjusting any relative heights. Here we keep the original single-instant protocol.
+
 Change the known heights of the pulses so that the endpoint energies $h_i=H(\sup\operatorname{supp}p_i)$ have distinct sums $h_i+h_j$ for $i<j$. One may choose $h_i/h=(i+1)+\delta(i+1)^2$ with $0<\delta<1/(2N^2)$ by scaling each template by the square root of the required relative energy increment. Integer sums separate pairs with different sums of indices, and sums of squares distinguish the rest.
 
 The formula in section 2 gives $\lim_{\lambda\to\infty}\lambda^{-1}\log C_i=h_i$, by bounding above over the whole support and below on a fixed subinterval arbitrarily near its last variation. Thus all products $C_i C_j$ for $i<j$ have distinct exponential rates. No nontrivial linear combination vanishes identically, by taking its largest rate. Analyticity implies independence on every open positive strength interval. One can therefore choose $\binom N2$ strengths even in a weak interval giving an invertible evaluation matrix. Indeed the evaluation vectors span, and a nonzero analytic determinant stays nonzero on an open dense set of tuples.
