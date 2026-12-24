@@ -1,6 +1,6 @@
 # Same gravity and gauge field, different wave speeds
 
-Two exact detector histories give **identical spacetime geometry, gauge transport around every loop, and stress throughout a region**. They even generate the full twelve-dimensional gauge algebra there. Yet a small disturbance travels differently in the two histories. One admits 14 independent light-speed gauge amplitudes against the beam, the other 13. Their slower modes have different speeds too.
+An entire family of exact detector histories gives **identical spacetime geometry, gauge transport around every loop, and stress throughout a region**. They even generate the full twelve-dimensional gauge algebra there. Yet at a specified event one admits 14 independent light-speed gauge amplitudes against the beam, another 13. Their slower modes reveal a continuous parameter for every positive choice of couplings.
 
 The difference can be measured mathematically by linear response. Both backgrounds have a locally well-posed wave equation. This does not establish that a physical detector has these degrees of freedom.
 
@@ -66,7 +66,7 @@ M e_0 v-2C_i e_i v-S^{ij}e_i w_j=0,\qquad
 S^{ij}(e_0 w_j-e_j v)=0 .
 $$
 
-Lower terms restore the original field equation and the frame commutators in the derivative identities. The second equation and $e_0 q=v$ propagate the gradient constraints by commuting the derivatives. Locally the frame may depend smoothly on position and the metric. Its derivatives only introduce first derivatives of the metric. This construction uses the freedom to exchange mixed derivatives on compatible data.
+Lower terms restore the original field equation and the frame commutators in the derivative identities. If $[e_0,e_j]=b_j^a e_a$, restore $e_0w_j-e_j v=b_j^0 v+b_j^i w_i$. With $e_0q=v$ this gives $e_0(w_j-e_jq)=b_j^i(w_i-e_iq)$ and propagates the gradient constraints. Locally the frame may depend smoothly on position and the metric. Its derivatives only introduce first derivatives of the metric. This construction uses the freedom to exchange mixed derivatives on compatible data.
 
 The time matrix is $\operatorname{diag}(M,S)$. All principal matrices are symmetric. At a covector $\tau$ with $\tau_0>0$ the Schur complement of $\tau_0 S$ is $-P(\tau)/\tau_0$. Hence every timelike conormal with this orientation works, and every null one is singular. The positive cone is convex, so it cannot extend through any null boundary point. The extra equation for $q$ preserves the same positive cone.
 
@@ -97,7 +97,7 @@ The original $e^{-zT}Me^{zT}$ has zero submatrix on indices 4 and 5, for every c
 
 ## 4. Resolving the difference
 
-Work at $b=0,\ b'=1,\ y=0,\ \cos x=3/5,\ \sin x=4/5$. The prescribed transverse scale is one and $W=0$. Here $df=0$ so every $c$ gives the same first curvature map. In the adapted frame, $X_x=T$, $X_y=iT$, $X_v=0$ and
+Work at $b=0,\ b'=1,\ y=0,\ \cos x=3/5,\ \sin x=4/5$. The prescribed transverse scale is one and $W=0$. The upper metric is identity. At that matrix the derivative of $\operatorname{tr}(M_{\rm upper})/\sqrt{\det M_{\rm upper}}$ is $\operatorname{tr}(\delta M_{\rm upper})-2\operatorname{tr}(\delta M_{\rm upper})/2=0$ in every direction. Thus $df=0$ and every $c$ gives the same curvature map there. In the adapted frame, $X_x=T$, $X_y=iT$, $X_v=0$ and
 
 $$
 X_u=C-\pi(C)-25iT/14+H_j,\qquad C=e^{-xT}Me^{xT}.
@@ -132,7 +132,7 @@ $$
 \lambda\in\operatorname{spec}(Z).
 $$
 
-This follows by factoring $p^2-\omega^2-\lambda(\omega-p)^2/2$. All twelve $\lambda$ are positive. A shifted setting mode must give nonzero gauge curvature at principal order. Otherwise $k\wedge L(w)=0$ and the remaining equation $\sigma k^2w=0$ forces $w=0$.
+This follows by factoring $p^2-\omega^2-\lambda(\omega-p)^2/2$. All twelve $\lambda$ are positive for the three tabulated beams because $G>0$ and $L_u$ has rank 12. A shifted setting mode must give nonzero gauge curvature at principal order. Otherwise $k\wedge L(w)=0$ and the remaining equation $\sigma k^2w=0$ forces $w=0$.
 
 At $\sigma=\gamma=1$ the [exact certificates](characteristics_results.txt) give
 
@@ -145,3 +145,25 @@ At $\sigma=\gamma=1$ the [exact certificates](characteristics_results.txt) give
 In particular the matched pair agrees in the first moment but differs in the second by **exactly $7/3$**. Each row uses thirteen rational cuts including 2 at which $\det(\lambda I-Z)$ strictly alternates in sign. This isolates all twelve roots by degree. The implementation pairs the output with a gauge basis, then includes its inverse Gram matrix when raising the output index.
 
 The signs are observer dependent. These are phase speeds, with no assumption of isotropic group velocity. The causal bound follows independently from section 2. The matched example rules out reconstructing the full local propagation law solely from the background metric, gauge connection and stresses, even using their derivatives throughout the region. An experiment sensitive to perturbations could distinguish histories that those background measurements miss **if** this action described the apparatus.
+
+## 5. Recovering one continuous parameter
+
+The two added matrices are orthogonal. Use $H=aH_1+b_2H_2$ with $a^2+b_2^2=1$, keeping the pulse fixed. Section 3 gives exactly the same backgrounds all around this circle. At the same event, let $\rho=\gamma/\sigma$ and denote the corresponding speed matrix by $Z_H$. Then
+
+$$
+\operatorname{tr}Z_H=\operatorname{tr}Z_{H_2},\qquad
+\boxed{\ \operatorname{tr}(Z_{H_2}^2)-\operatorname{tr}(Z_H^2)
+=\frac{7\rho^2(\rho+3)}{6(\rho+1)}\,a\ }.
+$$
+
+Thus, within this known family in the specified frame, a speed spectrum determines $a$ at **every** positive coupling ratio. Recover the eigenvalues from speeds $s$ by $\lambda=2(1+s)/(1-s)$ after removing the universal 36 forward and 24 backward roots. Extra backward roots correspond to zeros and do not affect the moment. We do not assert that this determines the sign of $b_2$, all settings, or a real laboratory protocol. At the two tabulated choices the moment gap also persists near the event by continuity.
+
+**Finite proof.** Write $P_\perp=L_x^*L_x+L_y^*L_y$ and $L_u=L_{u,0}+L_H$ where $L_H w=B(w,H)$. The [exact calculation](check_characteristics.py) checks $P_\perp^3=5P_\perp^2-4P_\perp$ and $L_{H_j}P_\perp=0$. Thus
+
+$$
+Z_H/\rho=L_u(I+\rho P_\perp)^{-1}L_u^* .
+$$
+
+Entries have common denominator $(1+\rho)(1+4\rho)$ with numerators of degree at most two, by the spectrum $0,1,4$. All terms containing $L_H$ are independent of $\rho$ in this normalized expression. In the difference of traces of squares, cyclicity lets one take the trace of the product of a difference and a sum. The difference is constant in $\rho$, so only one copy of the denominator is needed. After clearing it, three ratios $1,2,3$ suffice to prove the identity. Each side at a fixed ratio is a trigonometric polynomial of degree at most four on the circle because the normalized matrix is quadratic in $a,b_2$. Nine distinct points therefore suffice by the degree-eight polynomial bound after multiplying by the fourth power of the unit complex coordinate. The script verifies both identities by exact fractions on the full three-by-nine grid.
+
+For backgrounds where the same action loses hyperbolicity see the [expanding solutions](cosmology.md).

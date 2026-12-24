@@ -67,6 +67,42 @@ def add(*matrices):
     return [[sum(v) for v in zip(*r)] for r in zip(*matrices)]
 
 
+def scale(c, a):
+    return [[c*x for x in r] for r in a]
+
+
+def moment_test(x, y, u, h1, h2, winv):
+    # The denominator of Z/rho divides (1+rho)(1+4rho).
+    v = gram(settings)
+    energy = add(mul(transpose(x), winv, x), mul(transpose(y), winv, y))
+    p = mul(eliminate(v, True), energy)
+    p2 = mul(p, p)
+    assert mul(p2, p) == add(scale(5, p2), scale(-4, p))
+    assert trace(p) == 20 and trace(p2) == 44
+    assert dot(h1, h2) == 0
+    l = [contraction(u, 2100), contraction(h1), contraction(h2, 1073)]
+    assert all(mul(t, p) == [[0]*36 for _ in range(12)] for t in l[1:])
+    # Nine points on the circle, enough for trigonometric degree 4.
+    circle = [(F(1-k*k,1+k*k), F(2*k,1+k*k)) for k in range(-4,5)]
+    assert len(set(circle)) == 9 and all(a*a+b*b == 1 for a,b in circle)
+    for rho in [1,2,3]:
+        inv = eliminate(add(v, scale(rho, energy)), True)
+        z = [[mul(left, inv, transpose(right), winv) for right in l] for left in l]
+        # Work with Z/rho. Relative to H2 the difference of these matrices
+        # is independent of rho, so the difference of second moments only
+        # needs one copy of the degree-two denominator.
+        def at(a, b):
+            factors = [1,a,b]
+            return add(*(scale(s*t,z[i][j]) for i,s in enumerate(factors)
+                         for j,t in enumerate(factors)))
+        base = at(0, 1)
+        for a,b in circle:
+            cur = at(a,b)
+            assert trace(cur) == trace(base)
+            assert trace(mul(base,base))-trace(mul(cur,cur)) == 7*a*(rho+3)/(6*(rho+1))
+    print("Continuous family: cubic identity, two supports, 9 circle points x 3 ratios")
+
+
 def main():
     # Event b=0, b'=1, y=0 and exp(xT)=R/5. Use 84M.
     m = lin((280, e(1,4)), (-140j, e(1,5)), (-280, e(2,3)),
@@ -120,6 +156,7 @@ def main():
         print("12 isolated roots, shifted axial signs (-,+):", below, 12-below)
     assert moments[-1]-moments[-2] == F(7,3)
     print("Matched beams: second moment gap 7/3")
+    moment_test(x, y, u, h1, h2, winv)
     print("PASS")
 
 

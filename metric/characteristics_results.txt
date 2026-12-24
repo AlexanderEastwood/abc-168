@@ -9,4 +9,5 @@ M+H2 all-angle minor -14984641000/7553869569
 M+H2 stack 25 tr Z 11999/144 tr Z^2 1770048377/2073600
 12 isolated roots, shifted axial signs (-,+): 3 9
 Matched beams: second moment gap 7/3
+Continuous family: cubic identity, two supports, 9 circle points x 3 ratios
 PASS

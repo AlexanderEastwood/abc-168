@@ -38,7 +38,9 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
-**Can identical gravitational and gauge fields hide different physics?** In the [wave-speed test](metric/characteristics.md) two exact detector histories agree in the full gauge connection, spacetime geometry and stress throughout a region. A disturbance against the beam can carry 14 independent light-speed gauge amplitudes on one history and 13 on the other. Both admit locally causal evolution.
+**Can identical gravitational and gauge fields hide different physics?** In the [wave-speed test](metric/characteristics.md) a continuous family agrees in the full gauge connection, spacetime geometry and stress throughout a region. At one event a disturbance against the beam can carry 14 independent light-speed gauge amplitudes on one history and 13 on another. The speed spectrum recovers one hidden parameter at every positive coupling ratio. These beams admit locally causal evolution.
+
+**Is evolution always predictable?** The [expanding solutions](metric/cosmology.md) give counterexamples. One phase rule can lose real wave speeds even while spacetime curvature decreases toward zero. Even the original law can cross into trouble with arbitrarily little total initial detector energy. These are limits of the proposed equations.
 
 **The detector can gravitate once Einstein gravity is supplied.** An [exact coupled solution](metric/beam.md) includes the energy of the settings and the gauge field made from them. It permits both gravitational tidal polarizations to change independently while the detector and gauge histories stay fixed. Its transverse surface is incomplete. A general bound rules out nonzero radiation with bounded or finite transverse gauge energy on complete fronts under the stated assumptions.
 

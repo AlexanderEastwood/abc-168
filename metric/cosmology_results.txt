@@ -1,0 +1,9 @@
+Unit D: 36 zero eigenvalues. Unit J: 30 zero, 4 half, 2 double.
+t = 2 central squared speed 1 Ric_tt 1/6
+t = 3 central squared speed 3857/6561 Ric_tt 2/27
+t = 4 central squared speed 0 Ric_tt 1/24
+t = 6 central squared speed -9823/6561 Ric_tt 1/54
+FLRW: all Einstein components at 3 rational jets
+Expanding torus: mixed derivative and all Einstein components at 6 jets
+Focused packet: physical rate squared exceeds 1575/2048 for n >= 32
+PASS
