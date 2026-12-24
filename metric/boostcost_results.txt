@@ -1,0 +1,4 @@
+169 exact qubit slack cases in Q(sqrt(2)), both witnesses, three floors
+400 aligned tetrahedra: coherence feasibility and matched errors
+625 joint and product filter comparisons, including degenerate spectra
+Two independent singlet pairings, three collective filters

@@ -139,7 +139,7 @@ This is the key restriction. The unspecified phase has left at most five initial
 
 ## 5. Eliminate the five numbers
 
-Fix generic coefficients of the three value profiles. Then $`\det V`$ is nonzero at both $p$ and $q$, independently of the remaining five coefficients. Indeed at $p$ the determinant is $`4\lambda^3 a_1a_2a_3`$ for value coefficients $`a_j`$. At the nearby $q$ the three value profiles are still nonzero multiples of independent null dyads, by continuity of the three generating vectors. The derivative profiles vanish at both points.
+Fix generic coefficients of the three value profiles. Then $`\det V`$ is nonzero at both $p$ and $q$, independently of the remaining three coefficients. Indeed at $p$ the determinant is $`4\lambda^3 a_1a_2a_3`$ for value coefficients $`a_j`$. At the nearby $q$ the three value profiles are still nonzero multiples of independent null dyads, by continuity of the three generating vectors. The derivative profiles vanish at both points.
 
 Obtain $`b,\chi`$ near $p$ as above and transport them along the fixed background geodesic to $q$ using the last two equations. The relation $H=-W b$ and its first covariant derivative hold also at $q$. Here are the details, including the case where the given solutions exist only as germs.
 
@@ -193,6 +193,8 @@ The conformally flat exception is genuine. With $s>0$ and a small real constant 
 On a patch away from $s=0$ this is analytic continuation by a constant imaginary translation of planar de Sitter. Its curvature identities therefore give $`\mathrm{Ric}(h)=3h`$ and zero Weyl curvature. Thus $`F=-\Sigma(h)`$ and $U=0$. The light cone is real while $h$ need not be.
 
 ## 8. Limits
+
+Two follow-up tests examine the missing physical input on the real branch. One uses [a conserved spinor current](spinflux.md), the other [relative states in freely falling laboratories](spinclock.md). They specify different couplings and exhibit ways for a detector to evade each test.
 
 The argument selects the **stationary connection action** and supplies an Einstein metric on its canonical complex branch. Calling a particular real representative the spacetime of physical clocks requires additional input. The proof uses neither a general reality constraint for deformed theories nor a prescribed clock. We have not established the existence of the required preparation devices or ruled out singular evolution, extra fields, different actions outside the analytic class, or couplings that alter the vacuum equations. In particular no value of Newton's constant or empirical cosmological scale follows.
 

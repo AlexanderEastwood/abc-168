@@ -40,6 +40,12 @@ Picture three ripples heading toward the same spot. While they’re apart, every
 
 That lets us [test the rules using only a light cone](metric/conformalphase.md). We can leave the speed of a clock undecided. Different clocks can still give different answers about gravity, even if they agree on every direction light can travel. We have a mathematical test for these rules. We do not know that any real device can make the required ripples.
 
+## A detector with a notebook
+
+Imagine a machine that changes a quantum signal. Sometimes it says it failed. You check the signals it accepts. A friend keeps a private notebook with just one bit per trial, saying which of two signals went in. Your friend can also check **which trials made it through**. A machine can get the output signals close while getting those proportions wrong.
+
+In our [model of a moving detector](metric/boostcost.md), that one bit can raise the smallest possible error. We also found a way to [compare two freely falling labs](metric/spinclock.md) using four test signals. The catch is that we had to specify what the apparatus was trying to copy. Let the detector move with the signal in a different way and the test can lose its power to tell clocks apart.
+
 ## Back to the marbles
 
 We built [two mathematical worlds](metric/recordshadow.md) with matching clock readings at every chosen station, identical light travel times between stations and the same detector records. Yet if we release two marbles side by side halfway between stations, they can start drifting **apart** in one world and **together** in the other.

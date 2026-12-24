@@ -1,0 +1,3 @@
+Six tetrahedral pairs, bound on 343 slope vectors
+343 proper Lorentz transformations: norms, overlaps and full reconstructed boost
+1089 two-velocity reconstructions

@@ -1,0 +1,4 @@
+Pauli identities and Hessian rank 9/10, leaving exactly scalar matrices
+Four spin-connection contractions give +3/2 times the Pauli symbol
+1872 nonzero spinor and jet cases: nullity, divergence and calibration
+Regular tetrahedron: 625 exact reconstructions, squared minimum singular value 4/3

@@ -1,0 +1,14 @@
+Two identity paddings: coprime lengths 64 and 147
+ABC on four lines generates 24 permutations. All 168 record updates verified.
+Ray masks () reachable = 1 one-bit distinction depth = 0
+Ray masks (0,) reachable = 1 one-bit distinction depth = 0
+Ray masks (1,) reachable = 8 one-bit distinction depth = 2
+Ray masks (1, 1, 1) reachable = 8 one-bit distinction depth = 2
+Ray masks (1, 2, 4) reachable = 512 one-bit distinction depth = 4
+Ray masks (1, 2, 3) reachable = 256 one-bit distinction depth = 3
+Ray masks (1, 2, 3, 3, 0) reachable = 256 one-bit distinction depth = 3
+Ray masks (1, 2, 4, 7) reachable = 2048 one-bit distinction depth = 4
+Ray masks (3, 5, 6) reachable = 256 one-bit distinction depth = 2
+Combined masks (1,) reachable = 1344 one-bit distinction depth = 9
+Combined masks (1, 1, 1) reachable = 1344 one-bit distinction depth = 9
+Three types, two independent parities: formula gives 1213857792 combined states

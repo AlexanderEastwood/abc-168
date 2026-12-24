@@ -1,0 +1,7 @@
+p = 3 frame 1 : 4 distinct directions, isotropic, orientations + - +
+p = 5 frame 1 : 12 distinct directions, isotropic, orientations + - +
+p = 5 frame -1 : 12 distinct directions, isotropic, orientations + - +
+CCA: slopes 0, infinity, 2, 1. Signed orbit: 8
+Accepted-fidelity form checked on 16 pairs. Optimal transpose: 2/3
+4 rays, 4 nonorthogonal triangles, packet period 2
+12 rays, 160 nonorthogonal triangles, packet period 10
