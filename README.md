@@ -122,6 +122,8 @@ A [quantum preparation test](metric/filter.md) asks how often those algebraic ma
 
 **A detector can keep every label and lose every fringe.** Inject an unknown eight-level input at the left end of the line. Keep one run in eight and require perfect records whenever the input is a single label. After one tick, no joint interference can survive in the accepted output registers. After two, [perfect joint interference is possible](metric/encoding.md#4-what-survives-if-every-basis-record-must-be-right) at that same rate. Try **Can perfect records lose interference?** in the explorer.
 
+**More entanglement cannot replace every message.** On the same line, give each link one Bell pair per round and aim for one shared coherent bit per round. Over ten rounds, cap each interior station at five outgoing bits. The [best squared overlap with the ten-bit target](metric/purepairs.md) is exactly 1/32, even with more pairs. Allow five bits on average and the stations can run the full protocol half the time. This test puts no deadline on delivery.
+
 ### Can sharing costs reveal the shape of a detector?
 
 Imagine turning three sensors together and measuring the cost of sharing one bit. In the [calibrated spectral model](metric/flat.md), average the cost over all orientations. If it reaches half the triangle’s straight-line perimeter in calibrated units, [one triangle fixes the cost between every pair of settings](metric/costsphere.md#what-a-single-rotating-triangle-can-certify-without-pair-symmetry). The settings then bound a flat five-dimensional ball in the space of information costs. A lower reading can stay constant while individual distances change. The result describes the detector. It leaves the dynamics of spacetime open.
@@ -131,6 +133,10 @@ Imagine turning three sensors together and measuring the cost of sharing one bit
 ### Can a round trip measure gravity?
 
 Send a pulse around three stations in both directions and average the elapsed times on the starting clock. Normalizing this average as a sharing cost connects it to the triangle formula above. In an assumed stationary spacetime, [dense, exact readings determine tidal forces](metric/optical.md#6-a-gravity-test-from-the-averages-alone) even after discarding which direction was faster. They can test a proposed vacuum Einstein equation. Any **finite** set of stations can give identical return times while the tidal forces at those very stations change arbitrarily. The experiment assumes free propagation and physical clocks. The arithmetic alone gives neither.
+
+**Even empty space can hide a tide.** Suppose every clock runs at its flat-space rate and every flash arrives at the expected time from the expected direction. [Two local solutions of Einstein’s vacuum equation](metric/invisible.md) can still stretch a ring of free beads differently at the very same clock. Try **Can perfect clocks miss a tide?** in the explorer. In a static vacuum, [three initially parallel beams sent along distinct lines](metric/invisible.md#6-three-more-readings-that-can-expose-a-hidden-tide) can expose a nonzero tide by a loss of beam area, provided no beam has passed through a focus.
+
+**What if the clock readings have errors?** Under [specified smoothness bounds](metric/finiteclock.md), 45 well-placed clocks can estimate the tidal matrix from averages. With 46, keeping the two directions separately improves how the error falls as timing precision improves. These experiments allow the spacing to change with the error bound.
 
 ### Where the same matrix appears in a wave equation
 

@@ -4,6 +4,8 @@ Send a signal around three stations, once in each direction. Average the two ret
 
 **In three spatial dimensions, the averages also determine stationary tidal forces.** With perfect data throughout a region one can test the vacuum Einstein equation there. Yet even exact readings on any finite set of stations can miss arbitrary changes to the tidal forces at those very stations. [Section 6](#6-a-gravity-test-from-the-averages-alone) gives a direct construction.
 
+See the [static vacuum example and three-beam test](invisible.md), the [finite experiment with errors](finiteclock.md) and the [explicit vacuum test using averages](vacuumtest.md) for refinements.
+
 The input is a family of clocks and propagation experiments. The arithmetic controls how many labels one wants to share. It supplies no clocks, signal law or identification of tensor costs with travel times.
 
 ## 1. What counts as a distance

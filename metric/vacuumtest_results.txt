@@ -1,0 +1,6 @@
+Exact stationary curvature and fourth moment checks: 19
+Five-dimensional example: same K, mixed H along fifth axis 2 or 0
+Directional D on (e1+e3)/sqrt(2): 5/2 or 0
+Flat zero-field jet identities in dimensions 2 to 6: 40
+Directional gradient coefficient checks (numerical): variable plane, unit sphere
+Compact torus weighted identities: 6

@@ -2,6 +2,13 @@
 
 Start with [the experiment and its assumptions](README.md). The links below lead to individual derivations, counterexamples and checks. Each result uses the particular measurement rule and equations stated in its own note.
 
+## What can a clock network actually tell us?
+
+* **A finite blind spot.** [The static vacuum construction](metric/invisible.md) preserves every station rate, link time and endpoint direction of any finite flat array. It allows independent small changes of all five tidal components at every station. [Three beam areas](metric/invisible.md#6-three-more-readings-that-can-expose-a-hidden-tide) test for a nonzero tide at their common origin under a no-focus condition.
+* **How to spend a timing budget.** For fixed sufficiently large reading budgets, the [sharp worst-case error rates](metric/finiteclock.md) are $`\eta^{2/5}`$ for averages and $`\eta^{1/2}`$ when keeping both directions. These bounds require calibrated coordinates, quantitative smoothness and a choice of placements depending on the error bound $`\eta`$. No gravitational field law is imposed here.
+* **A test of a proposed law.** In three spatial dimensions [dense stationary data](metric/vacuumtest.md) test the full vacuum equation even where the rotation vanishes. The note gives higher-dimensional limits on what the lowest-order coefficients can reveal.
+* **What a quantum link supplies.** For fixed independent pure pairs with individual communication caps, the [rate and overlap exponent](metric/purepairs.md) depend on the entanglement spectra and the available messages. Mean budgets give a different answer from hard limits on every run.
+
 ## Can a changing geometry lift the curvature restriction?
 
 **Yes, and some fields also move correctly.** An [exact non-Abelian wave](geometry/beam.md) solves both the detector and source-free Yang–Mills equations on a region. Two pulses can mark two paths perfectly while each three-level register separately looks random. A [second wave](geometry/beam.md#6-can-the-same-method-reach-both-blocks-and-the-relative-phase) produces the full $`S(U(2)\times U(3))`$ group from transport in spacetime. Two field components at one event generate all 12 directions. This is an existence result within a known class of gauge waves.

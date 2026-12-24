@@ -1,0 +1,7 @@
+Four-site bottleneck tests: 50544
+Five-site seeded tests: 192
+Three sites with unit sender prices: Z = 1, B = 2
+Three-site effective label allocations: 20480
+Type versus coherent overlap: 96 exact tests
+Middle pair (4/5, 1/5) at R = 1: exponent 0.15200309
+N = 96 dominant type, first symbol: 64 of 96

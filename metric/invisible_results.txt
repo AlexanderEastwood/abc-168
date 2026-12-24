@@ -1,0 +1,6 @@
+Planar polynomial right inverse: 81 exact Laplacians
+Three orthogonal screens: 3125 trace-free matrices
+3 sites, 3 segments: rank 42/42 using degree at most 15
+4 sites, 6 segments: rank 66/66 using degree at most 18
+4 sites, 3 segments: rank 51/51 using degree at most 24
+4 sites, 6 segments: rank 66/66 using degree at most 19

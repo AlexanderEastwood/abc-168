@@ -392,6 +392,46 @@ footer .muted{font-weight:400}
 @media(max-width:760px){#fringes{margin-top:-1.55rem}#fringes .example{margin:.3rem 0}}
 @media(max-width:430px){#fringes .metric-grid span{font-size:.72rem}#fringes .metric-grid span:before{width:.68rem;margin-right:.23rem}#fringes .fringe-header{font-size:.75rem}}
 @media(forced-colors:active){#fringe-mark{background:Highlight;border-color:Canvas}#fringe-curve,#fringe-flat{stroke:CanvasText}}
+
+/* Static vacuum comparison. See metric/invisible.md. */
+#tides{border-color:#49716e;border-bottom:0;margin-top:0;padding-bottom:1.4rem}
+#tides summary{color:#91decd}
+#tides summary span,#tides strong{color:var(--paper)}
+#tides[open] summary:after{background:#91decd;border-color:#91decd;color:var(--ink)}
+#tides .comm-copy{color:#d8e7e3}
+#tides .comm-content{align-items:center;padding-top:.6rem}
+#tides table{font:inherit;font-size:.84rem;width:100%;border-collapse:collapse;margin:1.1rem 0 1.25rem;text-align:right}
+#tides th,#tides td{padding:.42rem .2rem;border-bottom:1px solid #49716e}
+#tides th{font-weight:500}
+#tides th:first-child{text-align:left;padding-left:0}
+#tides thead th{color:#91decd}
+#tides td{font:500 .88rem var(--mono);color:var(--paper)}
+#tides [data-current]{color:#ffc2a4;box-shadow:inset 0 -2px #ffa17e}
+#tides .comm-demo{padding:1rem 1.15rem 1.2rem;background:#102829;border:1px solid #49716e;border-radius:.7rem}
+#tides .switch{background:#203f41}
+#tides .switch button{color:#d8e7e3;font-size:.85rem}
+#tides .switch button:not(.is-active):hover{background:#315356}
+#tides .switch button.is-active{background:#91decd;color:var(--ink);font-weight:600}
+#tides-chart{width:100%;max-width:395px;margin:.55rem auto .32rem;overflow:visible}
+#tides figcaption{text-align:center;font-size:.8rem;line-height:1.4;text-wrap:balance}
+#tides figcaption b{display:block;color:#ffc2a4;font-size:.92rem}
+#tides label{display:flex;justify-content:space-between;gap:.4rem;font-weight:500;font-size:.81rem;margin-top:1rem;border-top:1px solid #49716e;padding-top:.8rem}
+#tides label span{font:500 .78rem/1.6 var(--mono);color:#91decd}
+#tide-strength{display:block;cursor:pointer;width:100%;margin:0;height:32px;accent-color:#91decd;color-scheme:dark}
+#tide-strength:disabled{cursor:default}
+#tide-strength:focus-visible{outline:3px solid #ffa17e}
+#tides .tide-scale{display:flex;justify-content:space-between;font-size:.74rem;color:#c9dfdb}
+@media(max-width:760px){
+  #tides .comm-demo{grid-row:3}
+  #tides table{margin:.2rem 0}
+  #tides .comm-copy .refs{margin-top:0}
+  #tides .comm-content{padding-bottom:1.2rem}
+}
+@media(max-width:430px){
+  #tides .comm-demo{padding:.66rem .74rem .8rem}
+  #tides .switch button,#tides label,#tides label span{font-size:.76rem}
+  #tides table,#tides td{font-size:.78rem}
+}
 </style>
 </head>
 <body>
@@ -793,11 +833,61 @@ footer .muted{font-weight:400}
         <figcaption><span class="dot"></span> Two trips on one clock · schematic</figcaption>
       </figure>
     </div>
+    <details class="wrap comm" id="tides" open>
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.7">
+          <circle cx="19" cy="17" r="11" stroke-dasharray="3 3"/>
+          <ellipse cx="19" cy="17" rx="6" ry="16" stroke="#ffa17e"/>
+          <circle cx="19" cy="17" r="1.5" fill="currentColor"/>
+        </svg>
+        <span>Can perfect clocks miss a tide?</span>
+        <small>Compare two vacuums</small>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Place three freely falling clocks at the corners of an equilateral triangle in flat space. Each flash takes one second to reach another clock. Now switch to a curved spacetime. <strong>Every reading in the table still matches exactly.</strong></p>
+          <table aria-label="Readings for all three clocks and all links in this example">
+            <thead>
+              <tr><th scope="col">Measurement</th><th scope="col" id="tide-flat">Flat</th><th scope="col" id="tide-curved" data-current>Curved</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Clock rate</th><td>1×</td><td>1×</td></tr>
+              <tr><th scope="row">One-way light time</th><td>1 s</td><td>1 s</td></tr>
+              <tr><th scope="row">Angle between targets</th><td>60°</td><td>60°</td></tr>
+            </tbody>
+          </table>
+          <p>Release a tiny ring of beads at rest around one clock, <var>q</var>. In this curved model they start to fall together along one axis and apart along the other. This reveals a <strong>tidal force</strong>.</p>
+          <p class="comm-note">The slider adjusts the tidal matrix <var>E</var> on an illustrative scale. Both models obey Einstein’s vacuum equation in a local region. For any finite clock layout, sufficiently small tides can hide even when every departure and arrival direction matches. Light paths between clocks may differ.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/invisible.md">The finite array proof ↗</a></div>
+        </div>
+        <figure class="comm-demo">
+          <div class="switch" role="group" aria-label="Static vacuum model">
+            <button type="button" data-tide="flat" aria-pressed="false">Flat space</button>
+            <button type="button" data-tide="curved" aria-pressed="true" class="is-active">Curved space</button>
+          </div>
+          <svg viewBox="-185 -126 370 252" role="img" id="tides-chart" aria-label="At clock q the ring squeezes horizontally and stretches vertically.">
+            <rect x="-185" y="-126" width="370" height="252" fill="url(#dots)"/>
+            <path d="M-163 0H163M0 -117V117" stroke="#48716e" stroke-dasharray="3 4"/>
+            <circle r="72" stroke="#91decd" stroke-width="1.4" fill="#102829" fill-opacity=".46"/>
+            <g id="tide-vectors" stroke="#ffa17e" fill="#ffa17e" stroke-linejoin="round" stroke-linecap="round"></g>
+            <g id="tide-ring" fill="#d9fff5" stroke="#102829" stroke-width="1.4"></g>
+            <circle r="8" fill="#91decd" stroke="#102829" stroke-width="2"/>
+            <g fill="#e5f8f4" font-family="Georgia,serif" font-size="19" font-style="italic">
+              <text x="11" y="18">q</text><text x="168" y="5">x</text><text x="10" y="-109">y</text>
+            </g>
+          </svg>
+          <figcaption><b id="tide-result" aria-live="polite">Squeeze along x, stretch along y</b>Arrows magnify the beads’ initial acceleration relative to clock <var>q</var>.</figcaption>
+          <label for="tide-strength">Tidal strength δ <span id="tide-diag">E = diag(δ, −δ, 0)</span></label>
+          <input type="range" id="tide-strength" min="1" max="100" value="72" aria-describedby="tide-scale">
+          <div id="tide-scale" class="tide-scale"><span id="tide-min">Weaker</span><span id="tide-max">Stronger</span></div>
+        </figure>
+      </div>
+    </details>
   </section>
   <section class="wrap limits" aria-labelledby="scope">
     <h2 id="scope">What stays open</h2>
     <div>
-      <p>These are conditional mathematical results from exploratory, AI-assisted research. The 168-state candidate was known before the tests were designed. The models assume specific rotations, measurement rules and, for the wave example, Einstein gravity.</p>
+      <p>These are conditional mathematical results from exploratory, AI-assisted research. The 168-state candidate was known before the tests were designed. The models assume specific rotations, measurement rules and, for the gravity examples, Einstein’s field equation.</p>
       <p>They do not establish that nature selects 168 states or derive the Standard Model or gravity. No experimental confirmation, peer review or priority is claimed.</p>
       <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/RESULTS.md">Proofs and checks ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/paper/ABC-168.pdf">Research summary (PDF) ↗</a></div>
     </div>
@@ -1263,7 +1353,7 @@ footer .muted{font-weight:400}
   for(const button of choices)button.addEventListener('click',()=>choose(Number(button.dataset.records)));
   choose(10);
   function reveal() {
-    if(location.hash==='#messages' || location.hash==='#deadline' || location.hash==='#fringes')byId(location.hash.slice(1)).open=true;
+    if(location.hash==='#messages' || location.hash==='#deadline' || location.hash==='#fringes' || location.hash==='#tides')byId(location.hash.slice(1)).open=true;
   }
   window.addEventListener('hashchange',reveal);
   reveal();
@@ -1403,6 +1493,60 @@ footer .muted{font-weight:400}
   });
   phase.addEventListener('input',read);
   draw();
+})();
+
+(() => {
+  'use strict';
+  const get=id=>document.getElementById(id);
+  const controls=[...document.querySelectorAll('#tides button')];
+  const dial=get('tide-strength');
+  let curved=true, strength=dial.value;
+  function node(group,tag,attrs) {
+    const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+    for(const [key,value] of Object.entries(attrs)) el.setAttribute(key,String(value));
+    get(group).appendChild(el);
+    return el;
+  }
+  // Relative acceleration -E ξ, E = δ diag(1,-1,0). In SVG the y-axis points down.
+  // Each arrow begins at a bead. Its length is illustrative and has no physical units.
+  const arrows=Array.from({length:16},(_,i)=>{
+    const theta=2*Math.PI*i/16, x=72*Math.cos(theta), y=72*Math.sin(theta);
+    node('tide-ring','circle',{cx:x,cy:y,r:4.2});
+    const transform='translate('+x+' '+y+') rotate('+(180-i*360/16)+')';
+    return node('tide-vectors','path',{transform});
+  });
+  function draw() {
+    const length=curved ? 12+30*(dial.valueAsNumber-1)/99 : 0;
+    for(const arrow of arrows){
+      const tip=length-Math.min(length*.48,8);
+      arrow.setAttribute('d',length ? 'M0 -0.65H'+tip+'V-3.5L'+length+' 0 '+tip+' 3.5V0.65H0Z' : '');
+    }
+    dial.setAttribute('aria-valuetext',curved ? 'Illustrative strength, step '+dial.value+' of 100' : 'Zero in flat space');
+  }
+  function select(name) {
+    if(curved)strength=dial.value;
+    curved=name==='curved';
+    dial.min=curved?'1':'0';
+    dial.value=curved?strength:'0';
+    get('tide-min').textContent=curved?'Weaker':'Zero';
+    get('tide-max').textContent=curved?'Stronger':'Switch to curved space to adjust';
+    for(const button of controls) {
+      const active=button.dataset.tide===name;
+      button.classList.toggle('is-active',active);
+      button.setAttribute('aria-pressed',String(active));
+      get('tide-'+button.dataset.tide).toggleAttribute('data-current',active);
+    }
+    dial.disabled=!curved;
+    get('tide-diag').textContent=curved?'E = diag(δ, −δ, 0)':'E = 0';
+    get('tide-result').textContent=curved?'Squeeze along x, stretch along y':'No relative acceleration';
+    get('tides-chart').setAttribute('aria-label',curved
+      ? 'At clock q, acceleration points inward along x and outward along y. There is no component along z.'
+      : 'A ring of sixteen beads around clock q, with no relative acceleration.');
+    draw();
+  }
+  for(const button of controls)button.addEventListener('click',()=>select(button.dataset.tide));
+  dial.addEventListener('input',draw);
+  select('curved');
 })();
 </script>
 </body>

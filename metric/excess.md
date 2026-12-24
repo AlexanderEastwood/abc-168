@@ -10,7 +10,7 @@ The fractional tree condition remains necessary, now including the edge constrai
  \sum_{T:\,e\in T}x_T\le u_e,\qquad
  \sum_T (\deg_T(i)-1)x_T\le c_i,\qquad x_T\ge0.
 ```
-It suffices in the closure of rates by running the trees in proportions prescribed by the allocation, clearing denominators for rational allocations. These constructions respect worst-case budgets. There is no rounding claim for a single finite target.
+It suffices in the closure of rates by running the trees in proportions prescribed by the allocation, clearing denominators for rational allocations. These constructions respect worst-case budgets. We may choose maximally entangled pairs within the capacities for sufficiency. Necessity holds for arbitrary independent pair states within those capacities. For specified pure inputs see [the entropy and overlap bounds](purepairs.md). There is no rounding claim for a single finite target.
 
 ## 1. An outer contraction at scalar level
 
@@ -97,7 +97,7 @@ To prove it, use the [overlap-weighted transcript argument](retained.md#proof-of
  (\sum_j P_{tj}^{1/R})^R\le 2^U\prod_B A_{Bt}^{\alpha_B}=J_t.
 ```
 
-For $`R\ge2`$ this yields $`(Qg_t)^{R-1}\le J_t m_t^{R-2}`$ by interpolation, omitting the mass factor when $R=2$. For $`1<R<2`$ one gets $`Qg_t\le Q^{2-R}J_t`$ by Hölder with the constant vector. If $R=1$ the conclusion is trivial.
+Positivity bounds each off-diagonal entry by the geometric mean of the corresponding diagonal entries, so $`Qg_t\le(\sum_j\sqrt{P_{tj}})^2`$. For $`R\ge2`$ combining the two estimates gives $`(Qg_t)^{R-1}\le J_t m_t^{R-2}`$ by interpolation, omitting the mass factor when $R=2$. For $`1<R<2`$ one gets $`Qg_t\le Q^{2-R}J_t`$ by Hölder with the constant vector. If $R=1$ the conclusion is trivial.
 
 Take the probability law with density $`g_t/(pF)`$ relative to the original initial draw and path counting measure. Write $`H_i`$ for its expected sum of conditional bit entropies at turns of sender $i$, conditioning also on the draw. Under this law,
 
