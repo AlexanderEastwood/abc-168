@@ -10,7 +10,7 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 For an elementary example see [two pulses crossing](geometry/current.md#4-two-pulses-that-agree-separately-and-disagree-when-combined). Each pulse alone obeys the vacuum field equation. During overlap a detector driven by two scalar waves gives a different answer from the freely propagated sum. The [two-path experiment](geometry/signal.md) gives a second operational test. Both are predictions for designed models.
 
-**Can all 24 wave polarizations travel?** In the [high-frequency test](geometry/rays.md) a single configuration admits every transverse amplitude instantaneously in every direction. With suitable initial motion, none can continue according to the vacuum transport law.
+**Can all 24 wave polarizations travel?** A [counting argument](geometry/rays.md#a-limit-even-for-singular-realizations) closes part of the remaining gap. Any singular realization of these examples with at most 36 scalar settings would miss at least one polarization in almost every direction. A regular detector can admit every amplitude at the start. With suitable initial motion, none can continue according to the vacuum transport law.
 
 **Matching a field and its slope does not determine the force law.** The [wave-map theorem](geometry/current.md) shows that either five-level comparison can fit the curvature and all first covariant derivatives consistent with the Bianchi identity at finitely many simultaneous points. At the same curvature the effective current can take any value. Requiring every unconstrained wave solution to yield a vacuum field would force the comparison to be flat.
 

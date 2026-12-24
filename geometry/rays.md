@@ -2,7 +2,7 @@
 
 A short-wavelength gauge wave has two transverse polarizations for each of twelve internal generators. In this model **one detector configuration admits all 24 amplitudes in every direction at a single event**. A second test asks whether those amplitudes can keep moving according to the vacuum equation.
 
-The answer can change completely. There are analytic detector waves with that full instantaneous capacity, with genuine vacuum initial data, and with **no nonzero amplitude passing the next transport test in any direction at the event**. This is a linear high-frequency calculation. The [acceleration theorem](propagation.md) addresses the separate nonlinear question.
+The answer can change completely. Some analytic detector waves have that full instantaneous capacity, reproduce gauge data satisfying Gauss on an initial patch and pass the vacuum equation at its center. Yet in every direction **no nonzero amplitude satisfies both the leading constraint in a neighborhood and the next transport test at the event**. These are necessary tests in a linear high-frequency expansion. They do not assume that the detector background solves the vacuum equation nearby. The [acceleration theorem](propagation.md) addresses the separate nonlinear question.
 
 ## 1. Which equations must hold?
 
@@ -21,7 +21,7 @@ Take a linear phase $\phi$ with null covector $k=d\phi$ and ray vector $\ell=k^\
 * The vacuum gauge residual varies by $D^\mu(D_\mu a_\nu-D_\nu a_\mu)+[a^\mu,F_{\mu\nu}]$. Its $\epsilon^{-2}$ coefficient on the null cone requires **$a_\ell=0$**. The other gauge component along the covector $k$ is immaterial. The observable transverse pair is $(a_{e_1},a_{e_2})$.
 * If $a_\ell=0$ holds in the wave region, then at order $\epsilon^{-1}$ the transverse equations require **$D_\ell a_{e_A}=0$**. Indeed, apart from the common imaginary factor, the derivative terms are $2D_\ell a_\nu-D_\nu a_\ell-k_\nu D^\mu a_\mu$. The next amplitude contributes only a multiple of $k_\nu$ at this order. Differentiating the leading constraint also gives $D_\ell a_\ell=0$.
 
-The gauge term $D\chi$ changes the linearized residual by $[J,\chi]$, of order one even if $D\chi$ itself is large. These two high-frequency tests are therefore unaffected. On a background that fails the vacuum equation they test the high-frequency part of a residual. They do not turn that background into a solution. For a curved wavefront the common expansion factor in the two transport laws cancels on comparison using frames parallel along the ray.
+The gauge term $D\chi$ changes the linearized residual by $[J,\chi]$, of order one even if $D\chi$ itself is large. These two high-frequency tests are therefore unaffected. On a background that fails the vacuum equation they test the high-frequency part of a residual. They do not turn that background into a solution. For a curved wavefront the setting equation becomes $2\nabla_\ell v+(\partial_\mu\ell^\mu)v=0$. The common expansion term in the two transport laws cancels on comparison using frames parallel along the ray.
 
 See [Gérard and Wrochna, equations 2.15–2.16](https://arxiv.org/pdf/1403.7153#page=13) for linearized Yang–Mills on vacuum backgrounds and [Dolan](https://arxiv.org/abs/1806.08617) for geometric optics and polarization transport.
 
@@ -39,11 +39,25 @@ Take $X_0=0$ and the three spatial tangents in the [regular triple](local.md#2-a
 
 For the added phase with any fixed $c\ne0$ the absolute determinant is $2276133803016192\,|c|$ for every such direction. All 24 amplitudes are possible and each determines a unique $v$ in the kernel of $L_\ell$. This property holds in an open neighborhood of these values and gradients by compactness of the sphere of directions. With a fixed direction it holds on an open dense set by real analyticity.
 
-For the original metric law $c=0$, one common tangent is invisible. For a fixed direction the generic ranks are 35 and 12, as witnessed by the same triple for $n$ along its first axis. Hence the generic count is 23. Rank loss in the longitudinal row can change this subtraction, so this is not a universal upper bound of 23 for exceptional data.
+For the original metric law $c=0$, one common tangent is invisible. For a fixed direction the generic ranks are 35 and 12, as witnessed by the same triple for $n$ along its first axis. Hence the generic count is 23. Rank loss in the longitudinal row can change this subtraction at exceptional directions.
+
+### A limit even for singular realizations
+
+Fix **any** first derivatives at the event. Write $s$ for the rank of the four contractions stacked over all spacetime axes, and $r$ for the maximum rank of $L_\ell$ over null directions. On an open dense set of directions of full area measure the longitudinal rank equals $r$. For $r>0$ the exceptional set lies in the zero set of a nontrivial analytic minor on the sphere. The number $N$ of instantaneous transverse amplitudes there satisfies
+
+$$
+N\le\min(s-r,2r)\le\lfloor 2s/3\rfloor .
+$$
+
+The first bound $s-r$ follows from the stack. For the second, vary the normalized ray smoothly with initial derivative $w$ in either spatial transverse direction. Since the longitudinal rank is locally constant, **every** $v\in\ker L_\ell$ extends to a smooth family $v(u)$ in the moving kernels. This follows by solving with a fixed invertible minor. Differentiation gives $L_w v=-L_\ell v'(0)$, so each transverse output lies in the same $r$-dimensional image. This argument varies direction at one event and uses no transport law.
+
+**Consequence for the [vacuum examples](propagation.md#3-explicit-vacuum-fields-passing-the-initial-test).** No wave-map realization using at most 36 scalar settings and one fixed target connection can both reproduce those fields on a neighborhood and supply all 24 instantaneous amplitudes on an open set of directions at the event. A regular realization is already ruled out by the acceleration theorem. Every possible singular one has $s\le35$ and hence at most **23** amplitudes for an open dense set of directions. This does not rule out a singular realization of the field alone.
+
+The direction qualifier is essential. In the original metric model take the first two spatial tangents of the certified triple and set the time and third tangents to zero. Their two-row stack has rank 24. Exactly along the third spatial axis the longitudinal contraction vanishes and all 24 transverse amplitudes are present. In every other direction the longitudinal rank is 12, the three-row stack still has rank 24 and only 12 amplitudes remain.
 
 ## 3. Transport can remove every amplitude
 
-Hold the initial transverse frame constant along the ray. Substituting $\nabla_\ell v=0$ gives the three necessary derivative tests
+Require the leading constraint throughout the wave region. Imposing it only at one event would leave $D_\nu a_\ell$ free in the transverse equations. Hold the initial transverse frame constant along the ray. Substituting $\nabla_\ell v=0$ gives the three necessary derivative tests
 
 $$
 M_w(v):=D_\ell a_w
@@ -66,7 +80,7 @@ This follows by differentiating the pullback formula at fixed first derivatives.
 
 ## 4. Can fine tuning restore all 24?
 
-Even allowing any Hessian, **for generic first derivatives at a fixed ray at most 21 amplitudes survive**. The key is to test three changes that commute with the block part of the ray tangent. They eliminate the adjustable acceleration from three measured components.
+Fix $c\ne0$ in the phase law. Even allowing any Hessian, **for generic setting values and first derivatives at a fixed ray at most 21 amplitudes pass this necessary test**. The key is to test three changes that commute with the block part of the ray tangent. They eliminate the adjustable acceleration from three measured components.
 
 In a horizontal adapted frame write $X_\ell=H+iY$ as in the [metric construction](README.md). Let $A,C$ be the traceless parts of the two and three dimensional diagonal blocks of $H$. Use three Hermitian test matrices $W_j$, each supported in the indicated block,
 
@@ -106,6 +120,6 @@ $$
 \qquad \det=-1035648 .
 $$
 
-Thus the derivative of the longitudinal constraint removes at least three dimensions from the 24, regardless of Hessian choices. The determinant is an analytic invariant of the setting and ray tangent and is nonzero at this example. Its nonvanishing is open dense for a fixed ray, as is regularity of $T_\ell$ for nonzero phase strength. The bound of 21 need not be sharp. Exceptional first derivatives, singular contractions, other dynamics and backreaction all lie outside this conclusion.
+Thus the derivative of the longitudinal constraint removes at least three dimensions from the 24, regardless of Hessian choices. The determinant is an analytic invariant of the setting and ray tangent and is nonzero at this example. The setting space is connected as a quotient of the connected group $SL(5,\mathbb C)$, and the tangent data vary over vector spaces. Its nonvanishing is therefore open dense for a fixed ray, as is regularity of $T_\ell$ for nonzero phase strength. The bound of 21 need not be sharp. Exceptional first derivatives, singular contractions, other dynamics and backreaction all lie outside this conclusion.
 
 Run **python3 geometry/check_rays.py** for the [integer checks](rays_results.txt). The examples and dimension counts concern the specified comparison laws. They do not establish an observed spectrum of forces.

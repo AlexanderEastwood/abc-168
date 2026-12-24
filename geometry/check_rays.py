@@ -53,6 +53,22 @@ def instantaneous():
     print("Scaled nonaxial frame gives the same determinant after normalization")
 
 
+def singular():
+    # Original law with the first two spatial tangents and X_0=X_3=0.
+    a, b = (rows_for(v, 0) for v in FLAG[:2])
+    zero = [(0,)*36 for _ in range(12)]
+    assert rank(a+b) == 24
+    for longitudinal, u, v, expected in ((zero, a, b, 24), (a, b, zero, 12)):
+        assert rank(longitudinal+u+v)-rank(longitudinal) == expected
+    # The next integer bound is independent of a particular curvature law.
+    for s in range(37):
+        for r in range(min(12, s)+1):
+            assert min(s-r, 2*r) <= (2*s)//3
+    assert max(min(35-r, 2*r) for r in range(13)) == 23
+    print("Singular example: 24 on the third axis, 12 on the first")
+    print("Any stack of rank <= 35: at most 23 in maximum longitudinal rank directions")
+
+
 def derivative():
     # The first axis at g0 has dr(X)=0 and df(X)=-1.
     # All test vectors have dr(V)=0. The central phase therefore
@@ -98,5 +114,6 @@ def derivative():
 
 if __name__ == "__main__":
     instantaneous()
+    singular()
     derivative()
     print("PASS")

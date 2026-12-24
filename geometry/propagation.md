@@ -146,6 +146,6 @@ $$
 
 Both have zero wave operator. Compute $F=du\wedge dv$. Initially $F_{xy}=1+y$, $E_x=-\lambda(y+x^2/2)$ and $E_y=\lambda x(1+y)$. The divergence vanishes on the slice. At the origin $L_x=-1$ and the central detector signal is $E_x(t)=-(1+\lambda t)(t+\lambda t^2/2)$. Its acceleration is $-3\lambda$. Maxwell evolution gives the spatial Laplacian of the initial electric field, hence $-\lambda$. The gap is $-2\lambda$, exactly (3).
 
-The [ray test](rays.md) uses the same matched initial data to distinguish instantaneous polarization counts from actual transport.
+The [ray test](rays.md) uses the same matched initial data to distinguish instantaneous polarization counts from actual transport. It also proves that [any singular realization with at most 36 settings](rays.md#a-limit-even-for-singular-realizations) would lose at least one instantaneous polarization in almost every direction.
 
 Run **python3 geometry/check_propagation.py** for the [exact checks](propagation_results.txt).
