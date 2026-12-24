@@ -1,5 +1,7 @@
 # One scalar can reveal a whole sphere of hidden settings
 
+The [gravitational preparation](gravity.md) addresses the same hidden family using only the original coupled fields and local curvature measurements.
+
 Two apparatuses can make **the same gravitational field, the same gauge field and the same stress everywhere in a region**. Even the gauge scalar measured here is initially zero on every one of them. We can nevertheless tell them apart in the model by gently changing one coupling and measuring how that same scalar responds.
 
 There is a sphere of possible settings in this example. With calibrated parameters, **three real response values suffice and two cannot** for continuous probes of the stated kind. Five suffice when a positive coupling ratio and a common gain are unknown within compact ranges. No measurement of individual wave speeds, internal colors or polarization multiplicities is needed.

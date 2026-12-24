@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+**Can gravity alone reveal what the detector hides?** In the [gravitational initial-data test](metric/gravity.md), one change of the surrounding geometry works for a whole sphere of hidden settings. The starting spatial geometry, its velocity and the spacetime curvature tensor at the event agree across the family. Three components of the second derivative of scalar curvature distinguish the settings. This is an exact local result under a supplied Einstein action and a specific preparation.
+
 **One scalar can distinguish an entire sphere of hidden settings.** The [active measurement test](metric/probe.md) changes the strength of one interaction and reads the response of the same gauge scalar. Three ideal real readings suffice with calibration and two cannot. Five suffice with an unknown coupling ratio and common gain in compact positive ranges. The scalar starts at zero on every background. Two added incoming waves can supply the drive at mixed perturbative order.
 
 With access to more components, [one axis is enough](metric/axial.md). Three response matrices at fixed timelike arguments determine all twelve shifted axial speeds, including repeated values. This requires multiple drive and readout channels.

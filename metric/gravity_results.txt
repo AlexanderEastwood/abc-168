@@ -1,0 +1,5 @@
+Constraint slopes: zero trace, zero divergence, nonzero symmetric curl
+Five-ratio proof: isotropic quadratics and all three signed rows verified
+Unit coupling ratio: s=512 preconditioned error Lipschitz constant < 1/3
+Four exact 36-variable acceleration tests match the finite 12-variable formula
+PASS
