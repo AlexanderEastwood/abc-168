@@ -1,0 +1,4 @@
+Axis weight 6 resultant degrees 143 143 leading mod 4663 2978 1552
+Direct and reflected gcd both 1
+Axis weight 34 resultant degrees 83 83 leading mod 4663 3493 933
+Direct and reflected gcd both 1

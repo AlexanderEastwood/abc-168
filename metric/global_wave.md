@@ -45,9 +45,9 @@ There are therefore arbitrarily large remaining cuts $x=R$. At such a cut let $q
 $$
  A_p e^{pR}<A\max(p,q)^{-6}\qquad (p\ne q).
 $$
-Comparing with the first occupied term shows $A/q^6\to\infty$. In a derivative of total order $d\le2$, all smaller terms together contribute at most $O(A q^{d-6}(1+\log q))$, using the count of earlier indices and the geometric bound on later ones.
+Comparing with the first occupied term shows $A/q^6\to\infty$. In a derivative of total order $d\le2$, all nonmaximizing terms together contribute at most $O(A q^{d-6}(1+\log q))$, using the count of earlier indices and the geometric bound on later ones.
 
-Write $k=k_q$, $S=\sin(kY+\theta_q)$ and $B=\cos(kY+\theta_q)$. Uniformly on these cuts,
+Write $k=k_q$, $S=\sin(kY+\theta_q)$ and $B=\cos(kY+\theta_q)$. Since $k/q\to1$, uniformly on these cuts,
 $$
  Q/A=S+o(1),\qquad Q_x/(qA)=S+o(1),\qquad Q_Y/(qA)=B+o(1),
 $$

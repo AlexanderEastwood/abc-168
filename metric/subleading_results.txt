@@ -1,0 +1,4 @@
+Oscillatory branch: recovered moments 0 to 6 and the third-moment change
+Even-power branch: recovered moments 0 to 6 and the third-moment change
+Logarithmic schedules: at most three nodes lost for sizes 10 to 64
+Trace thresholds: exact reversion in both branches through jet degree four

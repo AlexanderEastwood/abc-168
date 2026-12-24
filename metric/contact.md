@@ -6,13 +6,15 @@ A [single wave and a mixture](impostor.md) can have exactly the same lifetime, l
 
 The argument gives an existence result. It supplies neither a small number of readings nor practical precision guarantees. The assumptions include the [Einstein–Hopf model](pell.md#2-one-fixed-model-with-unbounded-orders), its continuation and the launch normalization. A clock alone measures proper time. The experiment also needs the trace of the tidal tensor.
 
+At a shared node, [explicit sampling times and reconstruction orders](subleading.md) are available under extra hypotheses.
+
 ## 1. Statements
 
 Use the [normal central launch and marked coordinates](phase.md#1-what-is-fixed-and-what-is-recovered) in the fixed Pell model with no constant curl. Write $\Delta=\tau_*-\tau$ for the remaining proper time to a finite endpoint and $T$ for the timelike unit tangent. Observe
 $$
  F(\Delta)=\Delta^2\operatorname{Ric}(T,T).
 $$
-Compare launches with **equal given lifetime** $\tau_*$. They can be in different waves. Keep the scaled states of section 2 bounded at late times. This includes the tuned clocks in [the stability theorem](stability.md) and the normal clocks in [the matched mixtures](impostor.md).
+Compare launches with **equal given lifetime** $\tau_*$. They can be in different waves. Mark each launch as $X=Y=0$ and normalize the initial $ds/d\tau=1$. Reconstruction uses only $\operatorname{Ric}(T,T)$ and gives phases relative to this mark. Keep the scaled states of section 2 bounded at late times. This includes the tuned clocks in [the stability theorem](stability.md) and the normal clocks in [the matched mixtures](impostor.md).
 
 * For any pair of smooth global profiles, even infinite sums, if $F_1-F_2=o(\Delta^k)$ for every positive integer $k$, the waves coincide up to the reflection $C(s,Y)\mapsto-C(s,-Y)$. Thus matching all orders of an endpoint expansion, when it exists, suffices.
 * If each wave has at most $N$ modes, there is a **single finite integer $m(N)$** independent of their weights and coefficients. On any class with common bounds on the finite state in section 2 throughout a late interval, equality at any $m(N)$ distinct instants in that interval within a sufficiently short span of $-\log\Delta$ gives the same conclusion. The permitted span depends on the bounds, including the frequency bound. The count is not claimed optimal.

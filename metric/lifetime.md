@@ -4,6 +4,8 @@ The [leading tidal divergence](escape.md#time-reversal-and-what-the-divergence-m
 
 **Yes, at both ends of the amplitude range.** A very weak wave shortens the fall by a fractional power of its amplitude. The power is the reciprocal of the label. At the opposite end, a strong wave gives a short lifetime governed by the same power. The two constants come from different limiting light rays.
 
+For mixtures see [which frequencies a lifetime can miss](lifetail.md).
+
 ## 1. Experiment and result
 
 Use the full [fixed Pell model](pell.md#2-one-fixed-model-with-unbounded-orders) and the unit normal launch at the negative-slope node of a single wave. Write
@@ -73,7 +75,7 @@ $$
 $$
 They are uniform for $h\ge0$. The first three integral operators give a contraction on a ball for the weighted suprema of $X/r^q,\delta/r^{2q},b/r^{2q}$. Indeed $K_h(r,t)\le r/t$, so on a ball of radius $B$ the first two output norms are bounded by $1/q+o(1)$ and $q/(2q-1)+o(1)$ as $r_0\to0$. The third is bounded by $(B+1)/(2(2q-2))+o(1)$. Fix $B=4$. For differences on the same ball all Lipschitz constants tend to zero except the direct $\delta$ term in the third equation, bounded by $1/(2(2q-2))<1$. These estimates follow using $j=r^q(1+O(r^q))$ and a variation $O(r^{2q})$ of $j$ per unit change in the weighted norm. The last bound uses $p_b\le 1/r$.
 
-At fixed $r>0$ the solutions converge to the $h=0$ solution, and their derivatives under $h\partial_h$ tend to zero. To see this, the kernels converge pointwise, their logarithmic parameter derivatives tend to zero for fixed $r,t>0$ and satisfy $|h\partial_h K_h|\le2K_h$. Dominated convergence at every finite iteration from zero and the uniform geometric remainder prove the first claim. For the derivative, at $h>0$ differentiate the fixed point equations. This is valid in the weighted norm by the contraction and the kernel bounds, also valid with fixed constants for two logarithmic derivatives. The resulting linear operator on the derivatives has the same strict contraction bound. Its source, from differentiated kernels, is uniformly bounded in that norm and tends to zero pointwise. Iterating this linear equation proves the derivative claim. In particular $h\partial_h(p-p_b)=O(r^{2q-1})$ uniformly by the last integral formula. The constraint at $h=0$ follows by taking the pointwise limit.
+At fixed $r>0$ the solutions converge to the $h=0$ solution, and their derivatives under $h\partial_h$ tend to zero. To see this, the kernels converge pointwise, their logarithmic parameter derivatives tend to zero for fixed $r,t>0$ and satisfy $|h\partial_h K_h|\le2K_h$. Dominated convergence at every finite iteration from zero and the uniform geometric remainder prove the first claim. For the derivative, at $h>0$ differentiate the fixed point equations. This is valid in the weighted norm by the contraction and the kernel bounds, also valid with fixed constants for two logarithmic derivatives since $h\partial_h\log K_h$ is a difference of two terms of the form $16h^2/(t^2+8h^2)$ with bounded logarithmic derivatives. The resulting linear operator on the derivatives has the same strict contraction bound. Its source, from differentiated kernels, is uniformly bounded in that norm and tends to zero pointwise. Iterating this linear equation proves the derivative claim. In particular $h\partial_h(p-p_b)=O(r^{2q-1})$ uniformly by the last integral formula. The constraint at $h=0$ follows by taking the pointwise limit.
 
 ## 4. The limiting orbit and the sign of the correction
 
@@ -88,7 +90,7 @@ $$
 $$
 The first expression starts positive. At any first zero its derivative times $4/\delta$ equals $2(z-1)+qjz/\delta-c$. There $c<1$. If $z>3/2$ the derivative is positive. Otherwise $\delta\le z^2/2$ by the constraint once $|c|\le1$, so $jz/\delta=z^2/\delta-z\ge2-z$ and again the derivative is positive. To justify the range simultaneously, at a first contact $c=3/4$ with the first expression nonnegative we have $\delta\ge1$, hence $z>1$ and $2c'=\delta(z-1)>0$. The upper bound follows from $2c^2+(1-z)^2=3-2j$.
 
-The null trajectory now continues through every finite $\log r$. The bounds on $j,z,c$ and $p'=-cp$ suffice. Moreover with $x=\log r+X$ we have $(2c+x-j/q)'=(1-z)^2$. The left-hand primitive is bounded above and prevents $x$ from tending to minus infinity on the tail. The same accumulation-point argument as in [the other null limit](impostor.md#2-a-scaling-that-matches-actual-lifetimes) gives convergence to $z=1$, $c=c_*>1$, $j=c_* /(q+c_*)$, $p=0$.
+The null trajectory now continues through every finite $\log r$. The bounds on $j,z,c$ and $p'=-cp$ suffice. Moreover with $x=\log r+X$ (the shifted logarithmic radius) we have $(2c+x-j/q)'=(1-z)^2$. The left-hand primitive is bounded above and prevents $x$ from tending to minus infinity on the tail. The same accumulation-point argument as in [the other null limit](impostor.md#2-a-scaling-that-matches-actual-lifetimes) gives convergence to $z=1$, $c=c_*>1$, $j=c_* /(q+c_*)$, $p=0$.
 
 To evaluate the sign define $\langle f\rangle=\int_0^\infty p f\,d\log r$. For $f=j,z,c-1$ integration by parts gives $\langle f'\rangle=\langle cf\rangle$. All boundary terms vanish by the incoming estimates and the decay of $p$. Since $z'=qj-c\delta$, $j'=qj(1-z)$,
 $$

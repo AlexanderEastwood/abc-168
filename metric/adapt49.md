@@ -6,6 +6,8 @@ Use the [49-station mean experiment](noise49.md) with just the first two unknown
 
 There are two main steps. The first two means leave only finitely many candidates. The third can then separate them. The lower bound, the uniform finite menu and the limitations concerning noise are in section 3.
 
+A [sharper result with noise](menu49.md) needs only two possible final times. Its coefficient tests use section 1 below.
+
 ## 1. Complexifying two readings
 
 Write $\lambda=T/4$. At times $\lambda t$ for $t=1,2$, multiply the complex mean by $(\lambda t)^2$ and take twice its real part and $2i$ times its imaginary part. In the [scaled coordinates](noise49.md#1-eighteen-different-weights) set

@@ -54,14 +54,14 @@ In [one fixed model of waves near a torus](metric/pell.md), the allowed powers a
 
 Suppose only the first two wave modes can be present. Each station reports two tidal components and we keep just their average. For short observation times, **four fixed snapshots are necessary and sufficient on both rings**. The precision needed to recover a weak signal changes dramatically.
 
-| Stations | Modes lost at linear order | First two modes, optimal fixed count | Precision factor to halve the error scale |
+| Stations | Modes lost at linear order | First two modes, optimal count | Precision factor to halve the error scale |
 |---|---|---|---|
-| [7](metric/ring.md) | 2 out of 3 | [4 evenly spaced](metric/few.md) | [128](metric/mean_noise.md) |
-| [49](metric/orbit49.md) | 20 out of 21 | [4 fixed](metric/four49.md) or [3 adaptive for exact data](metric/adapt49.md) | [About 563 trillion](metric/noise49.md) |
+| [7](metric/ring.md) | 2 out of 3 | [4 fixed](metric/few.md) or [3 adaptive](metric/binary.md) | [128](metric/mean_noise.md) |
+| [49](metric/orbit49.md) | 20 out of 21 | [4 fixed](metric/four49.md) or [3 adaptive](metric/menu49.md) | [About 563 trillion](metric/noise49.md) |
 
 The last column follows from the worst-case powers of bounded error on the final mean, at fixed short duration below saturation. These are scaling laws. Exact mean histories on both rings recover the whole smooth wave up to a common station shift, even with infinitely many modes.
 
-At seven stations, [one timing decision](metric/binary.md) saves a reading even with bounded noise. Read at one quarter and one half of the interval, then choose between three quarters and the end.
+At [seven](metric/binary.md) and [49 stations](metric/menu49.md), one timing decision saves a reading even with bounded noise. Both designs retain the worst-case error rate of continuous observation. Read at one quarter and one half of the interval, then choose between three quarters and the end.
 
 ## What if the detector moves too?
 
@@ -111,6 +111,8 @@ Allowing slopes of both signs changes what the clock can identify. [A pure wave 
 With arbitrary phases, [singular falls persist for a generic wave](metric/global_wave.md), even with infinitely many modes. This result allows the observer to start away from the torus. For a pure wave the [clock lifetime](metric/lifetime.md) also measures amplitude in the weak and strong regimes.
 
 [A finite number of exact tidal readings](metric/contact.md) can still distinguish the waves up to reflection given a mode count bound and suitable bounds on the observing window. The clock need not know when the fall ends. The proof gives no practical count or noise tolerance.
+
+**What gives the imitation away?** [A small oscillation](metric/subleading.md) distinguishes the matched waves. A clock can time how long the tide takes to pass between two specified levels. [Varying the wave strength](metric/lifetail.md) can reveal the spacing from the middle matrix in the leading lifetime change for one choice of amplitudes. Other choices can hide infinitely many modes.
 
 ### What could a falling clock learn?
 

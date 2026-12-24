@@ -1,0 +1,2 @@
+Leading weight 6 fold 3159 reflected gcd 1, real residual 2118 mod 4663
+Leading weight 34 fold 3498 reflected gcd 1, real residual 1398 mod 4663

@@ -1,0 +1,8 @@
+Return 1 outgoing speed magnitude times 10^8 in (60448060, 60448061)
+Return 10 outgoing speed magnitude times 10^8 in (13083955, 13083956)
+Return 50 outgoing speed magnitude times 10^8 in (2914827, 2914828)
+Certified weak-wave constant: 1.1927524 < C_infty < 1.1927525
+Pell stride 1 squared envelope peaks tend to 8
+Pell stride 2 squared envelope peaks tend to 36
+Odd insertions lie strictly above the even envelope: 49
+Exact finite envelope extrema and convex boundaries agree: 256 pairs
