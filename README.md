@@ -56,6 +56,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 **[Seven sampling times are both sufficient and necessary](metric/seven.md)** for universal recovery with the specified curvature measurements in the unperturbed [twisting or warped family](metric/nine.md). A falling observer needs only ten numbers across the seven times. [Any six scheduled times can be fooled](metric/sampling.md#2-six-times-can-always-be-fooled). This count comes from the measurement equations. Its agreement with the arithmetic prime has no established explanation.
 
+**Choosing the times changes the answer.** [Continuous feedback](metric/schedule.md) still needs seven alarms for every model. Five suffice with [exact discontinuous feedback](metric/choices.md), or almost surely for each fixed model with random times. Four can fail even with randomization. For bounded measurement errors [halving an already short window](metric/window.md) can cost a factor of 64 in the required precision.
+
 **Even matching the initial spatial metric and overall expansion leaves two geometries.** Two [compact twisting solutions](metric/nut.md) with identical detector histories differ in how fast each direction expands. In the separate [pulse experiment](metric/drift.md) one freely falling observer can recover the angle relative to the shear, both effective couplings and the background constants, even with unknown initial velocity and cosmological constant.
 
 **A signal that returns around the torus can supply the missing direction.** A [sharp limit on travel](metric/compass.md) shows when one observer can recover the orientation of the rectangular periods before the shear arrives.

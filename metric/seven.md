@@ -4,7 +4,7 @@ For the [scalar observation experiment](sampling.md) seven known distinct proper
 
 In plain terms, think of setting an alarm seven times on a falling clock. Read scalar curvature each time. At two of those alarms read a second scalar, and once measure the contraction of Ricci with the clock's velocity. These ten exact numbers and the elapsed times distinguish the normalized mass and twist within this family. For any six alarms, two different models can agree even if all three scalars are recorded every time.
 
-The model assumes the Einstein equations and a particular geometry and observation protocol. We do not establish optimality for adaptive timing, for the number of scalar values, or for other curvature measurements. The proof never uses the A, B and C matrices or reduction modulo seven.
+The model assumes the Einstein equations and a particular geometry and observation protocol. For adaptive timing see [continuous and randomized schedules](schedule.md) and [exact discontinuous feedback](choices.md). We do not establish optimality for the number of scalar values or for other curvature measurements. The proof never uses the A, B and C matrices or reduction modulo seven.
 
 ## 1. Eliminate the two mass terms
 
@@ -125,7 +125,7 @@ $$
 -p'(1)+3p(1)=8r\left[(1+u)\sum_{i=1}^4\prod_{j\ne i,\ j\le4}\delta_j
   -(1+2u)\prod_{i=1}^4 \delta_i\right].
 $$
-The bound on $p$ follows by bounding the sum of the four triple products of the deficits $1-y_i$ by four times the cube of their mean. This elementary symmetric mean inequality also follows by replacing pairs by their averages, which increases that sum at fixed total until the equal case.
+The bound on $-p'(1)+3p(1)$ follows by bounding the sum of the four triple products of the deficits $1-y_i$ by four times the cube of their mean. This elementary symmetric mean inequality also follows by replacing pairs by their averages, which increases that sum at fixed total until the equal case.
 
 By (3), $(x-3h)(1+k(1+x)^2)>24h^2$. Therefore
 $$
@@ -147,7 +147,7 @@ $$
 +8rL^2 E\max\left(0,1-\frac{2v}{2-v}\right).
 $$
 
-The [rational check](check_seven.py) covers $[0,1/5]\times[0,1]\times[0,3/2]$ for $(h,v,u)$ by bisection cycling through the coordinates. Each box is excluded either by the two bounds on $c$, or by a nonpositive upper bound for the last display. Lowercase and uppercase arguments in the script are lower and upper endpoints. It uses $A\le45/16<3$ and monotonicity of $A^2-15/(4r)$ in $1/r$. The bound for $j$ uses monotonicity of $h^2/(h+q)$ in $h$ for $q\ge0$, with lower bound zero at the endpoint. Similarly $j/(1+h j)$ increases in $j$ and decreases in $h$. All tests use exact fractions. There are 1,269 excluded boxes and the deepest takes 18 bisections. This contradiction proves the seven-time assertion.
+The [rational check](check_seven.py) covers $[0,1/5]\times[0,1]\times[0,3/2]$ for $(h,v,u)$ by bisection cycling through the coordinates. Each box is excluded either by the two bounds on $c$, or by a nonpositive upper bound for the last display. Lowercase and uppercase arguments in the script are lower and upper endpoints. It uses $A\le45/16<3$ and monotonicity of $A^2-15/(4r)$ in $1/r$. The bound for $j$ uses monotonicity of $h^2/(h+q)$ in $h$ for $q\ge0$, with lower bound zero at the endpoint. Similarly $j/(1+h j)$ increases in $j$ and decreases in $h$. All tests use exact fractions. There are 1,269 excluded boxes and the deepest takes 18 bisections. Reversing the order of coordinate splits gives 708 boxes with the same maximum depth. The check also sums the partition volume and the area on the face $v=0$ used below. This contradiction proves the seven-time assertion.
 
 ## 5. The seven-time inverse is stable too
 
@@ -164,5 +164,7 @@ For $b>0$ we now have $d=0$, $h=b>0$, $r=1$, $S=2b>0$. Every inequality in secti
 If $b=0$ then $S=P=h=d=0$, $L=r=1$. Use the coefficient identities before division by $S$. They give $DT=-3$ and $DW=3K/2>0$. The expansion of section 3 gives $W=-p(1)$ in either case. For $y_5>1$, both $W$ and $T$ are positive. For $y_5<0$, both $W$ and $T=p'(1)-3p(1)$ are negative. Both cases contradict the required opposite signs.
 
 Thus the derivative still has trivial kernel. The compact inverse and sharp square-root conclusions of the [stability argument](sampling.md#3-uniform-stability-on-compact-regular-classes) hold with these ten scalar observations at seven times.
+
+The [short-window calculation](window.md) gives the sharp sixth-power precision cost as sampling times coalesce.
 
 Run `python3 -I -B metric/check_seven.py` for the [results](seven_results.txt).

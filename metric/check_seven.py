@@ -30,22 +30,29 @@ def excludes(h, H, v, V, u, U):
     return upper <= 0
 
 
-stack = [(Q(0), Q(1, 5), Q(0), Q(1), Q(0), Q(3, 2), 0)]
-n = depth = 0
-while stack:
-    *box, level = stack.pop()
-    if excludes(*box):
-        n += 1
-        depth = max(depth, level)
-        continue
-    assert level < 40, box
-    i = 2*(level % 3)
-    mid = (box[i]+box[i+1])/2
-    for j in [i, i+1]:
-        sub = box[:]
-        sub[j] = mid
-        stack.append((*sub, level+1))
-print("PASS rational cover", n, "boxes, maximum depth", depth)
+for order in ((0,1,2), (2,1,0)):
+    stack = [(Q(0), Q(1, 5), Q(0), Q(1), Q(0), Q(3, 2), 0)]
+    n = depth = 0
+    volume = face = Q(0)
+    while stack:
+        *box, level = stack.pop()
+        if excludes(*box):
+            n += 1
+            h,H,v,V,u,U = box
+            volume += (H-h)*(V-v)*(U-u)
+            if not v:
+                face += (H-h)*(U-u)
+            depth = max(depth, level)
+            continue
+        assert level < 40, box
+        i = 2*order[level % 3]
+        mid = (box[i]+box[i+1])/2
+        for j in [i, i+1]:
+            sub = box[:]
+            sub[j] = mid
+            stack.append((*sub, level+1))
+    assert volume == face == Q(3,10)
+    print("PASS rational cover", order, n, "boxes, maximum depth", depth)
 
 # Independent exact value/first/second derivative checks of the two eliminations.
 from itertools import product

@@ -1,0 +1,3 @@
+PASS 288 mass slopes including zero twist and zero momentum
+PASS 12 singular levels reduced to regular charts
+PASS 60 nested intervals avoiding previous and current collisions

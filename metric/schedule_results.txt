@@ -1,0 +1,2 @@
+PASS two intersecting regular jet charts and both exact determinants
+PASS 1050 Newton interpolation and repeated-node identities
