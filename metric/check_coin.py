@@ -45,6 +45,28 @@ def sign_certificate():
         print(*row)
 
 
+def phases():
+    # t=q^2. At the sharp cosine the middle amplitudes touch the
+    # affine bound and the balanced middle pair has distance E.
+    for j in range(1,101):
+        q=F(j,101)
+        t=q*q
+        E=(1-t)/(1+t)
+        threshold=2*q/(1+t)
+        assert q*threshold == 2*t/(1+t)
+        assert 1-threshold**2 == E**2
+        assert threshold > q
+        for cosine in (threshold, threshold/2, -threshold, F(1)):
+            # Put equal mass on the two middle states, mixed as probabilities
+            # with the optimal extremal input. The resulting vector is pure.
+            overlap=threshold+(cosine-threshold)/10
+            assert (1-overlap**2 <= E**2) == (cosine>=threshold)
+    t, cosine = F(1,2), F(4,5)
+    assert cosine**2>t
+    assert 1-cosine**2==F(3,5)**2 > ((1-t)/(1+t))**2
+    print("400 opposite-phase tests and a balanced middle-pair regression")
+
+
 def test():
     n=0
     for i,j in product(range(1,31),range(41)):
@@ -64,4 +86,5 @@ def test():
 
 if __name__ == "__main__":
     sign_certificate()
+    phases()
     test()

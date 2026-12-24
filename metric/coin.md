@@ -78,8 +78,10 @@ Hence $d=0$ and $x=1/(1+t)$. Then $A=0$ forces $f=0$ and the off-diagonal entry 
 The preceding proof leaves diagonal unitaries with opposite relative phases $`\theta,-\theta`$. Such a pair attains $E$ exactly when
 
 ```math
- \cos\theta\ge\sqrt t.
+ \cos\theta\ge\frac{2\sqrt t}{1+t}=\sqrt{1-E^2}.
 ```
+
+A useful check is the balanced superposition of the two middle basis states. The target leaves it unchanged, and the opposite phases give distance $`|\sin\theta|`$. At $t=1/2$ a cosine of $4/5$ gives distance $3/5$, exceeding $E=1/3$. For negative cosines the mixture argument below is also needed.
 
 In particular **two identical independent channels must both be identity** for $`t\ge1/2`$ if they attain $E$.
 

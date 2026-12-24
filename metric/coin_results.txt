@@ -6,4 +6,5 @@ Determinant certificate by increasing z degree, w degree across columns
 1440 7888 17154 18594 10072 2184
 480 2624 5660 6048 3212 680
 64 352 760 808 424 88
+400 opposite-phase tests and a balanced middle-pair regression
 1230 population, coherence and optimized quadratic checks
