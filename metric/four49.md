@@ -1,6 +1,6 @@
 # Four fixed readings are optimal at 49 stations for the first two modes
 
-Use the [same two-mode mean experiment](noise49.md). **Four fixed times suffice for the sharp error rate. Every list of three fixed times fails even with exact data.** The times in the upper bound are $T$ times the fractions $\delta^3,\delta^2,\delta,1$, for sufficiently small fixed $\delta>0$ and then sufficiently small $T$. Conditioning constants may be large. The question of optimal adaptive schedules is separate.
+Use the [same two-mode mean experiment](noise49.md). **Four fixed times suffice for the sharp error rate. Every list of three fixed times in a sufficiently short interval fails even with exact data.** The times in the upper bound are $T$ times the fractions $\delta^3,\delta^2,\delta,1$, for sufficiently small fixed $\delta>0$ and then sufficiently small $T$. Conditioning constants may be large. The question of optimal adaptive schedules is separate.
 
 ## 1. The two lists of invariants
 
@@ -41,11 +41,11 @@ In this subsection assume all five endpoints survive, so $[A]$ and $[B]$ are non
 $$
  |\Delta B|\le p^{-8}|\Delta B_8|+8(S^7/R^5)|\Delta A|+o(D)
 $$
-precludes $p\to\infty$ since $[B]\ne0$. Here and below one may first work with nonzero inputs by perturbing the sequence by $o(D)$ in invariant coordinates. Pass to a finite positive limit $p_0$. Now $S\sim R^6/p_0$ so both radii in each pair are asymptotically equal, the magnitude difference of $A$ is $o(D)$ and the two phases of $A$ approach the same unit number $\alpha_0$. In particular
+precludes $p\to\infty$ since $[B]\ne0$. Here and below one may first work with nonzero inputs by perturbing the sequence by $o(D)$ in invariant coordinates. Pass to a finite positive limit $p_0$. Now $S\sim R^6/p_0$ so both radii in each pair are asymptotically equal, and the two phases of $A$ approach the same unit number $\alpha_0$. In particular
 $$
- [A]\perp\alpha_0,\qquad [B_i]=(p_0\bar\alpha_0)^i[B].
+ \Re(\bar\alpha_0[A])=\tfrac12 p_0[|y|^2],\qquad [B_i]=(p_0\bar\alpha_0)^i[B].
 $$
-Perpendicularity means real orthogonality and follows from the chord direction. For the equality, replace the second $\bar\alpha^i$ by the first in the phase difference. The resulting error after division by $D$ tends to zero since $R^{6i-5}S^{7-i}\to0$ also for $i=8$ in this regime.
+For the first identity differentiate $|A|=(|x|^2)^3\sqrt{|y|^2}$ along the segment in squared radii. The two derivatives tend uniformly to zero and $p_0/2$ respectively. The phases coalesce because $D=O(R^{49})$ while $|A|$ is of order $R^{12}$. The normalized chord part is bounded and becomes perpendicular to their limiting phase. The radial term survives. For the second identity, replace the second $\bar\alpha^i$ by the first in the phase difference. The resulting error after division by $D$ tends to zero since $R^{6i-5}S^{7-i}\to0$ also for $i=8$ in this regime.
 
 If $[C_6]\ne0$ the same reasoning gives $R\le S$, $D=O(S^{49})$ and a finite positive limit $d_0$ of $d=S^8/R$. Indeed both second radii are asymptotic to $S$, both first radii are $O(S)$, the magnitude difference of $A$ is $o(D)$ and
 $$
@@ -53,8 +53,10 @@ $$
 $$
 The term $R^5/S^7$ need not always be small when $R\le S$, but tends to zero if $d\to\infty$, which is the only case needed here. Similarly in the preceding reverse estimate $S^7/R^5\to0$ for $S\le R$. Now $R\sim S^8/d_0$, the two phases of $B$ converge to $\beta_0$, and
 $$
- [B]\perp\beta_0,\qquad [C_j]=(d_0\beta_0)^j[A].
+ \Re(\bar\beta_0[B])=\tfrac12 d_0[|x|^2],\qquad [C_j]=(d_0\beta_0)^j[A].
 $$
+
+Here the derivative of $|B|=\sqrt{|x|^2}(|y|^2)^4$ in the first squared radius tends to $d_0/2$ and in the second to zero. The phases coalesce since $D=O(S^{49})$ and $|B|$ is of order $S^{16}$.
 
 ## 2. Four separated times
 
@@ -64,9 +66,17 @@ At successive fractions, the largest weight among such endpoints at the earlier 
 
 For the first three samples the pairs are $(6,34),(34,35),(35,139)$. No interior terms survive relative to the maximum there, by geometric interpolation. Consequently the response directions at weights 35 and 139 tend to the real axis and are opposite to each other. Indeed each pair must cancel to leading order, starting with two real responses. For odd total degree the maps take imaginary inputs to real values and real inputs to imaginary values, with both factors nonzero. Hence $[A],[B]$ approach imaginary directions.
 
-If the final pair is $(139,833)$, no interior term contributes there either because the other endpoint of the $C$ list has weight 35. Thus the responses at 35 and 833 must approach the same direction. But $\beta_0$ approaches the real axis by the perpendicularity condition, so $[C_6]/[A]$ approaches a positive direction. The map at 35 sends $i$ to a negative number by the [interval check](check_four49.py), while the [pure-power formula](ring.md#4-a-pure-harmonic-cannot-lose-its-phase-forever) at 833 sends $i$ to a positive number. This is impossible.
+The comparisons also control the radial terms. At $\delta^3,\delta^2,\delta$ the three pairs respectively give
+$$
+ |[|x|^2]|\asymp\delta^{84}|[|y|^2]|,\qquad
+ |[|y|^2]|\asymp\delta^2|[A]|,\qquad
+ |[A]|\asymp\delta^{104}|[B]|.
+$$
+These are comparisons across the sequence of limiting vectors as $\delta\to0$.
 
-In the remaining case the final pair is $(139,147)$ at $t=1$. Thus $p_0$ stays bounded above and away from zero by comparability, and $\alpha_0$ approaches the real axis by perpendicularity. Passing to a further subsequence, $p_0\bar\alpha_0\to\lambda$ real and nonzero. Dividing by $|[B]|$, cancellation at the final time requires
+If the final pair is $(139,833)$, no interior term contributes there either because the other endpoint of the $C$ list has weight 35. Thus the responses at 35 and 833 must approach the same direction. At the last sample $|[B]|\asymp |[C_6]|=d_0^6|[A]|$, so $d_0\asymp\delta^{-52/3}$. Hence $|\Re(\bar\beta_0[B])|/|[B]|=O(\delta^{190-52/3})\to0$. Since $[B]$ approaches an imaginary direction, $\beta_0$ approaches the real axis, so $[C_6]/[A]$ approaches a positive direction. The map at 35 sends $i$ to a negative number by the [interval check](check_four49.py), while the [pure-power formula](ring.md#4-a-pure-harmonic-cannot-lose-its-phase-forever) at 833 sends $i$ to a positive number. This is impossible.
+
+In the remaining case the final pair is $(139,147)$ at $t=1$. Thus $p_0$ stays bounded above and away from zero by comparability, and $|\Re(\bar\alpha_0[A])|/|[A]|=O(\delta^2)$. Thus $\alpha_0$ approaches the real axis. Passing to a further subsequence, $p_0\bar\alpha_0\to\lambda$ real and nonzero. Dividing by $|[B]|$, cancellation at the final time requires
 $$
  \sum_{i=0}^8 L_{B_i}(\mathrm i)\lambda^i=0.
 $$
