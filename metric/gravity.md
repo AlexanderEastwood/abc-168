@@ -8,6 +8,8 @@ We assume the [Einstein and detector action](beam.md#1-the-coupled-model), a kno
 
 The construction can use smooth initial data. At unit coupling ratio the [finite estimates](#6-a-smaller-finite-choice) certify the choices $s=8$ and $s=16$.
 
+The [crossing light waves](light.md) provide an alternative dynamical probe coupled to the settings only through gravity.
+
 ## 1. The family and the observing frame
 
 Start with the [matched sphere of beams](probe.md#1-an-exactly-matched-family) and take the pulse to be $u$ near zero. The unknown is a traceless Hermitian addition on levels 4 and 5,

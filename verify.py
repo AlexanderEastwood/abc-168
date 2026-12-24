@@ -41,6 +41,7 @@ CASES = (
     ('metric/check_axial.py', 'axial_results.txt'),
     ('metric/check_gravity.py', 'gravity_results.txt'),
     ('metric/check_finite.py', 'finite_results.txt'),
+    ('metric/check_light.py', 'light_results.txt'),
     ('metric/check_cosmology.py', 'cosmology_results.txt'),
     ('extension/check_extension.py', 'results.txt'),
 )

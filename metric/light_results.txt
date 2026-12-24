@@ -1,0 +1,4 @@
+Nine Maxwell pairs: null, transverse, trace-free mixed stress and normalization pass
+Induced drives match the three gravitational channels at s=5/2,8,16
+Setting inverse and curvature response agree at the same frames
+PASS
