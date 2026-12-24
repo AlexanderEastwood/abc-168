@@ -1,0 +1,4 @@
+100 cap heights: exact mass, displacement and antipodal loss integrals.
+Height 0.1: distance error 0.05, mean triple shortfall at most 0.000365625.
+8 sample budgets up to 625 triples: unchanged vertices and claimed polar errors.
+4000 kernel samples and 40 dimension bounds, plus tail and norm constants.

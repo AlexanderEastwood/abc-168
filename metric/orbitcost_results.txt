@@ -1,0 +1,10 @@
+Givens rewrites verified: 15
+Scale              J                 q               depth      urad
+10^ 3               190               134              106820     3482271
+10^ 6             13205             21690             8596658      262057
+10^ 9           1728790           1083500           953290688       40293
+10^12         134426547         115568580         77194729458        3348
+10^15       21531372501        5474234052      11086847463174         295
+10^18     1460747214731      741139293616     788397785993146          41
+Finite records: layer, padding and tail identities verified modulo 49.
+All 49 excess-length classes verified starting at 9456.

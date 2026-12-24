@@ -112,6 +112,8 @@ If the auxiliary system [can move independently of the record](metric/approx.md)
 
 Imagine turning three sensors together and measuring the cost of sharing one bit. In the [calibrated spectral model](metric/flat.md), average the cost over all orientations. If it reaches half the triangle’s straight-line perimeter in calibrated units, [one triangle fixes the cost between every pair of settings](metric/costsphere.md#what-a-single-rotating-triangle-can-certify-without-pair-symmetry). The settings then bound a flat five-dimensional ball in the space of information costs. A lower reading can stay constant while individual distances change. The result describes the detector. It leaves the dynamics of spacetime open.
 
+**What could a finite test miss?** After 100 perfectly matching three-sensor readings, a [hidden deformation](metric/sharp.md#1-an-error-that-a-finite-experiment-can-miss) can still change a distance by 0.025 in unit calibration, even if each test was chosen in response to earlier results. The [forward-move construction](metric/orbitcost.md) approximates the rotation average while returning all 168 records to their starting values. The guaranteed word lengths are very large.
+
 ### Where the same matrix appears in a wave equation
 
 In [one fixed model of waves near a torus](metric/pell.md), the allowed powers and frequencies follow [the recurrence in the middle triangle move](metric/ladder.md). The third wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. The model assumes Einstein gravity and specific couplings.

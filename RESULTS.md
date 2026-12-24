@@ -54,6 +54,8 @@ A [second-moment calculation](metric/arrows.md) gives a signed area detectable a
 
 [Calibrated detector distances](metric/flat.md) have a sharp chord bound under the stated rotation symmetry. Equality at any nonzero angle forces a flat ball. [Rotating one triangle](metric/costsphere.md) gives an average test even without assuming pair symmetry. In the flat model, ten triple costs recover the ten distances among five settings. Testing all groups of seven suffices to check consistency on a four-sphere, even with an unknown radius.
 
+[Near equality](metric/meanprobe.md) controls the relative root mean square error at every angle. [Worst-case error](metric/sharp.md) admits a power $1/6$ bound and a hidden-cap example rules out powers above $1/3$. A [fixed-depth construction](metric/orbitcost.md) approximates any rotation with forward moves while restoring all 168 records. The proof covers designed words and gives no mixing time for random ones.
+
 ## Does gravity emerge?
 
 [Allowing rotation of the detector relative to the spatial axes](metric/noncommuting.md) gives a ten-variable Hessian test for extra exact solutions. It detects every nonzero analytic correction built from the two stated commutator invariants, including examples invisible to diagonal histories and formal perturbations.

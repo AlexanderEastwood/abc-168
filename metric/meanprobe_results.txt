@@ -1,0 +1,3 @@
+Fourier and folded-curve comparisons: 490 cases, including the third harmonic.
+Latitude detector: 576 triangle means by quadrature, including pole excess.
+Sphere cap lower bounds: 512 radii in each of dimensions three and four.
