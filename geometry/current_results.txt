@@ -1,0 +1,7 @@
+Ranks mod 101 for curvature, first derivative and current: (72, 240, 48)
+Ranks mod 1009 for curvature, first derivative and current: (72, 240, 48)
+Hessian directions: 324 Bianchi checks: 15552
+First derivative dimensions: general 240 in vacuum 192
+Crossing trace-square coefficients: free sum 120, detector 0
+Crossing current along x and y in units of iD: -20/3 -20/3
+PASS

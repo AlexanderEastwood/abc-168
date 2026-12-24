@@ -86,6 +86,8 @@ $$
 
 They determine second time derivatives. On the initial surface, prescribe an analytic profile with arbitrary value and three first spatial derivatives at a point, and independently prescribe its first time derivative. Linear profiles in a local chart suffice near that point. The metric is analytic and the equations are solved for the second time derivatives, so the Cauchy–Kowalevski theorem gives a local analytic solution. Thus **every point value proved above is realized on a solution**. Continuity keeps a nonzero trace sum nonzero on some neighborhood. This argument does not prescribe its shape there.
 
+The [first-derivative study](current.md) strengthens this result to arbitrary curvature and first covariant derivative data consistent with Bianchi at finitely many simultaneous points. It also tests the source-free equation directly.
+
 The spacetime metric is an input. Around a constant setting this action has 36 scalar perturbations with a positive kinetic form. There is no dynamical spacetime spin-two field in this linearization. The internal comparison and its curvature by themselves do not imply Einstein equations.
 
 ## 5. A restriction that survives over a region

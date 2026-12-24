@@ -6,7 +6,9 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 ## Can a changing geometry lift the curvature restriction?
 
-**Start with the [two-path test](geometry/signal.md).** On the same moving internal geometry two admissible comparison laws predict different output counts. One gives 100% in both runs. The other gives 50% in the coarse run and 75% in the fine run, with full fringe visibility in each. These are ideal model predictions under chosen settings. The field in that example also fails the source-free Yang–Mills equation, even though the underlying detector solves its own wave equation.
+**Start with [two pulses crossing](geometry/current.md#4-two-pulses-that-agree-separately-and-disagree-when-combined).** Each pulse alone obeys the vacuum field equation. During overlap a detector driven by two scalar waves gives a different answer from the freely propagated sum. The [two-path experiment](geometry/signal.md) gives a second operational test. Both are predictions for designed models.
+
+**Matching a field and its slope does not determine the force law.** The [wave-map theorem](geometry/current.md) shows that either five-level comparison can fit the curvature and all first covariant derivatives consistent with the Bianchi identity at finitely many simultaneous points. At the same curvature the effective current can take any value. Requiring every unconstrained wave solution to yield a vacuum field would force the comparison to be flat.
 
 **At one point, yes. Across a whole region, a restriction survives in the simplest metric model.** Let the detector's five internal states have a varying positive inner product as well as a moving division into two bands. Under a specified comparison law the [pointwise theorem and its limit](geometry/README.md) give two complementary results.
 

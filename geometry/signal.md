@@ -74,4 +74,6 @@ For $abc\ne0$ the right side never vanishes. This uses the covariant derivative 
 
 The old trace-square sum happens to vanish in this experiment because the two-form has only one plane. This makes it a useful independent test. A field can pass that algebraic test and fail the dynamical one. Reproducing transport alone does not identify the law of motion of a field.
 
+The same diagonal setting family also admits [two pulses that each obey the vacuum equation](current.md#4-two-pulses-that-agree-separately-and-disagree-when-combined). Their overlap tests the comparison law in a different way.
+
 Run **python3 geometry/check_signal.py**. The [checks](signal_results.txt) use exact rational coefficients for the tuned phases, then integrate the two paths independently and compare the predicted outputs and the spatial derivative numerically.
