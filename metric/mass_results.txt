@@ -1,0 +1,1 @@
+PASS 156 regular-chart Ricci, mass and Hessian checks including zeros of f

@@ -64,6 +64,8 @@ is flat. Replacing $e$ by $R_\alpha e$ preserves the off-diagonal flatness equat
 
 ## 2. An exact expanding solution
 
+See the [warped classification](mass.md) for the free gravitational parameter and the [translation theorem](rigid_base.md) for a wider class.
+
 Use time coordinate $a$ on an interval where $f>0$, and three spatial coordinates $x,y,z$. Put
 
 $$

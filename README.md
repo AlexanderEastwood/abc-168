@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+**The model still assumes Einstein's equations.** Even complete knowledge of the setting and both gauge connections [leaves a continuous gravitational parameter free](metric/mass.md). It changes how far light travels. We [derive an extra symmetry](metric/rigid_base.md) in a class of orthogonal metrics and isolate an exception with two arbitrary tidal polarizations.
+
 **A signal that returns around the torus can supply the missing direction.** A [sharp limit on travel](metric/compass.md) shows when one observer can recover the orientation of the rectangular periods before the shear arrives.
 
 **One freely falling observer can read the setting.** A [history of curvature](metric/edge.md) just after a gravitational pulse arrives recovers the hidden angle up to relabelling. Even [Ricci alone](metric/clock.md) works for a comoving observer. The inference requires an aligned preparation and ideal precision. If the shear orientation is also unknown, [only a relative angle survives locally](metric/edge.md#4-a-reference-that-cannot-be-removed).

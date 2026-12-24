@@ -1,0 +1,3 @@
+PASS 64 determinant-constrained angular Ricci projections
+PASS 64 unrestricted null-chart Ricci tests
+PASS 64 negative-Lambda wave sources and tidal tensors
