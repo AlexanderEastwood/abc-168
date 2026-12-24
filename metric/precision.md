@@ -102,6 +102,8 @@ If the common visibility is unknown, assume a calibration comparison with $t=1$ 
 
 [Comparing retained spins](spins.md) permits another route to the same information, even if every path is known. The [loss analysis](loss.md) treats destruction of both path and spin.
 
+The [smooth trajectory result](smooth.md) adds bounds on acceleration and higher derivatives when endpoints stay a fixed time away from the target.
+
 ## 4. Checks
 
 Run `python3 -I -B metric/check_wilson.py`. The [checks](check_wilson.py) integrate forward paths for both hidden motions, test multiscale cancellation at several budgets and verify the binary probabilities and the affinity inequality on 10,000 quadruples of arm transports. The [results](wilson_results.txt) concern those examples. The minimax rates are proved by the upper and lower bounds above.
