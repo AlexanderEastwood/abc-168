@@ -121,6 +121,8 @@ $$
 
 Equivalently $Z^{(3)}_{xi}=-4\kappa\sigma L_i$. The active test ties an initially hidden geometric distinction to two independently defined signals. Each signal uses labelled directions. The unperturbed histories remain exactly indistinguishable. A [separate experiment](remote.md) sends the signal to an observer initially outside the changed region.
 
+For a [generalization to minimal surfaces](surface_probe.md), the relevant quantity is the difference between the squared radii of a curvature ellipse.
+
 ## 5. Reproduction
 
 Run `python3 -I -B metric/check_tilt.py`. The [exact checks](check_tilt.py) use rational rotations, compare the two tensor readouts, and test the constraints and response coefficients. See the [recorded results](tilt_results.txt).

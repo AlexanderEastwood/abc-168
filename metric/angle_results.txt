@@ -1,0 +1,2 @@
+One-block directional identities checked: 693
+PASS

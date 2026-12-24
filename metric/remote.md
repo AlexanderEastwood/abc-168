@@ -150,6 +150,8 @@ The leading pair parametrizes a unit circle once as $\theta$ varies modulo $\pi/
 
 The raw readout weakens like $|\epsilon_0|\delta^3$. Keeping the amplitude fixed as the pulse narrows can produce large curvature from its spatial gradients. One can instead choose $\epsilon_0=\delta^2$ in fixed units. The scaled solution minus the homogeneous one is then $O(\delta^3)$ with two scaled derivatives, by smooth parameter dependence. Its physical first and second derivatives differ by $O(\delta^2)$ and $O(\delta)$, respectively, so the curvature perturbation tends to zero as well. The orientation signal now scales as $\delta^5$. This gain in control costs precision.
 
+[One calibrated directional reading](gap.md) separates the global classes. [One gauge band](angle.md) determines the labelled angle without knowing the amplitude.
+
 ## 5. Reproduction
 
 Run `python3 -I -B metric/check_remote.py`. The [script](check_remote.py) checks the Ricci reduction against direct differentiation, the propagation kernel and the limiting angular response using rational arithmetic. See the [recorded output](remote_results.txt). The finite-parameter conclusion uses the estimates above. The script does not simulate an Einstein spacetime numerically.

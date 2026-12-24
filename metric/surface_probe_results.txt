@@ -1,0 +1,1 @@
+PASS pointwise constraints and 252 exact ellipse and response checks

@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+**How much data does it take to distinguish the hidden settings?** In the compact example [one calibrated curvature reading](metric/gap.md) distinguishes classes up to relabelling. [One gauge band](metric/angle.md) reads the labelled angle without a calibrated pulse amplitude. There is a [local extension to associated minimal surfaces](metric/surface_probe.md).
+
 **A change in expansion can reveal a setting hidden from both gravity and gauge transport.** Keep the detector's initial position and velocity fixed. Give the surrounding space [slightly different expansion rates in two directions](metric/tilt.md). Even if that change starts [outside the observer's neighborhood](metric/remote.md), a pair of gravitational readings after the pulse arrives determines the hidden angle in a calibrated torus model. The proof covers small separations and short times.
 
 **How much can the measurement records leave out?** When a Hopf setting varies in three or four independent directions, [one labelled gauge connection](metric/rigidity.md) determines it up to a common rotation. With two directions, [arbitrarily many different settings](metric/torus.md) can have identical spacetime metrics and identical gauge transport in both bands, even around every closed path. The number here depends on the imposed periods.

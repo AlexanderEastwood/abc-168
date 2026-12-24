@@ -1,0 +1,3 @@
+Exact first-octant pairs through period 1000: 1541
+Reverse-order examples checked: 1000
+PASS

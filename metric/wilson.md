@@ -11,7 +11,7 @@ The cost of precision depends on which paths are allowed. Suppose every reported
 | Two forward timelike paths, unrestricted $v$ range | $\varepsilon^{1/3}$ |
 | Two forward timelike paths in a compact chart with bounded angular energy | $\varepsilon^{2/7}$ |
 
-The budgets are fixed and positive. Use a compact interval inside the patch. The last two rows compare transports on two arms with common endpoints. The unrestricted case uses the extension to all real $v$. These are local statements with constants depending on the preparation, budgets and a priori bounds. The second row allows many windings **before** a trace is measured. The noise bound is on the final scalar for each path. Errors accumulated during transport, costs of preparing paths and statistical noise models could change the conclusion.
+The budgets are fixed and positive. The preparation including $w$ and the chosen angles is known. The metric is independent of $\alpha$, so admissible paths are the same for the compared inputs. Use a compact interval inside the patch. The last two rows compare transports on two arms with common endpoints. The unrestricted case uses the extension to all real $v$. These are local statements with constants depending on the preparation, budgets and a priori bounds. The second row allows many windings **before** a trace is measured. The noise bound is on the final scalar for each path. Errors accumulated during transport, costs of preparing paths and statistical noise models could change the conclusion.
 
 A Wilson loop here is a mathematical closed path and may run backward in the coordinate $u$. The data could be assembled from known parallel transports. No closed future-directed trajectory is required. Einstein dynamics are an input in the two solutions. All identifiability results below refer to these particular families.
 
@@ -226,7 +226,7 @@ $$
 $$
 
 * In rank two take $a=\theta-\theta_0$, $d=w$, $L=\cos\theta_0 I+\sin\theta_0 J$, $P=-\sin\theta_0 I+\cos\theta_0 J$. Choose $\cos\theta_0\ne0$.
-* In rank three fix $\theta$ and vary $\phi$. Write the transport as $\exp(-Ia/2)\widetilde U$ with $a=\cos\theta(\phi-\phi_0)$. This exactly removes the angular generator and rotates $J$ into $\cos a\,J+\sin a\,K$. The extra factor is identity at both ends of each excursion. Use $d=\delta$, $L=J$, $P=K$.
+* In rank three choose $\cos\theta\ne0$ and fix $\theta$ and vary $\phi$. Write the transport as $\exp(-Ia/2)\widetilde U$ with $a=\cos\theta(\phi-\phi_0)$. This exactly removes the angular generator and rotates $J$ into $\cos a\,J+\sin a\,K$. The extra factor is identity at both ends of each excursion. Use $d=\delta$, $L=J$, $P=K$.
 
 Let $O$ be conjugation by the inverse baseline transport as before. In its moving frame the relative equation on the excursion is $Z'=W Z$, starting at identity, where
 
