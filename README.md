@@ -38,6 +38,10 @@ On complex amplitudes the three moves admit a commuting group with repeated fact
 
 A useful next test would be an independently specified physical system with the same branch symmetries. Its admissible noises, measured modes and costs should be fixed before looking at the preferred state count. Without that independent step, the optimization explains how to build a sensor.
 
+### Where the same matrix appears in a wave equation
+
+For one [specific choice of boundary conditions and couplings](metric/pell.md), the ways a gravitational wave can hide near a torus are indexed by an integer recurrence. [The middle triangle move uses exactly that recurrence](metric/ladder.md). At the third step the wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. Two encodings using the three moves each visit 21 of the 168 labels. This leaves the physical choice of model parameters open.
+
 ## What if the detector moves too?
 
 **A joint measurement can respect the full symmetry and keep information in correlations.** The distinction is familiar from a double slit. When the paths leave distinguishable records, the interference disappears from the unsorted counts even if the detector is never read. The phase can survive in the combined state. In the ABC model a second issue arises because the symmetry itself can rotate one scale into another. With a completely symmetric detector and readout there is no absolute scale signal.
@@ -83,7 +87,7 @@ In the [clock experiment](metric/crossings.md) the observer measures three numbe
 | [Random times](metric/schedule.md#2-five-randomized-times-suffice-for-each-fixed-model) | **Five** with probability one for each model chosen before the draw. |
 | [Choices that can jump](metric/choices.md) as earlier readings change | **Five** for every model. A [finite menu](metric/menu.md) suffices on any specified compact regular parameter class. |
 
-These counts include the initial observation. They concern the unperturbed expanding family and the given curvature measurements. Seven preset times require only ten scalar values in total. The count comes from the measurement equations. We found no evidence linking it to the arithmetic prime seven.
+These counts include the initial observation. They concern the unperturbed expanding family and the given curvature measurements. Seven preset times require only ten scalar values in total. The count comes from the measurement equations. The [polynomial control experiment](metric/design.md) shows how seven can also arise in measurement problems with no prime input. We found no evidence linking the clock threshold to the arithmetic prime.
 
 Even continuous monitoring has a [precision limit](metric/window.md) under bounded errors. Halving an already short observation window can require about 64 times finer precision for the same worst-case accuracy in the normalized mass.
 

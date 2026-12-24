@@ -12,6 +12,8 @@ For any finite positive time budget there are common supplied values of $t(0),L$
 
 The upper bounds apply to every regular calibration, with the [finite tree and error bounds](menu.md) available on compact classes. The stated minima mean worst case, allowing the initial conditions to vary between classes. The hard class below permits negative values of the mass parameter. The observation rule and set of observables are the same as in [the adaptive experiment](schedule.md). Given the calibration, each reading of $R$ fixes $t$ and hence the other two scalars at that event. The [fixed upper bound](seven.md) needs only six additional readings because the initial data already fix $R(0)$. The [five-time exact strategy](choices.md) and the [randomized strategy](schedule.md#2-five-randomized-times-suffice-for-each-fixed-model) likewise use only four additional readings.
 
+See also [a polynomial control experiment](design.md) on how the number of parameters affects measurement counts.
+
 ## 1. A second rational contact
 
 First use auxiliary variables with $t(0)=1$, $L=17/10$, $b_1=0$, $b_2=B$ and $U_i=m_i\sqrt{1-b_i}$. We temporarily extend the coefficient formulas to $K=0$ for an implicit-function calculation. All experiments in the proof use $K_\star>0$.

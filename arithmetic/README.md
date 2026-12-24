@@ -39,6 +39,8 @@ At powers of two the first coordinate changes by $2(b+c)$ under B and by $8s+12c
 
 The determinant of $I+B+B^2$ is 49 with Smith factors $1,7,7$. This counts two independent cyclic factors of order seven. It does not explain on its own why the direction should be measured modulo 49. In fact no full primitive triple modulo 49 has a period of three.
 
+The [wave calculation](../metric/ladder.md) gives a second occurrence of the same two-by-two recurrence, along with two encodings of its modes by triangle moves.
+
 ## All branch-compatible refinements at one odd prime
 
 **Proposition.** Let $p$ be odd. Keep the full triangle reading modulo $p$. Allow any grouping of reachable triangle readings modulo $p^k$ such that equal records remain equal under each of the three moves. Up to relabeling, every such record is

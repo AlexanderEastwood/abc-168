@@ -1,0 +1,5 @@
+mode 1 power 2 frequency 2 triangles (3, 4, 5) (5, 12, 13)
+mode 2 power 16 frequency 12 triangles (119, 120, 169) (145, 408, 433)
+mode 3 power 98 frequency 70 triangles (4059, 4060, 5741) (4901, 13860, 14701)
+mode 4 power 576 frequency 408 triangles (137903, 137904, 195025) (166465, 470832, 499393)
+PASS 1029 powers, two matrix words, exact valuations and disjoint 21-state orbits

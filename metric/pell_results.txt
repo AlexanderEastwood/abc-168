@@ -1,0 +1,3 @@
+PASS 120 Pell modes and first three orders
+PASS 13 periodic inverse, curl and Ricci tests including mismatched frequencies
+PASS 250 rational nonsquare recurrences

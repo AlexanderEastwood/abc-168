@@ -64,6 +64,8 @@ Three stronger tests allow singular behavior toward a simple horizon. They treat
 
 **Which symmetries actually follow?** If two different Clifford angles solve the equations on the same spacetime and one family of light fronts follows constant settings, [the warped form is forced](metric/null.md) at zero or positive cosmological constant. The compact twisting solutions show why the light-front condition matters.
 
+A [family with curl](metric/pell.md) admits unbounded orders of vanishing at an irrational boost rate. Its [recurrence](metric/ladder.md) is shared with the triangle tree.
+
 ### Reading curvature on a falling clock
 
 **Moving sideways makes two arriving waves distinguishable.** With a fixed calibration, one observer can recover [the incoming shear profile](metric/pulse.md). A sideways component of velocity allows [two waves arriving together](metric/both.md) to be separated on a short interval, with both polarizations. With a bound on the first derivative of the shear, the best worst-case error scales as the square root of the measurement error. At rest, exchanging the sides can give identical measurements.

@@ -8,6 +8,8 @@ Smooth periodicity kills the [constant-radius gravitational waves](rigid_base.md
 
 The result requires $\Lambda<0$. It uses a compact angular leaf. The third spatial direction is local. The resonance concerns the specified family of metrics and boundary conditions, without a selection claim for the arithmetic matrices.
 
+If the angular planes need only form a surface at the central torus, [curl modes can occur even at an irrational boost ratio](pell.md).
+
 ## 1. One global periodic chart
 
 Keep the [Clifford setting](torus.md#2-an-exact-expanding-solution) at angle zero, positive couplings, and take $x,y$ periodic with lengths $L_x,L_y$ that are integer multiples of $\sqrt2\pi$. Choose the unique $p>0$ with
