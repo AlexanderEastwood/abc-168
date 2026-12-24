@@ -1,0 +1,5 @@
+PASS 168 columns, all signed hops, order-three relabeling and 56 direction fibers
+PASS 168 forbidden subspaces each have rank 12 and reject the two wrong scales
+PASS program norms, old amplitude, fine contraction and rotated program (tolerance 1e-11)
+Coherent hop probability 1/9 with invariant directional witness 1/351
+PASS comparison POVM with exact success 1/8, no errors, failure 7/8

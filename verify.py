@@ -1,11 +1,13 @@
-"""Reproduce all six sets of checks and verify the diagram offline."""
+"""Reproduce all ten sets of checks and verify the diagram offline."""
 import difflib
 from pathlib import Path
 import subprocess
 import sys
-from probes.draw_cycles import draw
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / 'probes'))
+from draw_cycles import draw
+
 CASES = (
     ('arithmetic/returns.py', 'results.txt'),
     ('probes/probe.py', 'checks.txt'),
@@ -13,11 +15,15 @@ CASES = (
     ('response/check_response.py', 'results.txt'),
     ('symmetry/check.py', 'results.txt'),
     ('surface/surface_check.py', 'surface_check.txt'),
+    ('paths/check_paths.py', 'results.txt'),
+    ('reference/check_reference.py', 'results.txt'),
+    ('gauge/check_gauge.py', 'results.txt'),
+    ('joint/check_joint.py', 'results.txt'),
 )
 
 def main():
-    if not __debug__ or sys.version_info < (3, 10):
-        raise SystemExit('Use Python 3.10+ without -O.')
+    if not __debug__ or sys.version_info < (3, 9):
+        raise SystemExit('Use Python 3.9+ without -O.')
     for name, output in CASES:
         script = ROOT / name
         expected = script.with_name(output).read_text(encoding='utf-8')

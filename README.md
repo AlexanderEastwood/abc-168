@@ -4,6 +4,27 @@
 
 This is an exploratory, AI-assisted research note with reproducible checks. The 168-state candidate was known before these tests were designed. The results are conditional mathematical statements. They carry no claim of experimental confirmation, peer review or priority.
 
+## What if the detector moves too?
+
+**A joint measurement can respect the full symmetry and keep information in correlations.** The distinction is familiar from a double slit. When the paths leave distinguishable records, the interference disappears from the unsorted counts even if the detector is never read. The phase can survive in the combined state. In the ABC model a second issue arises because the symmetry itself can rotate one scale into another. With a completely symmetric detector and readout there is no absolute scale signal.
+
+| Experiment | Result | What has to be supplied |
+|---|---|---|
+| [Two scales as two paths](paths/README.md) | Exact visibility and distinguishability. Under full joint symmetry an unchanged pair of scale inputs cannot leave different tags. | Coherent amplitudes, the same initial detector for both inputs, and a recombiner. |
+| [A finite quantum reference](reference/README.md) | A 20-level apparatus implements the coherent signed hop on 1 in 9 trials. Both output ports preserve the quantum state jointly. A separate direct comparison identifies the scale on 1 in 8 trials with zero errors. | A prepared orientation and a coupling. Inconclusive results are essential for exact invariant discrimination. |
+| [Moving frames](gauge/README.md) | Comparing complete frames alone gives trivial closed loops. Projecting onto moving subspaces can give rotations whose order matters. | A physical rule for transport. |
+| [A joint space with two coarse and three fine states](joint/README.md) | Closed cycles generate the group below. An explicit curvature constraint rules out general independent gauge fields. | A dual detector, a symmetry-preserving sector, freely variable settings with nonzero first-order mixing, and frequent two-outcome measurements. |
+| [A detector that remembers the order of two changes](joint/interferometer.md) | The two paths can become perfectly distinguishable even with a finite number of steps. In the ideal limit neither half of the detector pair alone can tell them apart. | A programmed sequence, a conjugate reference and coherent record keeping. |
+
+The paired rotations produced by the moving two-band measurement form
+
+$$
+S(U(2)\times U(3))\simeq
+\big(SU(2)\times SU(3)\times U(1)\big)/\mathbb Z_6 .
+$$
+
+This is [one possible global form of the Standard Model gauge group](https://arxiv.org/abs/1705.01853). The group here describes what happens after a closed cycle of **detector settings**. The [field test](joint/README.md#4-a-field-configuration-the-detector-cannot-generate) shows exactly where that correspondence stops. No measured force or particle spectrum has been derived.
+
 ## The experiment in one picture
 
 Imagine a dial with seven positions. A hidden setting controls how far the pointer jumps when a detector taps it. The sign of the jump is random. Starting from zero, a single tap reveals the setting because the three possible pairs of landing points never overlap.
@@ -12,7 +33,7 @@ Imagine a dial with seven positions. A hidden setting controls how far the point
 
 The dial represents seven nearby directions. The hidden setting is the scale of a triangle as recorded by modular arithmetic. There are eight coarse directions, each with seven finer positions and three scale settings. That gives **168 states**. This tap is an extra interaction. A fixed sequence of A, B and C moves by itself reveals no hidden scale through a direction change.
 
-## The main results
+## Why study 168 states?
 
 | Question | Result | What must be assumed |
 |---|---|---|
@@ -20,7 +41,7 @@ The dial represents seven nearby directions. The hidden setting is the scale of 
 | [Which one-step probe gives the most information per mode?](probes/README.md) | The same record uniquely maximizes bits per state, up to redundant parity. This comparison includes composite moduli. | Every distinguishable state costs one unit. If storage costs bits, a 660-state competitor beats 168. |
 | [Which waves have zero quadratic invariant?](dynamics/README.md) | At seven the 24 coarse modes and 144 additional null modes span precisely the mixed record. | Invisible increments act through commuting phases. The same construction works at other odd primes. |
 | [Can a surface energy pick the record?](surface/README.md) | Yes under one completion. Another gives 60. Removing a topological constant gives 108 without changing the local equations. | An internal surface, metric energy and a rule comparing different topologies. |
-| [Does the detector keep the candidate symmetry?](symmetry/README.md) | A fixed scale-revealing probe cannot commute with the full threefold rotation group. Averaging can restore it and erases the information. | Complex amplitudes and the definition of symmetry as a unitary commuting with the specified operators. |
+| [Does a fixed detector keep the candidate symmetry?](symmetry/README.md) | A fixed scale-revealing direction probe cannot commute with the full fine $SU(3)$. Uniform averaging restores symmetry and erases the scale signal. | Complex amplitudes and the definition of symmetry as a unitary commuting with the specified operators. |
 
 ### A quantitative prediction and its limit
 
@@ -38,13 +59,13 @@ A useful next test would be an independently specified physical system with the 
 
 ## Reproduce
 
-Use Python 3.10 or later with the standard library. Run from the repository root without optimization.
+Use Python 3.9 or later with the standard library. Run from the repository root without optimization.
 
 ```sh
 python3 verify.py
 ```
 
-The runner executes each study, compares its output with the committed results and checks that the diagram matches its generator. Integer and rational checks cover the actions, partitions, covariance, commutant dimensions, and surface counts. Numerical response checks complement the analytic proof. No network, account or external data are needed.
+The runner executes ten studies, compares their output with the committed results and checks that the diagram matches its generator. Exact checks cover the finite actions, partitions, commutants, comparison measurement, curvature ranks and trace identity. Numerical checks include response rates, actuator amplitudes and products of moving projectors. No network, account or external data are needed.
 
 For an independent worksheet in Maxima, start in the repository root and run
 

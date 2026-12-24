@@ -37,7 +37,7 @@ These factors describe rotations of equivalent copies. The finite branch group i
 
 Let $E$ average over scales at fixed direction. Its range is $W_0$, which is the sum of $V_1,V_7$ and **one** of the three fine copies. An observable $f$ of outgoing direction has expectation $(P f)(x)$ on input $x$. If a branch-equivariant operator $P$ commutes with every rotation in the displayed $SU(3)$, its fine multiplicity matrix must be scalar by irreducibility. It cannot couple inequivalent branch components. It therefore maps $W_0$ to itself, giving the same direction statistics at all input scales. Applying this to all indicator functions proves the obstruction for stochastic probes. Equivalently, an informative direction probe needs to send some direction-only function outside $W_0$.
 
-This statement concerns a **fixed** probe. An apparatus that transforms together with the state, a larger space or an external measurement after preparation are different physical models.
+This statement concerns a **fixed** probe. For an apparatus that transforms together with the state, see the [conservation bound](../paths/README.md), [finite reference](../reference/README.md) and [joint detector geometry](../joint/README.md).
 
 ## What the two optimal probes actually preserve
 

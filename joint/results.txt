@@ -1,0 +1,15 @@
+Joint invariant dimensions by detector scale character
+all [5, 5, 5] coarse [2, 2, 2] fine [3, 3, 3]
+Coherent scale transfer on 56 fibers and each joint branch: success 1/504
+Real curvature ranks (both, coarse, fine) (12, 4, 9)
+Trace-square cancellation on all 495 basis quadruples, nonzero pairs 33
+Independent SU(3) curvature counterexample -4
+Closed-loop commutator [[0, -1, 0], [0, 0, 1], [-1, 0, 0]]
+Three times relational code Gram matrix [[3, 0, 0], [0, 3, 0], [0, 0, 3]]
+N=   2 no-escape probability 0.01049805, unconditioned visibility 0
+N=   8 no-escape probability 0.31445658, unconditioned visibility 0
+N=  64 no-escape probability 0.85833480, unconditioned visibility 0
+N=1024 no-escape probability 0.99041376, unconditioned visibility 0
+Direct products of moving projectors agree to 1e-10.
+All three finite history overlaps vanish with separate flag banks.
+PASS

@@ -1,6 +1,6 @@
 """Verify the finite claims in the one-step direction experiment.
 
-Run with python3 probe.py (Python 3.10+, standard library only).
+Run with python3 probe.py (Python 3.9+, standard library only).
 The record counts, orbits, supports and covariance checks are exact.
 Logarithms appear only in the printed comparisons of resource costs.
 """

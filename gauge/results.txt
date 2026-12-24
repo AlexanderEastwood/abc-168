@@ -1,0 +1,5 @@
+ABC transitions: 504 nonzero-frequency modes: 144
+Full-frame loop: identity. Diagonal loop: zero readout error, zero path visibility for (1,0,1)/sqrt(2).
+Quarter-loop commutator squared: 6 universal error lower bound: 1/8
+Tilted loop, first-label output probabilities: 0, 9/25, 16/25
+PASS
