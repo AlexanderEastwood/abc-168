@@ -1,0 +1,7 @@
+Restricted curvature rank and derivative rank mod 101 72 240
+Restricted curvature rank and derivative rank mod 1009 72 240
+Linear symbol maps: 40 unknowns, rank 36, exactly 4 gauge directions
+Signed triple (1, 1, 1) cubic metric diagonal divided by 12 [1, 1, 1, 1]
+Signed triple (1, 1, -1) cubic metric diagonal divided by 12 [1, -1, -1, 1]
+Fine tensor eigenvalues [14, 9, 4, 1] time axis 0 or 3, distinct cones
+PASS

@@ -1,5 +1,7 @@
 # A Hopf four-sphere and a test for gravity
 
+The [curvature reconstruction theorem](reconstruction.md) treats a different proposal, in which the measured internal curvature itself determines a candidate spacetime metric. It covers smooth formulas even when they are singular at zero field.
+
 **A curved solution exists. The detector by itself has no linear gravitational wave on this solution.** The distinction matters. A sphere can satisfy an Einstein equation even when the variables used to construct it cannot carry a propagating change of its metric.
 
 Take the [five-dimensional joint space](../joint/README.md) from the ABC experiment. A chosen family of measurements gives its settings a round four-dimensional geometry. Two independent changes of scale then let the coarse and fine curvatures concentrate in different places, while their total topological charges still cancel. In this example the local trace sum changes from **zero to 45** at the center in the specified coordinates. That change comes from allowing independent connection fields. Varying the spacetime metric alone has no effect on the original identity, which uses exterior products without a metric.

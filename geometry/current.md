@@ -115,6 +115,10 @@ For the trace test use $\operatorname{tr}(T^2)=-30$. The free sum has scalar wed
 
 One could test this distinction by reconstructing the signed phase around small loops in several planes before and during overlap. The trace test is independent of the choice of internal frame. Parallel transport remains unitary throughout. This collision example distinguishes two specified laws in the diagonal sector. It does not preclude a different setting solution outside this sector from reproducing the free sum.
 
+## Gravity test
+
+The [metric reconstruction study](../metric/reconstruction.md) keeps all these local field and first derivative data fixed and changes the third derivatives of the detector settings. This tests whether the internal field can supply a metric that automatically satisfies the Einstein equation.
+
 ## Reproduction
 
 Run **python3 geometry/check_current.py**. The [output](current_results.txt) covers the wave Hessian basis, cyclic and contraction tests, two exact rank computations and the central crossing. The scaling, interpolation and dynamical arguments above establish the results beyond the checked inputs.

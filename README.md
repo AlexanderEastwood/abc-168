@@ -30,7 +30,11 @@ The distinction between internal geometry and spacetime is essential. The origin
 | [A Hopf four-sphere supplies an induced metric](metric/README.md) | Its metric is Einstein, but the embedding has zero physical first-order metric perturbations at fixed scale. Its positive signature gives no time direction. |
 | [Two hidden levels in a larger flat detector](extension/README.md) | Two suffice and are minimal with smooth joint covariance and paired determinant conservation. The 16-setting construction still misses generic Yang–Mills solutions when their first curvature derivatives are tested. |
 
-**Does gravity emerge?** These examples allow a curved internal field even on flat spacetime. The same signal also works for arbitrary conformal expansion histories in the aligned solution. An Einstein equation selects a history only when supplied separately. The Hopf example shows why finding one curved Einstein metric falls short of deriving a theory of gravitational waves.
+## Does gravity emerge?
+
+The [metric reconstruction theorem](metric/reconstruction.md) gives a negative answer for a precise class of proposals. Two symmetry-preserving rules turn the same internal field into different light cones. More strongly, **no nonconstant smooth rule using only the curvature at one event gives an Einstein metric for every solution of the detector wave equation**. This includes rules defined only on an open set away from zero curvature.
+
+Two detector histories can agree on the field, its slope and the vacuum gauge equation at an event, yet predict different gravitational curvature there. Additional dynamical constraints, an independent metric or other inputs could change the result.
 
 ## What if the detector moves too?
 
