@@ -636,6 +636,34 @@ footer .muted{font-weight:400}
 #contrast figcaption{text-align:center;line-height:1.5;font-size:1rem;margin:.8rem 0 .2rem;color:var(--paper);text-wrap:balance}
 #contrast .switch button{font-size:.9rem}
 @media(max-width:760px){#contrast .comm-demo{padding:.75rem}#contrast .comm-note{margin:0}#contrast .switch button{padding-inline:.35rem}}
+#wavepair{margin-top:0;border-color:#49716e;border-bottom:0}
+#wavepair summary{color:#91decd;text-wrap:balance}
+#wavepair summary span,#wavepair strong{color:var(--paper)}
+#wavepair[open] summary:after{background:#91decd;border-color:#91decd;color:var(--ink)}
+#wavepair .comm-copy{color:#d8e7e3}
+#wavepair .comm-content{padding-top:.5rem}
+#wavepair .comm-demo{padding:1rem 1.15rem;background:#102829;border:1px solid #49716e;border-radius:.7rem}
+#wavepair .switch{background:#203f41}
+#wavepair .switch button{color:#d8e7e3}
+#wavepair .switch button:not(.is-active):hover{background:#315356}
+
+#wavepair .switch button.is-active{background:#91decd;color:var(--ink);font-weight:600}
+#wavepair .comm-note{color:#c2dbd5;font-size:.94rem}
+#wavepair .comm-copy{font-size:1rem}
+
+#wavepair label{display:flex;justify-content:space-between;gap:.5rem;font-size:1rem;align-items:baseline;margin-top:.85rem;color:var(--paper)}
+#wavepair output{font-variant-numeric:tabular-nums;color:#ffbf9d}
+#wavepair input{display:block;width:100%;accent-color:#91decd;min-height:32px;margin:.2rem 0 .6rem;cursor:pointer}
+
+#wavepair .switch button{font-size:.92rem;min-width:0;padding-inline:.55rem}
+#wavepair .switch{display:flex}
+#wavepair .switch button{flex:1}
+#wavepair figure svg{width:100%;display:block;max-width:490px;margin:1rem auto 0}
+#wavepair figure svg text{font-family:inherit;fill:#d6e8e4;font-size:14px}
+#wavepair .wave-reading{border-top:1px solid #49716e;display:flex;align-items:center;gap:1rem;justify-content:space-between;font-size:.94rem;padding-top:.65rem}
+#wavepair .wave-reading b{font:400 2rem/1.1 var(--serif);color:#ffbf9d;font-variant-numeric:tabular-nums}
+#wavepair figcaption{color:#e7f8f2;font-size:1rem;line-height:1.52;margin-top:.55rem}
+@media(max-width:760px){#wavepair .comm-demo{padding:.75rem}#wavepair .comm-note{margin:0}#wavepair .switch button{padding-inline:.24rem}}
 </style>
 </head>
 <body>
@@ -1301,7 +1329,45 @@ footer .muted{font-weight:400}
         </figure>
       </div>
     </details>
-<details class="wrap comm" id="contrast">
+<details class="wrap comm" id="wavepair">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.7"><ellipse cx="13" cy="17" rx="11" ry="6"/><ellipse cx="25" cy="17" rx="11" ry="6" stroke="#ffbf9d" transform="rotate(-45 25 17)"/></svg>
+        <span>What if two waves meet?</span>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Send a weak ripple in space from the left. Then try one from the right. Every rule in our comparison allows each ripple alone. <strong>Can we start both at once?</strong></p>
+          <p>Each oval shows a stretch pattern, viewed along the line of travel. Switch on both waves and rotate the second pattern. At 45° the two patterns together give the strongest clue. Einstein’s rule allows the combination. The determinant rule cannot produce that first response while keeping spacetime real in our model.</p>
+          <p class="comm-note">The meter shows how large the mixed curvature reading would be, from zero to one for equal inputs. It follows |sin(2θ)|. A zero leaves the question open. The ovals exaggerate the stretch. This is a calculation, with no observed wave data.</p>
+          <p class="comm-note">A stronger proof uses eight wave settings in three directions. If their first effects can mix in any amounts, only Einstein’s rule survives in the larger class we tested. We already assume a field, a spacetime and a way to define its geometry.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/wavepair.md">See the two waves</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/waverigidity.md">Read the general proof</a></div>
+        </div>
+        <figure class="comm-demo">
+          <div class="switch" role="group" aria-label="Which waves are active">
+            <button type="button" data-waves="left" aria-pressed="false">Left only</button>
+            <button type="button" data-waves="both" aria-pressed="true" class="is-active">Both</button>
+            <button type="button" data-waves="right" aria-pressed="false">Right only</button>
+          </div>
+          <svg viewBox="0 0 360 196" aria-hidden="true" fill="none" stroke-width="2.5">
+            <g stroke="#547472" stroke-dasharray="4 4" stroke-width="1.2">
+              <circle cx="85" cy="57" r="43"/><circle cx="275" cy="57" r="43"/>
+              <path d="M20 57h130m60 0h130M85 9v96m190 0V9"/>
+            </g>
+            <g id="wave-left" stroke="#91decd"><ellipse cx="85" cy="57" rx="57" ry="26" fill="#91decd" fill-opacity=".1"/><path d="M37 57h96M49 51l-12 6 12 6m72-12 12 6-12 6M151 57h20l-7-7m7 7-7 7"/></g>
+            <g id="wave-right" stroke="#ffbf9d"><path d="M209 57h-20l7-7m-7 7 7 7"/><g id="wave-tilt" transform="rotate(-45 275 57)"><ellipse cx="275" cy="57" rx="54" ry="26" fill="#ffbf9d" fill-opacity=".1"/><path d="M228 57h94m-82-6-12 6 12 6m70-12 12 6-12 6"/></g></g>
+            <g text-anchor="middle"><text x="85" y="128">From the left</text><text x="275" y="128">From the right</text></g>
+            <path stroke="#547472" stroke-width="1" d="M10 183H350M180 144V183" stroke-dasharray="3 4"/>
+            <path id="wave-curve" stroke="#91decd"/>
+            <circle id="wave-cursor" cx="180" cy="145" r="5.5" stroke="#102829" fill="#ffbf9d"/>
+          </svg>
+          <label for="wave-angle">Rotation of second pattern <output id="wave-deg" for="wave-angle">45°</output></label>
+          <input type="range" min="0" max="90" step="1" value="45" id="wave-angle">
+          <div class="wave-reading">Mixed reading <b id="wave-score">1.00</b></div>
+          <figcaption aria-live="polite" aria-atomic="true" id="wave-verdict"></figcaption>
+        </figure>
+      </div>
+    </details>
+    <details class="wrap comm" id="contrast">
       <summary>
         <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="17" r="4" fill="#ffbf9d" stroke="#ffbf9d"/><circle cx="19" cy="17" r="4"/><circle cx="32" cy="17" r="4"/></svg>
         <span>Does it matter which lights get brighter?</span>
@@ -1333,7 +1399,7 @@ footer .muted{font-weight:400}
   <section class="wrap limits" aria-labelledby="scope">
     <h2 id="scope">What stays open</h2>
     <div>
-      <p>These are conditional mathematical results from exploratory, AI-assisted research. The 168-state candidate was known before the tests were designed. The models assume specific rotations and measurement rules. The vacuum spacetime tests assume Einstein’s equation. The gauge test infers an Einstein condition for a positive metric under a separate area assumption.</p>
+      <p>These are conditional mathematical results from exploratory, AI-assisted research. The 168-state candidate was known before the tests were designed. The models assume specific rotations and measurement rules. The light-ray examples use Einstein’s equation. The wave comparison asks when that equation follows from other assumptions. The gauge test infers an Einstein condition for a positive metric under a separate area assumption.</p>
       <p>They do not establish that nature selects 168 states or derive the Standard Model or gravity. No experimental confirmation, peer review or priority is claimed.</p>
       <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/RESULTS.md">Proofs and checks ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/paper/ABC-168.pdf">Research summary (PDF) ↗</a></div>
     </div>
@@ -2138,8 +2204,38 @@ footer .muted{font-weight:400}
     compare();
   })();
 
+  (() => {
+    const panel = byId('wavepair'), angle = byId('wave-angle');
+    const modes = panel.querySelectorAll('[data-waves]');
+    let mode = 'both';
+    const score = t => mode === 'both' && t > 0 && t < 90 ? Math.sin(t*Math.PI/90) : 0;
+    function refreshWaves() {
+      const theta = Number(angle.value), value = score(theta);
+      modes.forEach(b => {
+        const active = b.dataset.waves === mode;
+        b.setAttribute('aria-pressed',String(active));
+        b.classList.toggle('is-active',active);
+      });
+      byId('wave-left').setAttribute('opacity',mode === 'right' ? '0.12' : '1');
+      byId('wave-right').setAttribute('opacity',mode === 'left' ? '0.12' : '1');
+      byId('wave-tilt').setAttribute('transform','rotate('+(-theta)+' 275 57)');
+      byId('wave-curve').setAttribute('d',Array.from({length:91},(_,i) => (i?'L':'M')+(10+340*i/90)+' '+(183-38*score(i))).join(' '));
+      byId('wave-cursor').setAttribute('cx',10+340*theta/90);
+      byId('wave-cursor').setAttribute('cy',183-38*value);
+      byId('wave-deg').textContent = theta+'°';
+      angle.setAttribute('aria-valuetext',theta+' degrees');
+      byId('wave-score').textContent = value.toFixed(2);
+      byId('wave-verdict').textContent = mode !== 'both' ? 'One wave alone fits both rules. Select Both to test the combination.' :
+        value === 0 ? 'No distinction at this angle. Try 45° to make the test strongest.' :
+        'Einstein’s rule allows this mix. The determinant rule fails the reality test.' + (theta === 45 ? ' This angle gives the strongest reading.' : '');
+    }
+    modes.forEach(b => b.addEventListener('click',()=>{mode=b.dataset.waves;refreshWaves()}));
+    angle.addEventListener('input',refreshWaves);
+    refreshWaves();
+  })();
+
   function reveal() {
-    if(!['#messages','#deadline','#fringes','#tides','#scanner','#feedback','#gauge','#flags','#marbles','#contrast'].includes(location.hash))return;
+    if(!['#messages','#deadline','#fringes','#tides','#scanner','#feedback','#gauge','#flags','#marbles','#contrast','#wavepair'].includes(location.hash))return;
     const panel=byId(location.hash.slice(1));
     if(!panel.open){
       panel.open=true;
