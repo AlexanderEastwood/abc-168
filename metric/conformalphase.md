@@ -13,7 +13,7 @@ Use the [same normalized spectral densities](waverigidity.md#1-what-we-assume) w
 
 Preparation implies local response by the [propagation estimate](preparation.md#4-the-equations-force-the-sum). The converse for the Einstein member comes from the [local analytic construction](tangents.md) for analytic profiles and the [smooth evolution argument](preparation.md#5-consequences-and-limitations) for separated pulses. Only the sufficiency direction uses an Einstein initial value problem.
 
-**Result.** Either assumption implies, near $X=I$,
+**Result.** With the nonzero normalized quadratic response specified above, either assumption implies, near $X=I$,
 
 ```math
  f(X)=f_E(X)=2\,\mathrm{tr}X-\tfrac23(\mathrm{tr}\sqrt X)^2 .
@@ -135,7 +135,7 @@ Thus $`\mathrm{Curl}\,B/t^n\to H(V)`$ through two derivatives. On an open patch 
  \nabla^0 b=-\chi g_0,\qquad d\chi=b.
 ```
 
-This is the key restriction. The unspecified phase has left at most five initial numbers, with a fixed transport rule. The derivation has not assumed differentiability of the continuations in amplitude.
+This is the key restriction. The unspecified phase has left at most five initial numbers, with a fixed transport rule. The derivation needs only the sequential first-order limit of the curvature shape from Section 1. The preparation argument obtains that limit without assuming differentiability of the continuations in amplitude.
 
 ## 5. Eliminate the five numbers
 

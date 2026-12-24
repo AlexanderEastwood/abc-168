@@ -2,7 +2,7 @@
 
 **A conditional converse.** If the optimized loss of a fixed three-level verifier supplies the same gravitational density in every complex basis, the [weak-wave result](waverigidity.md) fixes the verifier's score on **every** channel up to one number. Equality through cubic order in the individual settings already suffices. The verifier need not treat a filter and its adjoint alike.
 
-Averaging over settings is different. For a strict reciprocal verifier, even after averaging, one extra phase setting supplied by the word **ACAAAC** is enough to recover the same conclusion. For arbitrary verifiers we give a separate finite arithmetic calibration using **CCAC**.
+Averaging over settings is different. For a strict reciprocal verifier, even after averaging, one extra phase setting supplied by the word **ACAAAC** is enough to recover the same conclusion. For arbitrary verifiers we give a separate calibration using a finite set of arithmetic frames and **CCAC**. The real rotations in the averaged test still range continuously.
 
 These are implications of linking a score to an action. No wave experiment in the proof measures a detector probability. The link and the permitted changes of basis are additional assumptions.
 
@@ -129,7 +129,7 @@ The [odd Fourier representation](arithscore.md#explicit-preparations) gives a co
  D_7=\mathrm{diag}(\zeta^4,\zeta^2,\zeta),\qquad \zeta=e^{2\pi i/7}.
 ```
 
-The fixed real basis is part of this setup. No physical antiunitary operation is used.
+The two [pair updates](../arithmetic/README.md) used here are $A(u,v)=(u,2u+v)$ and $C(u,v)=(v,2v-u)$. The fixed real basis is part of this setup. No physical antiunitary operation is used.
 
 For each $V$ the unoptimized positive-root cost averaged over $O$ is proportional to $`\|\Pi\sqrt X\|^2`$ by rotational invariance on real symmetric matrices. Reciprocity gives equality with the optimized cost through second order at identity in every frame. This follows from $T=0$ in the inverse decomposition above, without requiring $S$ scalar. Hence the average positive-root cost has exactly the scale $`\lambda`$ determined by the optimized Hessian. When the wave condition holds, the nonnegative gaps average to zero for every nearby $X$. Continuity makes the positive root optimal in every tested orientation.
 
@@ -139,7 +139,7 @@ One real frame alone can fail even with arbitrary rotations. For example take $`
 
 ## 4. A finite calibration without reciprocity
 
-Use instead uniform determinant-one frames $`V_g`$ of the same arithmetic representation, with the real rotation $O$ as above. Keep both choices public to the decoder. Write $r$ for the verifier's mean pass probability on the conjugates by $`V_g`$ of the cyclic shift **CCAC**. The [finite frame identity](encodingtest.md#1-a-finite-list-of-shifts) gives
+Assume that the averaged cost admits the normalized analytic continuation and the weak-wave test of Section 1. Use instead uniform determinant-one frames $`V_g`$ of the same arithmetic representation, with the real rotation $O$ as above. Keep both choices public to the decoder. Write $r$ for the verifier's mean pass probability on the conjugates by $`V_g`$ of the cyclic shift **CCAC**. The [finite frame identity](encodingtest.md#1-a-finite-list-of-shifts) gives
 
 ```math
  \mathbb E_g q(V_g L V_g^\dagger)

@@ -1,6 +1,6 @@
 # Adding waves fixes the action but leaves a choice of clocks
 
-Can the [weak-wave test](waverigidity.md) tolerate a metric scale that depends on the curvature **and its complex conjugate**? Yes, if the scale is real analytic and invariant under changes of chiral frame. **Seven fixed real wave families suffice** when their first effects can mix with arbitrary real coefficients. The test still selects the Einstein action within the normalized chiral class. It fixes the phase of the metric prescription but leaves an arbitrary positive real function. An explicit example below shows why this matters for physics.
+Can the [weak-wave test](waverigidity.md) tolerate a metric scale that depends on the curvature **and its complex conjugate**? Yes, if the scale is real analytic and invariant under changes of chiral frame. **Seven fixed real wave families suffice** when their first effects can mix with arbitrary real coefficients. The test still selects the Einstein action within the normalized chiral class. It fixes the phase of the metric prescription but leaves a positive real analytic invariant function free, normalized to one at zero. An explicit example below shows why this matters for physics.
 
 ## 1. Precise extension
 

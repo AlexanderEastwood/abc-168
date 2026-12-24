@@ -62,6 +62,8 @@ The ball is large enough for a causally closed test. For example use the shrinki
 
 The final radius is $`0.029\tau`$. All metrics sufficiently close to the background on this small region have coordinate light speeds strictly below $1.05$. Thus the side of the region admits no incoming light-speed signals. The region includes a neighborhood of $p$.
 
+For more than three rays the numerical factors must change together. Choose the initial radius $`\rho\tau`$ with $`\rho>1`$ sufficiently close to one and combined pulse width and Taylor error at most $`\epsilon\tau`$ so that $`\rho\max_{d\ne e}|d+e|<2(1-\epsilon)`$. Choose the shrinking speed $s$ with $`1\lt s<\rho`$ and the final time $`\delta\tau`$ with $`0<\delta<\rho/s-1`$. By reducing $`\tau`$ and taking sufficiently small amplitudes, the coordinate light speeds stay below $s$. This keeps a positive final radius and disjoint initial supports for any fixed finite list of distinct rays.
+
 ## 3. What continuation is needed
 
 For each fixed mixture, assume there is a sequence of nonzero amplitudes $`t\to0`$ with smooth source-free continuations through this region satisfying the following conditions.
