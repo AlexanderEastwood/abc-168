@@ -70,6 +70,10 @@ With the boost free, [two sufficiently early powers](metric/early.md) force the 
 
 [Three observed powers](metric/spectrum.md) can fix the full list. [Infinitely many scattered matches](metric/sparse.md) force periodic spacing. [Loop measurements](metric/transport.md) fix the boost up to sign. Under a small change to the boost, [signals can disappear faster than any power](metric/detune.md) even when infinitely many solutions remain.
 
+On the primitive square at the central coupling [one boost minimizes every power from the second onward](metric/order.md). A [uniform sampling theorem](metric/uniform.md) forces at least a quarter of the probability onto BB under the least possible index budget at 168.
+
+[One scalar tidal history](metric/phase.md) recovers the entire normalized hidden wave up to reflection. [Two gyroscope axes](metric/flight.md) give sharp error bounds. For the first $N$ allowed powers, $N$ two-component samples are necessary and sufficient for exact recovery.
+
 ### Reading curvature on a falling clock
 
 **Moving sideways makes two arriving waves distinguishable.** With a fixed calibration, one observer can recover [the incoming shear profile](metric/pulse.md). A sideways component of velocity allows [two waves arriving together](metric/both.md) to be separated on a short interval, with both polarizations. With a bound on the first derivative of the shear, the best worst-case error scales as the square root of the measurement error. At rest, exchanging the sides can give identical measurements.

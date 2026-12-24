@@ -1,0 +1,4 @@
+PASS exact connection, angular force, recurrent null line and frame rotation
+PASS independent momentum jets through order 295 modulo 1000003
+PASS two phase examples, scalar diagonal, six cubic cross tests, delayed cosine and reflection
+PASS rational window bounds: main > 0.53, all others < 0.51

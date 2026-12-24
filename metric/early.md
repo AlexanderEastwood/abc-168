@@ -10,6 +10,8 @@ two such powers through order 16 force $S=1/2$ and that same boost up to square 
 
 These statements concern the available exponents of the curl profile. A solution may omit any of them. Fast access to two different powers is an extra criterion. The field equations give no reason that nature has to optimize it.
 
+The [ordering theorem](order.md) shows that the same boost minimizes every power from the second onward at the central coupling.
+
 ## 1. What is counted
 
 Use physical angular coordinates $X=(X_1,X_2)$ of period $\sqrt{2p}\pi$ on each side, and the [constant-radius equations](null.md)

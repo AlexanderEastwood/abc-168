@@ -42,9 +42,11 @@ A useful next test would be an independently specified physical system with the 
 
 For one [specific choice of boundary conditions and couplings](metric/pell.md), the ways a gravitational wave can hide near a torus are indexed by an integer recurrence. [The middle triangle move uses exactly that recurrence](metric/ladder.md). At the third step the wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. Two encodings using the three moves each visit 21 of the 168 labels. This leaves the physical choice of model parameters open.
 
-On the primitive square torus at a fixed coupling, [requiring two nonuniform waves to appear as early as possible](metric/early.md) forces that recurrence even with the boost left free. There are [seven possible forward words](metric/words.md) advancing its modes. Eight minimal encodings visit 21 records each, but overlap leaves only **105 distinct records**. [Full coverage takes nine encodings, and uniform sampling takes twenty](metric/orbits.md) under the stated rules.
+On the primitive square torus at a fixed coupling, the same boost [minimizes every allowed power from the second onward](metric/order.md) among all boost lengths and directions. The equations leave open why nature would favor early powers. There are [seven possible forward words](metric/words.md) advancing its modes. Eight minimal encodings visit 21 records each, but overlap leaves only **105 distinct records**. [Full coverage takes nine encodings, and uniform sampling takes twenty](metric/uniform.md) under the stated rules.
 
 [Three powers can identify an entire sequence](metric/spectrum.md) over a range of couplings. Any model in this family sharing infinitely many powers with the middle recurrence [takes every $e$th entry for some fixed integer $e$](metric/sparse.md). Even then the spatial labels can differ.
+
+**Can anyone actually see those waves?** In this model [one falling observer can recover the entire wave up to reflection](metric/phase.md) by measuring how neighboring test bodies accelerate relative to one another. With a second protocol, [two curvature components at three carefully chosen times](metric/flight.md) suffice if only the first three modes are allowed. High modes demand extreme precision.
 
 ## What if the detector moves too?
 

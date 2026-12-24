@@ -1,0 +1,13 @@
+slope 1 centers [('CAC', 4), ('CCA', 3)] ranks [13, 25, 37]
+slope 2 centers [('AAC', 1), ('ACA', 6)] ranks [13, 25, 37]
+slope 3 centers [('AAC', 5), ('BB', 1), ('CCA', 4)] ranks [19, 37, 55]
+slope 4 centers [('ACC', 2), ('BB', 5), ('CAA', 1)] ranks [19, 37, 55]
+slope 5 centers [('ACA', 0), ('CAA', 5)] ranks [13, 25, 37]
+slope 6 centers [('ACC', 3), ('CAC', 2)] ranks [13, 25, 37]
+s 1 minimum for r-s from 0 to 4 [8, 20, 32, 44, 56]
+s 2 minimum for r-s from 0 to 4 [56, 140, 224, 308, 392]
+s 3 minimum for r-s from 0 to 4 [392, 980, 1568, 2156, 2744]
+s 4 minimum for r-s from 0 to 4 [2744, 6860, 10976, 15092, 19208]
+PASS uniform mixtures with exactly one quarter BB mass for r=2 through 5
+base caps for coverage, uniformity and partition 17 41 46
+uniform caps at s=1, r=2 to 5 [322, 2254, 15778, 110446]

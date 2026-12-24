@@ -4,7 +4,7 @@ Suppose two choices of the physical parameters are compared by listing the possi
 
 ## 1. The finite-or-periodic alternative
 
-Use [the dimensionless ratios](spectrum.md) $A,B>0$ for the other model. It admits $q=j+1\ge2$ if and only if $m^2=Aq^2-B$ for a positive integer $m$. The comparison list is $q_n$ from
+Fix one boost and its perpendicular frequency line in the other model. If it permits no nonuniform modes there are no matches. Otherwise use [the dimensionless ratios](spectrum.md) $A,B>0$ for the other model. It admits $q=j+1\ge2$ if and only if $m^2=Aq^2-B$ for a positive integer $m$. The comparison list is $q_n$ from
 $$
  (q_n,h_n)^\top=T_0^n(1,0)^\top,\qquad
  T_0=\begin{pmatrix}3&8\\1&3\end{pmatrix},\quad q_n^2-8h_n^2=1,\quad n\ge1.
@@ -15,7 +15,7 @@ $$
 $$
 If $A\ne B$ the polynomial on the right has four simple roots. Therefore there are only finitely many integer solutions, by [Baker's bound](https://doi.org/10.1017/S0305004100044418) in the formulation of [Bilu et al., Lemma 3.3](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E32E13FAFBCCE39C6E0BD3D3DD26EE7C/S0010437X02000234a.pdf/diophantine_equations_and_bernoulli_polynomials.pdf#page=6). This step uses an external finiteness theorem. It gives no small experimental cutoff here.
 
-Suppose instead $A=B$ and there is a common entry. Then $c=\sqrt{8A}=m/h_n$ is positive rational. Write $c=a/b$ in lowest terms. For **any** allowed entry of the other model, $(2m/c)^2=(q^2-1)/2$. The denominator of a reduced rational square is a square, so $2m/c$ is integral. By [Pell descent](ladder.md#1-the-same-integer-matrix), $q=q_n$ and $m=c h_n$. Conversely this works at every $n$ with $b\mid h_n$.
+Suppose instead $A=B$ and there is a common entry. Then $c=\sqrt{8A}=m/h_n$ is positive rational. Write $c=a/b$ in lowest terms. For **any** allowed entry of the other model, $(2m/c)^2=(q^2-1)/2$. The reduced denominator on the right divides two. The denominator of a reduced rational square is a square, so $2m/c$ is integral. By [Pell descent](ladder.md#1-the-same-integer-matrix), $q=q_n$ and $m=c h_n$. Conversely this works at every $n$ with $b\mid h_n$.
 
 The condition is periodic with just one residue class. In fact
 $$

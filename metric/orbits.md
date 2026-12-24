@@ -12,6 +12,8 @@ The [hidden wave ladder](ladder.md) has a simple obstruction to an eight-way par
 
 These are counts of mathematical descriptions of one sequence. There is no physical rule here for drawing a mode or choosing an encoding.
 
+The [uniform sampling theorem](uniform.md) treats every higher precision. At 168 it also shows that a uniform distribution costs at least 322 in maximum index.
+
 ## 1. All maps on the orbit
 
 Use the lattice coordinates $(q,m/2)$, whose step is $T'=\begin{pmatrix}3&8\\1&3\end{pmatrix}$. Write $z=(X,Y)^t$ with $(u,v)=(Y,2X+Y)$. A primitive triangle needs $X,Y>0$, $Y$ odd and $\gcd(X,Y)=1$. Take any [one of the seven words](words.md) $W$ acting on $(X,Y)$ with trace 6 and determinant 1. A rational linear encoding $S$ obeying $ST'=WS$ has columns
