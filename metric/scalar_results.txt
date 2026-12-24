@@ -1,0 +1,3 @@
+Exact Ricci inversion tests: 72
+Reference recovery and angle tests in changed bases: 918
+PASS

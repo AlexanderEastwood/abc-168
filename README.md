@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+**No compass or known pulse strength is necessary.** In the [expanding torus example](metric/scalar.md), a local measurement of the metric, the Ricci tensor and its first derivative determines two coupling combinations. At sufficiently short distances it also identifies the hidden class for a known compact period.
+
 **How much data does it take to distinguish the hidden settings?** In the compact example [one calibrated curvature reading](metric/gap.md) distinguishes classes up to relabelling. [One gauge band](metric/angle.md) reads the labelled angle without a calibrated pulse amplitude. There is a [local extension to associated minimal surfaces](metric/surface_probe.md).
 
 **A change in expansion can reveal a setting hidden from both gravity and gauge transport.** Keep the detector's initial position and velocity fixed. Give the surrounding space [slightly different expansion rates in two directions](metric/tilt.md). Even if that change starts [outside the observer's neighborhood](metric/remote.md), a pair of gravitational readings after the pulse arrives determines the hidden angle in a calibrated torus model. The proof covers small separations and short times.

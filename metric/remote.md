@@ -150,7 +150,7 @@ The leading pair parametrizes a unit circle once as $\theta$ varies modulo $\pi/
 
 The raw readout weakens like $|\epsilon_0|\delta^3$. Keeping the amplitude fixed as the pulse narrows can produce large curvature from its spatial gradients. One can instead choose $\epsilon_0=\delta^2$ in fixed units. The scaled solution minus the homogeneous one is then $O(\delta^3)$ with two scaled derivatives, by smooth parameter dependence. Its physical first and second derivatives differ by $O(\delta^2)$ and $O(\delta)$, respectively, so the curvature perturbation tends to zero as well. The orientation signal now scales as $\delta^5$. This gain in control costs precision.
 
-[One calibrated directional reading](gap.md) separates the global classes. [One gauge band](angle.md) determines the labelled angle without knowing the amplitude.
+[A frame-independent alternative](scalar.md) needs the metric, Ricci and its first derivative. [One calibrated directional reading](gap.md) separates the global classes. [One gauge band](angle.md) determines the labelled angle without knowing the amplitude.
 
 ## 5. Reproduction
 

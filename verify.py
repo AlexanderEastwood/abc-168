@@ -64,6 +64,7 @@ CASES = (
     ('metric/check_torus.py', 'torus_results.txt'),
     ('metric/check_remote.py', 'remote_results.txt'),
     ('metric/check_surface_probe.py', 'surface_probe_results.txt'),
+    ('metric/check_scalar.py', 'scalar_results.txt'),
     ('metric/check_gap.py', 'gap_results.txt'),
     ('metric/check_angle.py', 'angle_results.txt'),
     ('metric/check_tilt.py', 'tilt_results.txt'),
