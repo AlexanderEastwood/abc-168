@@ -60,7 +60,63 @@ This is an isometry since the average of $R X^\dagger Y R^\dagger$ equals $\oper
 
 On this range the physical rotor drift and body controls implement $I_3\otimes H_0$ and $I_3\otimes L_V$, with $L_V X=VX$. This follows by direct action on the formula for $W$. Use the kinetic gap on all 64 excited coefficients. Extend each control Hamiltonian by zero on the orthogonal complement of the range, or each control unitary by identity. The extension commutes with the symmetry. It implements the required experiment exactly. Truncating multiplication by $RVR^\dagger$ on arbitrary rotor wavefunctions would need a separate justification.
 
-## 3. Three fixed directions give full control
+## 3. Where does the original entanglement go?
+
+A particularly simple operation makes the answer exact. Start with the singlet pair and the constant rotor. Apply just **one sign pulse** from the [alignment experiment](rotor.md), with no wait. Write $A$ for the active triplet, $B$ for the idle partner and $R$ for the rotor register in this section.
+
+The resulting logical matrix is $X=(2E-I_3)/\sqrt3$, with $E$ a rank-one projector. Its scalar weight is $|\langle s,X\rangle|^2=1/9$. The pair channel gives $\rho_{AB}=I_9/9$. The two members have lost **all** their original correlations. Yet the full evolution used only a local operation on the side containing $A$ and $R$.
+
+Indeed write $JX=\sum_{ij}|i,\bar j\rangle\otimes r_{ij}/3$. The nine $r_{ij}$ are orthonormal because the pair marginal is $I_9/9$. Identifying $r_{ij}$ with $|\bar i\rangle_{R_1}|j\rangle_{R_2}$ on their span gives
+
+$$
+JX=|\Phi\rangle_{A R_1}\otimes|\Phi\rangle_{B R_2}.
+$$
+
+The two factors are subsystems of the populated nine-dimensional rotor space. The identification respects symmetry because invariance makes the rotor Schmidt vectors transform by the conjugate pair representation. The original entanglement with $B$ now goes entirely to $R_2$. The pulse also created a new pair on the active side. By linearity the same pulse on an arbitrary incoming triplet and blank rotor transfers that triplet to $R_2$ while leaving $A R_1$ in the fixed entangled state. This is an explicit example of [Braunstein and Pati's no-hiding result](https://arxiv.org/abs/gr-qc/0603046). Only a **fixed** logical matrix is under consideration here. The 65-level minimum above concerns the whole nine-dimensional input channel.
+
+### An entanglement check with two probabilities
+
+A large alignment count by itself can be faked by a reset. Here is a different test using trusted joint measurements on $A R$. Use the finite realization above, let $w$ be the probability of finding the rotor outside its constant mode, and let $m$ be the probability of the joint projector onto
+
+$$
+\mathcal M=W(\mathbb C^3\otimes Q\mathbb C^9).
+$$
+
+Both projectors commute with the simultaneous rotations. **Every separable state of the active system and rotor satisfies**
+
+$$
+m\le \frac38 w .
+$$
+
+To prove this, every unit vector in $\mathcal M$ has the form
+
+$$
+\sqrt{\frac38}\sum_{a,b=1}^8 f_a x_b\otimes |a,b\rangle,\qquad
+\sum_b\|x_b\|^2=1,
+$$
+
+with the $f_a$ regarded as matrices. Its first marginal is
+
+$$
+\frac38\left(I_3-\frac{\sigma}{3}\right),\qquad
+\sigma=\sum_b x_b x_b^\dagger,
+$$
+
+by completing the traceless matrix basis with $s$. The largest eigenvalue is at most $3/8$, attained for rank-one $\sigma$. This bounds the squared overlap with every normalized product vector. Conversely a product of leading Schmidt vectors realizes that maximum. A product state's projection probability onto $\mathcal M$ is its greatest squared overlap with a unit vector in that space. Its constant rotor component contributes nothing, leaving the additional factor $w$. Convexity proves the bound for mixtures.
+
+For the ideal pulse $m=w=8/9$. Even a mixture with an arbitrary state of weight $\epsilon$ still violates the bound for $\epsilon<40/67$, since $m-3w/8$ starts at $5/9$ and is at worst $-3/8$ on the contaminant. This is a bound on state mixtures with calibrated projectors. It does not cover misidentified projectors or a faulty readout.
+
+### Entanglement throughout a pure protocol
+
+For any normalized logical $X$, put $q=\|QX\|^2$. After losing $B$, the state on $A R$ is $W(I_3/3\otimes |X\rangle\langle X|)W^\dagger$. Every pure ket in its support is $W(a\otimes X)$ for some unit $a$. The constant and excited coefficients are orthogonal on the rotor. The first marginal on such a ket is therefore
+
+$$
+(1-q)aa^\dagger+\frac{3q}{8}(I_3-aa^\dagger/3).
+$$
+
+All pure decompositions have the same component entropies. The [entanglement of formation](https://arxiv.org/abs/quant-ph/9604024) is exactly the base-two entropy of $(1-3q/4,3q/8,3q/8)$. It starts at zero, reaches $\log_2 3$ at the sign pulse and equals $1.5$ bits at perfect rank-one alignment. The ordinary laboratory marginal of $A$ remains maximally mixed at every step.
+
+## 4. Three fixed directions give full control
 
 **Control theorem.** Keep the kinetic term on. In units of its gap, allow the following Hamiltonians for arbitrary nonnegative durations,
 

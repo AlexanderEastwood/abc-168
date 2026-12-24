@@ -61,6 +61,45 @@ def tr(a):
     return sum(r[i] for i, r in enumerate(a))
 
 
+def transfer():
+    # The eight traceless basis matrices with squared Frobenius denominators.
+    def matrix_unit(i, j):
+        return [[int(k == i and l == j) for l in range(3)] for k in range(3)]
+
+    basis = [(matrix_unit(i, j), 1) for i in range(3) for j in range(3) if i != j]
+    basis += [([[1, 0, 0], [0, -1, 0], [0, 0, 0]], 2),
+              ([[1, 0, 0], [0, 1, 0], [0, 0, -2]], 6)]
+    for i, j in product(range(8), repeat=2):
+        x, den = basis[i]
+        y, _ = basis[j]
+        assert tr(x) == 0
+        assert tr(mul(x, list(zip(*y)))) == (den if i == j else 0)
+    kick = combo(matrix_unit(0, 0), eye(3), 2, -1)
+    assert mul(kick, kick) == eye(3)
+    scalar = Fraction(tr(kick)**2, 9)
+    q = 1-scalar
+    assert q == Fraction(8, 9)
+    for i, j in product(range(3), repeat=2):
+        z = matrix_unit(i, j)
+        out = [[0]*3 for _ in range(3)]
+        for f, den in basis:
+            term = mul(mul(f, z), list(zip(*f)))
+            out = combo(out, term, 1, Fraction(1, den))
+        # Complete basis identity, checked also on coherences.
+        assert out == combo(eye(3), z, int(i == j), Fraction(-1, 3))
+        excited = combo(out, out, Fraction(3, 8), 0)
+        if (i, j) == (0, 0):
+            assert [excited[k][k] for k in range(3)] == [
+                Fraction(1, 4), Fraction(3, 8), Fraction(3, 8)]
+        # The physical pulse depolarizes the triplet exactly.
+        reduced = combo(z, excited, scalar, q)
+        assert reduced == combo(eye(3), z, Fraction(int(i == j), 3), 0)
+    excess = q*(1-Fraction(3, 8))
+    assert excess/(excess+Fraction(3, 8)) == Fraction(40, 67)
+    print("One sign pulse: exact depolarization on 9 input units")
+    print("Separable ceiling 3/8 of excitation, pulse excess 5/9, mixture limit 40/67")
+
+
 def controls():
     ident, id3 = eye(9), eye(3)
     s = flat(id3)
@@ -137,6 +176,7 @@ def lie_rank(gens, p):
 
 if __name__ == "__main__":
     reductions()
+    transfer()
     generators, rotations = controls()
     orbit(rotations)
     for prime in (101, 1009):

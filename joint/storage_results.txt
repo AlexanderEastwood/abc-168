@@ -1,4 +1,6 @@
 Both partial traces checked on 81 matrix units, Choi rank 65
+One sign pulse: exact depolarization on 9 input units
+Separable ceiling 3/8 of excitation, pulse excess 5/9, mixture limit 40/67
 Three switched spectra for 3H: 1, 3 x 2, 4, 5 x 5
 24 signed rotations, connected overlaps, sum of unscaled dyads = 8 I
 Full Lie rank modulo 101 = 81

@@ -120,7 +120,7 @@ $$
 \le \frac{2}{d}\sqrt{rp(d-r)(1-p)} .
 $$
 
-The last step uses the Frobenius norms of $DX$ and $(I-D)X$. The argument also covers ties. The maximum is locally Lipschitz on each smooth segment, and at any time when it is differentiable each active projector gives its derivative by touching from below. Thus $\arccos\sqrt p$ decreases at speed at most $v$ up to the first hit of one. Integrate from $p(0)=r/d$ and use continuity at the hit.
+The last step uses the Frobenius norms of $DX$ and $(I-D)X$. The argument also covers ties. The maximum is absolutely continuous on each compact smooth segment, and at any time when it is differentiable each active projector gives its derivative by touching from below. Thus $\arccos\sqrt p$ decreases at speed at most $v$ almost everywhere before the first hit of one. Integrate on closed intervals before the hit from $p(0)=r/d$ and use continuity at the hit.
 
 **Attainment.** Set $D=E$ and $B=I-E$. Apply $E-iB$ at time zero. Then use
 
@@ -138,10 +138,10 @@ $$
 
 Substitution gives $\dot u=(d-r)w/d$ and $\dot w=-ru/d$, as required. For a later requested endpoint simply wait at $s$ before starting. The claim concerns the time of the readout. It does not require the aligned state to stay put after the protocol ends.
 
-[Malvetti](https://arxiv.org/abs/2401.07024) develops the general singular-value approach to fast local control. The explicit bound and matching protocol here concern the specified rank-one drift up to sign and a scalar, with control on one side. We make no priority claim.
+[Malvetti](https://arxiv.org/abs/2401.07024) develops the general singular-value approach to fast local control. [Malvetti and Van Damme, section 4](https://arxiv.org/pdf/2405.20034#page=8) solve a related qutrit problem with a product coupling $A\otimes B$ and evenly spaced local spectra. Our interaction is a projector onto a maximally entangled state up to sign and a scalar, with control on one side. We make no priority claim.
 
 ## 5. What is still random?
 
 Tracing over the rotor averages $RXX^\dagger R^\dagger$ over all orientations. The result is always $I_d/d$. The same holds for the partner. Alignment is a correlation between the first system and the rotor. It can be perfect without selecting an absolute direction. The conditional wavefunction at fixed orientation has changed, so the rotor can no longer be modeled as a passive random choice of lab rotations.
 
-The [memory and control calculation](storage.md) determines exactly how much quantum information can survive the loss of different registers. The [checks](check_rotor.py) verify the kinetic spectrum, pulse identities and sharp trajectory, including direct propagation by the full matrix equation. See [output](rotor_results.txt).
+The [memory and control calculation](storage.md) determines exactly how much quantum information can survive the loss of different registers. Its [two-probability entanglement test](storage.md#3-where-does-the-original-entanglement-go) checks for entanglement of the active system and rotor separately from the alignment count. The [checks](check_rotor.py) verify the kinetic spectrum, pulse identities and sharp trajectory, including direct propagation by the full matrix equation. See [output](rotor_results.txt).
