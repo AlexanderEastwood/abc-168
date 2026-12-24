@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+**The detector can gravitate once Einstein gravity is supplied.** An [exact coupled solution](metric/beam.md) includes the energy of the settings and the gauge field made from them. It permits both gravitational tidal polarizations to change independently while the detector and gauge histories stay fixed. Its transverse surface is incomplete. A general bound rules out nonzero radiation with bounded or finite transverse gauge energy on complete fronts under the stated assumptions.
+
 The [metric reconstruction theorem](metric/reconstruction.md) gives a negative answer for a precise class of proposals. Two symmetry-preserving rules turn the same internal field into different light cones. More strongly, **no nonconstant smooth rule using only the curvature at one event gives an Einstein metric for every solution of the detector wave equation**. This includes rules defined only on an open set away from zero curvature.
 
 Two detector histories can agree on the field, its slope and the vacuum gauge equation at an event, yet predict different gravitational curvature there. Additional dynamical constraints, an independent metric or other inputs could change the result.

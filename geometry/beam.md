@@ -4,6 +4,8 @@
 
 The linear gauge wave itself belongs to the classical family of [Coleman](https://www.sciencedirect.com/science/article/pii/0370269377903446). The question here is whether it can come from the particular detector dynamics, with no independent gauge connection in the construction. We give the settings explicitly. This is a mathematical example with no claim of priority.
 
+The [coupled solution](../metric/beam.md) includes the stress of both the wave and the settings after an Einstein action is supplied.
+
 ## 1. The settings
 
 Use the [metric and splitting model](README.md) on a flat background

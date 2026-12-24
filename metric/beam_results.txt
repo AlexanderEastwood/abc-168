@@ -1,0 +1,4 @@
+All 16 Einstein components and both tidal directions agree at 3 exact jets
+Non-diagonal evolving front: transverse Ricci reduction and parallel null contraction pass
+Two metric profile equations at four noncentral points: residuals below 2e-6
+PASS
