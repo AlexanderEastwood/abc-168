@@ -64,6 +64,8 @@ A [second-moment calculation](metric/arrows.md) gives a signed area detectable a
 
 [More than three stations](metric/many.md) gives the minimum spanning tree cost for certain preparation and a tradeoff with success and accuracy on the complete graph. For three stations, [separate sender budgets](metric/senders.md) change what can be prepared, even at a fixed total communication allowance.
 
+[Noisy pair tests](metric/noisemesh.md) quantify what a finite mesh still certifies if each reading can err by $`\epsilon`$. A fixed set of nearby comparisons gives an upper bound of order $`O(n^{-1/2}+\sqrt{\epsilon})`$ with $n$ queries. The constants are conservative.
+
 ## Does gravity emerge?
 
 [Allowing rotation of the detector relative to the spatial axes](metric/noncommuting.md) gives a ten-variable Hessian test for extra exact solutions. It detects every nonzero analytic correction built from the two stated commutator invariants, including examples invisible to diagonal histories and formal perturbations.

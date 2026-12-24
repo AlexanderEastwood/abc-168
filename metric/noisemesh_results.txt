@@ -1,0 +1,4 @@
+Cell, reference, crossing and tolerance constants checked.
+Tripod: 360 exact contractions, 120 mixed distance inequalities.
+Folded sphere: 150 cell, variance and common reference tests.
+Nearby grid pairs: 528 projection and length estimates.

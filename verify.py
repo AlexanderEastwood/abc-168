@@ -168,6 +168,7 @@ CASES = (
     ('metric/check_frontier.py', 'frontier_results.txt'),
     ('metric/check_many.py', 'many_results.txt'),
     ('metric/check_senders.py', 'senders_results.txt'),
+    ('metric/check_noisemesh.py', 'noisemesh_results.txt'),
     ('metric/check_cutoff.py', 'cutoff_results.txt'),
     ('metric/check_fold.py', 'fold_results.txt'),
     ('metric/check_flash.py', 'flash_results.txt'),
