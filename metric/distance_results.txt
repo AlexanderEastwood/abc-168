@@ -1,0 +1,2 @@
+PASS 864 exact phase budget and stencil exponents
+PASS 2000 distance attenuation, phase inversion and visibility checks

@@ -143,6 +143,6 @@ For the upper bound use the versions of the fixed-route estimates separable acro
 
 ## 6. What is actually lost?
 
-A detector that forgets only the outgoing spin while preserving the coherent path label is a different channel. Even a fresh mixed spin then leaves the normalized trace in the path interference signal, as in [the binary experiment](precision.md). The whole-probe lower bound cannot be used for this case. The model also makes no prediction for unflagged or correlated loss without further analysis.
+A detector that forgets only the outgoing spin while preserving the coherent path label is a different channel. Even a fresh mixed spin then leaves the normalized trace in the path interference signal, as in [the binary experiment](precision.md). The whole-probe lower bound cannot be used for this case. See the [retained-path theorem](discard.md) for the sharp result. The model also makes no prediction for unflagged or correlated loss without further analysis.
 
 Run `python3 -I -B metric/check_loss.py` for [numerical and algebraic checks](check_loss.py) and see the [recorded results](loss_results.txt). The risk estimates and uniform bounds rely on the proofs above.

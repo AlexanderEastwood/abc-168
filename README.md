@@ -48,6 +48,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 **How much can the measurement records leave out?** When a Hopf setting varies in three or four independent directions, [one labelled gauge connection](metric/rigidity.md) determines it up to a common rotation. With two directions, [arbitrarily many different settings](metric/torus.md) can have identical spacetime metrics and identical gauge transport in both bands, even around every closed path. The number here depends on the imposed periods.
 
+**What if only the paths remain?** Discarding every outgoing spin still permits [precise interference measurements](metric/discard.md). [Two probes experiencing a common unknown phase](metric/pairs.md) can cancel that phase. A [continuous path marker](metric/distance.md) gives a fifth-root error law for Lipschitz motion and bounded travel.
+
 **What if every route is recorded?** For the two null waves, the [shared spin experiment](metric/spins.md) can still recover the hidden motion. Each particle follows a predetermined path. Even the two groups can be prepared separately with shared random directions. [Loss of a whole probe](metric/loss.md) has a different effect, with sharp precision bounds even for unknown loss probability.
 
 **How sharply can the probes turn?** When all endpoints stay away from the target time, a [bound on acceleration](metric/smooth.md) changes the fourth-root law for bounded speed into a fifth-root law for motion of bounded slope. A sequence of alternating short pulses gives the matching lower bound.
