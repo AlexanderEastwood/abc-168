@@ -1,0 +1,4 @@
+PASS first 300 ranks, exact threshold exponents and sharp witnesses
+PASS exact search for next-best labels [18, 178]
+PASS surviving curl derivative orders (null, angular) [(0, 2), (0, 3), (1, 2)]
+PASS three exact time matrices at the closest competing geometries

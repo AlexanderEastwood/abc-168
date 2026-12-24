@@ -1,6 +1,6 @@
 # Which boost best preserves information on a short fall?
 
-Consider a detector designer who wants to recover several possible wave amplitudes with the smallest worst-case amplification of readout errors. In one model this **measurement objective forces the middle recurrence**, even if the other designs are allowed a continuous record. The designer does not need to ask for a given sequence of exponents or a particular number of triangle records.
+Which of these spacetimes makes wave amplitudes easiest to recover? In the fixed square family below, minimizing the worst amplification of measurement errors **selects the middle recurrence**. Here a design means a model geometry together with a measurement protocol. The boost is a property of the geometry. There is no assumption that an observer can adjust it. The optimization specifies no exponents or triangle state count.
 
 ## 1. What is optimized
 
@@ -16,7 +16,7 @@ $$
 $$
 Use infinity if a pair cannot be distinguished. Only compare designs defined for every allowed input over the observation interval. Failure to supply a full record for these inputs cannot improve the guarantee.
 
-**Theorem.** For all sufficiently short $T>0$, with threshold independent of $n$, the axial unit boost uniquely minimizes $L$ up to symmetries of the square. Even replacing the denominator in that design by the maximum over just [its $n$ scheduled readings](flight.md#1-experiment-and-sharp-error-rate) beats every competing boost with a continuous record. The ratio of its amplification to any competitor's tends to zero uniformly in $n$ and in the competing boost.
+**Theorem.** For every $M>0$ there is a $T_0(M)>0$ such that for all $0<T<T_0(M)$ and every $n\ge2$, the axial unit boost uniquely minimizes $L$ up to symmetries of the square. Even replacing the denominator in that design by the maximum over just [its $n$ scheduled readings](flight.md#1-experiment-and-sharp-error-rate) beats every competing boost with a continuous record. The ratio of its amplification to any competitor's tends to zero uniformly in $n$ and in the competing boost.
 
 ## 2. High angular frequency cannot compensate for late onset
 
@@ -58,7 +58,7 @@ $$
  \le 2 C_M Q^2\,2^{Q-1}T^{Q-b}
  \le C_M Q^2(2T^{1/18})^Q .
 $$
-For $2T^{1/18}\le1/2$ the last bound decreases in integer $Q\ge18$, hence is at most $18^2\,2^{18} C_M T$. This proves uniform strict optimality for sufficiently short falls. The bound is conservative.
+For $2T^{1/18}\le1/2$ the last bound decreases in integer $Q\ge18$, hence is at most $18^2\,2^{18} C_M T$. This proves uniform strict optimality for sufficiently short falls. The bound is conservative. This last sufficient restriction alone requires $T\le4^{-18}$ in the chosen units. The proof does not locate the largest useful duration.
 
 For a bounded measurement error $\varepsilon$, any consistent fit has error at most $2L\varepsilon$. Conversely a pair with nearly extremal ratio gives a common midpoint record at half its record separation. This criterion assesses the worst amplification across all error scales. At a fixed nonzero noise floor several designs may simply lose the last mode altogether.
 
@@ -100,13 +100,15 @@ $$
  &\le \min\left(M,\frac{2C_M\varepsilon}{b T^{b-1}}\right).
  \end{aligned}
 $$
-For small enough $T$, the second linear slope is strictly smaller than the first, uniformly by the same estimate as in section 3. Below saturation this proves strict improvement. If the competitor's lower bound already equals $M$, only an axial design with the same error can tie. At zero error the scheduled design gives exact recovery.
+For small enough $T$, the second linear slope is strictly smaller than the first, uniformly since the ratio is at most $8 C_M Q^2(2T^{1/18})^Q$ by section 3. Below saturation this proves strict improvement. If the competitor's lower bound already equals $M$, only an axial design with the same error can tie. At zero error the scheduled design gives exact recovery.
 
 **When does even the winning experiment lose the last mode?** The infimum of noise levels giving error exactly $M$ in the axial experiment is of order
 $$
  M b\,h(T)^{b-1}
 $$
 uniformly in $n$. Use $h(T)$ from the [precision theorem](flight.md#1-experiment-and-sharp-error-rate) on the first $n$ modes with $\rho=1$. The lower bound follows from the same fit with $h(T)$ in place of $T$, as $H\ge h(T)$. For the upper bound start with a profile minimizing the span. Replace only its last coefficient pair by each endpoint of a diameter of that disk. Each change has size at most $2M$. By the [single-coefficient comparison](flight.md#4-why-no-estimator-can-improve-the-order) both histories are within $O(M b\,h(T)^{b-1})$ of the original one, which can therefore serve as a common noisy record. The comparison integrates an absolute difference and works up to the full diameter. The two possible inputs are $2M$ apart.
+
+The [array comparison](fleet.md) considers observers who can measure the full curvature and vary their launch velocities.
 
 ## 5. Limits
 

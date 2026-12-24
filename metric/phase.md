@@ -6,6 +6,8 @@ An unexpected part of this test is that the **nonlinear** motion resolves an amb
 
 There is established background for the scalar invariants. [Coley, Hervik and Pelavas, Theorem II.7](https://arxiv.org/pdf/1003.2373#page=3) give a general reason they agree for this type of degenerate Kundt geometry. In the metric below the angular cross terms are independent of $v$ and the coefficient of $du^2$ is quadratic in $v$. The [direct limit argument](pell.md#3-how-to-tell-the-metrics-apart) also includes the other fields. The inverse question here concerns a history measured along a geodesic, which supplies a timelike direction.
 
+For a two-channel experiment based directly on test-body acceleration, see the [tidal stretch and shear theorem](tidal.md).
+
 ## 1. What is fixed and what is recovered
 
 Use [the fixed model](pell.md#2-one-fixed-model-with-unbounded-orders) with $C(0,Y)=0$. Write

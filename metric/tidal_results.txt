@@ -1,0 +1,4 @@
+PASS Christoffel differentiation, full Ricci, electric block and trace
+PASS general local linear coefficients, including power one
+PASS rational bounds for sample separation, main > 0.54, other < 0.53
+PASS derivative minors at distinct positive samples through power 576

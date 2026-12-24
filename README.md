@@ -50,6 +50,8 @@ On the primitive square torus at a fixed coupling, the same boost [minimizes eve
 
 **A reason to prefer that recurrence.** Suppose a detector has a short time to recover at least two unknown wave amplitudes. On the fixed square model, [the boost giving the middle recurrence best protects against bounded measurement errors](metric/select.md). One reading per mode can beat continuous observation in every competing boost. This comparison assumes exact timing and a common amplitude scale.
 
+With [two tidal readings per sample](metric/tidal.md), a single falling observer in that geometry can even outperform [an entire array in a competing geometry](metric/fleet.md) on sufficiently short falls. The comparison concerns pointwise bounded errors. Giving the array enough initial motion can reverse it.
+
 ## What if the detector moves too?
 
 **A joint measurement can respect the full symmetry and keep information in correlations.** The distinction is familiar from a double slit. When the paths leave distinguishable records, the interference disappears from the unsorted counts even if the detector is never read. The phase can survive in the combined state. In the ABC model a second issue arises because the symmetry itself can rotate one scale into another. With a completely symmetric detector and readout there is no absolute scale signal.
