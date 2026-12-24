@@ -133,6 +133,7 @@ CASES = (
     ('metric/check_curvepure.py', 'curvepure_results.txt'),
     ('metric/check_dynamics_test.py', 'dynamics_test_results.txt'),
     ('metric/check_branch.py', 'branch_results.txt'),
+    ('metric/check_riccilaw.py', 'riccilaw_results.txt'),
     ('metric/check_curvecount.py', 'curvecount_results.txt'),
     ('metric/check_curvemenu.py', 'curvemenu_results.txt'),
     ('metric/check_causal.py', 'causal_results.txt'),

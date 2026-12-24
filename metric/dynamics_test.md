@@ -10,6 +10,8 @@ The question is whether a theory **admits** every observed solution. The competi
 
 For the converse, see [section 8](#8-what-if-we-insist-on-exactly-the-same-solutions) on analytic actions and second-order equations, followed by the smooth results in sections 9 and 10. A [separate test](branch.md) explains why even perturbations to every order can miss a different law.
 
+The [Ricci tensor extension](riccilaw.md) allows all ten Ricci components in the first classification and the restriction on fourth derivatives. The detailed scalar dynamics below use the narrower hypotheses here.
+
 ## 1. Precise classification
 
 Use the [coupled model](beam.md#1-the-coupled-model) with positive $\kappa,\sigma,\gamma$ and a fixed cosmological constant $\Lambda$. Work locally in four oriented dimensions with signature $(-+++)$ and vary both the metric and the settings. The internal Lie algebra has a positive invariant inner product. The target is a connected analytic Riemannian manifold with an analytic metric-compatible internal connection. This includes the [Hopf model](winding.md) and the [36 settings](../geometry/README.md#1-what-we-add) in their analytic formulation. The theorem is applied separately to a chosen target, with **all** of its original local analytic solutions as tests.

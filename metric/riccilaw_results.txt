@@ -1,0 +1,3 @@
+Timelike Einstein symbols have rank six, 55 Ricci Hessian slots tested
+Linearized Einstein component 33 for df tensor df: 1
+Linear transverse tensors: dimension 0. Linear gauge tensors: dimension 4.

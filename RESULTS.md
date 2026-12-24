@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+[The full Ricci tensor test](metric/riccilaw.md) allows arbitrary smooth dependence on the ten Ricci components. Matching all original solutions forces any new terms, after normalization and closed forms, to vanish at least quadratically in the Einstein equation residual. Eliminating fourth metric derivatives on all histories removes those terms too.
+
 **Can two different laws agree on every Einstein history?** [An action classification](metric/dynamics_test.md) answers yes when curvature enters only through the Ricci scalar. If the metric equation must stay second order on arbitrary histories, the ambiguity disappears up to normalization and a closed form. The [linear test](metric/branch.md) finds a scalar mode for a quadratic correction. A cubic correction can evade tests to all perturbative orders, even though the exact theory admits extra solutions.
 
 **The model still assumes Einstein's equations.** Even complete knowledge of the setting and both gauge connections [leaves a continuous gravitational parameter free](metric/mass.md). It changes how far light travels. We [derive an extra symmetry](metric/rigid_base.md) in a class of orthogonal metrics and isolate an exception with two arbitrary tidal polarizations.
