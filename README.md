@@ -96,6 +96,12 @@ This is a cost for reproducing a tensor. It depends on the layout and which move
 
 **Even knowing the size of every pairwise overlap can miss 42 bits.** In [two examples](metric/overlap.md#6-five-controls-identical-pair-counts), five controls act on fifteen records. Each control affects the same number in both examples, and each pair shares exactly four records. A deterministic label needs three bits in one case and 45 in the other. Which controls meet three or more at a time matters.
 
+### Can quantum memory do better?
+
+Suppose we encode records as pure quantum states and allow different labels to overlap. If all slots move independently, [the minimum is still eight dimensions per slot](metric/qray.md). Even without requiring a perfect readout, every minimum encoding uses mutually orthogonal states for distinct direction tuples.
+
+[Two overlapping controls](metric/qproj.md) change that answer. Let one move slots 1 and 3 together, and the other move slots 2 and 3 together. The sign correction works with 512 distinct states in exactly **256 dimensions**. That saves one qubit. The price is that some states can no longer be perfectly distinguished in a single measurement.
+
 ### Where the same matrix appears in a wave equation
 
 In [one fixed model of waves near a torus](metric/pell.md), the allowed powers and frequencies follow [the recurrence in the middle triangle move](metric/ladder.md). The third wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. The model assumes Einstein gravity and specific couplings.

@@ -1,0 +1,5 @@
+168 records, shear conjugations and the 3-cycle of second-axis scales verified
+Orthogonality transfer checked on 24696 ordered pairs of distinct directions
+Nonidentity roots have orbit sizes 6 and 42 under inversion and fourth powers
+Signed basis construction and independent moves checked through 3 slots
+All 56 ordered pairs of basis directions admit separation by a conjugate

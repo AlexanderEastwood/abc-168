@@ -48,6 +48,8 @@ A [second-moment calculation](metric/arrows.md) gives a signed area detectable a
 
 [Overlapping controls](metric/overlap.md) have a sharp minimum determined by the available membership patterns. Even the complete table of pair counts can be compatible with both extremes at five controls.
 
+[Pure quantum record labels](metric/qray.md) need exactly $8^n$ dimensions for $n$ independent slots, with orthogonality forced at equality. [Overlapping controls](metric/qproj.md) admit a smaller quantum encoding. The proof gives an exact dimension formula and a projection attaining it.
+
 ## Does gravity emerge?
 
 [Allowing rotation of the detector relative to the spatial axes](metric/noncommuting.md) gives a ten-variable Hessian test for extra exact solutions. It detects every nonzero analytic correction built from the two stated commutator invariants, including examples invisible to diagonal histories and formal perturbations.

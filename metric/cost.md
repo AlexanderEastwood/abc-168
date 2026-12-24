@@ -34,6 +34,8 @@ Let $Y$ be the optimal one-record tensor. At the minimum, the $n$-record target 
 
 Then some product has weighted wire length at least $9n/2-o(n)$ for the unit equilateral layout. The exact minimum above is over target values. The statement about implementations is an asymptotic lower bound. It does not by itself supply a network attaining that bound.
 
+The lower bound still holds if the chosen summaries have more than the minimum number of values. Undo the permutations on all three sites. Write $`N\ge d=8^n`$ for the resulting diagonal size, allowing both $N$ and the summary to vary with $n$. Assume the same hypotheses, with relative error measured against $`\sqrt N`$, the norm of this larger target. Keep the same uniformly random $d$-element subset of labels at all three sites. Every error entry survives with probability at most $d/N$ since at least its first index must be kept. Therefore some subset has projected squared error at most $`(d/N)\|L_n\|_F^2`$, giving relative error at most $`\|L_n\|_F/\sqrt N`$ for the projected target. Projection and relabeling preserve both grids and only compose the local maps. The new diagonal is exactly the required tensor power, so the bound applies to the original wires.
+
 ## 3. Reaching the rate with three wires
 
 There is a matching upper bound. Thus **$9/2$ is the optimal limiting weighted wire length per independent record** for this target and approximation model. This is an application of [an existing diagonal extraction](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L888-L907). Here are the integer choices and the construction.

@@ -1,0 +1,7 @@
+C is real skew-symmetric with square -7I and zero diagonal
+Signed direction permutations act on C with signs +1, -1, -1
+Overlap matrix forces all three types, with four of eight sign sectors retained
+All 512 projections have squared norm 1/2 and span dimension 256
+All 6 requests preserve the projector, checked on every ordered label pair
+Each label overlaps 343 other labels, with squared inner product 1/343
+Support sizes and character counts verified on 2217 selection/support pairs

@@ -129,4 +129,6 @@ Suppose the outer products of $s>0$ distinct nonzero binary columns sum to zero.
 
 Thus seven is the shortest possible cancellation without repeated types, and those seven columns are exactly the nonzero elements of a three-dimensional subspace. Here seven comes from binary parity. This count gives no argument for choosing modulus seven for the triangle records.
 
+The [pure quantum label problem](qproj.md) uses the same controls but allows nonorthogonal rays as labels.
+
 Run **python3 -I -B metric/check_overlap.py** for [finite checks](check_overlap.py) and [output](overlap_results.txt). They cover the localized shear identities, binary differences, the exact minima for the two five-control schedules and their generalizations. The all-size formula uses the proof above.
