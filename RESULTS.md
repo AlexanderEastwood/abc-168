@@ -80,6 +80,8 @@ On the primitive square at the central coupling [one boost minimizes every power
 
 The [leading precision constant](metric/condition.md) resolves tied powers. [Varying the couplings](metric/coupling.md) can switch the best design when a third mode is added. The [covering degree](metric/degree.md) also matters. Eight sheets first allow powers one and two together.
 
+[A shared node](metric/barrier.md) forces a finite end in at least one direction with arbitrary signed, even infinite, Pell mixtures on the full chart. Independent fair signs on an infinite tail give two finite ends almost surely. [One adjustment of the launch angle](metric/stability.md) preserves a singular fall under small profile changes near finite mixtures with all slopes negative. Missing the angle gives a power law for the tidal trace at departure.
+
 [Two tidal limits](metric/stretch.md) give the mean and second moment of a distribution on the allowed modes when they share a node with all slopes negative. Its variance detects mixtures. A neighboring launch has a growing infinitesimal separation with an explicit exponent in the fixed model.
 
 [Two normal launches at opposite nodes](metric/escape.md) give finite and infinite lifetimes in the same sinusoidal wave. Almost every finite mixture admits both incomplete null and timelike geodesics. The proof uses the full polynomial continuation of the spacetime.

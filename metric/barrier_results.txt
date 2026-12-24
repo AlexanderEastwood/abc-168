@@ -1,0 +1,3 @@
+Pell ratio persists, diagonal > 0.38, larger tail < 0.06, gap > 0.1
+Signed constraint and monotonicity identities: 108 algebraic jets
+Two-mode example and four later rungs cross both thresholds

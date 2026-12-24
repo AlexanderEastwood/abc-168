@@ -1,0 +1,7 @@
+Cover jets, constraint derivative and Ricci checks: 1024
+Fixed point linearization columns: 60
+q=3: 11628/10000 < p < 11629/10000
+q=17: 32948/10000 < p < 32949/10000
+q=99: 85224/10000 < p < 85225/10000
+q=577: 212186/10000 < p < 212187/10000
+q=3363: 519066/10000 < p < 519067/10000

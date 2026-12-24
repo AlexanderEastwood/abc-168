@@ -95,6 +95,8 @@ See [the geometry guide](RESULTS.md#can-a-changing-geometry-lift-the-curvature-r
 
 A wave at label 17 and a mixture of labels 3 and 99 can give the same leading divergence in the tidal trace. With negative slopes at a common zero, [one more tidal component](metric/stretch.md) distinguishes every pure wave from every mixture in this class. Both readings are ideal limits.
 
+**Can the other modes cancel the danger?** If all waves share a zero, [the clock launched there has a finite past or future](metric/barrier.md) in every nonzero global Pell wave, even with infinitely many modes. Arbitrarily many derivatives at launch can agree while future lifetimes differ. Near a finite mixture with all slopes negative, [adjusting one launch angle](metric/stability.md) keeps the singular fall even when the shared zero disappears.
+
 ### What could a falling clock learn?
 
 In the [clock experiment](metric/crossings.md) the observer measures three numbers describing spacetime curvature. The graph follows two different models at the same curvature levels. Each white circle marks a time when all three numbers match. The orange point marks a place where one extra reading would expose the difference.

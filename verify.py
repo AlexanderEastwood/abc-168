@@ -117,6 +117,8 @@ CASES = (
     ('metric/check_orbit49.py', 'orbit49_results.txt'),
     ('metric/check_escape.py', 'escape_results.txt'),
     ('metric/check_stretch.py', 'stretch_results.txt'),
+    ('metric/check_stability.py', 'stability_results.txt'),
+    ('metric/check_barrier.py', 'barrier_results.txt'),
     ('metric/check_device.py', 'device_results.txt'),
     ('metric/check_pair.py', 'pair_results.txt'),
     ('metric/check_joint_budget.py', 'joint_budget_results.txt'),

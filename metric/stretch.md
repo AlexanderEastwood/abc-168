@@ -99,6 +99,6 @@ $$
  \lim_{\tau\uparrow\tau_*}\frac{\log y}{-\log\Delta}
    =\frac{\sqrt{1+4J}-1}{2}.}
 $$
-This is a claim about the derivative of the flow along one launch. The fate of an observer displaced by a finite angle requires separate analysis.
+This is a claim about the derivative of the flow along one launch. [Finite changes of launch angle](stability.md) have a related power law up to departure from the orbit neighborhood.
 
 Run `python3 -I -B metric/check_stretch.py` for [rational checks](check_stretch.py) and [results](stretch_results.txt).
