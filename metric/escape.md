@@ -15,6 +15,8 @@ Assume a common period $L$ in $Y$. The angular lattice may be skew with a transl
 
 Here we use the prescribed full chart, which contains closed timelike curves on the compact quotient. The result concerns a specified global continuation of the polynomial profiles. It gives no obstruction to using a small neighborhood as a local solution. It assumes the gravitational field equations of this model.
 
+See [the causal structure of the cover](causal.md) and [a limit on globally hyperbolic regions](diamond.md).
+
 For arbitrary signs and infinite lists see [when at least one end must be finite](barrier.md). For small perturbations that remove a shared zero see [retuning the launch](stability.md).
 
 The [infinite series argument](global_wave.md) removes the finite cutoff under the regularity assumption on the zero level of $V$. The [lifetime calculation](lifetime.md) gives strong and weak wave limits.

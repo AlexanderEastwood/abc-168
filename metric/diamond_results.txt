@@ -1,0 +1,2 @@
+Timelike deformation, convex remainder, weighted identity: 512 rational jets
+One-tenth bound holds even with 8 terms in the log series
