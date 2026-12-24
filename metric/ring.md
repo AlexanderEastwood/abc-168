@@ -2,7 +2,7 @@
 
 Launch equally spaced copies of the [tidal experiment](tidal.md) around one angular circle of the [fixed wave model](pell.md#2-one-fixed-model-with-unbounded-orders). Keep only the two **averaged** readings at each exact proper time. In a ring of seven, the linear response loses two of every three possible modes.
 
-**The complete nonlinear mean history nevertheless determines every amplitude and phase, up to a common cyclic shift of the seven stations.** This holds even when many modes are present simultaneously. The distinction can be extremely delicate. A change of phase in the lowest mode alone can leave the mean unchanged through order 18 of proper time, first appearing at order 19.
+**The complete nonlinear mean history nevertheless determines every amplitude and phase, up to a common cyclic shift of the seven stations.** This holds even when many modes are present simultaneously. The distinction can be extremely delicate. When only the lowest mode is present, changing its phase can leave the mean unchanged through order 18 of proper time, first appearing at order 19. When the second mode is present too, a cross term can reveal a change at order 18. The [finite multimode error bound](mean_noise.md) quantifies this sensitivity.
 
 ## 1. The array and its linear blind spots
 
@@ -66,7 +66,7 @@ All three terms have the sign of $l$. Thus both real and imaginary parts can be 
 
 ## 4. A pure harmonic cannot lose its phase forever
 
-For a pure real mode on any odd ring let $d=L/\gcd(L,m)$. Assume first $d>1$. The first possible phase-dependent term of the mean has weight $dq$. It is nonzero as a map of the phase, and in fact determines $z^d$. We prove the needed nonvanishing for arbitrary degree.
+For a pure real mode on any odd ring let $d=L/\gcd(L,m)$. Assume first $d>1$ and a nonzero amplitude. The first possible phase-dependent term of the mean has weight $dq$. It is nonzero as a map of the phase, and in fact determines $z^d$. We prove the needed nonvanishing for arbitrary degree.
 
 To compute the pure $z^d$ coefficient, set the conjugate input formally to zero, use $\mu=0$, and put $z=i a$ for a formal parameter $a$. Use the complex orthonormal angular basis $r=(q,ik)$, $Jr=(-ik,q)$, with coordinates $\xi,\chi$. This is an algebraic change of basis preserving the bilinear metric, used only for Taylor coefficients. Then $c=i a u^{q-1}e^\xi$ and $A=c\,Jr$. The $\chi$ coordinate is cyclic, hence $\dot\chi=-wc$. Put $p=\dot\xi$, $h=wv$, $U=-iwc$. The [geodesic equations](phase.md#2-the-geodesic-and-the-proper-time-powers) reduce to
 $$

@@ -112,6 +112,7 @@ CASES = (
     ('metric/check_select.py', 'select_results.txt'),
     ('metric/check_fleet.py', 'fleet_results.txt'),
     ('metric/check_ring.py', 'ring_results.txt'),
+    ('metric/check_mean_noise.py', 'mean_noise_results.txt'),
     ('metric/check_pair.py', 'pair_results.txt'),
     ('metric/check_joint_budget.py', 'joint_budget_results.txt'),
     ('metric/check_timing.py', 'timing_results.txt'),

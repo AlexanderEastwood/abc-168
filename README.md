@@ -40,21 +40,17 @@ A useful next test would be an independently specified physical system with the 
 
 ### Where the same matrix appears in a wave equation
 
-For one [specific choice of boundary conditions and couplings](metric/pell.md), the ways a gravitational wave can hide near a torus are indexed by an integer recurrence. [The middle triangle move uses exactly that recurrence](metric/ladder.md). At the third step the wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. Two encodings using the three moves each visit 21 of the 168 labels. This leaves the physical choice of model parameters open.
+In [one fixed model of waves near a torus](metric/pell.md), the allowed powers and frequencies follow [the recurrence in the middle triangle move](metric/ladder.md). The third wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. The model assumes Einstein gravity and specific couplings.
 
-On the primitive square torus at a fixed coupling, the same boost [minimizes every allowed power from the second onward](metric/order.md) among all boost lengths and directions. The equations leave open why nature would favor early powers. There are [seven possible forward words](metric/words.md) advancing its modes. Eight minimal encodings visit 21 records each, but overlap leaves only **105 distinct records**. [Full coverage takes nine encodings, and uniform sampling takes twenty](metric/uniform.md) under the stated rules.
+| Question | What the calculations show |
+|---|---|
+| Does the recurrence give 168 states? | [Eight minimal encodings](metric/words.md) visit 21 positions each. Overlap leaves **105 distinct records**. [Covering all 168 takes nine encodings](metric/orbits.md). [Uniform sampling takes twenty](metric/uniform.md). |
+| Can a falling observer tell the waves apart? | [One exact tidal history](metric/phase.md) recovers the wave up to reflection. With two measured components, [one sample per mode](metric/tidal.md) suffices for a fixed finite list of the first modes. |
+| Which geometry makes the signal easiest to read? | In the [short-fall comparison](metric/select.md) on a fixed square at a fixed coupling, the middle recurrence wins with at least two unknown modes. [Varying the coupling](metric/coupling.md), [the cover](metric/degree.md) or [the launch advantage](metric/fleet.md) can reverse the ranking. |
+| What if seven observers share only the average? | Two thirds of modes disappear from the linear response. [The nonlinear average](metric/ring.md) recovers the wave up to a cyclic shift. The answer is [very sensitive to readout errors](metric/mean_noise.md). |
+| Can the wave tell time? | The [shape of a two-component record](metric/selftime.md) usually reveals the missing timestamps. [Two launches a seventh of a turn apart](metric/pair.md) optimally guard against a straight-line ambiguity for the first two modes. They can miss the third. |
 
-[Three powers can identify an entire sequence](metric/spectrum.md) over a range of couplings. Any model in this family sharing infinitely many powers with the middle recurrence [takes every $e$th entry for some fixed integer $e$](metric/sparse.md). Even then the spatial labels can differ.
-
-**Can anyone actually see those waves?** In this model [one falling observer can recover the entire wave up to reflection](metric/phase.md) by measuring how neighboring test bodies accelerate relative to one another. With a second protocol, [two curvature components at three carefully chosen times](metric/flight.md) suffice if only the first three modes are allowed. High modes demand extreme precision.
-
-**A reason to prefer that recurrence.** Suppose a detector has a short time to recover at least two unknown wave amplitudes. On the fixed square model, [the boost giving the middle recurrence best protects against bounded measurement errors](metric/select.md). One reading per mode can beat continuous observation in every competing boost. This comparison assumes exact timing and a common amplitude scale.
-
-With [two tidal readings per sample](metric/tidal.md), a single falling observer in that geometry can even outperform [an entire array in a competing geometry](metric/fleet.md) on sufficiently short falls. The comparison concerns pointwise bounded errors. Giving the array enough initial motion can reverse it. [Changing the couplings](metric/coupling.md) or [allowing a larger cover](metric/degree.md) can also change the best geometry.
-
-**What if seven observers share only the average?** [A seven-station ring](metric/ring.md) loses two out of every three modes in the linear response. Its exact nonlinear average still identifies the wave up to cyclic relabeling. For the lowest mode alone, phase first appears at order 19.
-
-**Can the wave tell time?** In the [two-component experiment](metric/selftime.md), the shape of the curve usually reveals the missing timestamps. [Two launches a seventh of a turn apart](metric/pair.md) give optimal protection against the straight-line ambiguity for the first two modes. That placement can miss the third.
+For the seven-station average, **halving the worst-case error scale can cost a factor of 128 in precision**. This seventh-root law applies to the charged modes in a fixed finite list, below saturation and at fixed short duration. The [derivation](metric/mean_noise.md) gives the time dependence as well.
 
 ## What if the detector moves too?
 

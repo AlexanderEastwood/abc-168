@@ -1,0 +1,14 @@
+stations 3 cutoff 1 sufficient samples 2 charged exponent 7 neutral exponent None
+stations 3 cutoff 2 sufficient samples 3 charged exponent 7 neutral exponent 15
+stations 3 cutoff 3 sufficient samples 8 charged exponent 295 neutral exponent 15
+stations 3 cutoff 10 sufficient samples 55 charged exponent 11642695 neutral exponent 22619535
+stations 5 cutoff 1 sufficient samples 2 charged exponent 13 neutral exponent None
+stations 5 cutoff 2 sufficient samples 9 charged exponent 83 neutral exponent None
+stations 5 cutoff 3 sufficient samples 10 charged exponent 83 neutral exponent 97
+stations 5 cutoff 10 sufficient samples 493 charged exponent 113097683 neutral exponent 3880897
+stations 7 cutoff 1 sufficient samples 2 charged exponent 19 neutral exponent None
+stations 7 cutoff 2 sufficient samples 11 charged exponent 117 neutral exponent None
+stations 7 cutoff 3 sufficient samples 12 charged exponent 117 neutral exponent 97
+stations 7 cutoff 10 sufficient samples 1745 charged exponent 158336757 neutral exponent 3880897
+PASS genuine seventh-degree weight collision at 3465
+PASS 11 distinct nonzero Vandermonde nodes

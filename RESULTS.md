@@ -84,6 +84,8 @@ The [leading precision constant](metric/condition.md) resolves tied powers. [Var
 
 The [joint limit for covering degree and duration](metric/joint_budget.md) quantifies the cost of larger tori. The [clock error bounds](metric/timing.md) include unknown drift. In the exact experiment the wave itself can reveal [proper time](metric/selftime.md), [alignment and common gain](metric/unaligned.md). A [two-launch placement theorem](metric/pair.md) explains when a seventh of a turn works.
 
+[Finite multimode recovery](metric/mean_noise.md) has sharp worst-case error exponents for three, five and seven stations. The proof allows higher-order products of different modes to enter the same coefficient.
+
 ### Reading curvature on a falling clock
 
 **Moving sideways makes two arriving waves distinguishable.** With a fixed calibration, one observer can recover [the incoming shear profile](metric/pulse.md). A sideways component of velocity allows [two waves arriving together](metric/both.md) to be separated on a short interval, with both polarizations. With a bound on the first derivative of the shear, the best worst-case error scales as the square root of the measurement error. At rest, exchanging the sides can give identical measurements.

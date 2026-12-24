@@ -23,7 +23,7 @@ $$
  \mathcal E_j\asymp \min\left(m_j^*,\
  \frac{\varepsilon+\min(T\delta,T^2\eta/j)}{q_j h(T)^j}\right).}
 $$
-The constants and the smallness threshold depend only on $M,\rho$. The upper bounds hold simultaneously, using three nominal times per included power. The lower bounds hold with the entire nominal history available.
+The constants and the smallness threshold depend only on $M,\rho$. With nonzero timing uncertainty the upper bounds hold simultaneously, using three nominal times per included power. With exact timestamps the [original schedule](flight.md) uses one time per included power. Exact recovery of infinitely many unknowns carries no finite-sample guarantee here. The lower bounds hold with the entire nominal history available.
 
 **If both endpoints are calibrated**, also impose $\phi(T)=T$. Every rate for $j\ge16$ stays the same. At $j=2$ replace the timing term $\min(T\delta,T^2\eta/2)$ by its minimum with $T^{16}$, or by zero if only the first power is allowed. Use one extra sample at $T$.
 
