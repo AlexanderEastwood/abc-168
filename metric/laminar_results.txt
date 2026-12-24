@@ -1,0 +1,2 @@
+Four-site graph and sender-price checks: 9728
+Exact non-diagonal effect comparisons: 486

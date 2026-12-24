@@ -1,0 +1,6 @@
+Six stations, trees: 14 group tests passed: 64
+Weighted budget 2, minimum 3, pair penalty 0.
+Complete graph weighted minimum 15, allowance 14.
+Nested systems: 3127 graph-price instances: 3078
+Instances with a tree avoiding price-four edges: 2560
+Exact frozen comparisons on seven entangled pairs: 8

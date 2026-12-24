@@ -68,6 +68,10 @@ A [second-moment calculation](metric/arrows.md) gives a signed area detectable a
 
 [Correction deadlines on trees](metric/deadline.md) give an exact success and accuracy tradeoff and the communication cost on a line. [The causal reach of a pair](metric/cones.md) fixes the first time of certainty on any connected network in this model. Every two stations can have overlapping pasts while the whole network still falls short.
 
+[When the label comes from an unknown input](metric/encoding.md) gives the exact tradeoff between acceptance and channel quality on a tree. It also gives an interference test, including the case of imperfect basis readings. [Timing triangular returns](metric/optical.md) connects the semiperimeter formula to stationary optical geometry. A third-order timing effect reveals an unsigned rotation field. The clock rates matter for recovering tidal forces.
+
+[Separate minima for all sender groups can miss a conflict](metric/simultaneous.md). Six sites suffice. For perfect deterministic preparation, [fractional spanning trees characterize the achievable rates](metric/excess.md) with simultaneous sender and link limits. The [underlying proof](metric/laminar.md) uses operator-valued Schatten norms. It does not establish exact finite rounding under all simultaneous caps.
+
 [Noisy pair tests](metric/noisemesh.md) quantify what a finite mesh still certifies if each reading can err by $`\epsilon`$. A fixed set of nearby comparisons gives an upper bound of order $`O(n^{-1/2}+\sqrt{\epsilon})`$ with $n$ queries. The constants are conservative.
 
 ## Does gravity emerge?

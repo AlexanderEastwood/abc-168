@@ -120,11 +120,17 @@ A [quantum preparation test](metric/filter.md) asks how often those algebraic ma
 
 **The same six links can give very different deadlines.** Give seven stations independent entangled pairs on their links and let messages move one link per tick. After one tick, a star can [share the eight-way superposition with certainty](metric/deadline.md). In a line the best chance of getting that state, even if an observer can choose runs later, is one in eight. The line needs three ticks for certainty. Try both layouts in the explorer under **How long do corrections take?** The test assumes a signal speed.
 
+**A detector can keep every label and lose every fringe.** Inject an unknown eight-level input at the left end of the line. Keep one run in eight and require perfect records whenever the input is a single label. After one tick, no joint interference can survive in the accepted output registers. After two, [perfect joint interference is possible](metric/encoding.md#4-what-survives-if-every-basis-record-must-be-right) at that same rate. Try **Can perfect records lose interference?** in the explorer.
+
 ### Can sharing costs reveal the shape of a detector?
 
 Imagine turning three sensors together and measuring the cost of sharing one bit. In the [calibrated spectral model](metric/flat.md), average the cost over all orientations. If it reaches half the triangle’s straight-line perimeter in calibrated units, [one triangle fixes the cost between every pair of settings](metric/costsphere.md#what-a-single-rotating-triangle-can-certify-without-pair-symmetry). The settings then bound a flat five-dimensional ball in the space of information costs. A lower reading can stay constant while individual distances change. The result describes the detector. It leaves the dynamics of spacetime open.
 
 **What could a finite test miss?** After 100 perfectly matching three-sensor readings, a [hidden deformation](metric/sharp.md#1-an-error-that-a-finite-experiment-can-miss) can still change a distance by 0.025 in unit calibration, even if each test was chosen in response to earlier results. The [forward-move construction](metric/orbitcost.md) approximates the rotation average while returning all 168 records to their starting values. The guaranteed word lengths are very large. With freely chosen settings, a [matching upper bound](metric/mesh.md) shows that halving the worst undetected error takes roughly four times as many exact measurements in the scaling law. For [noisy measurements](metric/noisemesh.md), adding comparisons between nearby grid points gives an explicit error bound under a known calibration.
+
+### Can a round trip measure gravity?
+
+Send a pulse around three stations in both directions and average the elapsed times on the starting clock. Normalizing this average as a sharing cost connects it to the triangle formula above. In an assumed stationary spacetime, [dense, exact readings determine tidal forces](metric/optical.md#6-a-gravity-test-from-the-averages-alone) even after discarding which direction was faster. They can test a proposed vacuum Einstein equation. Any **finite** set of stations can give identical return times while the tidal forces at those very stations change arbitrarily. The experiment assumes free propagation and physical clocks. The arithmetic alone gives neither.
 
 ### Where the same matrix appears in a wave equation
 

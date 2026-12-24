@@ -1,0 +1,11 @@
+Graph, origin and deadline cases: 10550
+Rooted tree group price identities: 21104
+Subset-channel success, overlap and phase-mixture checks: 308
+Rational chord tests: 2255
+Mixtures with wrong-readout runs admitted: 1728
+Slow link to five-cycle: all remote pairs overlap, no common edge.
+Ring basis-perfect visibility bounds checked: 44
+Path deadline schedules: 1034
+Difference records in explicit channel simulations: 6223
+Seven sites, endpoint input, Q = 8. Exact success denominators: [512, 64, 8, 8, 8, 8, 1]
+Best unconditional overlap denominators: [64, 64, 8, 8, 8, 8, 1]

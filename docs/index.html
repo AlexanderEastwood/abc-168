@@ -361,6 +361,37 @@ footer .muted{font-weight:400}
 @media(max-width:760px){#deadline{margin-top:-1.55rem}#deadline .example{margin:.3rem 0}}
 @media(max-width:380px){#deadline .key{gap:.6rem;font-size:.72rem}#deadline .metric-grid span{font-size:.7rem}#deadline .metric-grid strong{font-size:1.57rem}}
 @media(forced-colors:active){#deadline-graph g[data-role]{stroke:CanvasText;fill:CanvasText}#deadline-graph circle{fill:Canvas;stroke:CanvasText}#deadline-graph text{fill:CanvasText}}
+
+#fringes{margin-top:0;border-top:0}
+#fringes .fractions{grid-template-columns:repeat(3,minmax(0,1fr))}
+#fringes .fringe-label{display:block;font-weight:600;font-size:.84rem;margin:.65rem 0 .35rem}
+#fringes .metric-grid{margin:1rem 0 .8rem;padding:.75rem 0}
+#fringes .metric-grid strong{font-size:clamp(1.82rem,3vw,2.25rem);line-height:1.16}
+#fringes .metric-grid span{font-size:.78rem}
+#fringes .metric-grid span:before{content:"";display:inline-block;vertical-align:middle;width:1.05rem;border-top:3px solid var(--teal);margin-right:.34rem}
+#fringes .metric-grid>div+div span:before{border-top:2px dashed #b3401c}
+#fringes .example{margin:1rem 0;border-left:3px solid var(--teal);padding:.28rem 0 .28rem .98rem}
+#fringes .example b{font:400 1.33rem var(--serif);color:var(--deep)}
+#fringes .example p{font-size:.84rem;line-height:1.5}
+#fringes .comm-note{text-wrap:pretty}
+#fringes .fringe-header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.14rem .6rem;font-weight:600;font-size:.82rem;align-items:center}
+#fringes .fringe-header b{font:600 .84rem var(--mono);color:var(--deep)}
+#fringes .fringe-readout{font:500 .73rem var(--mono);color:var(--muted)}
+#fringes .fringe-plot{height:clamp(96px,9.5vw,135px);position:relative;margin:.95rem 9px 1rem 2.9rem}
+#fringes .fringe-plot svg{width:100%;height:100%;overflow:visible}
+#fringes .fringe-plot span{position:absolute;right:calc(100% + .48rem);transform:translateY(-50%);top:0;font:.68rem var(--mono);color:var(--muted)}
+#fringes .fringe-plot span:nth-child(2){top:50%}
+#fringes .fringe-plot span:nth-child(3){top:100%}
+#fringe-mark{position:absolute;width:13px;height:13px;transform:translate(-50%,-50%);border-radius:50%;box-shadow:0 0 0 1px var(--teal);background:var(--deep);border:2px solid #fff}
+#fringe-phase{accent-color:var(--teal);margin:0 0 0 calc(2.9rem - 9px);width:calc(100% - 2.9rem + 9px);height:28px;display:block;cursor:pointer;padding:0}
+#fringe-phase:focus-visible{outline:3px solid var(--orange);outline-offset:1px}
+#fringes .phase-ticks{display:grid;grid-template-columns:repeat(3,1fr);margin-left:calc(2.9rem - 9px);font:.7rem var(--mono);color:var(--muted)}
+#fringes .phase-ticks span:nth-child(2){text-align:center}
+#fringes .phase-ticks span:last-child{text-align:right}
+#fringe-reason{margin-top:.8rem;padding-top:.7rem;border-top:1px solid var(--line);min-height:5.4em}
+@media(max-width:760px){#fringes{margin-top:-1.55rem}#fringes .example{margin:.3rem 0}}
+@media(max-width:430px){#fringes .metric-grid span{font-size:.72rem}#fringes .metric-grid span:before{width:.68rem;margin-right:.23rem}#fringes .fringe-header{font-size:.75rem}}
+@media(forced-colors:active){#fringe-mark{background:Highlight;border-color:Canvas}#fringe-curve,#fringe-flat{stroke:CanvasText}}
 </style>
 </head>
 <body>
@@ -675,6 +706,59 @@ footer .muted{font-weight:400}
             </div>
             <p class="comm-note" id="deadline-explain">One tick lets a single pair reach at most four stations. Two pairs can cover all seven.</p>
           </div>
+        </div>
+      </div>
+    </details>
+    <details id="fringes" class="comm">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M2 17H36" stroke="#b3401c" stroke-dasharray="3 4"/>
+          <path d="M2 17C7 0 14 0 19 17S31 34 36 17"/>
+        </svg>
+        <span>Can perfect records lose interference?</span>
+        <small>Compare the fringes</small>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>An unknown quantum input arrives at the left end of a line of seven stations. First test each of eight possible labels on its own. On every trial we keep, <strong>all seven stations must report the right label.</strong></p>
+          <p>Now send an equal superposition of two labels. Vary the phase of a joint measurement on the seven outputs. A wave in the detection chance on kept trials reveals interference. <strong>One station alone sees no interference.</strong></p>
+          <div class="example">
+            <b>What can one more tick buy?</b>
+            <p>Keep one trial in eight and switch from one tick to two. The records stay perfect while joint visibility can jump from zero to one. The graph shows the best contrast we can guarantee for every pair of labels.</p>
+          </div>
+          <p class="comm-note">Each link starts with an independent entangled pair. Messages travel one link per tick. An observer selects trials after the outputs freeze. The chance of keeping a trial is the same for every input.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/encoding.md#4-what-survives-if-every-basis-record-must-be-right">Visibility proof ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/check_encoding.py">Check the numbers ↗</a></div>
+        </div>
+        <div class="instrument comm-demo">
+          <div class="switch" role="group" aria-label="Time before the seven outputs freeze">
+            <button type="button" data-time="1" aria-pressed="true" class="is-active">One tick</button>
+            <button type="button" data-time="2" aria-pressed="false">Two ticks</button>
+          </div>
+          <span class="fringe-label" id="fringe-kept">Trials kept</span>
+          <div class="switch fractions" role="group" aria-labelledby="fringe-kept">
+            <button type="button" data-keep="8" aria-pressed="false">1 in 8</button>
+            <button type="button" data-keep="32" aria-pressed="true" class="is-active">1 in 32</button>
+            <button type="button" data-keep="64" aria-pressed="false">1 in 64</button>
+          </div>
+          <div role="status" aria-atomic="true" class="metric-grid">
+            <div><span>Joint visibility</span><strong id="fringe-v">3/7</strong></div>
+            <div><span>One station</span><strong>0</strong></div>
+          </div>
+          <div class="fringe-header"><span>Joint detection chance</span><b id="fringe-chance">28.6%</b></div>
+          <div class="fringe-plot">
+            <span aria-hidden="true">100%</span><span aria-hidden="true">50%</span><span aria-hidden="true">0%</span>
+            <svg id="fringe-chart" viewBox="0 0 360 100" preserveAspectRatio="none" role="img" aria-label="Joint detection probability and the single-station comparison">
+              <path d="M0 0H360M0 100H360M0 0V100M90 0V100M180 0V100M270 0V100M360 0V100" fill="none" stroke="#cfdbd5" vector-effect="non-scaling-stroke"/>
+              <path id="fringe-area" fill="#e7f2ec"/>
+              <path id="fringe-curve" fill="none" stroke="#08796e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+              <path id="fringe-flat" d="M0 50H360" fill="none" stroke="#b3401c" stroke-width="2" stroke-dasharray="6 5" vector-effect="non-scaling-stroke"/>
+            </svg>
+            <i id="fringe-mark" aria-hidden="true"></i>
+          </div>
+          <div class="fringe-header"><label for="fringe-phase">Measurement phase</label><span class="fringe-readout" id="fringe-degrees">180°</span></div>
+          <input type="range" min="0" max="360" step="1" value="180" id="fringe-phase">
+          <div class="phase-ticks" aria-hidden="true"><span>0°</span><span>180°</span><span>360°</span></div>
+          <p class="comm-note" id="fringe-reason" aria-live="polite">An optimal strategy picks four labels at random. If one label is included, three of the seven others fit too. That gives a visibility of 3/7.</p>
         </div>
       </div>
     </details>
@@ -1179,7 +1263,7 @@ footer .muted{font-weight:400}
   for(const button of choices)button.addEventListener('click',()=>choose(Number(button.dataset.records)));
   choose(10);
   function reveal() {
-    if(location.hash==='#messages' || location.hash==='#deadline')byId(location.hash.slice(1)).open=true;
+    if(location.hash==='#messages' || location.hash==='#deadline' || location.hash==='#fringes')byId(location.hash.slice(1)).open=true;
   }
   window.addEventListener('hashchange',reveal);
   reveal();
@@ -1264,6 +1348,60 @@ footer .muted{font-weight:400}
     else tick=Number(button.dataset.tick);
     draw();
   });
+  draw();
+})();
+
+(() => {
+  'use strict';
+  const get=id=>document.getElementById(id);
+  const controls=[...document.querySelectorAll('#fringes button')];
+  const phase=get('fringe-phase');
+  let ticks=1, denominator=32, visibility=3/7;
+  const percent=p=>Number((100*p).toFixed(1))+'%';
+  const chance=degrees=>(1+visibility*Math.cos(Math.PI*degrees/180))/2;
+  function read() {
+    const degrees=Number(phase.value), p=chance(degrees);
+    get('fringe-chance').textContent=percent(p);
+    get('fringe-degrees').textContent=degrees+'°';
+    get('fringe-mark').style.left=degrees/3.6+'%';
+    get('fringe-mark').style.top=(1-p)*100+'%';
+    phase.setAttribute('aria-valuetext',degrees+' degrees, joint detection chance '+percent(p));
+  }
+  function draw() {
+    for(const b of controls) {
+      const on=b.dataset.time===String(ticks) || b.dataset.keep===String(denominator);
+      b.setAttribute('aria-pressed',String(on));
+      b.classList.toggle('is-active',on);
+    }
+    // At tick one, two further pairs cover the remote stations.
+    // The accepted subset has r labels, p=1/(8r), visibility=(r-1)/7.
+    // One pair suffices at tick two. Thinning preserves unit visibility.
+    const r=ticks===1 ? denominator/8 : 8;
+    visibility=(r-1)/7;
+    get('fringe-v').textContent=r===8?'1':r===1?'0':(r-1)+'/7';
+    get('fringe-reason').textContent=ticks===2
+      ? 'One pair can now reach all four stations beyond the input’s range. Full contrast is possible even at one trial in eight.'
+      : r===1
+      ? 'The input can reach only two stations. No pair can reach the other five in time. Keeping one trial in eight forces a flat line.'
+      : r===4
+      ? 'An optimal strategy picks four labels at random. If one label is included, three of the seven others fit too. That gives a visibility of 3/7.'
+      : 'Two more pairs can cover the five distant stations. Both their labels must match the input. Keeping one trial in 64 allows full contrast.';
+    const points=Array.from({length:361},(_,i)=>i+' '+(100*(1-chance(i))).toFixed(4));
+    const curve='M'+points.join('L');
+    get('fringe-curve').setAttribute('d',curve);
+    get('fringe-area').setAttribute('d',curve+'L360 50H0Z');
+    get('fringe-chart').setAttribute('aria-label',
+      (visibility ? 'Joint probability falls from '+percent(chance(0))+' to '+percent(chance(180))+
+       ' at 180 degrees and returns to '+percent(chance(360))+'.' : 'Joint probability is flat at 50%.')+
+      ' A single station stays at 50% for every phase.');
+    read();
+  }
+  for(const b of controls)b.addEventListener('click',()=>{
+    if(b.dataset.time)ticks=Number(b.dataset.time);
+    else denominator=Number(b.dataset.keep);
+    draw();
+  });
+  phase.addEventListener('input',read);
   draw();
 })();
 </script>

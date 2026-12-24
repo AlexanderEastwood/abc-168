@@ -1,0 +1,7 @@
+Exact reconstructions from clock-weighted triple tables: 6300
+343 three-dimensional fields, distinct unsigned tensors: 172
+Short circular arcs: oriented return difference = twice field times area
+24 (r-S) / r^3 at r = 1/80: 2.25003, limit 2.25
+Variable field at r = 1/100: 1.0100, limit 1 (numerical)
+64 exact stationary tidal matrices, gauge changes and prescribed Hessians
+Rotating flat coordinates: tidal cancellation at three angular velocities

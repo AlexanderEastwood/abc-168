@@ -18,7 +18,7 @@ Make $`u_e`$ copies of each edge. A protocol exists exactly when there are $b$ e
 
 Here $`r_0`$ is the largest number of copies one can split into $b$ forests using just edges within $U$. For $`r_1`$ one may use all edges except those within $D$. The minimum is over the disjoint spanning trees above. Compute the ranks separately. The same formula prices both expected cost and worst-case cost.
 
-This is a statement for **one chosen group at a time**. Separate upper bounds on every sender pose a different problem. For cycles see the [exact test](retained.md#3-a-complete-test-for-one-cycle).
+This is a statement for **one chosen group at a time**. Separate upper bounds on every sender pose a [different problem](simultaneous.md). For cycles see the [exact test](retained.md#3-a-complete-test-for-one-cycle).
 
 ## 2. Two nested partitions give a quantum lower bound
 
@@ -106,7 +106,7 @@ Substitution in section 2 proves equality with the tree protocol. The same proof
 
 Take two triangles $ABC$ and $CDE$ meeting only at $C$. Give each of their links capacity $b$. Charge messages from $A,B,C$. Use inner block $DE$ and outer blocks $A,B,CDE$. Then $W=0$, so at least $2b$ charged bits are required. The tree $AC,BC,CD,DE$ attains this. For $b=1$, outgoing caps $(0,0,1,1,1)$ meet the total budget and every [unweighted retained test](retained.md#1-keep-some-stations-and-count-the-messages-from-the-rest). Indeed a retained graph has at most two components, and a disconnected one omits $C$, whose one bit pays the deficit. Nevertheless the charged stations have only one bit between them.
 
-Now take $b=16$ and add one pair bit on each of $AD,AE,BD,BE$. All pairs are present. The same nested test gives $W=4$, hence a price of **28 charged bits**. To attain it use the old tree twelve times. On each of four other trees use a different added link in place of the edge from its $A$ or $B$ endpoint to $C$. Each substitution saves one charged bit. Even a complete graph can therefore pass all the unweighted tests while violating the required group price.
+Now take $b=16$, scale the outgoing caps to $(0,0,16,16,16)$ and add one pair bit on each of $AD,AE,BD,BE$. All pairs are present. The same nested test gives $W=4$, hence a price of **28 charged bits**. To attain it use the old tree twelve times. On each of four other trees use a different added link in place of the edge from its $A$ or $B$ endpoint to $C$. Each substitution saves one charged bit. Even a complete graph can therefore pass all the unweighted tests while violating the required group price.
 
 ### Even the single-partition mixed tests can miss a cost
 
@@ -114,7 +114,7 @@ Take $b=8$, $`u_{AB}=u_{AC}=u_{BC}=8`$, $`u_{CD}=16`$,
 $`u_{AD}=u_{BD}=1`$. Give $(A,B,C,D)$ outgoing budgets $(0,0,8,8)$.
 Every [single-partition mixed test](retained.md) holds with the budget vector
 itself. The checker enumerates 189 nontrivial half-integral choices including
-omissions. For deterministic preparation linearity on each cell then implies
+redundant descriptions of omissions. For deterministic preparation linearity on each cell then implies
 all intermediate choices. This complete graph has no leaves.
 
 Here the charged group is $`\{A,B,C\}`$, so $`U=\{D\}`$. Choose outer blocks $`\{A\},\{B\},\{C,D\}`$.

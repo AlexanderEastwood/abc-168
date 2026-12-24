@@ -1,0 +1,4 @@
+Complex local projectors, rational Schmidt amplitudes: 336
+Comparisons with a positive excess charge: 336
+Dressing choices: equal scaling and asymmetric reduction
+Mixed merger: one deficit, all three binary excess types, two surviving links
