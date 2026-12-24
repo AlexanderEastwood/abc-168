@@ -11,6 +11,8 @@ The [earliest two powers](early.md) are part of a stronger ordering. Keep the pr
 
 Here $a=p|\eta|^2$. The ordering concerns the powers available to a solution, regardless of which amplitudes it uses. It gives a conditional selection rule. A physical requirement to make many orders appear early would still need justification.
 
+The [short-fall comparison](select.md) gives one reason for the ordering to matter. It asks how accurately a detector can recover wave amplitudes in the presence of bounded errors.
+
 ## 1. A gap valid across the whole sequence
 
 Use the [mode notation](early.md#1-what-is-counted). If even one positive nonuniform mode exists, $a$ is rational and

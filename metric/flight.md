@@ -23,7 +23,7 @@ $$
  \boxed{\displaystyle
  \mathcal E_j(T,\varepsilon)\ \asymp\ \min\!\left(M\rho^{-j},\frac{\varepsilon}{(j+1)h(T)^j}\right).}
 $$
-Both constants are independent of the mode, duration, error level and cutoff. For fixed $j$, one may replace $h(T)$ by $T$ in the short-duration asymptotic. That substitution need not be uniform in $j$.
+Both constants and the short-time threshold depend at most on $M,\rho$ in these units. They are independent of the mode, duration, error level and cutoff. The guarantees concern deterministic estimators. For fixed $j$, one may replace $h(T)$ by $T$ in the short-duration asymptotic. That substitution need not be uniform in $j$.
 
 The lower bound holds even with a continuous record. For simultaneous upper bounds, sample at
 $$
@@ -33,7 +33,7 @@ for successive allowed powers $j$. The finite class needs exactly $N$ such two-c
 $$
  \frac{\log\log(1/\varepsilon)}{\log(3+2\sqrt2)}+O(1).
 $$
-The count assumes exact timing. The readings crowd together near $T$. This theorem gives no noise bound for the single-scalar experiment.
+In the count the additive constant can depend on $T,M,\rho$ and the chosen error factor, taken large enough for the upper guarantee. The count assumes exact timing. The readings crowd together near $T$. This theorem gives no noise bound for the single-scalar experiment.
 
 ## 2. What the moving frame measures
 

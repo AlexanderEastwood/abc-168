@@ -1,6 +1,6 @@
 # Nine encodings can visit all 168 readings. A uniform mixture needs twenty.
 
-The [hidden wave ladder](ladder.md) has a simple obstruction to an eight-way partition. Every long cycle spends a third of its time on two special directions, where a uniform reading spends only a quarter. This holds even after relaxing the [unimodular restrictions](words.md) and allowing every rational linear map taking the ladder to primitive triangles and intertwining one step with a fixed positive word in A, B and C.
+The [hidden wave ladder](ladder.md) has a simple obstruction to an eight-way partition. Every cycle with index coprime to seven spends a third of its time on two special directions, where a uniform reading spends only a quarter. This holds even after relaxing the [unimodular restrictions](words.md) and allowing every rational linear map taking the ladder to primitive triangles and intertwining one step with a fixed positive word in A, B and C.
 
 | Question for the 168 readings | Sharp answer |
 |---|---:|

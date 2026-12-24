@@ -109,6 +109,7 @@ CASES = (
     ('metric/check_orbits.py', 'orbits_results.txt'),
     ('metric/check_phase.py', 'phase_results.txt'),
     ('metric/check_order.py', 'order_results.txt'),
+    ('metric/check_select.py', 'select_results.txt'),
     ('metric/check_uniform.py', 'uniform_results.txt'),
     ('metric/check_early.py', 'early_results.txt'),
     ('metric/check_sparse.py', 'sparse_results.txt'),

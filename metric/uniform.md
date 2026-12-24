@@ -15,7 +15,7 @@ Allowing all [seven words](words.md) gives the same minimum as fixing one. Every
 | 7 | 343 | 1,176 | 9 | 32 |
 | 49 | 49 | 1,176 | 56 | 56 |
 
-Even the same number of readings can have different sampling costs. The assumption of uniform sampling along a cycle is essential. The theorem supplies no physical law requiring this distribution or a particular cost budget.
+Even the same number of readings can have different sampling costs. At fixed triple precision each extra direction digit costs $12\cdot7^{s-1}$ cycles. The assumption of uniform sampling along a cycle is essential. The [integer checks](check_uniform.py) reproduce the tables and finite certificates below. The theorem supplies no physical law requiring this distribution or a particular cost budget.
 
 ## 1. What uniformity forces after projection
 
@@ -27,7 +27,7 @@ A generic cycle has $k=\nu_7(\det(z,Wz))=0$. As in [the covering argument](orbit
 
 Now fix a nonaxis slope $\delta=Y/X\bmod 7$. Each projected generic cycle visits all higher direction lifts equally at each base pair it meets. Subtracting their contributions from uniform leaves a combined eigenline contribution constant across the direction lifts at each scale. All eigenline cycles at $\delta$ give equal total weight to each of the three scales, since each step multiplies $X$ modulo seven by 2 or 4. Thus the remainder is constant across all lifts and all scales at $\delta$.
 
-The key point is that **each individual word's eigenline contribution at this slope must also be constant**, even if several words share the slope.
+Sections 2 and 3 prove that **each individual word's eigenline contribution at this slope must also be constant**, even if several words share the slope.
 
 ## 2. Separating the words at the first direction digit
 
