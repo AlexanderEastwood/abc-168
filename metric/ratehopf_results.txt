@@ -1,0 +1,8 @@
+Forward distance counts: 1 3 9 27 81 243 729 2175 6327 16672 34711 40607 13244 419
+Degree 0 steps per factor of two: 213129600
+Degree 1 steps per factor of two: 275300695
+Degree 2 steps per factor of two: 87957537116
+Degree 3 steps per factor of two: 87957537116
+Degree 4 steps per factor of two: 87957537116
+Degree 5 steps per factor of two: 165213620399
+Degree 10 steps per factor of two: 1201286145714

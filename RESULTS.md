@@ -36,6 +36,10 @@ The distinction between internal geometry and spacetime is essential. The origin
 | [A Hopf four-sphere supplies an induced metric](metric/README.md) | Its metric is Einstein, but the embedding has zero physical first-order metric perturbations at fixed scale. Its positive signature gives no time direction. |
 | [Two hidden levels in a larger flat detector](extension/README.md) | Two suffice and are minimal with smooth joint covariance and paired determinant conservation. The 16-setting construction still misses generic Yang–Mills solutions when their first curvature derivatives are tested. |
 
+## From integer moves to detector rotations
+
+[Two outer children](metric/densehopf.md) define a rational rotation assignment with dense image even on words that fix every arithmetic record. The same word gives [asymptotically independent rotations](metric/independent.md) for any finite list of distinct parents. The [finite group and moment bounds](metric/ratehopf.md) include an exact forward diameter of 13. With equal probabilities, [the 25-step calculation](metric/walkmix.md) controls the conditional mean for the root assignment. The separate C++17 program regenerates its rounding certificate.
+
 ## Does gravity emerge?
 
 In the Ricci class, full target rotation symmetry on the Hopf four-sphere forces every nonzero analytic quadratic correction in the Einstein residual to allow a new linearized solution somewhere. [An algebraic proof](metric/riccihopf.md) covers up to six independent directions. [A test on expanding spheres](metric/blocks.md) removes the rank restriction. The statement concerns all local linearized solutions, including modes with no claim of stability.

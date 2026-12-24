@@ -20,6 +20,8 @@ starts at $(1,3)$ and intertwines the three updates with $(u,2u+v)$, $(v,u+2v)$,
 
 For background see [Quadratic forms and their Berggren trees](https://www.sciencedirect.com/science/article/pii/S0022314X1730344X) and [Kocik on Clifford algebras and Pythagorean triples](https://arxiv.org/abs/1201.4418).
 
+The [rotation construction](../metric/densehopf.md) uses the angles of two child triangles. It respects all group relations and requires an extra rule for how the detector moves.
+
 ## Where seven first appeared
 
 Take the only determinant-negative move, B. Ask for the shortest positive number of repetitions at which **some** reachable triple readings return and others do not. At an odd modulus above one, put $s=a+b$, $d=a-b$. The move negates $d$ and acts on $(s,c)$ by

@@ -1,0 +1,2 @@
+Distinct parent spectra recovered through depth 7: 3280
+All 100 sign-character pairings checked

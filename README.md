@@ -65,6 +65,12 @@ On complex amplitudes the three moves admit a commuting group with repeated fact
 
 A useful next test would be an independently specified physical system with the same branch symmetries. Its admissible noises, measured modes and costs should be fixed before looking at the preferred state count. Without that independent step, the optimization explains how to build a sensor.
 
+### Can all 168 records return while the detector moves?
+
+**Yes, even with the entire permutation fixed.** Use the two outer child triangles to choose [one rule for rotating the detector](metric/densehopf.md). Words in A, B and C that restore every record can approximate any rotation of the Hopf four-sphere. Under this rule, symmetry under the three moves implies symmetry under every such rotation for a continuous law. Other assignments give only a finite group.
+
+Choose each move with probability one third, starting from the root assignment. [After 25 moves](metric/walkmix.md), even knowing the entire permutation, the average rotation matrix has Frobenius norm below 0.01 for every possible permutation. At 24 moves this fails. This measures only the average. Each individual rotation preserves all lengths and angles.
+
 ### Where the same matrix appears in a wave equation
 
 In [one fixed model of waves near a torus](metric/pell.md), the allowed powers and frequencies follow [the recurrence in the middle triangle move](metric/ladder.md). The third wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. The model assumes Einstein gravity and specific couplings.

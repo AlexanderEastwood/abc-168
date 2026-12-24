@@ -1,0 +1,2 @@
+Coprime outer hypotenuses: 1093 parents. Checked rotation relations and connected plane graph
+All 168 records permuted by each letter, A^49 is trivial. Group size: 115248
