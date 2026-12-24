@@ -1,0 +1,3 @@
+Rational profile, Jacobian and orientation checks: 50
+Common-prefix profiles on distinct supports with different slopes: 8
+Distinct exponents within each menu and degree, total: 33692

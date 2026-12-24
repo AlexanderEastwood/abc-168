@@ -110,13 +110,15 @@ On the tuned fall, [a tiny cloud repeatedly focuses in one direction](metric/foc
 
 Allowing slopes of both signs changes what the clock can identify. [A pure wave and a mixture](metric/impostor.md) can give the same lifetime, tidal limits and focusing ratios. Even the geometry at launch and on the limiting orbit can agree to any chosen finite order.
 
-With arbitrary phases, [singular falls persist for a generic wave](metric/global_wave.md), even with infinitely many modes. This result allows the observer to start away from the torus. For a pure wave the [clock lifetime](metric/lifetime.md) also measures amplitude in the weak and strong regimes.
+[Every nonzero wave in the fixed model without constant curl](metric/degenerate.md) admits a singular fall, even with arbitrary phases and infinitely many modes. This result allows the observer to start away from the torus. For a pure wave the [clock lifetime](metric/lifetime.md) also measures amplitude in the weak and strong regimes.
 
 [A finite number of exact tidal readings](metric/contact.md) can still distinguish the waves up to reflection given a mode count bound and suitable bounds on the observing window. The clock need not know when the fall ends. The proof gives no practical count or noise tolerance.
 
 **What gives the imitation away?** [A small oscillation](metric/subleading.md) distinguishes the matched waves. A clock can time how long the tide takes to pass between two specified levels. [Varying the wave strength](metric/lifetail.md) can reveal the spacing from the middle matrix in the leading lifetime change for one choice of amplitudes. Other choices can hide infinitely many modes.
 
 At a shared zero with all slopes negative, [one limiting tidal number at each wave strength](metric/curve.md) recovers the wave shape. A lifetime calibration fixes the scale. This assumes access to repeated experiments with precisely controlled strengths.
+
+Suppose there are at most two unknown modes. [Three fixed strengths always suffice](metric/curvecount.md) for the wave shape. [Choosing the second strength after the first result](metric/curvemenu.md) cuts that to two. Each run still requires a limiting measurement. [A second tidal component](metric/curvepair.md) can reveal how the first reading changes with strength.
 
 ### What could a falling clock learn?
 

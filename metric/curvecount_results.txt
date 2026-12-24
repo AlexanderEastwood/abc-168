@@ -1,0 +1,4 @@
+Maximal contact certificates for 2 through 12 alternating labels
+Two disjoint two-label mixtures give two distinct coincidences
+Fixed-list rank and orientation on interior and boundary profiles
+Alternating-face parity on 35390 simplex labellings

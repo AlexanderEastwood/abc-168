@@ -1,0 +1,5 @@
+Mode perturbation bounds verified for weights 3, 17 and all weights >= 99
+Geometric dominance for a high mode verified
+Enlarged cuts and the two outer-arc tail bounds verified
+First-mode circle error and separation verified
+Second-mode sector signs and arc separation verified

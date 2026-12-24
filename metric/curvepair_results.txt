@@ -1,0 +1,2 @@
+Recovered variance from slope, including the pure case: 44
+All 24 ordered triples in the four-label graph test passed

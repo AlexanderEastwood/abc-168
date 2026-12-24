@@ -6,6 +6,8 @@ A [shared zero](barrier.md) gives an identifiable normal launch with a singular 
 
 This theorem allows the falling observer to start away from the central torus. It does not decide whether any particular launch reaches the divergence. It concerns the stated full continuation of a prescribed Einstein–Hopf solution, including the causality caveat in [the finite fall](escape.md).
 
+For the fixed Pell model a [two-mode winding proof](degenerate.md) now removes the regularity hypothesis for the existence of a singular fall. The dominant slices and generic instability results below have separate uses.
+
 ## 1. Precise statement
 
 Use the [fixed Pell model](pell.md#2-one-fixed-model-with-unbounded-orders) with no constant curl, on the full real chart. On $s>0$ put $x=\log s$ and write

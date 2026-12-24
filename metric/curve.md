@@ -4,6 +4,8 @@ The leading [lifetime shift](lifetail.md) can miss infinitely many components. W
 
 Use the [entire positive profile](lifetail.md#1-result-and-assumptions), finite or infinite, $j(s)=A J(s)$ in the fixed Pell model. At each known strength $A>0$ measure $I(A)=\lim_{\Delta\to0}\Delta^2\operatorname{Ric}(T,T)$ on the normal fall. The same information is available from [elapsed times between levels](subleading.md#7-using-the-tide-itself-to-set-the-times) since their normalized limit is $1/(2c)$. Here $c=c_*$ is recovered from $I=1/(2c^2)$. Varying $A$ is an external control, and the tidal numbers are ideal limits.
 
+If the number of modes is bounded, see the exact run counts for [one reading](curvecount.md) or [two readings](curvepair.md) per fall and the [error bounds](curvemenu.md).
+
 ## 1. The curve is a radial scan
 
 Write $x=\log A$ and $y=\log s_*(A)$, where $s_*$ is the limiting radius. Let $z=3/2-c^2$ and $\mu(y)=d\log J(\exp y)/dy$. The [limiting orbit equations](stretch.md#1-two-readings) give
