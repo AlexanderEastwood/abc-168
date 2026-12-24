@@ -2,7 +2,7 @@
 
 Within the same bounded interval as the [random clock](schedule.md), an observer choosing times from earlier readings can guarantee exact recovery in **five sampling times for every admissible model**, even without randomness. Four cannot work, by the two-branch lower bound in [section 3 of that experiment](schedule.md#3-four-alarms-cannot-give-the-randomized-guarantee).
 
-The timing rule is Borel measurable. It uses exact real observations and may be discontinuous. In particular it cannot be continuous on all regular parameter neighborhoods, by the [continuous feedback obstruction](schedule.md#1-why-six-continuous-choices-still-fail). The proof is an existence result with countable choices. We give no finite-precision procedure or error bound.
+The timing rule is Borel measurable. It uses exact real observations and may be discontinuous. In particular it cannot be continuous on all regular parameter neighborhoods, by the [continuous feedback obstruction](schedule.md#1-why-six-continuous-choices-still-fail). The proof is an existence result with countable choices. A [compactness argument](menu.md) gives a finite decision tree and error bounds on any fixed compact regular class.
 
 ## 1. The choices
 

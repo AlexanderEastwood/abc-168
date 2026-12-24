@@ -1,0 +1,2 @@
+PASS 48 sensitivity identities including zero squared parameters
+PASS contact parameters and compact-box regularity margin 1/32

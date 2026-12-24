@@ -1,0 +1,9 @@
+PASS t = 0.70   clock gap in [-1.100, -1.100] x 10^-10
+PASS t = 0.72   clock gap in [+1.629, +1.632] x 10^-10
+PASS t = 0.81   clock gap in [-2.101, -2.099] x 10^-10
+PASS t = 0.95   clock gap in [+1.923, +1.926] x 10^-10
+PASS t = 1.12   clock gap in [-1.449, -1.447] x 10^-10
+PASS t = 1.25   clock gap in [+1.245, +1.248] x 10^-10
+PASS t = 1.30   clock gap in [-1.101, -1.099] x 10^-10
+PASS six separate crossing brackets in units of 1/100000 [(70464, 70468), (75696, 75700), (87498, 87504), (103780, 103788), (119078, 119086), (128754, 128758)]
+PASS chart regenerated from enclosures

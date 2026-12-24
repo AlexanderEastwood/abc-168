@@ -6,6 +6,8 @@ In plain terms, think of setting an alarm seven times on a falling clock. Read s
 
 The model assumes the Einstein equations and a particular geometry and observation protocol. For adaptive timing see [continuous and randomized schedules](schedule.md) and [exact discontinuous feedback](choices.md). We do not establish optimality for the number of scalar values or for other curvature measurements. The proof never uses the A, B and C matrices or reduction modulo seven.
 
+The [six-crossing picture](crossings.md) gives an explicit pair and certified brackets for all six common readings.
+
 ## 1. Eliminate the two mass terms
 
 By [the gap calculation](sampling.md#1-eleven-numbers-at-eight-known-times), both fits have the same $\Lambda,K,L$ and sampled values of $t$. Six elapsed-time integrals force six distinct coincidences of the [curves $G_i$](nine.md#2-an-equation-for-elapsed-time) inside the regular interval. Equal $b_i$ are already covered by [the direct comparison](nine.md#3-why-eight-coincidences-force-an-identity), since the nonconstant ratio has at most two critical points, allowing at most three coincidences unless the parameters agree. Suppose $b_1<b_2$. If the pole term in the difference vanishes, three differentiations leave a combination of $(t-b_i)^{-3/2}$, which cannot have three zeros unless both coefficients vanish, by strict monotonicity of the ratio. The polynomial difference then vanishes too, excluded by [the massless argument](nine.md#4-can-two-massless-curves-agree).
