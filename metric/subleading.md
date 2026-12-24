@@ -107,7 +107,7 @@ In particular the last equation recovers the coefficients of $B$ one order at a 
 ```math
  2c_*\nu(1+\nu)+(1-M_0)/c_* .
 ```
-It is nonzero because both roots have negative real part. All remaining terms involve the observed $F$ and earlier coefficients of $B$. Thus the recovery costs no asymptotic order. The same computation shows that the order-$1/2$ oscillation is visible in $F$ exactly when $`v\ne0`$. Otherwise zero $F$ coefficients there would force the corresponding $B,W,y$ coefficients to vanish as well. Consequently the frequency in the oscillatory case is read directly from the trace.
+It is nonzero because both roots have negative real part. All remaining terms involve the observed $F$ and earlier coefficients of $B$. Thus the recovery costs no asymptotic order. The same computation shows that the order-$`1/2`$ oscillation is visible in $F$ exactly when $`v\ne0`$. Otherwise zero $F$ coefficients there would force the corresponding $B,W,y$ coefficients to vanish as well. Consequently the frequency in the oscillatory case is read directly from the trace.
 
 Now use
 ```math

@@ -183,7 +183,7 @@ Since $`B_0\to0`$ and the error is absolutely integrable, $`\log D`$ is bounded 
 
 ### Time reversal and what the divergence measures
 
-Replace $(s,t)$ by $(-s,-t)$. In the [metric formula](pell.md#1-the-mass-term-in-the-mode-equation) this sends $C(s,Y)$ to $-C(-s,Y)$, and reversing the tangent restores the normal launch. Thus the past fall is determined by multiplying each coefficient by $(-1)^q$. Each pure odd-$q$ nodal launch has one complete and one incomplete time direction. For even $q$ the positive-slope launch is complete both ways and the negative-slope launch has finite proper time both ways. All the fixed Pell weights are odd.
+Replace $(s,t)$ by $(-s,-t)$. In the [metric formula](pell.md#1-the-mass-term-in-the-mode-equation) this sends $C(s,Y)$ to $-C(-s,Y)$, and reversing the tangent restores the normal launch. Thus the past fall is determined by multiplying each coefficient by $(-1)^q$. Each pure odd-$`q`$ nodal launch has one complete and one incomplete time direction. For even $q$ the positive-slope launch is complete both ways and the negative-slope launch has finite proper time both ways. All the fixed Pell weights are odd.
 
 Even the *rate* of tidal divergence carries information. For the single negative-slope mode suppose we know the boost and can read $`I=\lim_{\tau\uparrow\tau_*}(\tau_*-\tau)^2\mathrm{Ric}(T,T)`$. Recover
 ```math

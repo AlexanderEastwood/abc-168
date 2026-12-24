@@ -24,7 +24,7 @@ One smaller number is exact. **Every permutation in $K$ is reachable in at most 
 
 ## 2. The cost of nearly sharing an eigenvector
 
-Use the degree-$d$ joint representation on the tensor space times the regular permutation space of $K$, as in the [walk proof](densehopf.md#4-a-random-walk-using-only-forward-moves). Write $A,B,C$ also for the joint unitary matrices, $S=A^{-1}B$ and $D=B^{-1}C$. Let $M$ be their probability-weighted mean. Suppose $v$ is a complex vector, $`|\lambda|=1`$ and
+Use the degree-$`d`$ joint representation on the tensor space times the regular permutation space of $K$, as in the [walk proof](densehopf.md#4-a-random-walk-using-only-forward-moves). Write $A,B,C$ also for the joint unitary matrices, $S=A^{-1}B$ and $D=B^{-1}C$. Let $M$ be their probability-weighted mean. Suppose $v$ is a complex vector, $`|\lambda|=1`$ and
 ```math
  \epsilon=\max_{L=A,B,C}\|Lv-\lambda v\|.
 ```

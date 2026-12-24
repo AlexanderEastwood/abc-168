@@ -256,7 +256,7 @@ CASES = (
 )
 
 def check_markdown_math():
-    """Guard against two GitHub rendering failures that plain TeX accepts."""
+    """Guard against GitHub rendering failures that plain TeX accepts."""
     # Fenced math, protected inline math and ordinary inline math, respectively.
     pattern = re.compile(r'```math\n([\s\S]*?)\n```|\$`([^\n$]*?)`\$|\$([^\n$]*)\$')
     for path in ROOT.rglob('*.md'):
@@ -264,6 +264,8 @@ def check_markdown_math():
         for match in pattern.finditer(source):
             if re.search(r'<[a-zA-Z]', match[0]):
                 issue = r'Use \lt before letters in math, e.g. i\lt j.'
+            elif match[3] is not None and match.start() and source[match.start()-1] == '-':
+                issue = 'Protect math after hyphens with backticks, e.g. rank-$`k`$.'
             elif match[1] is None and re.match(r'(?:st|nd|rd|th)\b', source[match.end():]):
                 issue = 'Separate the ordinal suffix from math, e.g. $n$-th.'
             else:

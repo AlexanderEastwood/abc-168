@@ -40,7 +40,7 @@ Z_u\ \overset{\mathrm{law}}{=}\ a^{-2} Z_1,\qquad Z_1\ \overset{\mathrm{law}}{=}
 
 The first identity holds for every lift of the specified scale. It follows by summing transition probabilities over the outgoing scale. Changing the input direction merely transports the whole experiment by a group element. Two choices of adapted determinant-one frame differ by a triangular map. On a shell of fixed valuation it scales the leading nonzero digit by a square and permutes the higher digits. The uniformity proved below, together with a minimum over all modes and scales, removes that convention.
 
-- If $s>1$, the two different scales given by $a=1$ and $a=1+p$ agree on the order-$p$ mode. The worst separation vanishes.
+- If $s>1$, the two different scales given by $a=1$ and $a=1+p$ agree on the order-$`p`$ mode. The worst separation vanishes.
 - At $p=3,s=1$ there is one scale. For $`p\equiv1\bmod4`$, both $u$ and $-u$ are squares and a cosine cannot distinguish them.
 - For $s=1$ and $`p\ge11`$, there are $h=(p-1)/2$ rates at a fixed mode, each in $[0,2]$. At least two differ by at most $`2/(h-1)=4/(p-3)\le1/2`$.
 

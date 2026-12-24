@@ -307,7 +307,7 @@ Use Python 3.9 or later with the standard library. Run from the repository root 
 python3 verify.py
 ```
 
-The runner checks for two common GitHub math rendering errors. It then executes each study, compares its output with the committed results and checks both diagrams against their generators. Exact checks cover the finite actions, partitions, commutants, comparison measurement, curvature ranks and trace identity. Numerical checks include response rates, actuator amplitudes and products of moving projectors. No network, account or external data are needed.
+The runner checks for common GitHub math rendering errors. It then executes each study, compares its output with the committed results and checks both diagrams against their generators. Exact checks cover the finite actions, partitions, commutants, comparison measurement, curvature ranks and trace identity. Numerical checks include response rates, actuator amplitudes and products of moving projectors. No network, account or external data are needed.
 
 For the rotation experiments the Python tests check bounds using the saved integer tables. The [first moment](metric/walkmix.md) and [second moment](metric/arrows.md) notes include C++17 commands to regenerate the tables independently.
 

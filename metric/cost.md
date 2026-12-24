@@ -40,7 +40,7 @@ The lower bound still holds if the chosen summaries have more than the minimum n
 
 There is a matching upper bound. Thus **$9/2$ is the optimal limiting weighted wire length per independent record** for this target and approximation model. This is an application of [an existing diagonal extraction](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L888-L907). Here are the integer choices and the construction.
 
-Let $d$ be the smallest positive integer with $`2^{2d^2-d}\ge d\,8^n`$. Set $b=2^d$ and $L=(2b)^d$. Encode the vectors in $`\{0,\ldots,b-1\}^d`$ as base-$2b$ integers. Choose the most frequent squared Euclidean norm and let $P$ contain the encodings at that norm. There are at most $db^2$ possible norms, so
+Let $d$ be the smallest positive integer with $`2^{2d^2-d}\ge d\,8^n`$. Set $b=2^d$ and $L=(2b)^d$. Encode the vectors in $`\{0,\ldots,b-1\}^d`$ as base-$`2b`$ integers. Choose the most frequent squared Euclidean norm and let $P$ contain the encodings at that norm. There are at most $db^2$ possible norms, so
 ```math
  L |P|\ge \frac{L b^d}{db^2}=\frac{2^{2d^2-d}}d\ge 8^n .
 ```

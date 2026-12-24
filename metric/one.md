@@ -52,7 +52,7 @@ Assume both are finite. The exact [base equation](tests.md#2-the-two-base-light-
 P_i=\tfrac12 B^{-1}\partial_iB,\quad
 L_B=\Lambda-\frac{\kappa\gamma}{2A^4}.
 ```
-Write $`V=\nabla_b a`$. Subtract the angular average of the $uu$ equation and take the pure $u^{j-1}$ coefficient. The result is $j V^u(0) f/a(0)=0$. Indeed the first and last terms start at order $j$ in this slot. In the Christoffel variation the only surviving term at degree $j-1$ is from $`\partial_u U`$, since $`U_v=O_{N-1}`$. The term $`\xi_{uu}`$ could enter this degree only if $k=1$, and the degree-$N$ monomial then contains $v$. In the $vv$ equation the pure $v^{k-1}$ coefficient likewise gives $k V^v(0) g/a(0)=0$. Even when $`j\lt k`$, no pure $U$ term affects this slot, as one checks with $`W=T=\xi=0`$.
+Write $`V=\nabla_b a`$. Subtract the angular average of the $uu$ equation and take the pure $u^{j-1}$ coefficient. The result is $j V^u(0) f/a(0)=0$. Indeed the first and last terms start at order $j$ in this slot. In the Christoffel variation the only surviving term at degree $j-1$ is from $`\partial_u U`$, since $`U_v=O_{N-1}`$. The term $`\xi_{uu}`$ could enter this degree only if $k=1$, and the degree-$`N`$ monomial then contains $v$. In the $vv$ equation the pure $v^{k-1}$ coefficient likewise gives $k V^v(0) g/a(0)=0$. Even when $`j\lt k`$, no pure $U$ term affects this slot, as one checks with $`W=T=\xi=0`$.
 
 Thus $V(0)=0$. At the center the averaged base equation gives
 ```math

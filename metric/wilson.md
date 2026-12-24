@@ -189,7 +189,7 @@ In rank two take the baseline at $`\theta_0`$. Use two disjoint short reference 
 
 Use optional combinations of excursions on one arm and the unchanged baseline on the other. This gives the reference traces of $A,B,BA$ and the moving traces of $Z,ZA,ZB,ZBA$. Cyclicity gives the reconstruction of section 2 with $A,B$ interchanged. No simultaneous noncommuting measurements are assumed. The preparation is reproducible.
 
-To make the arms timelike, round each instantaneous angular section into an increasing-$u$ section of width $`\lambda`$. Allocate disjoint sections and shorten adjacent baseline or fixed-angle intervals by $`O(\lambda)`$. Angular transport is unchanged by reparametrization. The extra bounded $du$ generator perturbs the result by $`O(\lambda)`$ by unitarity. On the rank-two paths fix $y$ and use $`x=\exp(\theta/k)`$, where $k$ is the logarithmic scale parameter of that solution. On either solution, choose a common derivative $dv/du$ on both arms larger than
+To make the arms timelike, round each instantaneous angular section into an increasing-$`u`$ section of width $`\lambda`$. Allocate disjoint sections and shorten adjacent baseline or fixed-angle intervals by $`O(\lambda)`$. Angular transport is unchanged by reparametrization. The extra bounded $du$ generator perturbs the result by $`O(\lambda)`$ by unitarity. On the rank-two paths fix $y$ and use $`x=\exp(\theta/k)`$, where $k$ is the logarithmic scale parameter of that solution. On either solution, choose a common derivative $dv/du$ on both arms larger than
 
 ```math
 C\big(1+|\dot q_1|^2+|\dot q_2|^2\big),
@@ -215,7 +215,7 @@ Indeed, on a compact angular and $v$ patch the timelike condition gives
 c_0 |\dot q|^2 \le 2\dot v+C_0
 ```
 
-for fixed $`c_0>0,C_0<\infty`$. In rank two divide the metric by $x^{2/3}$ and use $`x=\exp(\theta/k)`$. In rank three use $`\sin\theta`$ bounded away from zero and bounded $v$. Integrating gives the cost bound on any fixed compact time interval. Conversely, by the common-$v$ construction of section 7, all pairs with sufficiently small time duration and sufficiently small total angular cost fit any prescribed positive $v$ budget, starting in its interior. The constants in the estimator are allowed to depend on that budget.
+for fixed $`c_0>0,C_0<\infty`$. In rank two divide the metric by $x^{2/3}$ and use $`x=\exp(\theta/k)`$. In rank three use $`\sin\theta`$ bounded away from zero and bounded $v$. Integrating gives the cost bound on any fixed compact time interval. Conversely, by the common-$`v`$ construction of section 7, all pairs with sufficiently small time duration and sufficiently small total angular cost fit any prescribed positive $v$ budget, starting in its interior. The constants in the estimator are allowed to depend on that budget.
 
 ### Two axes from short smooth excursions
 

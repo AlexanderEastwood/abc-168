@@ -22,7 +22,7 @@ All invariant pure states have the form
 
 Indeed, removing $R$ and $`R^\dagger`$ leaves a left-invariant function, constant almost everywhere. The map $J$ preserves inner products. It identifies the joint invariant sector with $d^2$ complex amplitudes. The matrix $X$ gives coordinates in the moving frame. The laboratory pair alone generally has a mixed state.
 
-A Hamiltonian $V$ specified in the frame of the rotor acts on the first system as $`RVR^\dagger`$ and leaves the partner idle. It acts by $`X\mapsto VX`$ as an operator in these coordinates. A rank-$r$ test $E$ on the first system similarly measures the moving projector $`RER^\dagger`$, with probability
+A Hamiltonian $V$ specified in the frame of the rotor acts on the first system as $`RVR^\dagger`$ and leaves the partner idle. It acts by $`X\mapsto VX`$ as an operator in these coordinates. A rank-$`r`$ test $E$ on the first system similarly measures the moving projector $`RER^\dagger`$, with probability
 
 ```math
 p_E=\mathrm{tr}(E X X^\dagger).
@@ -99,7 +99,7 @@ Pull each final test back through its history. On $s$ the resulting local projec
 \alpha=\arccos\sqrt{r/d},\qquad v=\frac{\sqrt{r(d-r)}}{d}.
 ```
 
-The greatest possible probability for a fixed rank-$r$ test at time $`\tau`$ is
+The greatest possible probability for a fixed rank-$`r`$ test at time $`\tau`$ is
 
 ```math
 \boxed{\displaystyle p_{\max}(\tau)=\cos^2\big(\max\{0,\alpha-v\tau\}\big).}
@@ -107,7 +107,7 @@ The greatest possible probability for a fixed rank-$r$ test at time $`\tau`$ is
 
 For a single direction in the triplet the earliest perfect hit is $`\tau_*=(3/\sqrt2)\arccos(1/\sqrt3)\simeq 2.026533`$. The phase protocol above takes about $2.094395$. The finite constant protocol takes about $2.720699$. Their control resources differ.
 
-**Proof of the bound.** Let $p$ be the sum of the largest $r$ squared singular values of $X$. This is the maximum of $`\mathrm{tr}(DXX^\dagger)`$ over rank-$r$ orthogonal projectors $D$. It dominates $`p_E`$ and is unchanged by left pulses. Away from pulses, after a common phase is dropped,
+**Proof of the bound.** Let $p$ be the sum of the largest $r$ squared singular values of $X$. This is the maximum of $`\mathrm{tr}(DXX^\dagger)`$ over rank-$`r`$ orthogonal projectors $D$. It dominates $`p_E`$ and is unchanged by left pulses. Away from pulses, after a common phase is dropped,
 
 ```math
 \dot X=i\frac{\mathrm{tr}X}{d}I-iV X.

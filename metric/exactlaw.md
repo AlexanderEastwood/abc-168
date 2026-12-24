@@ -204,7 +204,7 @@ Add a real analytic scalar $U(g,q,X;f)$ to $`L_0`$ with $`U=U_f=0`$ at $f=0$. Co
 
 Use the same homogeneous setting as section 5 with $`\chi=\pi/2`$ identically. Reflection in the equator fixes this entire setting and reverses the only possible component of its equation. Thus the setting equation is automatic even for a moving metric. The original reduced Hopf Lagrangian has this reflection symmetry since its gauge term uses the ordinary norm on bivectors. The metric equations still reduce to the three logarithmic scale factors and lapse.
 
-Now the three $`x_i=e^{-z_i}`$ can be prescribed freely at launch. Take them pairwise distinct by a small perturbation. Write $B$ for the three-by-$r$ matrix with entries $`B_{ij}=x_i^{2j}`$. Then
+Now the three $`x_i=e^{-z_i}`$ can be prescribed freely at launch. Take them pairwise distinct by a small perturbation. Write $B$ for the three-by-$`r`$ matrix with entries $`B_{ij}=x_i^{2j}`$. Then
 ```math
  f=B^\top(C+A a),\qquad C=(C_1,C_2,C_3)^\top .
 ```

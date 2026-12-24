@@ -125,7 +125,7 @@ For **every** such extension $F$ and all points $u,v$ of the unscaled unit ball,
 ```
 For $`u\ne v`$ extend their straight segment to a full chord with endpoints $x,y$ in the order $x,u,v,y$. Subtract the upper bounds on the two outer pieces from the lower bound on the full chord. The deficit is at most $`(2L-D)|x-y|\le 2(2L-D)`$, as required. This is an additive bound on a filling. At positive deficit we make no claim that its image is convex or exhausts the hull.
 
-If $D=2L$, every distance in the ball is preserved after scaling. The image of the ball is compact and convex by uniqueness of geodesics. Each point lies on a chord joining two setting sites, so the image equals their convex hull. The extension is unique for the same reason. In particular the induced distance comes from the straight chords of the radius-$L$ sphere inside Euclidean five-space.
+If $D=2L$, every distance in the ball is preserved after scaling. The image of the ball is compact and convex by uniqueness of geodesics. Each point lies on a chord joining two setting sites, so the image equals their convex hull. The extension is unique for the same reason. In particular the induced distance comes from the straight chords of the radius-$`L`$ sphere inside Euclidean five-space.
 
 A direct radial construction is also possible. For $u=t x$ with $`0\le t\le1`$, $x$ unit, place $R(u)$ at fraction $(1+t)/2$ along the geodesic from $p(-x)$ to $p(x)$, choosing one axis at the origin. The squared distance comparison on that segment gives
 ```math

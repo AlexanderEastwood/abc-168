@@ -32,7 +32,7 @@ The two full meridians distinguish all phase classes. For candidates $p,q$ with 
 
 ## 2. Exact recovery
 
-For two different phase classes in a fiber of $F$, the difference of the unnormalized intensities at $`\zeta t`$ is a nonzero polynomial. Its constant and degree-$2m$ terms vanish because the two real-line polynomials agree. It can have at most $2m-2$ positive roots. Thus among **any**
+For two different phase classes in a fiber of $F$, the difference of the unnormalized intensities at $`\zeta t`$ is a nonzero polynomial. Its constant and degree-$`2m`$ terms vanish because the two real-line polynomials agree. It can have at most $2m-2$ positive roots. Thus among **any**
 ```math
  (2m-2)\binom{2^m}{2}+1
 ```

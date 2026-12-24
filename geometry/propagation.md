@@ -119,7 +119,7 @@ C_{k;ij}=D_k F_{ij}-(\nabla^\alpha_{X_k} B)(X_i,X_j),\qquad
 U_{i;jk}=B(X_i,S_{jk}).
 ```
 
-The tensor $C$ satisfies the cyclic identity by the two Bianchi identities. We need $`U_{i;jk}-U_{j;ik}=C_{k;ij}`$. A symmetric-in-$j,k$ solution is
+The tensor $C$ satisfies the cyclic identity by the two Bianchi identities. We need $`U_{i;jk}-U_{j;ik}=C_{k;ij}`$. A symmetric-in-$`j,k`$ solution is
 
 ```math
 U_{i;jk}=\frac{C_{j;ik}+C_{k;ij}}{3}.

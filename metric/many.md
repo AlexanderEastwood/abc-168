@@ -116,7 +116,7 @@ Here are explicit integer choices. Let
  D=\max(2,\lceil\sqrt{r/2}\rceil),\quad B=2^{D+2},
  \quad L=(nB)^D,\quad m=nL.
 ```
-Write each vector of $D$ digits from $0$ to $B-1$ as a base-$nB$ integer. Let $P$ contain all such encodings in the most populous squared-norm class. There are at most $DB^2$ classes. Thus
+Write each vector of $D$ digits from $0$ to $B-1$ as a base-$`nB`$ integer. Let $P$ contain all such encodings in the most populous squared-norm class. There are at most $DB^2$ classes. Thus
 ```math
  L|P|\ge n^D B^{2D-2}/D\ge 2^r,
 ```

@@ -44,7 +44,7 @@ The proof works in any complete geodesic $`\mathrm{CAT}(0)`$ target. We use squa
 ```math
  D(Z,[X,Y]_t)^2\le(1-t)D(Z,X)^2+tD(Z,Y)^2-t(1-t)D(X,Y)^2
 ```
-for the fraction-$t$ point on a geodesic. This follows from the midpoint inequality by dyadic subdivision and continuity.
+for the fraction-$`t`$ point on a geodesic. This follows from the midpoint inequality by dyadic subdivision and continuity.
 
 On a finite list of sites $`X_i`$, take nonnegative weights $`v_i`$ of mass $M>0$. Define
 ```math

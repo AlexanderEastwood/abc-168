@@ -103,11 +103,11 @@ To attain the formula, keep $h$ input digits and use the exact channel protocol 
 ```
 At $h=0$ discard everything. An ideal weight $w$ guarantees worst-case overlap at least $w$ and half diamond error at most $1-w$ by convexity.
 
-We prove that some integer $`0\le h\le b`$ gives $`2(b-h)+L(h)=D_2`$. There are no deadline intervals because the input edge covers every site. The budget intervals are pairs of consecutive links. Regarding the links as vertices of a new path makes the chosen intervals a matching. Let $`M_k`$ be the least sum of sender caps in a size-$k$ matching, $`M_0=0`$. Then
+We prove that some integer $`0\le h\le b`$ gives $`2(b-h)+L(h)=D_2`$. There are no deadline intervals because the input edge covers every site. The budget intervals are pairs of consecutive links. Regarding the links as vertices of a new path makes the chosen intervals a matching. Let $`M_k`$ be the least sum of sender caps in a size-$`k`$ matching, $`M_0=0`$. Then
 ```math
  L(h)=\max_k(kh-M_k),\qquad D_2=\max_{k\le2}(kb-M_k)
 ```
-over available sizes. Dropping negative-weight choices explains why the positive parts can be omitted. The increments $`M_k-M_{k-1}`$ are nondecreasing. Superimpose optimal matchings of sizes $k-1,k+1$. One alternating component contains one more edge of the larger matching. Swapping it gives two size-$k$ matchings with the same total cost. Thus $`2M_k\le M_{k-1}+M_{k+1}`$.
+over available sizes. Dropping negative-weight choices explains why the positive parts can be omitted. The increments $`M_k-M_{k-1}`$ are nondecreasing. Superimpose optimal matchings of sizes $k-1,k+1$. One alternating component contains one more edge of the larger matching. Swapping it gives two size-$`k`$ matchings with the same total cost. Thus $`2M_k\le M_{k-1}+M_{k+1}`$.
 
 For maximum matching size below two take $h=b$. Otherwise take $`h=\min(b,M_2-M_1)`$. If $h=b$, some maximizing size in $L(b)$ is at most two. If $`h\lt b`$, size two maximizes $L(h)$ and also the truncated maximum defining $`D_2`$ at $b$. This gives the claimed identity and the simultaneous channel guarantees.
 
