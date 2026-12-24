@@ -16,42 +16,42 @@ For each fixed parameter, $r+1$ times drawn with a joint density independently o
 
 ## 2. Two polynomial families
 
-For any integer $r\ge1$, take $0<\rho\le1$, times $0\le t\le1$ and $x=\rho t$. Use two copies of $\mathbb R^r$ with responses
-$$
+For any integer $`r\ge1`$, take $`0<\rho\le1`$, times $`0\le t\le1`$ and $`x=\rho t`$. Use two copies of $`\mathbb R^r`$ with responses
+```math
 A_p(x)=\sum_{i=0}^{r-1}p_i x^i,\qquad
 B_q(x)=(1+x^r)\sum_{i=0}^{r-1}q_i x^i+x^{2r}.
-$$
+```
 They are identifiable as polynomials by their coefficients. The lower bounds already hold on two closed cubes with coordinates bounded in absolute value by $M=2^{2r+1}$. The branch label adds a discrete unknown.
 
 Any $2r+1$ distinct fixed times suffice by polynomial interpolation. For any ordered $2r$ times, allowing ties, expand
-$$
+```math
 \prod_{j=1}^{2r}(x-\rho t_j)=x^{2r}+\sum_{i=0}^{2r-1}c_i x^i .
-$$
-Set $q_i=c_{i+r}$ and $p_i=q_i-c_i$. The product is exactly $B_q-A_p$ and all coefficients are in the cubes by the binomial bound. This gives a continuous choice of an ambiguous pair for every such schedule.
+```
+Set $`q_i=c_{i+r}`$ and $`p_i=q_i-c_i`$. The product is exactly $`B_q-A_p`$ and all coefficients are in the cubes by the binomial bound. This gives a continuous choice of an ambiguous pair for every such schedule.
 
-Apply any rule whose resulting ordered times depend continuously on the input model. Map the closed simplex of proposed times to the actual times used on the corresponding $A_p$. This is a self-map and has a fixed point by [Brouwer's theorem](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/brouwer2.pdf#page=19). At that point all readings agree with the associated $B_q$, so feedback selects exactly the same times on it. Fewer alarms can be padded with repeated times. Thus even continuous feedback requires $2r+1$ times.
+Apply any rule whose resulting ordered times depend continuously on the input model. Map the closed simplex of proposed times to the actual times used on the corresponding $`A_p`$. This is a self-map and has a fixed point by [Brouwer's theorem](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/brouwer2.pdf#page=19). At that point all readings agree with the associated $`B_q`$, so feedback selects exactly the same times on it. Fewer alarms can be padded with repeated times. Thus even continuous feedback requires $2r+1$ times.
 
 ## 3. A finite menu that works
 
 Choose $2r+1$ distinct fixed times in advance. Use the first $r$. In each family the readings identify a unique candidate by interpolation, dividing by $1+x^r$ after subtracting $x^{2r}$ in family $B$. Take the remaining alarm at the time of greatest predicted separation among the last $r+1$ choices. The predictions cannot coincide at all of them, since the monic difference polynomial already vanishes at the first $r$ nodes. This proves the $r+1$ upper bound with a finite menu. No deterministic strategy using fewer than $2r+1$ distinct menu entries can work even with repetitions, by the prescribed-root construction.
 
-For fixed $\rho$ and menu, this branch test tolerates sufficiently small bounded observation error uniformly. Indeed the difference polynomial formed from the two fits to the first $r$ noisy readings is still monic with the first $r$ roots. The leading coefficient formula for interpolation at the full set $x_j$ gives the separation at the selected node at least
-$$
+For fixed $`\rho`$ and menu, this branch test tolerates sufficiently small bounded observation error uniformly. Indeed the difference polynomial formed from the two fits to the first $r$ noisy readings is still monic with the first $r$ roots. The leading coefficient formula for interpolation at the full set $`x_j`$ gives the separation at the selected node at least
+```math
 \left(\sum_{j=r+1}^{2r+1}
   \frac{1}{\left|\prod_{k\ne j}(x_j-x_k)\right|}\right)^{-1}>0 .
-$$
-In each branch the fitted coefficients are affine in the first readings. Thus their error in the correct branch and its prediction error at every menu entry are bounded by a fixed constant times the measurement error. The final reading identifies the closer prediction for sufficiently small errors. The constants can deteriorate as $\rho$ decreases.
+```
+In each branch the fitted coefficients are affine in the first readings. Thus their error in the correct branch and its prediction error at every menu entry are bounded by a fixed constant times the measurement error. The final reading identifies the closer prediction for sufficiently small errors. The constants can deteriorate as $`\rho`$ decreases.
 
 ## 4. Why $r$ alarms can fail even with randomness
 
 Choose a branch with equal odds and coefficients uniformly in $[-1,1]^r$ independently of the clock. At the $i$th alarm use the Newton coordinate
-$$
+```math
 z_i=[x_1,\ldots,x_i]f,\qquad 1\le i\le r ,
-$$
-for $f=A_p$ or $B_q$. In both families, uniformly over nodes in $[0,\rho]$, this equals the coefficient of degree $i-1$ plus $O(\rho)$, with the same estimate for first derivatives of the difference with respect to the coefficient vector. Indeed every higher degree contributes a homogeneous polynomial of positive degree in the nodes, by the [divided-difference identity](schedule.md#1-why-six-continuous-choices-still-fail). The bound holds also for repeated nodes.
+```
+for $`f=A_p`$ or $`B_q`$. In both families, uniformly over nodes in $`[0,\rho]`$, this equals the coefficient of degree $i-1$ plus $`O(\rho)`$, with the same estimate for first derivatives of the difference with respect to the coefficient vector. Indeed every higher degree contributes a homogeneous polynomial of positive degree in the nodes, by the [divided-difference identity](schedule.md#1-why-six-continuous-choices-still-fail). The bound holds also for repeated nodes.
 
-The [successive coordinate argument](schedule.md#why-arbitrary-measurable-timing-still-leaves-overlap) applies in dimension $r$. Conditional on the seed, replace coordinate $i$ by $z_i$ successively. At fixed earlier coordinates the times used in this step are fixed, so this is a one-dimensional change of variables uniformly $C^1$ close to the identity. Each step moves the uniform cube law by $O(\rho)$ in total variation. The accumulated change is $O_r(\rho)$ by contraction under measurable maps. The observed record is reconstructed from the Newton coordinates and seed in both branches.
+The [successive coordinate argument](schedule.md#why-arbitrary-measurable-timing-still-leaves-overlap) applies in dimension $r$. Conditional on the seed, replace coordinate $i$ by $`z_i`$ successively. At fixed earlier coordinates the times used in this step are fixed, so this is a one-dimensional change of variables uniformly $C^1$ close to the identity. Each step moves the uniform cube law by $`O(\rho)`$ in total variation. The accumulated change is $`O_r(\rho)`$ by contraction under measurable maps. The observed record is reconstructed from the Newton coordinates and seed in both branches.
 
-Consequently the two record laws differ in total variation by $O_r(\rho)$. For $\rho$ sufficiently small every randomized adaptive classifier using $r$ readings errs with probability at least $1/4$ on some fixed input. The bound is uniform over measurable policies. Together with section 3 this gives the sharp $r+1$ threshold on these examples.
+Consequently the two record laws differ in total variation by $`O_r(\rho)`$. For $`\rho`$ sufficiently small every randomized adaptive classifier using $r$ readings errs with probability at least $1/4$ on some fixed input. The bound is uniform over measurable policies. Together with section 3 this gives the sharp $r+1$ threshold on these examples.
 
 Run `python3 -I -B metric/check_design.py` for [polynomial tests](check_design.py) and [results](design_results.txt).

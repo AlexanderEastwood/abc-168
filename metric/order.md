@@ -9,48 +9,48 @@ The [earliest two powers](early.md) are part of a stronger ordering. Keep the pr
 | 3 | 98 | Axial, $a=1$ |
 | 4 | 576 | Axial, $a=1$ |
 
-Here $a=p|\eta|^2$. The ordering concerns the powers available to a solution, regardless of which amplitudes it uses. It gives a conditional selection rule. A physical requirement to make many orders appear early would still need justification.
+Here $`a=p|\eta|^2`$. The ordering concerns the powers available to a solution, regardless of which amplitudes it uses. It gives a conditional selection rule. A physical requirement to make many orders appear early would still need justification.
 
 The [short-fall comparison](select.md) gives one reason for the ordering to matter. It asks how accurately a detector can recover wave amplitudes in the presence of bounded errors.
 
 ## 1. A gap valid across the whole sequence
 
 Use the [mode notation](early.md#1-what-is-counted). If even one positive nonuniform mode exists, $a$ is rational and
-$$
+```math
 a q^2=1+2Nm^2,\qquad q=j+1\ge2,\quad m\ge1 .
-$$
-Here $N$ is the squared length of a primitive integer vector, so $4\nmid N$. Let $d$ be the smallest positive integer with $C=a d^2$ integral. Every allowed $q$ is divisible by $d$, by counting the prime exponents in the reduced denominator of $a$. Therefore $q=dx$ and
-$$
+```
+Here $N$ is the squared length of a primitive integer vector, so $`4\nmid N`$. Let $d$ be the smallest positive integer with $C=a d^2$ integral. Every allowed $q$ is divisible by $d$, by counting the prime exponents in the reduced denominator of $a$. Therefore $q=dx$ and
+```math
 Cx^2-2Nm^2=1 .
-$$
+```
 Here $C$ is an odd integer coefficient and $x$ is odd.
 
-Take any two positive modes with $x'>x$. Divide $\sqrt C x'+\sqrt{2N}m'$ by $\sqrt C x+\sqrt{2N}m$. Each factor has reciprocal obtained by changing its plus sign to minus. The quotient is
-$$
+Take any two positive modes with $x'>x$. Divide $`\sqrt C x'+\sqrt{2N}m'`$ by $`\sqrt C x+\sqrt{2N}m`$. Each factor has reciprocal obtained by changing its plus sign to minus. The quotient is
+```math
 P+Q\sqrt{2NC},\qquad
 P=Cxx'-2Nmm',\qquad Q=xm'-x'm,\qquad
 P^2-2NCQ^2=1.
-$$
+```
 It exceeds one, and its reciprocal is obtained by reversing the sign of $Q$. Thus $Q>0$ and $P>1$ is an odd integer. Multiplying back, or expanding directly, gives
-$$
+```math
 \frac{q'}q=\frac{x'}x
 =P+\sqrt{P^2-1}\sqrt{1-\frac1{Cx^2}}.
-$$
+```
 
-If $P=3$, then $NCQ^2=4$. Since $C$ is odd and $4\nmid N$, this forces $N=C=1$. In every other model with $(N,C)\ne(1,1)$, we have $P\ge5$ and $Cx^2=1+2Nm^2\ge3$. Thus
-$$
+If $P=3$, then $NCQ^2=4$. Since $C$ is odd and $`4\nmid N`$, this forces $N=C=1$. In every other model with $`(N,C)\ne(1,1)`$, we have $`P\ge5`$ and $`Cx^2=1+2Nm^2\ge3`$. Thus
+```math
 \boxed{q'/q\ge5+\sqrt{24}\sqrt{2/3}=9.}
-$$
+```
 Equality occurs at $a=3/4$, $N=1$ with $(q,m)=(2,1),(18,11)$. This example also attains the earliest possible first power.
 
 ## 2. The simultaneous minimum
 
-For $N=C=1$ the entire sequence is the [middle recurrence](ladder.md#1-the-same-integer-matrix) with $q$ multiplied by $d$. In particular $a=1/d^2$. Write $b_k$ for its unscaled first entries $3,17,99,577,\ldots$. We have $b_{k+1}<6b_k$ by the recurrence $b_{k+1}=6b_k-b_{k-1}$ with $b_0=1$.
+For $N=C=1$ the entire sequence is the [middle recurrence](ladder.md#1-the-same-integer-matrix) with $q$ multiplied by $d$. In particular $a=1/d^2$. Write $`b_k`$ for its unscaled first entries $`3,17,99,577,\ldots`$. We have $`b_{k+1}<6b_k`$ by the recurrence $`b_{k+1}=6b_k-b_{k-1}`$ with $`b_0=1`$.
 
-For every model outside this scaled family, its $k$th entry, if present, is at least $2\cdot9^{k-1}$. This exceeds $b_2=17$ at $k=2$ and thereafter grows faster than $b_k$. Within the scaled family, $d=1$ alone minimizes every entry. Since $j=q-1$, the same ordering holds for the powers.
+For every model outside this scaled family, its $k$th entry, if present, is at least $`2\cdot9^{k-1}`$. This exceeds $`b_2=17`$ at $k=2$ and thereafter grows faster than $`b_k`$. Within the scaled family, $d=1$ alone minimizes every entry. Since $j=q-1$, the same ordering holds for the powers.
 
-Asymptotic density alone leaves a degeneracy. Up to a cutoff $q\le H$, every fixed scaled family has $\log H/\log(3+2\sqrt2)+O(1)$ positive modes, counting powers once. This follows by writing $b_k=((3+2\sqrt2)^k+(3-2\sqrt2)^k)/2$. Other models admit at most $1+\log(H/2)/\log9$ for $H\ge2$. Counting at large cutoffs to leading order therefore detects the family but cannot distinguish the different integers $d$.
+Asymptotic density alone leaves a degeneracy. Up to a cutoff $`q\le H`$, every fixed scaled family has $`\log H/\log(3+2\sqrt2)+O(1)`$ positive modes, counting powers once. This follows by writing $`b_k=((3+2\sqrt2)^k+(3-2\sqrt2)^k)/2`$. Other models admit at most $`1+\log(H/2)/\log9`$ for $`H\ge2`$. Counting at large cutoffs to leading order therefore detects the family but cannot distinguish the different integers $d$.
 
-The fixed coupling matters. On the same square at $S=1/3$, $a=2/3$, $N=1$ the equation is $q^2-3m^2=1$. Powers of $2+\sqrt3$ give $(2,1),(7,4),(26,15),\ldots$. Their first coordinates are strictly smaller at every positive index than those generated by $3+2\sqrt2$, since $x^k+x^{-k}$ increases for $x>1$. The simultaneous optimum does not extend to free couplings.
+The fixed coupling matters. On the same square at $S=1/3$, $a=2/3$, $N=1$ the equation is $q^2-3m^2=1$. Powers of $`2+\sqrt3`$ give $`(2,1),(7,4),(26,15),\ldots`$. Their first coordinates are strictly smaller at every positive index than those generated by $`3+2\sqrt2`$, since $x^k+x^{-k}$ increases for $x>1$. The simultaneous optimum does not extend to free couplings.
 
 Run `python3 -I -B metric/check_order.py` for [exact checks](check_order.py) and [results](order_results.txt).

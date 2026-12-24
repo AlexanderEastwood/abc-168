@@ -18,18 +18,18 @@ I_2+T+T^2=7T,\qquad
 \binom{q_n}{m_n}=T^n\binom{1}{0}.
 ```
 
-The first three wave pairs are $(3,2)$, $(17,12)$ and $(99,70)$. The identity helps explain a short return modulo seven. Keeping the triangle modulo seven and its direction modulo 49 gives $8\times7\times3=168$ records. The arithmetic alone leaves other choices open.
+The first three wave pairs are $(3,2)$, $(17,12)$ and $(99,70)$. The identity helps explain a short return modulo seven. Keeping the triangle modulo seven and its direction modulo 49 gives $`8\times7\times3=168`$ records. The arithmetic alone leaves other choices open.
 
 **A pair can remember what each part forgets.** In one [two-path experiment](geometry/beam.md), neither register alone reveals which path was taken. Together they reveal it perfectly. The experiment supplies the detector coupling.
 
-**Two gravity laws can agree on every original solution.** Write $G$ for the Einstein tensor, $S$ for the original matter stress and $L_0$ for the original Lagrangian. One example of an alternative law is
+**Two gravity laws can agree on every original solution.** Write $G$ for the Einstein tensor, $S$ for the original matter stress and $`L_0`$ for the original Lagrangian. One example of an alternative law is
 
 ```math
 \mathcal E=G+\Lambda g-\kappa S,\qquad
-L_{\rm alt}=L_0+\lambda\big(\operatorname{tr}_g\mathcal E\big)^3 .
+L_{\rm alt}=L_0+\lambda\big(\mathrm{tr}_g\mathcal E\big)^3 .
 ```
 
-On the original solutions $\mathcal E=0$. The added term can [hide from perturbation tests to every order](metric/branch.md) while allowing extra exact solutions. A [classification theorem](metric/riccilaw.md) explains what rules these alternatives out in a specified class. We still assume Einstein gravity in this test.
+On the original solutions $`\mathcal E=0`$. The added term can [hide from perturbation tests to every order](metric/branch.md) while allowing extra exact solutions. A [classification theorem](metric/riccilaw.md) explains what rules these alternatives out in a specified class. We still assume Einstein gravity in this test.
 
 **A clock can see what curvature summaries miss.** In the same model wave, [two free falls](metric/escape.md) can last for radically different amounts of time. One clock falls forever. The other encounters unbounded tidal forces in finite time. [Causality limits](metric/causal.md) make it important to distinguish this mathematical example from a model of our universe.
 
@@ -108,10 +108,10 @@ In a [classical ring instrument](metric/device.md), each station can compare its
 
 The paired rotations produced by the moving two-band measurement form
 
-$$
+```math
 S(U(2)\times U(3))\simeq
 \big(SU(2)\times SU(3)\times U(1)\big)/\mathbb Z_6 .
-$$
+```
 
 This is [one possible global form of the Standard Model gauge group](https://arxiv.org/abs/1705.01853). The group here describes what happens after a closed cycle of **detector settings**. The [field test](joint/README.md#4-a-field-configuration-the-detector-cannot-generate) shows exactly where that correspondence stops. No measured force or particle spectrum has been derived.
 
