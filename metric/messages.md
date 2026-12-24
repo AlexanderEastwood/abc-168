@@ -13,6 +13,8 @@ For the [minimal phase records](overlap.md), $Q=8^k$. Thus $3k$ bits of communic
 
 ## What counts as a message
 
+We take each output register to have $Q$ levels. If extra levels are present, a local channel can preserve the target subspace and send the complement to a fixed label in a separate branch. This can only add target overlap.
+
 The three stations may use public classical randomness. Their bipartite quantum sources must be independent conditional on that randomness. The overlap is the expectation of the target projector. Set $pF=0$ when $p=0$. Condition on this randomness first. The protocol is a finite classical communication tree with local quantum operations. Senders, recipients and the end of the protocol are specified by the public tree or charged as part of the transmitted information. There is no free signaling by silence, routing or timing. Private messages can be made public for an upper bound, with additional listeners ignoring them. No quantum systems travel once the sources have been distributed. A binary tree of depth $C$ has at most $2^C$ possible complete transcripts. After fixing all quantum outputs an observer may accept or reject runs by flags, with no further corrections. If flags are used during preparation they must be counted as messages.
 
 ## A comparison experiment that accounts for all branches at once

@@ -1,0 +1,12 @@
+Labelled trees on 2 through 5 vertices: 145
+Unit and directed delay cases at edge-cover breakpoints: 1446
+Difference records checked for dimensions 2 and 3: 47344
+Exact rational samples for the finite tradeoff: 6384
+Path budgets checked against the converse: 17904
+Seven-site path at T = 0, 1, 2, 3
+  k = [4, 2, 2, 1]
+  minimum bits for Q = 8: [0, 9, 9, 15]
+  perfect success denominators for Q = 8: [512, 8, 8, 1]
+Seven-site star at T = 0, 1, 2, 3
+  k = [6, 1, 1, 1]
+  perfect success denominators for Q = 8: [32768, 1, 1, 1]

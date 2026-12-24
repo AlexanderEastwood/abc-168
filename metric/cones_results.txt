@@ -1,0 +1,2 @@
+Nonzero five-source joint outcomes checked: 80
+Five-cycle overlap ceiling at Q = 8: 29/43

@@ -2,7 +2,7 @@
 
 [Read the three-page summary (PDF)](paper/ABC-168.pdf) · [LaTeX source](paper/ABC-168.tex) · [Proofs and checks](RESULTS.md)
 
-**[Download the interactive explorer](https://raw.githubusercontent.com/AlexanderEastwood/abc-168/main/docs/index.html)** · Save [the single HTML file](docs/index.html) and open it in a browser. Try the triangle moves, compare detector memory, test your readout and drag a station to change its sharing cost. All experiments run offline.
+**[Download the interactive explorer](https://raw.githubusercontent.com/AlexanderEastwood/abc-168/main/docs/index.html)** · Save [the single HTML file](docs/index.html) and open it in a browser. Try the triangle moves, compare detector memory, test your readout, drag a station to change its sharing cost and set a deadline for seven stations. All experiments run offline.
 
 **Can three moves on right triangles tell us anything about physics?** The arithmetic gives a precise way to keep track of 168 states. Two proposed experiments favor that record. The harder question is what a detector can learn about a system while both of them move.
 
@@ -117,6 +117,8 @@ A [quantum preparation test](metric/filter.md) asks how often those algebraic ma
 **What changes if the stations can talk?** For one independent sign record, [three classical bits](metric/messages.md) and [six units of pair capacity](metric/price.md) suffice for a perfect coherent label every time. Both totals are necessary at unit separation. For ten such records the totals are 30 and 60. With a restricted message budget even [the weakest pair](metric/frontier.md) can set the success rate.
 
 **Who sends the correction matters.** Suppose only the middle station shares pairs with the other two. If it cannot send a message, [even unlimited messages from the ends](metric/senders.md) leave at most a one-in-eight chance of making one perfect coherent sign label. If the middle station sends three bits, it can succeed every time with two eight-dimensional pairs.
+
+**The same six links can give very different deadlines.** Give seven stations independent entangled pairs on their links and let messages move one link per tick. After one tick, a star can [share the eight-way superposition with certainty](metric/deadline.md). In a line the best chance of getting that state, even if an observer can choose runs later, is one in eight. The line needs three ticks for certainty. Try both layouts in the explorer under **How long do corrections take?** The test assumes a signal speed.
 
 ### Can sharing costs reveal the shape of a detector?
 

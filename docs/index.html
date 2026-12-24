@@ -336,6 +336,31 @@ footer .muted{font-weight:400}
 @media(max-width:760px){.comm{margin-top:0}.comm-content{grid-template-columns:minmax(0,1fr);gap:1.3rem;padding-top:.3rem}.comm summary small{display:none}.comm summary:after{margin-left:auto}.comm-copy{display:contents}.comm-content{row-gap:.88rem}.comm-copy p+p{margin-top:0}.comm-demo{grid-row:3}.comm-copy .refs,.comm-prices{margin:0}.comm-out{padding:1rem 0 1.4rem}.comm summary{gap:.7rem}.comm summary svg{width:30px}.comm-range label,.comm-range b{font-size:.78rem}}
 @media(max-width:380px){.comm-range label,.comm-range b{font-size:.738rem}.comm-out .tiny{font-size:.61rem}.comm-prices>div{gap:.45rem}}
 @media(forced-colors:active){#comm-bits{appearance:auto}#comm-dot{background:Highlight;border-color:CanvasText}}
+#deadline{margin-top:0;border-top:0}
+#deadline .switch.clock{grid-template-columns:repeat(4,minmax(0,1fr))}
+#deadline .clock-label{display:block;font-weight:600;font-size:.84rem;margin:.65rem 0 .35rem}
+#deadline .metric-grid{margin-top:1.05rem;grid-template-columns: .92fr 1.08fr;align-items:center;padding:.78rem 0;border-bottom:0}
+#deadline .metric-grid strong{font-size:clamp(1.72rem,3vw,2.25rem);line-height:1.2}
+#deadline .metric-grid span{font-size:.78rem}
+#deadline .metric-grid>div+div strong{color:var(--teal)}
+#deadline .metric-grid>div:first-child strong{color:#ad3d17}
+#deadline .comm-note{text-wrap:pretty}
+#deadline .when{margin:.55rem auto 0;text-align:center;font-size:.79rem;color:var(--muted);text-wrap:balance}
+#deadline-graph{display:block;width:100%;max-width:455px;margin:.4rem auto}
+#deadline-graph text{fill:var(--ink);font:600 18px var(--mono)}
+#deadline-graph .start{fill:#fce5d5;stroke:#b74118}
+#deadline-graph .later{fill:var(--fog);stroke:var(--teal)}
+#deadline-graph g[data-role=source]{stroke:#bf4b22;fill:#bf4b22}
+#deadline-graph g[data-role=message]{stroke:var(--teal);fill:var(--teal)}
+#deadline-graph g[data-role=other]{stroke:#819b96;stroke-dasharray:5 3}
+#deadline .key{display:flex;justify-content:center;align-items:center;gap:.45rem 1.1rem;flex-wrap:wrap;font-size:.76rem;color:var(--muted);line-height:1.25}
+#deadline .key span{display:flex;align-items:center;gap:.35rem}
+#deadline .example{margin:1.08rem 0;border-left:3px solid var(--teal);padding:.28rem 0 .28rem .98rem}
+#deadline .example b{font:400 1.33rem var(--serif);color:var(--deep)}
+#deadline .example p{font-size:.84rem;line-height:1.5}
+@media(max-width:760px){#deadline{margin-top:-1.55rem}#deadline .example{margin:.3rem 0}}
+@media(max-width:380px){#deadline .key{gap:.6rem;font-size:.72rem}#deadline .metric-grid span{font-size:.7rem}#deadline .metric-grid strong{font-size:1.57rem}}
+@media(forced-colors:active){#deadline-graph g[data-role]{stroke:CanvasText;fill:CanvasText}#deadline-graph circle{fill:Canvas;stroke:CanvasText}#deadline-graph text{fill:CanvasText}}
 </style>
 </head>
 <body>
@@ -599,6 +624,57 @@ footer .muted{font-weight:400}
             <span>Silent</span><span id="comm-max">30 bits</span>
           </div>
           <p class="comm-note" id="comm-explain">Each pair of added bits doubles the ceiling. The actual chance can be lower. Percentages are rounded up.</p>
+        </div>
+      </div>
+    </details>
+    <details id="deadline" class="comm">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round">
+          <circle cx="19" cy="18" r="13"/><path d="M19 5V2M16 2H22M19 9V18L25 21"/>
+          <path d="M19 5A13 13 0 0 1 32 18" stroke="#b3401c" stroke-width="3"/>
+        </svg>
+        <span>How long do corrections take?</span>
+        <small>Race the clock</small>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Seven stations want to share one quantum label, keeping all eight possibilities in equal superposition. Each link starts with an independent entangled pair. Messages travel one link per tick.</p>
+          <p><strong>Can one reference pair guide all seven stations in time?</strong> Either end can send corrections. Stations can align their labels by learning differences without reading the labels themselves. Try changing the layout or the deadline.</p>
+          <div class="example">
+            <b>Why the chance drops</b>
+            <p>When two reference pairs are needed, their labels agree one time in eight. Each additional reference pair divides that chance by eight. After the outputs freeze, an observer can compare the differences and keep only perfect trials.</p>
+          </div>
+          <p class="comm-note">With six links, certainty takes three ticks in a line and one tick in a star. This model assumes no head start, instant local operations, unlimited message size and a fixed delay per link.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/deadline.md">Timing proof ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/check_deadline.py">Check the numbers ↗</a></div>
+        </div>
+        <div class="instrument comm-demo">
+          <div class="switch" role="group" aria-label="Seven-station layout">
+            <button type="button" data-layout="line" aria-pressed="true" class="is-active">Line</button>
+            <button type="button" data-layout="star" aria-pressed="false">Star</button>
+          </div>
+          <span class="clock-label" id="clock-label">Deadline in ticks</span>
+          <div class="switch clock" role="group" aria-labelledby="clock-label">
+            <button type="button" data-tick="0" aria-pressed="false">0</button>
+            <button type="button" data-tick="1" aria-pressed="true" class="is-active">1</button>
+            <button type="button" data-tick="2" aria-pressed="false">2</button>
+            <button type="button" data-tick="3" aria-pressed="false">3</button>
+          </div>
+          <p class="when">Numbers show when each station aligns.</p>
+          <svg viewBox="0 0 384 166" role="img" id="deadline-graph" aria-label="Seven stations in a line">
+            <rect width="384" height="166" rx="8" fill="url(#wireGrid)"/>
+            <g id="deadline-links"></g>
+          </svg>
+          <div class="key" aria-hidden="true">
+            <span><svg width="23" height="14" viewBox="0 0 23 14" fill="#b9411b"><path d="M0 5H23V9H0Z M5 7L11.5 .5L18 7L11.5 13.5Z"/></svg>Reference pair</span>
+            <span><svg width="23" height="14" viewBox="0 0 23 14" fill="#08796e"><path d="M0 6H14V1L23 7L14 13V8H0Z"/></svg>Correction</span>
+          </div>
+          <div role="status" aria-atomic="true">
+            <div class="metric-grid">
+              <div><span>References needed</span><strong id="deadline-k">2</strong></div>
+              <div><span>Best chance of success</span><strong id="deadline-p">1 in 8</strong></div>
+            </div>
+            <p class="comm-note" id="deadline-explain">One tick lets a single pair reach at most four stations. Two pairs can cover all seven.</p>
+          </div>
         </div>
       </div>
     </details>
@@ -1103,10 +1179,92 @@ footer .muted{font-weight:400}
   for(const button of choices)button.addEventListener('click',()=>choose(Number(button.dataset.records)));
   choose(10);
   function reveal() {
-    if(location.hash==='#messages')byId('messages').open=true;
+    if(location.hash==='#messages' || location.hash==='#deadline')byId(location.hash.slice(1)).open=true;
   }
   window.addEventListener('hashchange',reveal);
   reveal();
+})();
+
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const controls = [...document.querySelectorAll('#deadline button')];
+  const graph = byId('deadline-graph');
+  const rows = byId('deadline-links');
+  let layout='line', tick=1;
+
+  function draw() {
+    for(const button of controls) {
+      const active=button.dataset.layout===layout || button.dataset.tick===String(tick);
+      button.classList.toggle('is-active',active);
+      button.setAttribute('aria-pressed',String(active));
+    }
+    const line=layout==='line';
+    const points=line ? Array.from({length:7},(_,i)=>[24+56*i,83])
+                      : [[45,83],[118,24],[266,24],[192,83],[339,83],[266,142],[118,142]];
+    const edges=line ? [[0,1],[1,2],[2,3],[3,4],[4,5],[5,6]]
+                     : [[0,3],[1,3],[2,3],[3,4],[3,5],[3,6]];
+    // One minimum cover per deadline. Both endpoints start ready at time zero.
+    const selected=line ? [[0,2,4,5],[1,4],[2,5],[2]][tick] : tick===0 ? [0,1,2,3,4,5] : [3];
+    const k=selected.length;
+    const queue=[...new Set(selected.flatMap(e=>edges[e]))];
+    const ready=points.map((_,i)=>queue.includes(i)?0:Infinity);
+    const via=points.map(()=>-1);
+    // Send each correction along a shortest path from a reference endpoint.
+    for(const v of queue) {
+      edges.forEach(([i,j],e)=>{
+        if(v!==i && v!==j)return;
+        const u=v===i?j:i;
+        if(ready[u]!==Infinity)return;
+        via[u]=e;
+        ready[u]=ready[v]+1;
+        queue.push(u);
+      });
+    }
+
+    const svg=(parent,name,attrs)=>{
+      const el=document.createElementNS('http://www.w3.org/2000/svg',name);
+      for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);
+      parent.append(el);
+      return el;
+    };
+    rows.replaceChildren();
+    edges.forEach(([i,j],e)=>{
+      const source=selected.includes(e), message=via.includes(e);
+      if(via[i]===e)[i,j]=[j,i];
+      const [x,y]=points[i], dx=points[j][0]-x, dy=points[j][1]-y;
+      const length=Math.hypot(dx,dy), angle=180*Math.atan2(dy,dx)/Math.PI;
+      const g=svg(rows,'g',{'data-role':source?'source':message?'message':'other',
+        transform:'translate('+x+' '+y+') rotate('+angle+')'});
+      svg(g,'path',{d:'M0 0H'+length,'stroke-width':source?5:message?3:2});
+      if(source) svg(g,'path',{d:'M-7 0L0 -7L7 0L0 7Z',transform:'translate('+length/2+' 0)'});
+      if(message) svg(g,'path',{d:'M-5 -6L5 0L-5 6Z',transform:'translate('+(length-24)+' 0)'});
+    });
+    points.forEach(([x,y],i)=>{
+      svg(rows,'circle',{cx:x,cy:y,r:16.5,class:ready[i]===0?'start':'later','stroke-width':2});
+      svg(rows,'text',{x,y:y+6,'text-anchor':'middle'}).textContent=ready[i];
+    });
+    const desc=line ? 'Line from left to right, alignment times '+ready.join(', ')
+                    : 'Star, hub ready at tick zero, '+(tick===0?'every spoke ready immediately':'one spoke ready immediately and five at tick one');
+    graph.setAttribute('aria-label',desc+'. Reference pairs marked with diamonds. Arrows carry corrections.');
+    byId('deadline-k').textContent=k;
+    byId('deadline-p').textContent=k===1?'100%':'1 in '+(8**(k-1)).toLocaleString('en-US');
+    byId('deadline-explain').textContent=line ? [
+      'Before messages arrive, each reference pair covers its two ends. Four pairs are needed for seven stations.',
+      'One tick lets a single pair reach at most four stations. Two pairs can cover all seven.',
+      'A single pair can now reach six stations. The seventh still needs another pair, so the chance stays the same.',
+      'The final correction reaches the far end on tick three. All seven stations can use one reference pair.'
+    ][tick] : tick===0
+      ? 'Each outer station starts with its own pair. All six pairs must agree before any messages arrive.'
+      : 'The hub can send corrections to the other five spokes at once. Every station is ready after just one tick.';
+  }
+
+  for(const button of controls)button.addEventListener('click',()=>{
+    if(button.dataset.layout)layout=button.dataset.layout;
+    else tick=Number(button.dataset.tick);
+    draw();
+  });
+  draw();
 })();
 </script>
 </body>

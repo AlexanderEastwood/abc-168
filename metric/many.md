@@ -6,6 +6,8 @@ Suppose four stations want a coherent copy of the eight directions used in the [
 
 Use the [communication model](messages.md) with $`n\ge 3`$ stations and independent finite-dimensional bipartite quantum sources, one per edge, conditional on any public seed. The stations may use local quantum operations and interactive classical communication. There is no additional shared quantum state. Preparation ends before an observer selects runs by local flags. No operations on the outputs depend on the observer's decision.
 
+We take each output register to have $Q$ levels. If extra levels are present, a local channel can preserve the target subspace and send the complement to a fixed label in a separate branch. This can only add target overlap.
+
 The classical protocol is a binary tree of depth at most $C$ for each seed, with no free signaling by timing or routing. A public broadcast bit counts once, regardless of audience. In a point-to-point protocol a bit sent privately to one recipient counts once per transmission. A broadcast can simulate that transmission with others ignoring it, so the converses cover both models. The constructions below specify which they use.
 
 Each edge $e$ has local dimensions bounded by $`m_e`$. A missing edge has $`m_e=1`$. Write

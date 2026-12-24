@@ -64,6 +64,10 @@ A [second-moment calculation](metric/arrows.md) gives a signed area detectable a
 
 [More than three stations](metric/many.md) gives the minimum spanning tree cost for certain preparation and a tradeoff with success and accuracy on the complete graph. For three stations, [separate sender budgets](metric/senders.md) change what can be prepared, even at a fixed total communication allowance.
 
+[Who must speak on a ring?](metric/retained.md) gives the exact integer test on cycles and bounds for imperfect outputs. [Pricing one group of senders](metric/treebudget.md) gives an exact answer on **any graph** for certain preparation with integer capacities. A collection of spanning trees attains the minimum expected cost even on its worst run. The choice can depend on the group.
+
+[Correction deadlines on trees](metric/deadline.md) give an exact success and accuracy tradeoff and the communication cost on a line. [The causal reach of a pair](metric/cones.md) fixes the first time of certainty on any connected network in this model. Every two stations can have overlapping pasts while the whole network still falls short.
+
 [Noisy pair tests](metric/noisemesh.md) quantify what a finite mesh still certifies if each reading can err by $`\epsilon`$. A fixed set of nearby comparisons gives an upper bound of order $`O(n^{-1/2}+\sqrt{\epsilon})`$ with $n$ queries. The constants are conservative.
 
 ## Does gravity emerge?

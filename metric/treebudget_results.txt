@@ -1,0 +1,5 @@
+b=1 side=0 mixed checks=189 all pass, ABC needs 2 bits, has 1
+b=8 side=1 mixed checks=189 all pass, ABC needs 14 bits, has 8
+Edge budgets: 900 feasible: 490
+Group minima equal the nested rank bound: 8608
+Two triangles with four extra links, group cost: 28

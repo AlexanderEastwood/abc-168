@@ -1,0 +1,7 @@
+Complete graph, four sites: 36 unweighted tests pass.
+Mixed test excludes it. Doubled sides: 9 6
+Exact mixed product comparisons: 128
+All retained partitions + total, cycle test and path schedules agree.
+Exhaustive integer budgets: 107884 feasible: 3527
+Seeded cycle test vs integer dynamic program: 720 feasible: 180
+Square, one coherent bit: adjacent silence feasible, opposite excluded.
