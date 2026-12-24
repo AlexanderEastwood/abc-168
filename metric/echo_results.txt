@@ -1,0 +1,8 @@
+Smooth pulse: direct mass and wave evolution agrees with integral formula to 1e-7
+Seven shells: P = 128.00000, D = 0.55256
+All 128 sign lists decoded modulo reversal of every sign
+Smallest Ricci spacing 4.8452e-15, fraction of largest reading 3.5567e-04
+Weak-pulse ratios agree with cubic wave and sixth-order Ricci scaling
+All 69 nonempty square minors positive in a 4 by 4 numerical example
+Exact coefficient recurrences and separation bounds pass up to 30 shells
+PASS
