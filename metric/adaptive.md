@@ -63,7 +63,7 @@ For completeness, the necessary case of Sard's theorem follows by induction on t
 
 ## 5. An explicit menu for the rational six-observer example
 
-For the same $E,F$ use future timelike vectors $v(t)=(1,t,t^2,t^4)$ with $`0<t<1/2`$. As before, normalizing to unit Lorentz length only rescales each reading. Use $(1,0,0,0),(3,1,0,1),(4,0,1,-1)$ for the first three queries before normalization.
+For the same $E,F$ use future timelike vectors $v(t)=(1,t,t^2,t^4)$ with $`0\lt t<1/2`$. As before, normalizing to unit Lorentz length only rescales each reading. Use $(1,0,0,0),(3,1,0,1),(4,0,1,-1)$ for the first three queries before normalization.
 
 For the fourth reading take a menu of the $953$ parameters $i/2000$ for $`1\le i\le953`$. Here is a certificate that every eight corresponding linear forms are independent. A quadratic form in $v$ restricted to this curve has possible exponents $0,1,2,3,4,5,6,8$. There are exactly two independent quadratics vanishing on the entire curve,
 

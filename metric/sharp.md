@@ -15,7 +15,7 @@ The [mean bound](meanprobe.md) controls $M$ by the shortfall of any one fixed no
 
 Use the [Euclidean spectral model](flat.md#5-a-control-against-overinterpretation) with site
 ```math
- p_w(x)=x-\tfrac12(x_1-1+w)_+e_1,\qquad 0<w\le1.
+ p_w(x)=x-\tfrac12(x_1-1+w)_+e_1,\qquad 0\lt w\le1.
 ```
 It halves the vertical slope in a cap of height $w$, leaves every other point fixed, and preserves distinctness. Every chord contracts weakly. The angular Lipschitz constant is exactly one by testing short arcs outside the cap. Every displacement is at most $w/2$ in the same coordinate direction, so $B=w/2$, attained on the polar pair.
 
@@ -38,7 +38,7 @@ Fix a great circle $C$, parametrized by angle $u$. Use normalized angular averag
 The averaged [crossing comparison](flat.md#2-the-chord-upper-bound) applies within one circle because every term is linear in squared distances, with an angular average independent of the starting point. It gives $`0\le q_t\le q_\pi`$. With $`\theta=2t`$, $`\alpha=t`$ it gives
 ```math
  q_{2t}\ge\left(1+\frac{\sin(3t/2)}{2\sin(t/2)}\right)q_t\ge2q_t
- \qquad (0<t\le\pi/3).
+ \qquad (0\lt t\le\pi/3).
 ```
 Double until the angle exceeds $`\pi/3`$. Then $`q_t\le(3t/\pi)q_\pi\le (3/2)c(t)q_\pi`$.
 

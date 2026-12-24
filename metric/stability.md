@@ -31,7 +31,7 @@ Now change the angle by $`\delta=Y_{\rm launch}-Y_{\rm tune}`$ while keeping all
  \tau_*-\tau_{\rm exit}\asymp |\delta|^{1/p},\qquad
  \mathrm{Ric}(T,T)_{\rm exit}\asymp |\delta|^{-2/p}.}
 ```
-For the first pure mode $q=3$, the [rational check](stability_results.txt) gives $`1.1628<p<1.1629`$. For $q=17$ it gives $`3.2948<p<3.2949`$.
+For the first pure mode $q=3$, the [rational check](stability_results.txt) gives $`1.1628\lt p<1.1629`$. For $q=17$ it gives $`3.2948\lt p<3.2949`$.
 
 The ratios to the powers are bounded above and below by positive constants for the chosen threshold. In particular arbitrarily large finite tidal traces can be observed in this idealized model without hitting the tuned angle exactly. The estimates concern finite angle differences. An infinitesimal growth law alone would not imply them.
 
@@ -67,7 +67,7 @@ For the reference wave the clock tends to $`x=x_*`$, $Y=W=P=e=0$ by [the nodal a
  j=\sum_q j_q,\quad m=\sum_q qj_q,\quad n_2=\sum_q q^2j_q,\quad
  K=n_2+c_*m+(j^2-2j)/2 .
 ```
-We have $`c_*^2=3/2-j`$, $`m=c_*(1-j)`$ and $`0<j<1/2`$, since $`c_*>1`$ as in the [two-moment calculation](stretch.md#2-which-readings-can-occur). This is a fixed point for each $L$. In the linearization the $e$ equation contributes eigenvalue $`-c_*`$. With $e$ variation zero, the position variations satisfy
+We have $`c_*^2=3/2-j`$, $`m=c_*(1-j)`$ and $`0\lt j<1/2`$, since $`c_*>1`$ as in the [two-moment calculation](stretch.md#2-which-readings-can-occur). This is a fixed point for each $L$. In the linearization the $e$ equation contributes eigenvalue $`-c_*`$. With $e$ variation zero, the position variations satisfy
 ```math
  (\delta x)''+c_*(\delta x)'+(K+1/2)\delta x=0,
  \qquad
@@ -75,7 +75,7 @@ We have $`c_*^2=3/2-j`$, $`m=c_*(1-j)`$ and $`0<j<1/2`$, since $`c_*>1`$ as in t
 ```
 Indeed the nodal derivatives of $c$ are $`c_x=-m/(2c_*)`$ and $`c_Y=0`$. In the first equation the positional coefficient is $`n_2+c_*m+(1-j)m/(2c_*)=K+1/2`$. In the second use $`b_Y=-m`$, $`b_{xY}=-n_2`$, $`Q_Y=-j`$. All cross derivatives between the two blocks vanish by reflection.
 
-In fact $`K>2c_*^2`$. By nonnegativity of the variance, $`n_2+c_*m\ge c_*m/j\ge3c_*`$. Also $`j-j^2/2<1/2`$ and $`c_*(3-2c_*)>1/2`$ for $`1<c_*<\sqrt{3/2}`$. Thus there are four eigenvalues with negative real part and one simple positive eigenvalue $`\lambda`$ with $`\lambda(\lambda+c_*)=K`$ and $`\lambda>c_*`$. This gives the asserted formula for $p$.
+In fact $`K>2c_*^2`$. By nonnegativity of the variance, $`n_2+c_*m\ge c_*m/j\ge3c_*`$. Also $`j-j^2/2<1/2`$ and $`c_*(3-2c_*)>1/2`$ for $`1\lt c_*<\sqrt{3/2}`$. Thus there are four eigenvalues with negative real part and one simple positive eigenvalue $`\lambda`$ with $`\lambda(\lambda+c_*)=K`$ and $`\lambda>c_*`$. This gives the asserted formula for $p$.
 
 By the implicit function theorem this fixed point continues uniquely under small profile changes. It still has $e=W=P=0$ and is independent of $L$ since all appearances of $L$ in the equations multiply $e$. Denote the continued positive root and expanding eigenvalue by $`c_*,\lambda`$ as before. The eigenvalues are independent of $L$ by the triangular linearization. The strict inequalities and counts persist by continuity.
 

@@ -15,7 +15,7 @@ Write $`x=\log A`$ and $`y=\log s_*(A)`$, where $`s_*`$ is the limiting radius. 
  z=A J(\exp y),\qquad
  \mu(y)=c(1-z)/z .
 ```
-The normal fall is launched at the shared zero with $`b_q\ge0`$ for every weight, and some $`b_q>0`$. Since $`\mu\ge3`$, the positive root satisfies $`1<c<\sqrt{3/2}`$ and $`0<z<1/2`$. Termwise differentiation works for every finite radius. The left side of the second equation is the mean of weights with probabilities proportional to $`b_q\exp(qy)`$, so its derivative is the variance. The right side is strictly decreasing in $z$ with nonzero derivative and ranges from infinity down to one. Thus it gives a unique real analytic nonincreasing $z(y)$, strictly decreasing unless there is only one weight. Consequently $`x=\log z(y)-\log J(\exp y)`$ has derivative at most $-3$ and maps the line onto the line. It has an analytic inverse. This argument also gives uniqueness of the positive limiting orbit, reached by the [bounded nodal fall](barrier.md#2-a-sufficient-condition-in-one-direction).
+The normal fall is launched at the shared zero with $`b_q\ge0`$ for every weight, and some $`b_q>0`$. Since $`\mu\ge3`$, the positive root satisfies $`1\lt c<\sqrt{3/2}`$ and $`0\lt z<1/2`$. Termwise differentiation works for every finite radius. The left side of the second equation is the mean of weights with probabilities proportional to $`b_q\exp(qy)`$, so its derivative is the variance. The right side is strictly decreasing in $z$ with nonzero derivative and ranges from infinity down to one. Thus it gives a unique real analytic nonincreasing $z(y)$, strictly decreasing unless there is only one weight. Consequently $`x=\log z(y)-\log J(\exp y)`$ has derivative at most $-3$ and maps the line onto the line. It has an analytic inverse. This argument also gives uniqueness of the positive limiting orbit, reached by the [bounded nodal fall](barrier.md#2-a-sufficient-condition-in-one-direction).
 
 Set
 ```math
@@ -28,7 +28,7 @@ Since $`dy=g(z)(d\log z-dx)`$, reconstruct
 ```
 At every resulting radius, $`J(\exp y)=e^{-x}z(x)`$ is known. A change of the integration constant is exactly a dilation of the profile. Conversely replacing $J(s)$ by $`J(\lambda s)`$ translates the whole radial coordinate by $`-\log\lambda`$, leaving $I(A)$ unchanged. This is the only ambiguity even from an open interval of exact strengths, since two entire functions agreeing on that radial interval agree everywhere. Even a set of strengths with an interior accumulation point suffices by real analyticity in $x$.
 
-The relative log-radius reconstruction has a simple error estimate. On $[0,1/2]$, $`P'\le2`$ and $`0<g'\le5`$ by differentiation. Thus a uniform error $`\epsilon`$ in $z$, clipped to this interval, changes the boxed result by at most $`(4+5|x-x_0|)\epsilon`$. This estimates relative positions on the observed interval. It makes no promise about continuation outside the interval or stable separation of tiny coefficients.
+The relative log-radius reconstruction has a simple error estimate. On $[0,1/2]$, $`P'\le2`$ and $`0\lt g'\le5`$ by differentiation. Thus a uniform error $`\epsilon`$ in $z$, clipped to this interval, changes the boxed result by at most $`(4+5|x-x_0|)\epsilon`$. This estimates relative positions on the observed interval. It makes no promise about continuation outside the interval or stable separation of tiny coefficients.
 
 ## 2. Restoring the missing scale
 

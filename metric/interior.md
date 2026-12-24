@@ -18,10 +18,10 @@ The scalar curvature is $4m'/r^2$, as follows by differentiating the radius in p
 
 Take $`m=(1-\epsilon^2)m_0+\epsilon^2 m_1`$. Here are smooth profiles with a common final mass $M$.
 
-* Write $`2m_0'=u(r/L)^2`$ and start at zero. Choose $u$ zero through $1/4$, rising smoothly to one by $1/2$, remaining one until 3 and falling to zero by 4. Add a nonnegative bump in $(3/4,5/4)$ tuned so that $`\int_0^2 u^2=2`$. The accumulated deficit from the initial rise decreases to zero during the bump and never goes negative. Thus $`m_0\le r/2`$, with equality throughout $[2L,3L]$, and $`3L/2<M=m_0(\infty)<2L`$.
-* Start $`m_1`$ at zero and raise it to $M$ using a squared smooth bump for its derivative supported in $(5L,6L)$. Then $`2m_1<r`$ for $r>0$. The two derivative supports are disjoint and $`\sqrt{\mathcal E}`$ is smooth.
+* Write $`2m_0'=u(r/L)^2`$ and start at zero. Choose $u$ zero through $1/4$, rising smoothly to one by $1/2$, remaining one until 3 and falling to zero by 4. Add a nonnegative bump in $(3/4,5/4)$ tuned so that $`\int_0^2 u^2=2`$. The accumulated deficit from the initial rise decreases to zero during the bump and never goes negative. Thus $`m_0\le r/2`$, with equality throughout $[2L,3L]$, and $`3L/2\lt M=m_0(\infty)<2L`$.
+* Start $`m_1`$ at zero and raise it to $M$ using a squared smooth bump for its derivative supported in $(5L,6L)$. Then $`2m_1\lt r`$ for $r>0$. The two derivative supports are disjoint and $`\sqrt{\mathcal E}`$ is smooth.
 
-Hence $`2m<r`$ everywhere away from the regular center. The end beyond $6L$ is the same Schwarzschild slice for all choices. Coordinate spheres have outward mean curvature $`2\sqrt{1-2m/r}/r>0`$. At a radial maximum of a closed minimal surface the surface Laplacian of $r$ would be strictly positive, impossible. With $K=0$ the two null expansions have opposite signs wherever nonzero.
+Hence $`2m\lt r`$ everywhere away from the regular center. The end beyond $6L$ is the same Schwarzschild slice for all choices. Coordinate spheres have outward mean curvature $`2\sqrt{1-2m/r}/r>0`$. At a radial maximum of a closed minimal surface the surface Laplacian of $r$ would be strictly positive, impossible. With $K=0$ the two null expansions have opposite signs wherever nonzero.
 
 On the central interval $[2L,3L]$ the proper length, volume, density and integrated proper energy are respectively
 
@@ -39,7 +39,7 @@ Write $T$ for the future unit normal, $V=dq(T)$, $`X_i=dq(e_i)`$ in an orthonorm
 
 ```math
 L_i z=B(z,X_i),\qquad G=\sigma I+\gamma\sum_i L_i^*L_i,\qquad
-U=\frac{\sigma}{2}\sum_i|X_i|^2+\frac{\gamma}{2}\sum_{i<j}|F_{ij}|^2.
+U=\frac{\sigma}{2}\sum_i|X_i|^2+\frac{\gamma}{2}\sum_{i\lt j}|F_{ij}|^2.
 ```
 
 The total stress has normal components $`U+\langle V,GV\rangle/2`$ and $`\langle V,G X_i\rangle`$. The composite action has no separate gauge initial constraint. Outside the balls take $q$ at rest and $`V=\sqrt{2\mathcal E/\sigma}\,Z`$, where

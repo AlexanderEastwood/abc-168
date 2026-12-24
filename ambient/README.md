@@ -128,7 +128,7 @@ u_i''+4 u_i\sum_{j\ne i} u_j^2 + m^2\,\mathbf 1_{i\le 2} u_i=0 .
 Indeed $`[P,[A_i,P]]`$ is minus the off-diagonal part of $`A_i`$. These polynomial equations admit smooth solutions for arbitrary initial amplitudes and velocities. The additional energy density times $g^2$ is
 
 ```math
-\sum_i (u_i')^2+4\sum_{i<j}u_i^2u_j^2+m^2(u_1^2+u_2^2).
+\sum_i (u_i')^2+4\sum_{i\lt j}u_i^2u_j^2+m^2(u_1^2+u_2^2).
 ```
 
 It is conserved. The projected connection retains only the $`u_3 S_3\,dx^3`$ part of the second copy, whose curvature squares to zero. The ambient contribution from the second copy has coefficient $`-8(u_1u_2u_3)'`$. At the initial data $f=f'=1$ and all $`u_i=u_i'=-1`$, the three densities are

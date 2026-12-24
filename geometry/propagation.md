@@ -86,7 +86,7 @@ This is a squared electric signal in the model. It does not require comparing co
 
 ## 3. Explicit vacuum fields passing the initial test
 
-Choose three antisymmetric spatial values $`M_{ij}`$ for $`i<j`$, extend by antisymmetry, and choose any three Lie-algebra elements $`L_i`$. In spatial coordinates centered at zero, prescribe
+Choose three antisymmetric spatial values $`M_{ij}`$ for $`i\lt j`$, extend by antisymmetry, and choose any three Lie-algebra elements $`L_i`$. In spatial coordinates centered at zero, prescribe
 
 ```math
 A_i(x)=\tfrac12\sum_j x^j M_{ji}+\tfrac14 |x|^2 L_i .
@@ -129,7 +129,7 @@ Change only the three diagonal slots $`U_{i;ii}`$ to impose $`\sum_a U_{i;aa}=-L
 
 **Then fit the whole spatial connection.** In the [successive analytic construction](local.md#4-from-one-point-to-analytic-connections-on-a-neighborhood) use just three spatial axes. Take the free components of $`\partial_k q`$ to be affine functions of $`x^1,\ldots,x^k`$, including the new coordinate. Choose their first derivatives to give the desired second derivatives in local chart coordinates, converting $S$ back to ordinary derivatives. The prescribed Hessian satisfies the differentiated curvature equations by the preceding calculation, including the frame terms through the covariant derivatives.
 
-For clarity, at each new axis $k$ first differentiate the solved system in earlier directions. The earlier Hessians are known from the previous slice. The invertible minor now forces the specified mixed derivatives $`\partial_j\partial_k q`$, $`j<k`$. Differentiating in direction $k$ then fixes the remaining $`\partial_k^2 q`$ using those mixed derivatives and the chosen free slots. First derivatives of the frame are already fixed by equality of the connections. This proves the spatial lift can attain the chosen Hessian while matching $`A_i`$ on a patch.
+For clarity, at each new axis $k$ first differentiate the solved system in earlier directions. The earlier Hessians are known from the previous slice. The invertible minor now forces the specified mixed derivatives $`\partial_j\partial_k q`$, $`j\lt k`$. Differentiating in direction $k$ then fixes the remaining $`\partial_k^2 q`$ using those mixed derivatives and the chosen free slots. First derivatives of the frame are already fixed by equality of the connections. This proves the spatial lift can attain the chosen Hessian while matching $`A_i`$ on a patch.
 
 **Finally fit the electric field.** In the common frame solve $`T(X_0)=-E`$ pointwise on the slice. This is analytic after shrinking the patch since $T$ stays invertible. Evolve the settings with their wave-map equation. At the center $`X_0=0`$ and $`S_{00}=Z`$ by construction, so $`J_i=0`$ there. The time-dependent frame can be put in temporal gauge while keeping its initial value.
 

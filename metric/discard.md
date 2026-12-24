@@ -64,7 +64,7 @@ with a product of $k$ spins pointing along $n$. Measure the effective $X$ or $Y$
 B_j=\lceil C_0(M/K)(J-j+1)\rceil
 ```
 
-fresh groups. The sum of $`2k B_j`$ is $O(M)$ by the geometric series. Compute the angle of the two means, taking any convention at zero. At $k=1$ retain that angle. At each later level select its $k$th root on the circle nearest the preceding phase estimate.
+fresh groups. The sum of $`2k B_j`$ is $O(M)$ by the geometric series. Compute the angle of the two means, taking any convention at zero. At $k=1$ retain that angle. At each later level select its $k$-th root on the circle nearest the preceding phase estimate.
 
 Here are error details, also useful when the visibility is unknown.
 

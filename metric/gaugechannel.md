@@ -112,7 +112,7 @@ When the whole string is classical, the maximum exact code dimension is
  D_{\rm separate}(n)=
  \begin{cases}
  3^n& a=b,\\
- 2^n& a<b .
+ 2^n& a\lt b .
  \end{cases}
 ```
 In the nonscalar case the two positive operators

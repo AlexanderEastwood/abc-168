@@ -15,19 +15,19 @@ Use the same [unit normal fall](barrier.md#1-the-scope-of-the-result) on a share
  x=x_0,\quad W=x_0',\quad c=(h_0-2)/2,\quad e=d\tau/d\xi,\quad
  j(x)=\sum_q b_q\exp(qx).
 ```
-Primes denote $`\xi`$ derivatives. By [convergence](barrier.md#2-a-sufficient-condition-in-one-direction), $`x_0\to x_*`$, $`W,e,c'\to0`$, $`c\to c_*`$, with $`1<c_*<\sqrt{3/2}`$ by the [positive moment equations](curve.md#1-the-curve-is-a-radial-scan). Define
+Primes denote $`\xi`$ derivatives. By [convergence](barrier.md#2-a-sufficient-condition-in-one-direction), $`x_0\to x_*`$, $`W,e,c'\to0`$, $`c\to c_*`$, with $`1\lt c_*<\sqrt{3/2}`$ by the [positive moment equations](curve.md#1-the-curve-is-a-radial-scan). Define
 ```math
  a=W+j(x_0)-1,\quad k=j_{xx}(x_0)+c j_x(x_0),\quad
  \mu=k+a^2/2,\quad
  \Omega^2=\mu_*-c_*^2/4,\quad L_*=\pi/\Omega.
 ```
-Stars denote limits, and $`k_*\ge3c_*`$ by [the variance bound](diamond.md#4-how-late-and-how-long). Thus $`0<L_*<2`$.
+Stars denote limits, and $`k_*\ge3c_*`$ by [the variance bound](diamond.md#4-how-late-and-how-long). Thus $`0\lt L_*<2`$.
 
 For each sufficiently late start $`\xi_0`$, take the supremum of spans $L$ for which the closed clock segment $`[\xi_0,\xi_0+L]`$ lies inside **some** globally hyperbolic open region. Then
 ```math
  \boxed{\displaystyle L_{\max}(\xi_0)\longrightarrow L_* .}
 ```
-Indeed, any fixed $`L<L_*`$ works eventually and any fixed $`L>L_*`$ fails eventually. For the limiting null orbit $`x=x_*`$, $Y=0$, $`h=2+2c_*`$, the exact condition is $`L<L_*`$, including failure at equality.
+Indeed, any fixed $`L\lt L_*`$ works eventually and any fixed $`L>L_*`$ fails eventually. For the limiting null orbit $`x=x_*`$, $Y=0$, $`h=2+2c_*`$, the exact condition is $`L\lt L_*`$, including failure at equality.
 
 In terms of the remaining proper time $`\Delta`$, the limiting cutoff for the ratio $`\Delta_{\rm end}/\Delta_{\rm start}`$ is $`\exp(-c_* L_*)`$. This follows from $e'=-ce$ and $`\Delta/e\to1/c_*`$ by comparing spans strictly on either side. Since $`\mu_*=K+1/2`$ for $K$ in the [angular linearization](stability.md#2-the-full-equations-near-the-orbit), $`\Omega=c_*\omega`$ in the [focusing law](focus.md#3-why-the-oscillation-has-this-frequency) for the common-node finite profiles. Thus the quoted fractions there have a second meaning. The proof below does not infer the causal conclusion merely from conjugate points.
 
@@ -53,7 +53,7 @@ On $Y=0$, $Q=0$, $`Q_Y=-j`$, $`Q_{YYY}=j_{xx}-j`$. The velocity coefficients aft
 ```
 In particular the squared linear part of $P$ contributes $`-a_*^2 z_1^2/4`$. All constants in this section can be fixed before shrinking $`\rho`$.
 
-Choose $`A<0<L<B`$ with $`B-A<L_*`$. In a slightly longer open interval use the tube $`|z|,|H|<\rho`$, taking the interval shorter than 2. It embeds also on the periodic quotient. Indeed $`X=x-\xi`$ has range of width less than $`\sqrt2\pi`$ for small $`\rho`$, as does $Y$. The tube has a smooth time coordinate, for instance $t+H$ for small $`\rho`$. Its gradient is timelike at the central orbit by the displayed metric, and the future vertical tangent there points in increasing $H$.
+Choose $`A<0\lt L\lt B`$ with $`B-A\lt L_*`$. In a slightly longer open interval use the tube $`|z|,|H|<\rho`$, taking the interval shorter than 2. It embeds also on the periodic quotient. Indeed $`X=x-\xi`$ has range of width less than $`\sqrt2\pi`$ for small $`\rho`$, as does $Y$. The tube has a smooth time coordinate, for instance $t+H$ for small $`\rho`$. Its gradient is timelike at the central orbit by the displayed metric, and the future vertical tangent there points in increasing $H$.
 
 Take events $`p=(A,0,-\delta)`$, $`q=(B,0,\delta)`$ in $(t,z,H)$ for sufficiently small $`\delta>0`$. The open region
 ```math
@@ -71,7 +71,7 @@ for small $`\rho`$. The decisive estimate is
 ```math
  \int_A^B b(|z'|^2-\mu_*|z|^2)\,dt\ \ge\ \kappa M,\qquad \kappa>0 .
 ```
-Indeed the substitution $`f=\sqrt b\,z`$ gives $`M=\int(|f'|^2+c_*^2|f|^2/4)`$, and $`\int|f'|^2\ge(\pi/(B-A))^2\int |f|^2`$ by the sine series. This gives the strict margin precisely because $`B-A<L_*`$. Integrating the causal inequality over the whole path now yields
+Indeed the substitution $`f=\sqrt b\,z`$ gives $`M=\int(|f'|^2+c_*^2|f|^2/4)`$, and $`\int|f'|^2\ge(\pi/(B-A))^2\int |f|^2`$ by the sine series. This gives the strict margin precisely because $`B-A\lt L_*`$. Integrating the causal inequality over the whole path now yields
 ```math
  (b(A)+b(B))\delta\ge\kappa M/2-C\rho(M+\delta).
 ```

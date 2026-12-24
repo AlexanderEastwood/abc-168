@@ -90,7 +90,7 @@ The trace of $K$ is spatially constant. For a left-invariant spatial vector fiel
 ```math
  G(n,W)=-\tfrac12\langle K,\rho_\xi h\rangle_h ,
 ```
-since both integrands are spatially constant. The off-diagonal part of $K$ thus sets all three mixed components arbitrarily. The remaining constraint expression for $`G_{nn}`$ involves the diagonal expansion rates $`k_i=K_{ii}/h_{ii}`$ only through $`\sum_{i<j} k_i k_j`$. Take $`k_1=k_2=1`$ and solve for $`k_3`$. In particular $U$ meets the requirement at the end of section 2.
+since both integrands are spatially constant. The off-diagonal part of $K$ thus sets all three mixed components arbitrarily. The remaining constraint expression for $`G_{nn}`$ involves the diagonal expansion rates $`k_i=K_{ii}/h_{ii}`$ only through $`\sum_{i\lt j} k_i k_j`$. Take $`k_1=k_2=1`$ and solve for $`k_3`$. In particular $U$ meets the requirement at the end of section 2.
 
 Finally $`G_{ij}`$ has acceleration dependence
 ```math

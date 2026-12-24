@@ -19,7 +19,7 @@ The same phenomenon of identical chronological futures occurs for some waves of 
 
 ## 2. A timelike path between any two ordered events
 
-Fix endpoints with $`u_1<u_2`$. Strictly inside this interval reserve a closed subinterval of positive width on which $u$ has one strict sign. There use the increasing parameter
+Fix endpoints with $`u_1\lt u_2`$. Strictly inside this interval reserve a closed subinterval of positive width on which $u$ has one strict sign. There use the increasing parameter
 ```math
  \xi=\mathrm{sign}(u)\log|u|.
 ```
@@ -67,6 +67,6 @@ The exact inverse gives
 ```
 if $`0<\epsilon<2/(1+B^2)`$. This temporal function gives stable causality, see [Bernal and Sánchez](https://arxiv.org/pdf/gr-qc/0401112#page=2). In particular it works globally for the unwrapped zero wave.
 
-For the [common-node falls with a barrier](barrier.md#2-a-sufficient-condition-in-one-direction), lift the launch to the cover. Along the fall $s$ is bounded. The coordinate $X$ is bounded above because it is continuous at launch and $`X=\log(s/u)`$ subsequently tends to minus infinity. Thus an open region $`|s|<S,\ X<X_0`$ with sufficiently large bounds contains the entire fall from launch. On it $`a=e^X(-C_Y,C+sC_s)`$ is bounded by periodicity and smoothness. This region retains the divergence at finite proper time. Restricting the paths allowed in an experiment matters, even on a spacetime with no periodic identifications.
+For the [common-node falls with a barrier](barrier.md#2-a-sufficient-condition-in-one-direction), lift the launch to the cover. Along the fall $s$ is bounded. The coordinate $X$ is bounded above because it is continuous at launch and $`X=\log(s/u)`$ subsequently tends to minus infinity. Thus an open region $`|s|\lt S,\ X\lt X_0`$ with sufficiently large bounds contains the entire fall from launch. On it $`a=e^X(-C_Y,C+sC_s)`$ is bounded by periodicity and smoothness. This region retains the divergence at finite proper time. Restricting the paths allowed in an experiment matters, even on a spacetime with no periodic identifications.
 
 Run **python3 -I -B metric/check_causal.py** for [algebraic checks](check_causal.py) and [output](causal_results.txt). The global statements use the path construction.

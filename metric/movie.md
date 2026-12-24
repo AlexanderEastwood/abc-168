@@ -35,7 +35,7 @@ Here are details ensuring that a weak-signal calculation can give an exact uniqu
 \langle c,e\rangle_G=c^\top G e .
 ```
 
-Take a finite rectangle $`0\le U\le U_*<V_0<2a`$, $`V_0\le V\le V_*`$, with $`V_*`$ past the observer and some room to spare. On $`V=V_0`$ use empty flat data $`R=(V_0-U)/2`$, $P=1$, $`\Psi=0`$. This side is in the empty central region. On $U=0$ take
+Take a finite rectangle $`0\le U\le U_*\lt V_0<2a`$, $`V_0\le V\le V_*`$, with $`V_*`$ past the observer and some room to spare. On $`V=V_0`$ use empty flat data $`R=(V_0-U)/2`$, $P=1$, $`\Psi=0`$. This side is in the empty central region. On $U=0$ take
 
 ```math
 R=x=V/2,\quad \Psi_i=\psi_i(x)=x p_i(x),\quad
@@ -104,7 +104,7 @@ For the estimate on the entire parameter box use the coefficient expression $`\a
 
 ## 4. Why the time record separates the angles
 
-**The $m$ distinct products $`K_iK_j`$ with $`i<j`$ are linearly independent on every open early interval.** To see this, extend the kernels to complex $z$ away from the support intervals. Two integrations by parts give
+**The $m$ distinct products $`K_iK_j`$ with $`i\lt j`$ are linearly independent on every open early interval.** To see this, extend the kernels to complex $z$ away from the support intervals. Two integrations by parts give
 
 ```math
 K_i(z)=\tfrac12\int\frac{w_i''(x)}{x-z}dx.

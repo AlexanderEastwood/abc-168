@@ -10,14 +10,14 @@ The [six-crossing picture](crossings.md) gives an explicit pair and certified br
 
 ## 1. Eliminate the two mass terms
 
-By [the gap calculation](sampling.md#1-eleven-numbers-at-eight-known-times), both fits have the same $`\Lambda,K,L`$ and sampled values of $t$. Six elapsed-time integrals force six distinct coincidences of the [curves $`G_i`$](nine.md#2-an-equation-for-elapsed-time) inside the regular interval. Equal $`b_i`$ are already covered by [the direct comparison](nine.md#3-why-eight-coincidences-force-an-identity), since the nonconstant ratio has at most two critical points, allowing at most three coincidences unless the parameters agree. Suppose $`b_1<b_2`$. If the pole term in the difference vanishes, three differentiations leave a combination of $`(t-b_i)^{-3/2}`$, which cannot have three zeros unless both coefficients vanish, by strict monotonicity of the ratio. The polynomial difference then vanishes too, excluded by [the massless argument](nine.md#4-can-two-massless-curves-agree).
+By [the gap calculation](sampling.md#1-eleven-numbers-at-eight-known-times), both fits have the same $`\Lambda,K,L`$ and sampled values of $t$. Six elapsed-time integrals force six distinct coincidences of the [curves $`G_i`$](nine.md#2-an-equation-for-elapsed-time) inside the regular interval. Equal $`b_i`$ are already covered by [the direct comparison](nine.md#3-why-eight-coincidences-force-an-identity), since the nonconstant ratio has at most two critical points, allowing at most three coincidences unless the parameters agree. Suppose $`b_1\lt b_2`$. If the pole term in the difference vanishes, three differentiations leave a combination of $`(t-b_i)^{-3/2}`$, which cannot have three zeros unless both coefficients vanish, by strict monotonicity of the ratio. The polynomial difference then vanishes too, excluded by [the massless argument](nine.md#4-can-two-massless-curves-agree).
 
 Thus $L>0$. Rescale $`t,b_i,L,K`$ by $`1/(b_2+L)`$, the masses by the square root of that factor, and $`\Lambda`$ by its reciprocal. This preserves coincidences and the signs of $`F_i`$, with $`J_i`$ unchanged. Use the rescaled variables throughout. Put
 ```math
 b_2+L=1,\quad r=b_1+L,\quad d=1-r,\quad h=1-L=b_2,
 \quad S=b_1+b_2=2h-d,\quad P=b_1 b_2=h(h-d).
 ```
-Thus $`0<d\le h<1`$. Write $w=t+L=1+x$ with $x>0$, and
+Thus $`0\lt d\le h<1`$. Write $w=t+L=1+x$ with $x>0$, and
 ```math
 a=(J_1-J_2)/d,\qquad J_1=D/L^2+a,\qquad J_2=D/L^2+ra.
 ```
@@ -39,7 +39,7 @@ Both follow by expansion. In particular $`Q=4(t-b_1)(t-b_2)Z''-2(2t-S)Z'+3Z`$, w
 
 Write $p(w)=w^3 Q/D$. Its constant term is $8r$ and it factors as
 ```math
-p(w)=8r\prod_{i=1}^5(1-y_i w),\qquad 0<y_i<1\quad(1\le i\le4)
+p(w)=8r\prod_{i=1}^5(1-y_i w),\qquad 0\lt y_i<1\quad(1\le i\le4)
 ```
 where the first four are reciprocals of the chosen roots. The fifth is real and may be set to zero if the degree is four. With $`e_j`$ the elementary symmetric functions of all five numbers, we get
 ```math
@@ -67,7 +67,7 @@ Suppose $`y_5>1`$. Then $T>0$ since $`e_4/e_5=\sum 1/y_i>4`$. In fact $`\Gamma>0
 e_3-(L+z)e_4+(L^2+2Lz)e_5
 =e_3-e_4+e_5+(h-z)(e_4-2Le_5)-h^2 e_5 .
 ```
-Here $`e_3-e_4+e_5>(5-2r)/(8r)`$ by $`p(1)<0`$. Also $`\sum_{i=1}^4 y_i<2`$. Indeed $`y_5^2-y_5>A^2-15/(4r)-A`$, and the right side exceeds $(A-2)^2-(A-2)$ by $5/(4r)-1$. Thus $`y_5>A-2`$, since $`A\ge5/2`$. By the arithmetic-geometric mean inequality $`e_5<A/16\le5/(32r)`$.
+Here $`e_3-e_4+e_5>(5-2r)/(8r)`$ by $`p(1)<0`$. Also $`\sum_{i=1}^4 y_i<2`$. Indeed $`y_5^2-y_5>A^2-15/(4r)-A`$, and the right side exceeds $(A-2)^2-(A-2)$ by $5/(4r)-1$. Thus $`y_5>A-2`$, since $`A\ge5/2`$. By the arithmetic-geometric mean inequality $`e_5\lt A/16\le5/(32r)`$.
 
 Substituting and using $`z\le S/2`$ gives
 ```math
@@ -83,7 +83,7 @@ for $w>2$, a contradiction.
 
 ## 3. If the fifth reciprocal is negative
 
-Write $`y_5=-u<0`$, $`s=A+u=\sum_{i=1}^4 y_i`$ and $`c=A^2-15/(4r)-u^2=\sum_{i=1}^4 y_i^2`$. Then $`s<4`$, $`0<u<3/2`$ and $r>5/8$. The last bound follows from $`A^2-15/(4r)=c+u^2<4+(4-A)^2`$. We have $p(1)>0$ and $`p'(1)<0`$ by the product formula, since $`\sum_{i\le4} y_i/(1-y_i)>s\ge5/2`$ and $`u/(1+u)<1`$.
+Write $`y_5=-u<0`$, $`s=A+u=\sum_{i=1}^4 y_i`$ and $`c=A^2-15/(4r)-u^2=\sum_{i=1}^4 y_i^2`$. Then $`s<4`$, $`0\lt u<3/2`$ and $r>5/8$. The last bound follows from $`A^2-15/(4r)=c+u^2<4+(4-A)^2`$. We have $p(1)>0$ and $`p'(1)<0`$ by the product formula, since $`\sum_{i\le4} y_i/(1-y_i)>s\ge5/2`$ and $`u/(1+u)<1`$.
 
 Expansion gives two useful identities:
 ```math
@@ -96,7 +96,7 @@ Thus $`T<2h`$. If $`D<0`$ then $`J_2\ge0`$ requires $`a\ge-D/(rL^2)`$, so $`T>4S
 
 Inserting the first identity into the second, with $`e_5<0`$, yields
 ```math
-W<h^2(5-h)-dh(8-10h+4h^2)\le \tfrac{31}5 P .
+W\lt h^2(5-h)-dh(8-10h+4h^2)\le \tfrac{31}5 P .
 ```
 For the last inequality the difference between the middle expression and $31P/5$, divided by $h$, is $-6h/5-h^2+d(-9/5+10h-4h^2)$. It is negative at both $d=0$ and $d=3/8$, the latter by a quadratic with negative discriminant. Consequently $k=aL^2/D>-31/40$ by positivity of $K$. If $P=0$ the bound on $W$ already contradicts that positivity.
 
@@ -109,13 +109,13 @@ Thus $x>3h$. Otherwise equality $x=3h$ is impossible, and $`x<3h`$ requires
 -k>\frac{3h-x+5hx+x^2}{(1+x)^2(3h-x)}
 \ge \frac{3+5x}{3(1+x)^2}\ge\frac{25}{32},
 ```
-contrary to $k>-31/40$. This leaves $`0<h<1/5`$.
+contrary to $k>-31/40$. This leaves $`0\lt h<1/5`$.
 
 ## 4. Rational exclusion of the remaining range
 
 We give the explicit inequalities so the final bounded arithmetic check is reproducible. Put $`v=d/h\in[0,1]`$. Since all four reciprocals are less than $1/(1+x)$ we have
 ```math
-s^2/4\le c,\qquad 1+x<s/c.
+s^2/4\le c,\qquad 1+x\lt s/c.
 ```
 Set $`E=u(s/4)^4\ge |e_5|`$. From $`-p'(1)+3p(1)\le32r(1+u)((4-s)/4)^3`$ and the formula for $T$ we obtain
 ```math
@@ -131,7 +131,7 @@ The bound on $-p'(1)+3p(1)$ follows by bounding the sum of the four triple produ
 
 By (3), $(x-3h)(1+k(1+x)^2)>24h^2$. Therefore
 ```math
-x>h j,\qquad j=3+\frac{24h^2}{h+M(s/c)^2},\qquad c(1+h j)<s.
+x>h j,\qquad j=3+\frac{24h^2}{h+M(s/c)^2},\qquad c(1+h j)\lt s.
 ```
 The sum of pair products of the four deficits is
 ```math

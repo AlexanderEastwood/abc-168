@@ -91,7 +91,7 @@ Then
 ```
 with [Choi overlap, worst-case overlap and half diamond error](encoding.md#1-the-experiment). In particular **two separated deficits** can cost twice as much as one even when the deadline is generous.
 
-For one deficit the upper bound follows by silencing its sender as in section 2 and applying the two-past bound. For two nonadjacent deficient senders $`i<j`$, silence both. Take $R$ and the two stations immediately right of $i,j$. Their pasts are disjoint. The two ordinary stations' unconditional label laws before selection at fixed guesses are independent of one another and of the uniform reference. For their probabilities $`a_l,b_l`$ on label $l$, the selected mass with all outputs and reference reading $l$ is at most $`a_l b_l/Q`$. The [Choi positivity argument](encoding.md#why-the-fixed-input-changes-the-bound) yields
+For one deficit the upper bound follows by silencing its sender as in section 2 and applying the two-past bound. For two nonadjacent deficient senders $`i\lt j`$, silence both. Take $R$ and the two stations immediately right of $i,j$. Their pasts are disjoint. The two ordinary stations' unconditional label laws before selection at fixed guesses are independent of one another and of the uniform reference. For their probabilities $`a_l,b_l`$ on label $l$, the selected mass with all outputs and reference reading $l$ is at most $`a_l b_l/Q`$. The [Choi positivity argument](encoding.md#why-the-fixed-input-changes-the-bound) yields
 ```math
  2^{-C_i-C_j} F\le Q^{-2}\left(\sum_l\sqrt{a_lb_l}\right)^2\le Q^{-2}.
 ```
@@ -109,7 +109,7 @@ We prove that some integer $`0\le h\le b`$ gives $`2(b-h)+L(h)=D_2`$. There are 
 ```
 over available sizes. Dropping negative-weight choices explains why the positive parts can be omitted. The increments $`M_k-M_{k-1}`$ are nondecreasing. Superimpose optimal matchings of sizes $k-1,k+1$. One alternating component contains one more edge of the larger matching. Swapping it gives two size-$k$ matchings with the same total cost. Thus $`2M_k\le M_{k-1}+M_{k+1}`$.
 
-For maximum matching size below two take $h=b$. Otherwise take $`h=\min(b,M_2-M_1)`$. If $h=b$, some maximizing size in $L(b)$ is at most two. If $`h<b`$, size two maximizes $L(h)$ and also the truncated maximum defining $`D_2`$ at $b$. This gives the claimed identity and the simultaneous channel guarantees.
+For maximum matching size below two take $h=b$. Otherwise take $`h=\min(b,M_2-M_1)`$. If $h=b$, some maximizing size in $L(b)$ is at most two. If $`h\lt b`$, size two maximizes $L(h)$ and also the truncated maximum defining $`D_2`$ at $b$. This gives the claimed identity and the simultaneous channel guarantees.
 
 The constructive bound using $2(b-h)+L(h)$ remains available at earlier deadlines. The matching argument for equality used only two-link intervals, so we make no claim here that this bound always gives the unconditional optimum with both distant stations and partial budgets.
 

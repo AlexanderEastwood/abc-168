@@ -49,7 +49,7 @@ K_\star,\qquad t(0)=\eta^{-2},\qquad L=17/(10\eta^2).
 ```
 Only $b,m,J$ can vary. The normalized equations involve the couplings through $K$ alone. At the prescribed physical coupling scale $`C=\kappa\sigma`$ realize these triples by $`n=\sqrt{Cb}`$, $`\mu=C^{3/2}m`$ and central momentum magnitude $`\sqrt{CJ}`$.
 
-Apply the [simplex fixed-point argument](schedule.md#1-why-six-continuous-choices-still-fail) to the clock with this supplied calibration. The two geometries give identical observations at all chosen times despite $`b_1=0<b_2`$. This proves failure for five additional continuously chosen alarms, even with full calibration.
+Apply the [simplex fixed-point argument](schedule.md#1-why-six-continuous-choices-still-fail) to the clock with this supplied calibration. The two geometries give identical observations at all chosen times despite $`b_1=0\lt b_2`$. This proves failure for five additional continuously chosen alarms, even with full calibration.
 
 ## 3. Bounded measurable feedback
 
@@ -60,7 +60,7 @@ At the auxiliary pair of section 1 the determinants of the first three coefficie
 ```
 Thus the [two local coordinate charts](schedule.md#two-branches-with-the-same-local-coordinates) for the first three coefficients of $t(s)-1$ again exist. The inverse function theorem with auxiliary $K$ as a parameter gives overlapping images for all sufficiently small $K$. More precisely, first at zero move the first branch slightly into $`b_1>0`$ and take a small common closed cube strictly inside both images, with
 ```math
-0<b_1<1/40,\qquad b_2>1/15.
+0\lt b_1<1/40,\qquad b_2>1/15.
 ```
 By continuity the very same cube with a slightly larger neighborhood works for every sufficiently small $K$, with these inequalities preserved. The divided-difference transformations converge uniformly in $C^1$ to the identity there as the observation times shrink, including along $`K=\eta^2K_\star`$.
 

@@ -26,7 +26,7 @@ x=\dot R/R,\quad y=\dot L/L,\quad z=x-y,
 a=\dot\chi^2,\qquad b=K\sin^2\chi,\qquad d=rK\cos^2\chi.
 ```
 
-Thus $`0<a<1`$ and $b,d>0$. Use dimensionless density $`\rho`$ and pressures $`p_R,p_L`$ as in the [two-branch calculation](inverse.md). Put $`U=\rho+p_R`$ and $`V=\rho+p_L`$. The required equations are
+Thus $`0\lt a<1`$ and $b,d>0$. Use dimensionless density $`\rho`$ and pressures $`p_R,p_L`$ as in the [two-branch calculation](inverse.md). Put $`U=\rho+p_R`$ and $`V=\rho+p_L`$. The required equations are
 
 ```math
 \begin{aligned}
@@ -49,7 +49,7 @@ For clarity, let stars denote midpoints and write
 D_0=1+a_*+2b_*+d_*,\quad D_1=1-a_*+d_*,\quad D_3=1-a_*+2b_*-d_*.
 ```
 
-The difference of the quadratic Ricci polynomials is the midpoint differential. Equal trace and Ricci give $`pD_0=D_1=-rD_3`$. Hence $`0<p<1`$. Solving these linear relations gives, for $`q_0=+e`$ or $-e$,
+The difference of the quadratic Ricci polynomials is the midpoint differential. Equal trace and Ricci give $`pD_0=D_1=-rD_3`$. Hence $`0\lt p<1`$. Solving these linear relations gives, for $`q_0=+e`$ or $-e$,
 
 ```math
 A=p^2+p-1,\qquad B=p^2+3p+1,
@@ -61,7 +61,7 @@ A=p^2+p-1,\qquad B=p^2+3p+1,
 \delta=2d=kB-1-rq_0.
 ```
 
-In particular $`\mathcal R<0`$. To see this, $`a_-<1`$ gives $kA-pe>-1$, and $`b_->0`$ gives $`e<k-1`$. Adding the inequalities $`pe<kA+1`$ and $`e<k-1`$ yields $`e<kp`$. Therefore
+In particular $`\mathcal R<0`$. To see this, $`a_-<1`$ gives $kA-pe>-1$, and $`b_->0`$ gives $`e\lt k-1`$. Adding the inequalities $`pe\lt kA+1`$ and $`e\lt k-1`$ yields $`e\lt kp`$. Therefore
 
 ```math
 d-b=(p+3)(kp-q_0)/2>0,\qquad V-U=(d-b)(1-a+b)>0.
@@ -144,8 +144,8 @@ Multiply by the positive $`2r E_+ E_- D`$. The result has the form $`R_0+2rR_2`$
 
 The [checker](check_shear.py) builds the polynomials from the equations above using integer arithmetic. Its variable `L` denotes $M$ of section 2. It tests both signs and the determinant $D$. The following substitutions reduce the whole open parameter range to coefficient signs.
 
-1. Put $u=1/k$, $v=e/k$ and clear positive powers of $u$. The requirements $`b_\pm>0`$ and $`0<a_\pm<1`$ imply $`|A|+pv<u<1-v`$.
-2. Split at $`\omega=(\sqrt5-1)/2`$, the positive zero of $A$. In either interval use $`u=|A|+pv+(1-v-|A|-pv)h`$. Here $`0<h<1`$ and $`v=v_{\max}j`$ for $`0<j<1`$, with $`v_{\max}=p`$ below $`\omega`$ and $`v_{\max}=(1-p)(p+2)/(1+p)`$ above.
+1. Put $u=1/k$, $v=e/k$ and clear positive powers of $u$. The requirements $`b_\pm>0`$ and $`0\lt a_\pm<1`$ imply $`|A|+pv\lt u<1-v`$.
+2. Split at $`\omega=(\sqrt5-1)/2`$, the positive zero of $A$. In either interval use $`u=|A|+pv+(1-v-|A|-pv)h`$. Here $`0\lt h<1`$ and $`v=v_{\max}j`$ for $`0\lt j<1`$, with $`v_{\max}=p`$ below $`\omega`$ and $`v_{\max}=(1-p)(p+2)/(1+p)`$ above.
 3. Put $`h=h_1/(1+h_1)`$, $`j=j_1/(1+j_1)`$ and use $`p=\omega w/(1+w)`$ below the split or $`p=(\omega+w)/(1+w)`$ above. Clear all positive denominators. The new variables are positive, with $w=0$ also allowed in the upper interval.
 4. Reduce coefficients by $`\omega^2=1-\omega`$. Compare $`a+b\omega`$ with zero by comparing $`2a-b+b\sqrt5`$ with zero, squaring only the magnitudes of opposing signs.
 

@@ -22,7 +22,7 @@ Every solution with $q,m>0$ occurs exactly once in
 \binom{q_n}{m_n}=T^n\binom{1}{0},\quad
 T=\begin{pmatrix}3&4\\2&3\end{pmatrix},\qquad n\ge1.
 ```
-Indeed $m=1$ is impossible. For $`m\ge2`$, $`\sqrt2<q/m\le3/2`$, so the inverse step $(3q-4m,3m-2q)$ preserves the equation, keeps the first entry positive and strictly decreases the second toward zero. The inverse endpoint is $(1,0)$.
+Indeed $m=1$ is impossible. For $`m\ge2`$, $`\sqrt2\lt q/m\le3/2`$, so the inverse step $(3q-4m,3m-2q)$ preserves the equation, keeps the first entry positive and strictly decreases the second toward zero. The inverse endpoint is $(1,0)$.
 
 The very same $T$ acts on $(a+b,c)$ under [the middle triangle move](../arithmetic/README.md#where-seven-first-appeared). The initial vectors matter. The wave pair itself cannot equal $(a+b,c)$ for a right triangle, because $`(a+b)^2-2c^2=-(a-b)^2\le0`$. Instead we give two explicit integer encodings into the triangle tree.
 

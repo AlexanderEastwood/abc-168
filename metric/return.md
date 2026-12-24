@@ -22,9 +22,9 @@ The gap formula has a geometric interpretation. For a nondegenerate triangle wit
 ```math
  \frac{S-H}{S}=\frac{4R}{4R+r}.
 ```
-Indeed, Heron's identity gives $`a_1a_2a_3=r^2 S`$. Expanding $`\prod_i(S-a_i)=4RrS`$ now gives $`\sum_{i<j}a_i a_j=r^2+4Rr`$. Substitute into $H$. Equivalently, the departure from the largest fractional gap is measured exactly by
+Indeed, Heron's identity gives $`a_1a_2a_3=r^2 S`$. Expanding $`\prod_i(S-a_i)=4RrS`$ now gives $`\sum_{i\lt j}a_i a_j=r^2+4Rr`$. Substitute into $H$. Equivalently, the departure from the largest fractional gap is measured exactly by
 ```math
- \frac S H-9=\sum_{i<j}\frac{(a_i-a_j)^2}{a_i a_j}.
+ \frac S H-9=\sum_{i\lt j}\frac{(a_i-a_j)^2}{a_i a_j}.
 ```
 This equality also proves the $8/9$ statement directly.
 
@@ -85,7 +85,7 @@ This converse also holds if the exact output with its catalyst is only a limit o
 ```math
  \mathrm{rank}(T^{\otimes j})\le \binom{D+j-1}{j}r^j .
 ```
-Indeed the span of those $j$th powers is closed and lies in the symmetric power, so a basis of that size suffices. Apply this to the repeated wire output, first letting $j$ tend to infinity and only then $k$. This is the [fixed-format span argument](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/build/consequences.tex#L19-L29).
+Indeed the span of those $j$-th powers is closed and lies in the symmetric power, so a basis of that size suffices. Apply this to the repeated wire output, first letting $j$ tend to infinity and only then $k$. This is the [fixed-format span argument](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/build/consequences.tex#L19-L29).
 
 ## Why the exponent applies to exact local maps
 

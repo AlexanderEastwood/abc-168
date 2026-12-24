@@ -84,7 +84,7 @@ The polynomial above gives the second equality. In scale order $1,4,2$, take ste
 
 It remains to test $p=7,s=1,r>2$. Separate the nonzero displacements into shells $`Z_1=p^i w`$ where $w$ is a unit, with masses $`m_i`$ for $`i=0,\ldots,r-2`$. At fixed leading digit of $w$, the higher digits are uniform. Indeed every diagonal factor $`a\equiv1\bmod p`$ fixes the input record, and multiplication by $a^{-2}$ acts transitively on all such lifts. Squaring is bijective on this finite group of odd order.
 
-Choose a Fourier mode of order $p^j$, $`1\le j\le r-1`$. Shells with $`i\ge j`$ contribute the constant one to the conditional cosine. Those with $`i<j-1`$ give zero by averaging a full set of phases over the higher digits. Only $i=j-1$ can separate scales. The conditional response on this shell is exactly the seven-point problem above. Consequently
+Choose a Fourier mode of order $p^j$, $`1\le j\le r-1`$. Shells with $`i\ge j`$ contribute the constant one to the conditional cosine. Those with $`i\lt j-1`$ give zero by averaging a full set of phases over the higher digits. Only $i=j-1$ can separate scales. The conditional response on this shell is exactly the seven-point problem above. Consequently
 
 ```math
 D(P)\le D_*\min_i m_i\le\frac{D_*}{r-1}.

@@ -153,7 +153,7 @@ Two directions do not suffice for this **pointwise linear algebra**. A pure off-
 
 ### A stability estimate
 
-Suppose an upper bound on $d$ is available and the screen curvature varies at most $M$ per unit affine length in Frobenius norm. For $`0<h\le L/2`$, put $`I_h=\int_0^h\|B\|_F^2\,ds\le 2d/L`$. Integrate the equation for $B'$ against $1-s/h$ on $[0,h]$. Integration by parts on the left gives $`h^{-1}\int_0^h B\,ds`$, of norm at most $`\sqrt{I_h/h}`$. The quadratic term costs at most $`I_h`$ and replacing the curvature by its initial value costs at most $Mh^2/6$. Consequently
+Suppose an upper bound on $d$ is available and the screen curvature varies at most $M$ per unit affine length in Frobenius norm. For $`0\lt h\le L/2`$, put $`I_h=\int_0^h\|B\|_F^2\,ds\le 2d/L`$. Integrate the equation for $B'$ against $1-s/h$ on $[0,h]$. Integration by parts on the left gives $`h^{-1}\int_0^h B\,ds`$, of norm at most $`\sqrt{I_h/h}`$. The quadratic term costs at most $`I_h`$ and replacing the curvature by its initial value costs at most $Mh^2/6$. Consequently
 ```math
  \|\mathcal R_n(0)\|_F
  \le 2\sqrt{\frac{2d}{Lh^3}}+\frac{4d}{Lh}+\frac{Mh}{3}.
@@ -161,7 +161,7 @@ Suppose an upper bound on $d$ is available and the screen curvature varies at mo
 A common positive lower bound on $L$ suffices. If the three launch directions are orthonormal,
 ```math
  \sum_{i=1}^3\|\mathcal R_{e_i}(0)\|_F^2
- =6\sum_i E_{ii}^2+8\sum_{i<j}E_{ij}^2\ \ge\ 4\|E\|_F^2.
+ =6\sum_i E_{ii}^2+8\sum_{i\lt j}E_{ij}^2\ \ge\ 4\|E\|_F^2.
 ```
 For fixed bounds, taking $h$ proportional to the fifth root of a common small area log deficit gives a tidal bound of order $d^{1/5}$. For any three fixed distinct lines, the linear map from trace-free tides to the three screens is injective by the plane argument above. Its inverse on the range is bounded, with a constant that may deteriorate as directions coalesce. We make no sharpness claim. The exact zero test requires neither the derivative bound nor knowledge of $L$.
 

@@ -88,7 +88,7 @@ So far the clock velocity varies. Choose $`a_n\downarrow0`$ and the correspondin
  H_{\rm all}(U,x,y)=\sum_{n\ge1}\epsilon_n^{-2}
              H\big((U-n)/\epsilon_n,x,y\big).
 ```
-Take all $`\epsilon_n`$ small enough that the supports in $U$ are disjoint. This is smooth by local finiteness. In the $n$th pulse use
+Take all $`\epsilon_n`$ small enough that the supports in $U$ are disjoint. This is smooth by local finiteness. In the $n$-th pulse use
 ```math
  U=n+\epsilon_n u,\qquad V_0=n/2+v/\epsilon_n .
 ```

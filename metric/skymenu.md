@@ -63,7 +63,7 @@ On coefficient triples of quadratics $Q=At^2+Bt+C$ use the symmetric form
 ```math
  [Q,Q']=\tfrac12(AC'+CA')-BB'/(4c^2).
 ```
-The $`Q_r`$ are precisely the points with $[Q,Q]=1$ and $A>0$. Indeed $y=1/A$ and $x=-B/(2cA)$. For positive $`a<b`$ put $D=(t-a)(t-b)$. Its square $[D,D]=ab-(a+b)^2/(4c^2)$ is negative. Reflect by
+The $`Q_r`$ are precisely the points with $[Q,Q]=1$ and $A>0$. Indeed $y=1/A$ and $x=-B/(2cA)$. For positive $`a\lt b`$ put $D=(t-a)(t-b)$. Its square $[D,D]=ab-(a+b)^2/(4c^2)$ is negative. Reflect by
 ```math
  Q\longmapsto Q+\lambda D,\qquad
  \lambda=-2[Q,D]/[D,D].
@@ -89,7 +89,7 @@ Use planar coordinates $X=-B/(2c^2 A)$, $Y=C/A$ on the norm-one sheet. They rang
 ```
 The line $`\ell_i=0`$ joins $`(a_i,a_i^2)`$ and $`(b_i,b_i^2)`$ on the parabola. Each pair of segments crosses in its interior because their endpoints interlace on this strictly convex curve. The crossings are inside the convex region $Y>c^2 X^2$. At least one of the two arrangements is nonconcurrent. The first two lines are fixed, whereas the two choices for the third intersect only at $`(t_8,t_8^2)`$, which is off the first two lines. Use a nonconcurrent arrangement.
 
-At the three vertices of the triangle of lines the three respective nonzero values of $`\ell_i`$ have alternating signs in the order $1,2,3$. Indeed, at the intersection of lines $j,k$ the value of $`\ell_i`$ is the determinant of the coefficient rows $`(1,-a_l-b_l,a_l b_l)`$ in order $j,k,i$, divided by $`(a_j+b_j)-(a_k+b_k)`$ when $`j<k`$. The denominators have the same sign by the ordering. The determinants alternate. Inside the triangle, any ratio of absolute values of the three nonzero $`\ell_i`$ is possible. Each value is the value at its opposite vertex times the corresponding positive barycentric weight. Since $`\lambda_i=A\ell_i/(-[D_i,D_i])`$, we can likewise prescribe **arbitrary positive ratios of $`|\lambda_i|`$**, with signs alternating.
+At the three vertices of the triangle of lines the three respective nonzero values of $`\ell_i`$ have alternating signs in the order $1,2,3$. Indeed, at the intersection of lines $j,k$ the value of $`\ell_i`$ is the determinant of the coefficient rows $`(1,-a_l-b_l,a_l b_l)`$ in order $j,k,i$, divided by $`(a_j+b_j)-(a_k+b_k)`$ when $`j\lt k`$. The denominators have the same sign by the ordering. The determinants alternate. Inside the triangle, any ratio of absolute values of the three nonzero $`\ell_i`$ is possible. Each value is the value at its opposite vertex times the corresponding positive barycentric weight. Since $`\lambda_i=A\ell_i/(-[D_i,D_i])`$, we can likewise prescribe **arbitrary positive ratios of $`|\lambda_i|`$**, with signs alternating.
 
 ### Using the spare slopes
 
@@ -131,6 +131,6 @@ If no three are collinear, put the first root exactly at the seventh position. R
 
 **An additional obstruction at eight.** The triangle argument extends to any eight folded positions whose projected points $`(x,|z|^2)`$ are the vertices of a strictly convex octagon. Number them counterclockwise and use the same index table. For each line oriented from its first to its second listed vertex choose $`D_i`$ so that $`U_z(D_i)`$ is positive to the left and negative to the right. As before the three segments cross pairwise, and at least one arrangement is nonconcurrent. The three crossings are in the convex region above the parabola.
 
-The sign table survives. At a spare vertex $`U_z(D_i)`$ is negative precisely when its index is strictly between the two endpoint indices. At the three triangle vertices the opposite nonzero entries again alternate in sign. Indeed the two by two determinants of the ordered line gradients all have the same sign, since for $`i<j`$ the arrow of chord $j$ crosses chord $i$ from right to left. Expanding the three by three determinant with rows the two line coefficients and constant term as in section 3 gives the alternation. At the projected position of the initial root one has $`2[q,D_i]/A=U_r(D_i)`$. Thus the same barycentric choice and reflections work. An eight-entry menu that could ever succeed would need at least one projected point outside the set of extreme vertices.
+The sign table survives. At a spare vertex $`U_z(D_i)`$ is negative precisely when its index is strictly between the two endpoint indices. At the three triangle vertices the opposite nonzero entries again alternate in sign. Indeed the two by two determinants of the ordered line gradients all have the same sign, since for $`i\lt j`$ the arrow of chord $j$ crosses chord $i$ from right to left. Expanding the three by three determinant with rows the two line coefficients and constant term as in section 3 gives the alternation. At the projected position of the initial root one has $`2[q,D_i]/A=U_r(D_i)`$. Thus the same barycentric choice and reflections work. An eight-entry menu that could ever succeed would need at least one projected point outside the set of extreme vertices.
 
 Run **python3 -I -B metric/check_skymenu.py** for [exact tests](check_skymenu.py) and [results](skymenu_results.txt). The proof covers arbitrary positive slopes. No priority is claimed.

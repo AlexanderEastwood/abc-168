@@ -73,7 +73,7 @@ Define $`R(X)=(\mathrm{tr}\sqrt X)^2`$. Both $R$ and $`\mathcal D`$ are homogene
 ```
 for every compactly supported connection variation, with apparatus calibration and optimal recovery recomputed for each candidate field. Use a relatively compact region of definiteness. This varies the limiting density itself. Keeping the actual probe paths fixed through the variation would define a different experiment.
 
-**One operational meaning of the integral.** On a compact test region with smooth field and calibration, take a Poisson number of independent tests of mean $`\lambda h^{-4}\int\nu`$, with independent sites distributed according to normalized $`\nu`$. Repeat on identical preparations of the background, with no disturbance carried between tests. For a given number $n$, the probability of passing all tests is the $n$th power of $`1-\int\mathcal L_h\nu/\int\nu`$. Summing the Poisson series gives
+**One operational meaning of the integral.** On a compact test region with smooth field and calibration, take a Poisson number of independent tests of mean $`\lambda h^{-4}\int\nu`$, with independent sites distributed according to normalized $`\nu`$. Repeat on identical preparations of the background, with no disturbance carried between tests. For a given number $n$, the probability of passing all tests is the $n$-th power of $`1-\int\mathcal L_h\nu/\int\nu`$. Summing the Poisson series gives
 ```math
  \Pr(\text{all pass})
  =\exp\left[-\lambda h^{-4}\int\mathcal L_h\nu\right]
@@ -144,7 +144,7 @@ Use a real diagonal homogeneous connection, with $t$ simply a coordinate. This i
 ```
 Here $`A_i`$ denotes the coefficient one-form on the internal axis $i$. Use $`a_i,b_i>0`$, $`\sum b_i=1`$ and coordinate volume, so $`X=2P\,\mathrm{diag}(b_i)`$. Any given positive $`b_i`$ with this sum is realized by integrating $`a_i'/a_i=b_i`$.
 
-For either homogeneous spectral function $L=R,H$, denote by $`L_i`$ its partial derivative with respect to the $i$th diagonal argument, taken **before** imposing the sum constraint and evaluated at $b$. Its matrix derivative at $X$ is diagonal with these entries by homogeneity and sign-flip symmetry. The full field equation $`d_A(L_X F)=0`$, with $`L_X`$ the matrix derivative, reduces to
+For either homogeneous spectral function $L=R,H$, denote by $`L_i`$ its partial derivative with respect to the $i$-th diagonal argument, taken **before** imposing the sum constraint and evaluated at $b$. Its matrix derivative at $X$ is diagonal with these entries by homogeneity and sign-flip symmetry. The full field equation $`d_A(L_X F)=0`$, with $`L_X`$ the matrix derivative, reduces to
 ```math
  L_i'+L_i=L(b).
 ```

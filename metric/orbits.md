@@ -42,7 +42,7 @@ For one fixed word the required number of encodings is the number of cycles,
 ```math
 (8+12h)7^{s-1}.
 ```
-When $h=0$ divide $`24\cdot 7^{2s-2}`$ by the common period. When $h>0$ there are $`6\cdot7^{r-1}`$ directions with $k=0$. The two eigenlines are simple roots of the quadratic in slope given by $`D_W=0`$ modulo seven. Each lifts uniquely by one digit at a time, since its derivative is a unit. Hence there are $`12\cdot7^{r-1-k}`$ directions at each $`1\le k<h`$, and $`2\cdot7^s`$ with $`k\ge h`$. Multiply each count by $`3\cdot7^{s-1}`$ possible scales per direction and divide by its period to obtain the formula.
+When $h=0$ divide $`24\cdot 7^{2s-2}`$ by the common period. When $h>0$ there are $`6\cdot7^{r-1}`$ directions with $k=0$. The two eigenlines are simple roots of the quadratic in slope given by $`D_W=0`$ modulo seven. Each lifts uniquely by one digit at a time, since its derivative is a unit. Hence there are $`12\cdot7^{r-1-k}`$ directions at each $`1\le k\lt h`$, and $`2\cdot7^s`$ with $`k\ge h`$. Multiply each count by $`3\cdot7^{s-1}`$ possible scales per direction and divide by its period to obtain the formula.
 
 ## 3. Why eight encodings cannot suffice at 168
 

@@ -93,7 +93,7 @@ Pull each final test back through its history. On $s$ the resulting local projec
 
 ## 4. The fastest possible alignment
 
-**Theorem.** Start at $s$. Allow the fixed drift $`H_0`$ and arbitrary piecewise continuous Hermitian controls acting by left multiplication, with finitely many instantaneous left unitary pulses allowed. There are no further active levels, measurements or ancillary memories during the evolution. For $`1\le r<d`$ put
+**Theorem.** Start at $s$. Allow the fixed drift $`H_0`$ and arbitrary piecewise continuous Hermitian controls acting by left multiplication, with finitely many instantaneous left unitary pulses allowed. There are no further active levels, measurements or ancillary memories during the evolution. For $`1\le r\lt d`$ put
 
 ```math
 \alpha=\arccos\sqrt{r/d},\qquad v=\frac{\sqrt{r(d-r)}}{d}.

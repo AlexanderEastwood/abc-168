@@ -14,7 +14,7 @@ Choose **any** set $J$ of types satisfying $`\sum_{t\in J}v_t v_t^{\mathsf T}=M`
 ```math
  \boxed{\dim K=4^k\,2^r.}
 ```
-**The minimum over all feasible $J$ of this expression is the exact minimum dimension**, as proved in sections 5–7. In taking the minimum, $k$ and $r$ are both evaluated for each candidate $J$. Here $r$ is the rank of the selected columns, which can differ from the rank of $M$. If $`r<k`$ it saves a factor $2^{k-r}$ over the signed basis construction for those same types.
+**The minimum over all feasible $J$ of this expression is the exact minimum dimension**, as proved in sections 5–7. In taking the minimum, $k$ and $r$ are both evaluated for each candidate $J$. Here $r$ is the rank of the selected columns, which can differ from the rank of $M$. If $`r\lt k`$ it saves a factor $2^{k-r}$ over the signed basis construction for those same types.
 
 Begin with an eight-dimensional register for one chosen slot of each selected type. Use the [single-direction signed permutations](spinlift.md#2-a-joint-action-with-no-sign-ambiguity), putting the constant factors $i$ into the spin lifts. These operators obey all required joint relations by the overlap identity. A common invariant subspace of the register operators can therefore be used if every label has a nonzero projection onto it.
 

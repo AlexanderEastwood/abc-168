@@ -27,7 +27,7 @@ Indeed the improvement by minimizing is of order at most $`O((\epsilon^2+\sqrt\e
 
 At $u=S$, $`v_*=SB/(3D)`$ we have $`G=G_v=0`$, $`G_u=Bv_*^2/2>0`$, $`G_{vv}=-SB<0`$. Consequently there are smooth parameters $`u_0,v_0`$ near these values with $`\Psi=\Psi'=0`$ at $`d=h^4v_0`$, uniquely on this branch. The critical point of $`\Psi`$ persists as $u$ varies nearby, and its height crosses zero strictly increasingly in $u$. These claims are uniform on the compact range of $X,Z$ by the implicit function theorem. We next prove that the corresponding $L$ at $`u_0`$ is exactly $`L_{\max}`$ for every sufficiently late start.
 
-## 2. Escape for $`u<u_0`$
+## 2. Escape for $`u\lt u_0`$
 
 For every such nearby $u$, $`\Psi(d)<0`$ for all $`0\le d\le d_0`$ with a small fixed $`d_0`$. On bounded scaled intervals this follows from the unique peak near $`v_*`$ and strict negativity of $G(S,v)$ elsewhere for $`v\ge0`$. For $d/h^4$ large it follows already by comparison with $r=0$ since the negative cubic dominates, exactly as in [the escape estimate](cutoff.md#5-negative-peak-allows-escape).
 

@@ -28,7 +28,7 @@ For each simple bivector $B$ the area discrepancy is
 ```math
  R(B)=G(B,B)-Q(B,B)=u^{\mathsf T}(M-I)u,\qquad u_i=\Sigma_i(B).
 ```
-Indeed $`|u|^2=Q(B,B)`$, and unit simple bivectors give every unit $u$ by taking planes through one fixed unit vector. For $j=0,1,2$, let $`r_j`$ be the supremum of the absolute $j$th covariant derivative of this discrepancy at a point, over $q$-unit simple $B$ and $j$ unit differentiating directions. Differentiate the coefficient tensor using the Levi-Civita connection of $q$, then evaluate on $B,B$. The result is independent of the choice of Gram representative since parallel transport preserves simplicity. Equivalently, letting $`\Gamma`$ be the connection induced by Levi-Civita on the internal bundle through $`\Sigma`$, these quantities are the operator norms of the ordered derivatives $`\nabla_\Gamma^j(M-I)`$ maximized over the differentiating directions. Here $`\Sigma`$ is parallel for the combined connection, and every such internal matrix is symmetric.
+Indeed $`|u|^2=Q(B,B)`$, and unit simple bivectors give every unit $u$ by taking planes through one fixed unit vector. For $j=0,1,2$, let $`r_j`$ be the supremum of the absolute $j$-th covariant derivative of this discrepancy at a point, over $q$-unit simple $B$ and $j$ unit differentiating directions. Differentiate the coefficient tensor using the Levi-Civita connection of $q$, then evaluate on $B,B$. The result is independent of the choice of Gram representative since parallel transport preserves simplicity. Equivalently, letting $`\Gamma`$ be the connection induced by Levi-Civita on the internal bundle through $`\Sigma`$, these quantities are the operator norms of the ordered derivatives $`\nabla_\Gamma^j(M-I)`$ maximized over the differentiating directions. Here $`\Sigma`$ is parallel for the combined connection, and every such internal matrix is symmetric.
 
 If $`r_0\le 1/2`$ at the point, an absolute constant gives
 ```math
@@ -90,7 +90,7 @@ For a uniform existence estimate, allow the three spatial variables needed in se
 ```math
  \partial_t U=\sum_{j=1}^3 H_j\partial_j U+P(U).
 ```
-The constant symmetric $`H_j`$ exchange the time derivative and the $j$th spatial derivative blocks and vanish elsewhere. The source $P$ is polynomial. The spatial derivative identities persist since their evolution equations are the spatial derivatives of $`\partial_t A`$.
+The constant symmetric $`H_j`$ exchange the time derivative and the $j$-th spatial derivative blocks and vanish elsewhere. The source $P$ is polynomial. The spatial derivative identities persist since their evolution equations are the spatial derivatives of $`\partial_t A`$.
 
 For $`s\ge0`$ use the spatial norm $`\|U\|_s=\sum_m(1+|m|)^s|\widehat U(m)|`$ on Fourier modes $`m\in\mathbb Z^3`$. The free group multiplies each mode by a unitary matrix. The norm is an algebra norm for scalar products by convolution. The integral equation with this group is therefore a contraction on a bounded ball of continuous functions of time in norm zero on a short fixed slab, using the uniform initial bound for $`k_n=\log n`$ or $`k_n=1`$. Higher norms propagate on the same slab. Indeed in a product of fixed degree the output weight is bounded by a constant times the sum of the input weights. This bounds $`\|P(U)\|_s`$ by $`C_s(1+\|U\|_s)`$ when $`\|U\|_0`$ is bounded. Local contraction in each norm and Grönwall give continuation there, hence smoothness. On uniformly bounded sets in norm $s$, the difference equation gives Lipschitz dependence in that norm.
 

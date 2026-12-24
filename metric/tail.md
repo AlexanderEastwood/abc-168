@@ -58,7 +58,7 @@ Integrating the divergence tangentially on a sphere gives the exact identity
 
 Indeed $`\partial_j\nu_i=(\delta_{ij}-\nu_i\nu_j)/r`$ and the mean radial divergence of $`b\nu`$ is $`r^{-2}\partial_r(r^2\langle b_{\nu\nu}\rangle)`$. The tangential trace is a sum of two diagonal entries, so $`A^2+B^2/2\le r^2\langle|b|_F^2\rangle`$.
 
-On any annulus $`r_1<r<r_2`$ where $`m(r)\ge m_0>0`$, set $`L=\log(r_2/r_1)`$. Then
+On any annulus $`r_1\lt r\lt r_2`$ where $`m(r)\ge m_0>0`$, set $`L=\log(r_2/r_1)`$. Then
 
 ```math
 \boxed{\quad

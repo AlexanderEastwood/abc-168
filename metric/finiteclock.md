@@ -71,7 +71,7 @@ Even flat Euclidean space in nonlinear coordinates can have $`G_\perp\ne0`$. Ign
 Let $`e_i`$ be the three coordinate vectors. Set
 
 ```math
- V=\{e_i\}\cup\{e_i+e_j:i<j\},\qquad
+ V=\{e_i\}\cup\{e_i+e_j:i\lt j\},\qquad
  M=\{0,\pm e_1,\pm e_2,\pm e_3\}.
 ```
 

@@ -122,7 +122,7 @@ Every accumulation point belongs to a trajectory with $D=0$ and $z=1$ identicall
 ```math
  c(1-j)=m,\qquad 2\alpha^2c^2=1+2\alpha^2-2j .
 ```
-We must have $`j<1`$. Equality contradicts $m>0$, and $j>1$ would imply $`|c|\ge2j/(j-1)>2`$ while the second equation gives $`c^2<1`$. For $`0<j<1`$ the positive value $c=m/(1-j)$ increases strictly with $s$ from zero to infinity while the positive square root from the second equation decreases wherever real. The accumulation point is unique, so the trajectory converges. Write $`c_*>0`$ for the limit and $`r=\alpha c_*`$. The limiting $s,h,Y$ give exactly the orbit equations in section 1, since $`Q=Q_x=Q_{YY}=0`$, $`Q_{xY}=-\alpha m`$ and $`h=2+2c_*`$.
+We must have $`j<1`$. Equality contradicts $m>0$, and $j>1$ would imply $`|c|\ge2j/(j-1)>2`$ while the second equation gives $`c^2<1`$. For $`0\lt j<1`$ the positive value $c=m/(1-j)$ increases strictly with $s$ from zero to infinity while the positive square root from the second equation decreases wherever real. The accumulation point is unique, so the trajectory converges. Write $`c_*>0`$ for the limit and $`r=\alpha c_*`$. The limiting $s,h,Y$ give exactly the orbit equations in section 1, since $`Q=Q_x=Q_{YY}=0`$, $`Q_{xY}=-\alpha m`$ and $`h=2+2c_*`$.
 
 Finally $`d\tau/d\xi=\sqrt D/\alpha`$ has logarithmic derivative $`-c\to-c_*<0`$. Thus the proper-time endpoint $`\tau_*`$ is finite and $`\tau_*-\tau\sim\sqrt D/(\alpha c_*)`$ by taking the ratio of the tail integral and its integrand. Since $`P=-z/\sqrt D`$,
 ```math
@@ -225,7 +225,7 @@ These smooth autonomous equations give $`\nabla_W W=-\phi W`$. The orbit from se
 ```
 Consequently for the linearized matrix $A$, the nonzero row $`dN_*`$ is a left eigenvector for $-2r$. It vanishes on every generalized eigenspace other than the one for $-2r$. There is therefore a decaying direction with $`dN_*<0`$.
 
-Here is the local existence argument to include possible zero or imaginary eigenvalues. Center the variables at the fixed point, writing $z'=Az+f(z)$ with $`f=O(|z|^2)`$. Pick $`0<\eta<r`$ with no eigenvalue on $`\Re z=-\eta`$. Let $P$ project spectrally onto the space of real parts below $`-\eta`$, and $R=I-P$. For small $`b_0`$ in the range of $P$ solve
+Here is the local existence argument to include possible zero or imaginary eigenvalues. Center the variables at the fixed point, writing $z'=Az+f(z)$ with $`f=O(|z|^2)`$. Pick $`0<\eta\lt r`$ with no eigenvalue on $`\Re z=-\eta`$. Let $P$ project spectrally onto the space of real parts below $`-\eta`$, and $R=I-P$. For small $`b_0`$ in the range of $P$ solve
 ```math
  z(\xi)=e^{A\xi} b_0
  +\int_0^\xi e^{A(\xi-u)}P f(z(u))\,du

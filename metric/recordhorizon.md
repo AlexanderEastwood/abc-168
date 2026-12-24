@@ -48,7 +48,7 @@ This explains why a geometric flux test with those symmetries is restrictive. It
 
 One setting returns the exact real coefficient $`\lim_{h\to0}16L_h(k)/h^4`$ after repeated preparations. It does not mean one trial. Choose a unit time axis and put $k=(1,n)$, $`|n|=1`$ in an orthonormal frame. Take $n$ to be the six signed coordinate axes and the three positive pairwise sums of distinct axes normalized to unit length.
 
-The opposite-axis differences give $`4T_{0i}`$. Their averages $`a_i=T_{00}+T_{ii}`$ give $`T_{00}=\sum_i a_i/4`$ by tracelessness. The three remaining readings give $`T_{ij}`$ for $`i<j`$ by subtraction. Thus all directions are recovered.
+The opposite-axis differences give $`4T_{0i}`$. Their averages $`a_i=T_{00}+T_{ii}`$ give $`T_{00}=\sum_i a_i/4`$ by tracelessness. The three remaining readings give $`T_{ij}`$ for $`i\lt j`$ by subtraction. Thus all directions are recovered.
 
 **Why fewer smooth scalar readings cannot generally do this.** Give the observer even the leading [calibrated click matrix](gaugechannel.md#1-a-coherent-probe-of-three-curvature-modes) $X=fJf^T$ at this event, with $f$ the curvature array. Consider source-free Yang–Mills fields on prescribed Minkowski spacetime with
 ```math

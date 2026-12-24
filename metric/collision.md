@@ -59,7 +59,7 @@ One can verify the formula by differentiating the spherical mean twice and check
 
 For detail, use the [symmetric hyperbolic reduction](characteristics.md#2-a-sufficient-condition-for-causal-evolution) in harmonic coordinates, choosing initial unit lapse, zero shift and the corresponding harmonic gauge derivatives. The limiting system has strictly positive energy matrices on the fixed smooth solution. On a chart larger than the observation region and its causal past, the rescaled equations and data converge in every fixed smooth norm. Iterate local energy estimates over a finite covering of the desired time interval, taking the parameters small enough to keep the same positive margin. Outside the chain's domain of influence the homogeneous solution applies. Local uniqueness matches the descriptions. For parameter derivatives use the linearized equations in a few lower Sobolev orders. Their coefficients and data converge by the same estimates. Equivalently the solution plus a small parameter increment times the linearization has quadratic residual and initial error in lower norms. The difference estimate then gives the derivative. The estimates are uniform by compactness of $O(3)^N$ and smoothness of the initial family. Normal observers and frames converge by the corresponding ordinary differential equations. For the estimates used here see [Ifrim and Tataru, §§3.4–3.5](https://arxiv.org/pdf/2008.05684#page=10).
 
-The scaled signal speed is bounded above by $1+o(1)$ in this chart. For any fixed $`0<\eta<d-R`$, the common gravitational history consequently includes $`0\le s\le d-R-\eta`$ for sufficiently small parameters. One can let $`A\ell`$ grow without bound, increasing the physical size and duration together. The orthonormal Ricci signals themselves scale down as $A^{-2}$.
+The scaled signal speed is bounded above by $1+o(1)$ in this chart. For any fixed $`0<\eta\lt d-R`$, the common gravitational history consequently includes $`0\le s\le d-R-\eta`$ for sufficiently small parameters. One can let $`A\ell`$ grow without bound, increasing the physical size and duration together. The orthonormal Ricci signals themselves scale down as $A^{-2}$.
 
 ## 3. A time when the overlap is informative
 
@@ -71,13 +71,13 @@ F(y)=H(|y-de_1|)(y-de_1),\qquad H(r)=\sin\psi(r)/r
 
 inside the ball and zero outside. A possible overall sign from the chain is shared by the pair and cancels. The reflected left wave has derivative $`-D_R(s,-y)`$. By radial symmetry $`D_R(s,0)=M=\mathrm{diag}(a,b,b)`$.
 
-There is a time $`s_*`$ arbitrarily close above $d-R$ with $`a<0<b`$. To see this, put $`m_k(s)=\frac{1}{4\pi}\int_{S^2}\omega_k F_k(s\omega)d\omega`$. Differentiating the mean and integrating tangentially by parts on the unit sphere gives
+There is a time $`s_*`$ arbitrarily close above $d-R$ with $`a<0\lt b`$. To see this, put $`m_k(s)=\frac{1}{4\pi}\int_{S^2}\omega_k F_k(s\omega)d\omega`$. Differentiating the mean and integrating tangentially by parts on the unit sphere gives
 
 ```math
 (D_R(s,0))_{kk}=\frac{W}{s}\frac{d}{ds}(s^2m_k(s)).
 ```
 
-The first moment is zero at $d-R$ and strictly negative for $`d-R<s<d`$ because the active cap has $`\omega_1>0`$ and $`s\omega_1<d`$. Hence the first derivative in this formula is negative at some arbitrarily early point of overlap. For $k=2$ the moment is $`\frac{s}{4\pi}\int_{S^2}\omega_2^2 H(|s\omega-de_1|)d\omega`$. On the cap just after contact $H$ decreases with radius and $`\partial_s|s\omega-de_1|<0`$ because $`s^2<d^2-R^2`$. Thus $`s^2m_2(s)`$ has strictly positive derivative there. Choose a single such $`s_*<d-R+\eta`$ for the whole chain, close enough that no third ball enters any measurement cone. The theorem first fixes this time and only then takes the limits of section 2.
+The first moment is zero at $d-R$ and strictly negative for $`d-R\lt s\lt d`$ because the active cap has $`\omega_1>0`$ and $`s\omega_1\lt d`$. Hence the first derivative in this formula is negative at some arbitrarily early point of overlap. For $k=2$ the moment is $`\frac{s}{4\pi}\int_{S^2}\omega_2^2 H(|s\omega-de_1|)d\omega`$. On the cap just after contact $H$ decreases with radius and $`\partial_s|s\omega-de_1|<0`$ because $`s^2\lt d^2-R^2`$. Thus $`s^2m_2(s)`$ has strictly positive derivative there. Choose a single such $`s_*\lt d-R+\eta`$ for the whole chain, close enough that no third ball enters any measurement cone. The theorem first fixes this time and only then takes the limits of section 2.
 
 ## 4. One midpoint reveals relative parity
 

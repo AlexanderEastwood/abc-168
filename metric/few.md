@@ -44,7 +44,7 @@ For the second assertion choose the larger scaled charged vector $x$ of norm $r$
 
 Equivalently $`Q=vz^*+zv^*`$ for some complex vector $z$. Indeed take $`z=Qv-(v^*Qv)v/2`$. This is the tangent space to the rank-one cone at $`vv^*`$. We can divide the entire triple by $`|\gamma|`$ and absorb the remaining phase into $v$, so that $`G=v^{\otimes L}`$.
 
-Write $`p_1<\cdots<p_h`$ for the charged ladder weights $`q_i`$. Multiply the derivative output at fraction $t>0$ by $t^2$. It is a polynomial of the form
+Write $`p_1<\cdots\lt p_h`$ for the charged ladder weights $`q_i`$. Multiply the derivative output at fraction $t>0$ by $t^2$. It is a polynomial of the form
 ```math
  F(t)=\sum_{b\in B} a_b t^b
  +\sum_{i\le j} A_{ij}(Q_{ij})t^{p_i+p_j}
@@ -63,7 +63,7 @@ If $G=0$, any $k$ distinct positive points already work by [independence of dist
 For $h>1$ prepare a reduced problem with count $k-1$.
 
 * If some $`b>L p_h`$, remove the largest $b$ from $B$.
-* Otherwise remove mode $h$ and add all $h-1$ weights $`p_i+p_h`$, $`i<h`$, to $B$. This allows those mixed quadratic coefficients to vary freely.
+* Otherwise remove mode $h$ and add all $h-1$ weights $`p_i+p_h`$, $`i\lt h`$, to $B$. This allows those mixed quadratic coefficients to vary freely.
 
 Choose $k$ fractions $`t_j`$ for that problem by induction. Use $`\delta t_j`$ and $1$ for the original problem. To prove this works for all sufficiently small $`\delta>0`$, suppose there are counterexamples along $`\delta\to0`$. Necessarily $`G\ne0`$. Put
 ```math
@@ -153,7 +153,7 @@ Reduce each leading block to identity above zeros by row operations. Read the la
 
 Introduce a second pair $q=(c,d)$, eventually $`q=\bar p`$. For distinct projective directions $`[p]\ne[q]`$ the following six forms must vanish at a kernel with $`q=\bar p`$.
 ```math
- \frac{F_i(p)F_j(q)-F_j(p)F_i(q)}{bc-ad}\quad(i<j),
+ \frac{F_i(p)F_j(q)-F_j(p)F_i(q)}{bc-ad}\quad(i\lt j),
  \qquad F_i(p)R(q)+R(p)F_i(q)\quad(1\le i\le3).
 ```
 The first three are polynomials of degree six in each pair, by factoring differences of powers. The rest have degree seven in each pair. Multiply each by every monomial needed to reach degree eleven in each pair. The resulting coefficient matrix has rank $144=12^2$, so the products span **all** forms of that bidegree. At least one monomial is nonzero whenever both pairs are nonzero. This excludes distinct directions. It also rules out a common projective zero of the $`F_i`$. At such a zero take $p=q$, where the divided expressions vanish too, since each involves a first derivative times a vanishing value.

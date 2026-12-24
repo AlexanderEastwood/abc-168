@@ -25,7 +25,7 @@ Here $V$ is a local notation for the radial coefficient. Write $`C=c_*`$, $`J=j(
  S&=\frac{(54D^2 A)^{1/3}}{B}.
  \end{aligned}
 ```
-They are strictly positive since $`l\ge9m>0`$ and $`-1<a_*<0`$. Then
+They are strictly positive since $`l\ge9m>0`$ and $`-1\lt a_*<0`$. Then
 ```math
  \boxed{\displaystyle
  L_{\max}(\xi_0)=L_*-\frac{L_*}{2\Omega^2}\big(P_1+S\epsilon^{2/3}\big)
@@ -38,7 +38,7 @@ We will use the [radial expansion](subleading.md#3-the-expansion-and-the-two-rat
  f=\sin(\pi t/L),\qquad \varphi=b^{-1/2}f,\qquad B_L=L/2,\qquad
  \sigma=(\pi/L)^2-B_L^{-1}\int_0^L V f^2\,dt .
 ```
-The derivative of $`\sigma`$ in $L$ tends uniformly to $`-2\pi^2/L^3`$ on a small fixed interval about $`L_*`$. For any fixed $`0<\eta<S`$ choose the two nearby lengths solving
+The derivative of $`\sigma`$ in $L$ tends uniformly to $`-2\pi^2/L^3`$ on a small fixed interval about $`L_*`$. For any fixed $`0<\eta\lt S`$ choose the two nearby lengths solving
 ```math
  \sigma=(S\pm\eta)\epsilon^{2/3}.
 ```
@@ -148,7 +148,7 @@ Take $`\sigma=(S-\eta)\epsilon^{2/3}`$. Use $`y=d\varphi`$, $w=y+y^2/4$ and $z=(
 ```
 as $`d,\epsilon\to0`$. Indeed the quadratic cross term caused by $y^2/4$ is $`O((\sqrt\epsilon+|\sigma|)d^3)`$ by section 3, with the remaining change $O(d^4)$. The same estimate includes $d=0$. The leading part is bounded above by $`-c_1(\epsilon^2+d^3)`$ for some $`c_1>0`$. Divide by $`\epsilon^2`$ and put $`v=d/\epsilon^{2/3}`$. The cubic has strictly negative maximum for $`v\ge0`$ and negative leading coefficient. Hence for a sufficiently small fixed $`d_0>0`$ the action is strictly negative throughout $`0\le d\le d_0`$ for all sufficiently late starts.
 
-For $`d\ge d_0`$ use exactly the [explicit bent-sine deformation](diameter.md#3-why-longer-segments-fail) with $H=ww'/2$. The only change in the final estimate is an additional term $`O(\sqrt\epsilon)w^2`$ because $`\lambda\le\mu+O(\sqrt\epsilon)`$ and the change of $`O(\sqrt\epsilon)w^3`$ can be absorbed in the strict cubic margin. This is harmless uniformly. In the interior $`w+(y')^2/w\ge c_2 d_0`$ for $`0<d_0<1`$, with fixed $`c_2>0`$. In fact where $`\varphi`$ is bounded below, $`w\ge d\varphi`$, and near either endpoint $`|\varphi'|`$ is uniformly bounded below, giving $`(y')^2/w\ge c_3d/(1+d)`$. Thus the deformation is timelike on this half-line.
+For $`d\ge d_0`$ use exactly the [explicit bent-sine deformation](diameter.md#3-why-longer-segments-fail) with $H=ww'/2$. The only change in the final estimate is an additional term $`O(\sqrt\epsilon)w^2`$ because $`\lambda\le\mu+O(\sqrt\epsilon)`$ and the change of $`O(\sqrt\epsilon)w^3`$ can be absorbed in the strict cubic margin. This is harmless uniformly. In the interior $`w+(y')^2/w\ge c_2 d_0`$ for $`0\lt d_0<1`$, with fixed $`c_2>0`$. In fact where $`\varphi`$ is bounded below, $`w\ge d\varphi`$, and near either endpoint $`|\varphi'|`$ is uniformly bounded below, giving $`(y')^2/w\ge c_3d/(1+d)`$. Thus the deformation is timelike on this half-line.
 
 For clarity we give the continuous joining of the two constructions. For $`0\le d\le d_0`$ prescribe $`E=-\beta s_d(t)`$ with $`s_d`$ positive of integral one. Interpolate $`s_d`$ linearly in $`d/d_0`$ between the normalized densities $-E$ of the actual clock and the explicit path at $`d_0`$. These densities exist since both are timelike. At $`\beta=0`$ the final height is negative. For small positive $`\beta`$ its derivative in $`\beta`$ is bounded above and below by fixed positive constants. Indeed the derivative equation has forcing $`s_d`$ and a bounded linear coefficient since the height stays $`O(\epsilon^2+d_0^2+\beta)`$ by the same integral estimate as in section 2. There is a unique small $`\beta>0`$ giving final height zero by the intermediate value theorem. It depends continuously on $d$, and agrees at the ends with the original slack integrals, both $`O(\epsilon^2+d_0^2)`$. This gives a continuous timelike family from the actual path to unbounded midpoint radius. The [compactness test](diamond.md#1-a-compactness-test) excludes global hyperbolicity and finishes the proof of the expansion.
 

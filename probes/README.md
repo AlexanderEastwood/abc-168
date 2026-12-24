@@ -51,7 +51,7 @@ where $`E_{ij}`$ denotes an elementary shear. All primitive columns with both en
 
 In a local chart the triple gives $u^2,uv,v^2$, hence direction and a unit square as scale. These also determine the triple. At 2 this uses that two odd lifts of a slope modulo $2^r$ have squares equal modulo $2^{r+1}$. A matrix returning a chosen direction can multiply its scale by any unit square via a diagonal matrix in an adapted basis.
 
-For two directions over $p^r$, identical or transverse directions allow every first scale for either determinant sign. Otherwise put them in the form $`e_1,e_1+p^i w e_2`$ with $w$ a unit and $`0<i<r`$. A matrix fixing the first has rows $`(a,b),(0,\epsilon/a)`$. It fixes the second exactly when
+For two directions over $p^r$, identical or transverse directions allow every first scale for either determinant sign. Otherwise put them in the form $`e_1,e_1+p^i w e_2`$ with $w$ a unit and $`0\lt i\lt r`$. A matrix fixing the first has rows $`(a,b),(0,\epsilon/a)`$. It fixes the second exactly when
 
 ```math
 a(a+bp^i w)\equiv\epsilon\pmod{p^{r-i}}.

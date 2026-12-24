@@ -2,7 +2,7 @@
 
 The [feedback theorem](skyfeedback.md) left a gap between ten exact measurements and thirteen measurements with linear accuracy. Here we close one point in that gap. **With twelve adaptive directions, the optimal worst-case error in vacuum curvature up to phase is of order $`\sqrt\eta`$.** The error in each intensity coefficient can be as large as $`\eta`$. The upper bound uses nine fixed readings followed by a single decision choosing three more directions, all from a finite list.
 
-Use the [same coefficient model](skyfeedback.md#1-the-experiment) with degree four and a fixed band $`0<r\le\|P\|\le R`$, $`r<R`$. Measurements have the same meaning as before, including affine calibration and access to leading area coefficients at a single event. Nothing here converts the number of coefficients into a number of finite-distance readings. The controller can use the noise bound. No efficiency claim is made for the finite search below.
+Use the [same coefficient model](skyfeedback.md#1-the-experiment) with degree four and a fixed band $`0\lt r\le\|P\|\le R`$, $`r\lt R`$. Measurements have the same meaning as before, including affine calibration and access to leading area coefficients at a single event. Nothing here converts the number of coefficients into a number of finite-distance readings. The controller can use the noise bound. No efficiency claim is made for the finite search below.
 
 The lower bound $`\sqrt\eta/2`$ was [proved for all twelve-query rules](skyfeedback.md#3-linear-accuracy-requires-extra-directions). We prove the upper bound. One complication is a direction where the intensity is zero. Its first derivative in the unknown polynomial vanishes, but the reading still bounds the complex amplitude to square-root accuracy. We call this a dark direction. The analysis below handles approaches to four dark directions at unrelated speeds.
 
@@ -18,7 +18,7 @@ Let $F$ be the nine intensities. We may use unnormalized values $`|p(z)|^2`$ in 
 
 Every exact fiber of these nine readings consists of at most **70 phase classes**. We give a polynomial proof valid for any nine distinct complex positions. Use independent variables for the coefficients and their conjugates before evaluating on actual inputs.
 
-More generally use two blocks of $a,b$ variables. Take $n=a+b-1$ pairs of linear forms $`U_i,V_i`$, each on its own block, such that any $a$ first forms and any $b$ second forms are independent in their respective blocks. Write $H(a,b;d,e)$ for the dimension in bidegree $(d,e)$ modulo the homogeneous products $`U_iV_i`$, for these forms. We claim that for $`0\le d<b`$ and $`0\le e<a`$,
+More generally use two blocks of $a,b$ variables. Take $n=a+b-1$ pairs of linear forms $`U_i,V_i`$, each on its own block, such that any $a$ first forms and any $b$ second forms are independent in their respective blocks. Write $H(a,b;d,e)$ for the dimension in bidegree $(d,e)$ modulo the homogeneous products $`U_iV_i`$, for these forms. We claim that for $`0\le d\lt b`$ and $`0\le e\lt a`$,
 ```math
  H(a,b;d,e)\le\binom{a-1+d-e}{d}\binom{b-1+e-d}{e}.
 ```

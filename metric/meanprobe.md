@@ -52,7 +52,7 @@ For $`D<1`$ the last bound follows from $`M_\pi>3`$. Retain the factor $c(t)$ in
 
 For an example with some distances exceeding their chord, take the Euclidean sites
 ```math
- p(x)=\left(sx,\sqrt{1-s^2}\arcsin(x_1)\right),\qquad 0<s<1.
+ p(x)=\left(sx,\sqrt{1-s^2}\arcsin(x_1)\right),\qquad 0\lt s<1.
 ```
 Latitude equals $`\pi/2`$ minus the angular distance from the pole. Thus one is a valid angular Lipschitz constant, approached on short meridian arcs. Polar antipodes cost $`\sqrt{4s^2+\pi^2(1-s^2)}>2`$, while equatorial antipodes cost $2s$. This illustrates why the averaging step matters.
 
@@ -60,7 +60,7 @@ Latitude equals $`\pi/2`$ minus the angular distance from the pole. Thus one is 
 
 The rotation orbit of an ordered pair has at most seven dimensions. Here is a direct bound without constants from manifold charts. Sample a uniform orthonormal frame $X,V$ of two vectors in five dimensions, and take the pair $`X, X\cos t + V\sin t`$. For a fixed reference frame $x,v$, ask that $X$ lie in a cap of radius $r$ about $x$ and that $V$ be within angle $r$ of $v$ transported by a minimal rotation taking $x$ to $X$. The second cap is in the orthogonal three-sphere. Both members of the sampled pair are within $2r$ of their intended partners in angular distance. Indeed the first rotation moves every vector by at most $r$ and the adjustment fixing $X$ moves every vector at most $r$. Thus the change in distance is at most $4r$.
 
-For $`0<r\le\pi/2`$ a cap on the unit $k$-sphere has probability at least $`A_k r^k`$, where $`A_k=(2/\pi)^{k-1}/(k\pi)`$, by integrating $`\sin^{k-1} s`$ and using $`\sin s\ge 2s/\pi`$. The combined event has probability at least $`A_4 A_3 r^7`$. If the absolute error at a pair is $b>0$, set $r=b/8$ (valid since $`b\le\pi`$). On this event the error is at least $b/2$. Consequently
+For $`0\lt r\le\pi/2`$ a cap on the unit $k$-sphere has probability at least $`A_k r^k`$, where $`A_k=(2/\pi)^{k-1}/(k\pi)`$, by integrating $`\sin^{k-1} s`$ and using $`\sin s\ge 2s/\pi`$. The combined event has probability at least $`A_4 A_3 r^7`$. If the absolute error at a pair is $b>0$, set $r=b/8$ (valid since $`b\le\pi`$). On this event the error is at least $b/2$. Consequently
 ```math
  \sup_{x,y}|d(x,y)-|x-y||\le
  \left(\frac{4\cdot8^7(2+3/\sqrt 2)^2}{A_4 A_3} M_\pi\right)^{1/9}.

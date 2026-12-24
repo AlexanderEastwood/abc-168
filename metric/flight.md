@@ -101,7 +101,7 @@ Suppose $D>0$ and a maximizing $j$ is among the sampled initial segment of power
 ```
 Indeed $`\dot s_1=1+O(H)`$ implies $`\log(H/s_1(\tau_i))=(1+O(H))\log(T/\tau_i)`$ uniformly by integrating $`\dot s_1/s_1`$.
 
-Consecutive powers have ratio between $`R_0=29/5`$ and $8$, using $`j/\sqrt2<m_j\le j`$. Thus the interval width is $O(H/j)$. In the contribution of $j$, freeze $`Y_1`$ at the right endpoint and put $b=1$. The error is $O(HD)$ since $`|dY_1/ds|`$ is bounded and $`|\partial_Y\Delta U_j|\le k_j q_j|\Delta\theta_j|`$ with $`k_j/j`$ bounded. At any fixed $Y$, the map from $`\theta_j`$ to $`U_j(Y)`$ has singular values $`k_j,q_j`$. Therefore this contribution has norm at least
+Consecutive powers have ratio between $`R_0=29/5`$ and $8$, using $`j/\sqrt2\lt m_j\le j`$. Thus the interval width is $O(H/j)$. In the contribution of $j$, freeze $`Y_1`$ at the right endpoint and put $b=1$. The error is $O(HD)$ since $`|dY_1/ds|`$ is bounded and $`|\partial_Y\Delta U_j|\le k_j q_j|\Delta\theta_j|`$ with $`k_j/j`$ bounded. At any fixed $Y$, the map from $`\theta_j`$ to $`U_j(Y)`$ has singular values $`k_j,q_j`$. Therefore this contribution has norm at least
 ```math
  \frac{\sqrt8}{3}(e^{-a_+}-e^{-R_0 a_-})D-O(HD)>0.53D-O(HD).
 ```
@@ -132,7 +132,7 @@ This is a bound on estimating a vector of amplitudes. Near zero amplitude a phas
 
 ## 5. How many readings are necessary?
 
-**Finite spectrum, exact data.** Run any deterministic adaptive procedure on the zero record. Suppose it uses fewer than $N$ samples. Discard time zero and duplicates, leaving $`k<N`$ fixed positive times. At the zero profile $P=0$, $B=I$ and the first variation in a mode is
+**Finite spectrum, exact data.** Run any deterministic adaptive procedure on the zero record. Suppose it uses fewer than $N$ samples. Discard time zero and duplicates, leaving $`k\lt N`$ fixed positive times. At the zero profile $P=0$, $B=I$ and the first variation in a mode is
 ```math
  \delta R(\tau)=-w_0(\tau)u_0(\tau)^j\,\delta U_j(0).
 ```

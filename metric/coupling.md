@@ -32,13 +32,13 @@ A competitor with an earlier last power occurs at each of the two respective end
 
 For a fixed design the [sharp precision formula](condition.md) first favors the smallest last power $b$, and at a tie the largest product $`k_nD`$, where $`k_n`$ is the last angular frequency and $D$ measures uniform approximation of the last power by the earlier ones. We need control over infinitely many competing boosts to use this rule. Here is a uniform argument for any $S$ in a compact positive interval.
 
-Write $`q<Q`$ for the first and last labels, with $q=j+1$, and $m,m'$ for the corresponding positive spatial indices. The [elimination identity](early.md#2-optimizing-over-the-boost) gives
+Write $`q\lt Q`$ for the first and last labels, with $q=j+1$, and $m,m'$ for the corresponding positive spatial indices. The [elimination identity](early.md#2-optimizing-over-the-boost) gives
 ```math
  N\delta(2Qm+\delta)=S(Q^2-q^2),\qquad\delta=qm'-Qm\ge1 .
 ```
-Thus $`Nm<SQ/2`$, and $a=2(S+Nm^2)/q^2$. For $`\alpha=\sqrt a`$ the last frequency satisfies $`k_n<\alpha Q\le C Q^2`$, with $C$ independent of the design.
+Thus $`Nm\lt SQ/2`$, and $a=2(S+Nm^2)/q^2$. For $`\alpha=\sqrt a`$ the last frequency satisfies $`k_n<\alpha Q\le C Q^2`$, with $C$ independent of the design.
 
-For any $`0<d\le M`$ excite just the last sine coefficient at $`\pm d`$. On the cover the orbit stays at $Y=0$ by reflection. Writing $`P=\dot X`$, $`w=\dot u`$, the [geodesic equations](phase.md#2-the-geodesic-and-the-proper-time-powers) there are
+For any $`0\lt d\le M`$ excite just the last sine coefficient at $`\pm d`$. On the cover the orbit stays at $Y=0$ by reflection. Writing $`P=\dot X`$, $`w=\dot u`$, the [geodesic equations](phase.md#2-the-geodesic-and-the-proper-time-powers) there are
 ```math
  A_X=\mp\frac{d k_n}{2S} e^{\alpha Q X}u^{Q-1},\qquad
  \dot P=-w^2\partial_u A_X-\dot w A_X,\qquad
@@ -82,9 +82,9 @@ These are the complete lists with exactly $n-1$ earlier modes for the respective
 | 4 | 577 | $57/112$ | $1/56$ | 1 | 13, 43, 85, 307 |
 | 4 | 577 | $41/80$ | $1/40$ | 1 | 11, 19, 179, 331 |
 
-**Breaking the tie.** At $S=20/39$ the second label ties the middle recurrence at 17. The last angular frequencies are $`9\sqrt2`$ and $`12\sqrt2`$, respectively. The approximation factor $D$ also favors the middle recurrence. For $`0<h<b`$, approximating $t^b$ by $c t^h$ on $[0,1]$ requires balancing the two extreme errors
+**Breaking the tie.** At $S=20/39$ the second label ties the middle recurrence at 17. The last angular frequencies are $`9\sqrt2`$ and $`12\sqrt2`$, respectively. The approximation factor $D$ also favors the middle recurrence. For $`0\lt h\lt b`$, approximating $t^b$ by $c t^h$ on $[0,1]$ requires balancing the two extreme errors
 ```math
- 1-c=\max_{0\le t\le1}(c t^h-t^b),\qquad 0<c<1 .
+ 1-c=\max_{0\le t\le1}(c t^h-t^b),\qquad 0\lt c<1 .
 ```
 Indeed the positive error is maximized at one, the negative extreme increases strictly with $c$ in this range and moving outside the range never improves the fit. For fixed $c$ the right side strictly decreases as $h$ increases, since its maximum occurs in the open interval. So the optimal $c$ increases and $D=1-c$ decreases. Taking $h=2$ instead of 3 and $b=16$ gives the stronger signal on both counts. This explains the wider upper endpoint here compared with [the test on powers alone](early.md#3-the-exact-interval-and-its-limits).
 

@@ -49,7 +49,7 @@ Since $`k_*(D)`$ grows linearly in $D$, the winning two-time upper bound beats b
 
 ## 3. Preserving the exact winner
 
-For $`D\ge32`$, let $`d_0`$ be the winning denominator. Compare $`z=\sqrt{2J}\,u/d`$ in the [factorization argument](degree.md#3-all-larger-budgets). Competitors with $`u\sqrt J\ge2\sqrt{10}`$ have $`z/z_*\ge\sqrt{10}/3>1`$, since $`D/d_0<3/2`$. Every other competing tuple has $u=4,J=1$ with $`d<d_0`$, giving $`z/z_*\ge1+1/D`$.
+For $`D\ge32`$, let $`d_0`$ be the winning denominator. Compare $`z=\sqrt{2J}\,u/d`$ in the [factorization argument](degree.md#3-all-larger-budgets). Competitors with $`u\sqrt J\ge2\sqrt{10}`$ have $`z/z_*\ge\sqrt{10}/3>1`$, since $`D/d_0<3/2`$. Every other competing tuple has $u=4,J=1$ with $`d\lt d_0`$, giving $`z/z_*\ge1+1/D`$.
 
 The frequency $(z+5/z)/4$ decreases on $`(0,\sqrt5)`$. At $`z_*=4\sqrt2/d_0`$ increasing the argument by a factor $1+1/D$ reduces the frequency by a fraction
 ```math

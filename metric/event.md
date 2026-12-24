@@ -25,7 +25,7 @@ c=(a^2-b^2)/h^2,\quad l=b^2/h^2 .
 We can arrange
 
 ```math
-a_i<0<b_i,\quad h_i>0,\qquad c_R>c_L>1,\qquad l_R>l_L>0 .
+a_i<0\lt b_i,\quad h_i>0,\qquad c_R>c_L>1,\qquad l_R>l_L>0 .
 ```
 
 Here is the construction for **every** profile of [section 1](collision.md#1-initial-data-and-what-is-hidden). Write $`H(q)=\sin\psi(q)/q`$. For $r$ just below $s+R$, the spherical mean, integrated in polar angle about $e$, gives

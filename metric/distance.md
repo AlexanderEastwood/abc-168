@@ -84,7 +84,7 @@ This gives the moving quaternions directly in one common orientation. Fix the Pa
 C\left(h^s+\frac1{Nh^{2+r}}+\frac1{\sqrt{N h^3}}\right).
 ```
 
-Take $h$ proportional to $N^{-1/(2s+3)}$. The middle term is no larger in order than $h^s$ since $`r\le1<s+1`$. This proves the rate.
+Take $h$ proportional to $N^{-1/(2s+3)}$. The middle term is no larger in order than $h^s$ since $`r\le1\lt s+1`$. This proves the rate.
 
 ## 4. Reproduction and boundary
 

@@ -23,7 +23,7 @@ Let $S=S(A)>0$ be the unique root of $A J(S)=1$. Let $`q_-`$ be the least occupi
 ```
 The finite-index constants are the positive numbers of [the pure-mode theorem](lifetime.md#1-experiment-and-result). The new one satisfies
 ```math
- \boxed{\quad 1.1927524<C_\infty=\lim_{q\to\infty}C_q<1.1927525.\quad}
+ \boxed{\quad 1.1927524\lt C_\infty=\lim_{q\to\infty}C_q<1.1927525.\quad}
 ```
 The limit is along the allowed weights. At fixed $`q_+<\infty`$ the weak-wave term is asymptotic to $`C_{q_+}(A b_{q_+})^{1/q_+}`$. At the strong end it is $`L_{q_-}(A b_{q_-})^{-1/q_-}`$ for the lifetime. These follow by the first or last monomial dominating $J(S)$ at the respective extreme. If $`q_+=\infty`$, then $`1/S\to0`$ but for any $`\eta>0`$ one can choose an occupied $`q>1/\eta`$. Then
 ```math
@@ -67,7 +67,7 @@ For the incoming range $`r\le r_0`$ use the [integral equations at small radius]
 ```math
  j\le y^3,\qquad m\le3 y^3,\qquad \partial_xm\le9 y^3 ,
 ```
-by taking the maximum of each summand's multiplier $q^d y^q$ over $`q\ge3`$, $d=0,1,2$. This gives $`|p-p_b|=O(r^5)`$ uniformly. At each fixed $`0<r\le r_0`$ the iteration converges to the corresponding limiting solution by dominated convergence. The actual nodal trajectories reach every finite $t$: the threshold $j=3/2$ bounds $x$ above and the [signed barrier argument](barrier.md#2-a-sufficient-condition-in-one-direction) applies.
+by taking the maximum of each summand's multiplier $q^d y^q$ over $`q\ge3`$, $d=0,1,2$. This gives $`|p-p_b|=O(r^5)`$ uniformly. At each fixed $`0\lt r\le r_0`$ the iteration converges to the corresponding limiting solution by dominated convergence. The actual nodal trajectories reach every finite $t$: the threshold $j=3/2$ bounds $x$ above and the [signed barrier argument](barrier.md#2-a-sufficient-condition-in-one-direction) applies.
 
 For a finite highest weight the limiting profile is $`y^{q_+}`$ on every bounded set. Ordinary continuous dependence and the positive-root stable neighborhood then give the weak-wave formula exactly as in [the integral limit](lifetime.md#5-passing-the-estimates-through-the-endpoint). No derivative estimate in $A$ is needed here.
 
@@ -87,7 +87,7 @@ For all sufficiently small $h$ we have $c>7/10$ on $`t\ge-1`$. Here are details 
 ```math
  \eta=|1-c(-1)|+(8h p(-1))^2+h .
 ```
-This tends to zero. While $c>7/10$ the speed term is at most $`\eta`$ since $p$ decreases. At any first contact $`c-1+\delta/4+\eta=0`$ we have $`c\le1-\eta`$, hence $`\delta\le z^2/2`$ by the constraint. The derivative of the left side is positive. In fact when $`0<z\le3/2`$, $`jz\ge(2-z)\delta`$, so
+This tends to zero. While $c>7/10$ the speed term is at most $`\eta`$ since $p$ decreases. At any first contact $`c-1+\delta/4+\eta=0`$ we have $`c\le1-\eta`$, hence $`\delta\le z^2/2`$ by the constraint. The derivative of the left side is positive. In fact when $`0\lt z\le3/2`$, $`jz\ge(2-z)\delta`$, so
 ```math
  4c'+\delta'\ge\delta\big(2(z-1)+3(2-z)-c\big)>0 .
 ```
@@ -109,12 +109,12 @@ by uniform vanishing of $j,m$ away from the boundary. At a hit of $x=0$ with pos
 
 ## 4. Computing the reflection law
 
-After a reflection with $W=-a$, $`0<a\le1`$, the free motion reaches the next reflection with incoming velocity $b$ determined by
+After a reflection with $W=-a$, $`0\lt a\le1`$, the free motion reaches the next reflection with incoming velocity $b$ determined by
 ```math
  \int_{-a}^{b}\frac{w\,dw}{(1-w)c(w)}=0,\qquad
  c(w)=\sqrt{(3-w^2)/2}.
 ```
-The integral is negative at $b=0$, strictly increasing for $`0<b<1`$ and positive at $b=a$, diverging there if $a=1$. The positive side outweighs the negative side of the same length because $c$ is even. Thus $`0<b<a`$. The elapsed time in $t$ and the new value of $p$ are
+The integral is negative at $b=0$, strictly increasing for $`0\lt b<1`$ and positive at $b=a$, diverging there if $a=1$. The positive side outweighs the negative side of the same length because $c$ is even. Thus $`0\lt b\lt a`$. The elapsed time in $t$ and the new value of $p$ are
 ```math
  T(a,b)=\int_{-a}^b\frac{dw}{c(w)},\qquad
  p_{\rm next}=p_{\rm start}\frac{1-b}{1+a}.

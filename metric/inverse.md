@@ -31,7 +31,7 @@ S=(1+t)M-M^2-\tfrac14(t^2-\mathrm{tr}M^2)I,\qquad
 t=\mathrm{tr}M=\mathrm{tr}S.
 ```
 
-First take $Q>0$. The mixed tensor is similar to a real symmetric matrix under a positive square root of $Q$. A Lorentz-orthonormal eigenframe gives $m=(-a,b,c,d)$ with $a>0$ and $`0<b\le c\le d`$. Assume $`a<1`$, the strict regime here. In general this means there exists a unit timelike $T$ with $`\ell^2 Q(T,T)<1`$, sufficient for the [evolution test](crossing.md) by the Hopf curvature norm. The time eigenvector minimizes $Q(T,T)$ on unit timelike observers. Write $`s_i`$ for the corresponding eigenvalues of $S$. For complementary indices $k,l$,
+First take $Q>0$. The mixed tensor is similar to a real symmetric matrix under a positive square root of $Q$. A Lorentz-orthonormal eigenframe gives $m=(-a,b,c,d)$ with $a>0$ and $`0\lt b\le c\le d`$. Assume $`a<1`$, the strict regime here. In general this means there exists a unit timelike $T$ with $`\ell^2 Q(T,T)<1`$, sufficient for the [evolution test](crossing.md) by the Hopf curvature norm. The time eigenvector minimizes $Q(T,T)$ on unit timelike observers. Write $`s_i`$ for the corresponding eigenvalues of $S$. For complementary indices $k,l$,
 
 ```math
 s_i-s_j=(m_i-m_j)(1+m_k+m_l).
@@ -49,7 +49,7 @@ m_3=k/2-x,\quad m_i=k/2-\sqrt{x^2+c_i}\quad(i<3).
 The original equation follows because differences and trace have been recovered. The exact admissibility tests are
 
 ```math
-k/2<\sqrt{x^2+c_0}<k/2+1,\qquad \sqrt{x^2+c_1}<k/2 .
+k/2<\sqrt{x^2+c_0}\lt k/2+1,\qquad \sqrt{x^2+c_1}\lt k/2 .
 ```
 
 Strict convexity from $`c_0>0`$ gives at most two roots. If $`c_2=0`$, equality of the upper spatial eigenvalues forces $x>0$ and the solution is unique. Both statements apply in particular to isotropic FLRW data. For $`c_2>0`$ the left root, when there are two, has $`x<0`$ and greater $`|x|`$. It gives larger $a,d$ and smaller $b,c$.
@@ -212,7 +212,7 @@ The Einstein spatial equations then fix the same metric derivatives through thir
 
 ### Why a common moment of geometric rest excludes a matched slope in this ansatz
 
-For any unequal **full-rank strict** branches in this same homogeneous ansatz, $b=c$ and the shared midpoint kernel has direction $(p,1,1,-r)$ in $m$, with $`0<p=D_1/D_0<1`$ and $r=2+p=R^2/L^2$. Parametrize the two candidates by $`\xi=\pm e_0`$ with $`e_0>0`$ and
+For any unequal **full-rank strict** branches in this same homogeneous ansatz, $b=c$ and the shared midpoint kernel has direction $(p,1,1,-r)$ in $m$, with $`0\lt p=D_1/D_0<1`$ and $r=2+p=R^2/L^2$. Parametrize the two candidates by $`\xi=\pm e_0`$ with $`e_0>0`$ and
 
 ```math
 a=a_*-p\xi,\qquad b=b_*+\xi,\qquad d=d_*-r\xi.
@@ -249,7 +249,7 @@ Suppose two strict branches have equal $`v=|\det M|`$, including the possibility
 1/z<2/(z+2B)+1/(z+2A),\qquad z^2+Az>2AB.
 ```
 
-Consequently $z>A$ and $`dz-bD_1=z(z+B)-2bB>0`$. If $`a\ge c`$ then $`aD_0>cD_2`$ as well. Under opposite kernel steps, $a$ and $d$ decrease as $b$ and $c$ increase. The products $ac$ and $bd$ both strictly increase, contradicting equal $v$. Thus $`a<c`$. This implies $d>2-2a+2b+c$. Averaging the branch energies bounds the shared $e$ below by $a+b+c+d>2$. In particular knowing rank is deficient gives uniqueness through $e=2$. Among candidates of rank at most two uniqueness holds at all strict energies, since the plus branch has all three spatial eigenvalues positive.
+Consequently $z>A$ and $`dz-bD_1=z(z+B)-2bB>0`$. If $`a\ge c`$ then $`aD_0>cD_2`$ as well. Under opposite kernel steps, $a$ and $d$ decrease as $b$ and $c$ increase. The products $ac$ and $bd$ both strictly increase, contradicting equal $v$. Thus $`a\lt c`$. This implies $d>2-2a+2b+c$. Averaging the branch energies bounds the shared $e$ below by $a+b+c+d>2$. In particular knowing rank is deficient gives uniqueness through $e=2$. Among candidates of rank at most two uniqueness holds at all strict energies, since the plus branch has all three spatial eigenvalues positive.
 
 Sharpness is already visible in strict singular pairs with ranks 3 and 2. Let $p$ be close to one from below, $b=(1-p)(p+2)/(p^2+2p-1)$. Then
 
@@ -269,10 +269,10 @@ m(u)=(-a,B,B,d)+u(p,1,1,-r).
 The four midpoint $`D_i`$ times their respective displacement coefficients are identical. Thus opposite steps have the same $S$. At $`B=B_0`$ one has $a=pB$ and
 
 ```math
-v(u)-v(-u)=2pu(B^2-u^2)(d-rB)>0\qquad (0<u<B).
+v(u)-v(-u)=2pu(B^2-u^2)(d-rB)>0\qquad (0\lt u\lt B).
 ```
 
-Increase $B$ slightly. Then $`0<a<pB`$, the difference remains positive at $`u=B_0/2`$ but is negative at $u=a/p$. An intermediate root gives two full-rank strict profiles with equal positive $v$. Taking $`p\uparrow1`$ and the perturbation sufficiently small yields $`e\to2^+`$. The closed slice construction works with equal signs of $`\dot\chi`$ to match both signed four-forms.
+Increase $B$ slightly. Then $`0\lt a\lt pB`$, the difference remains positive at $`u=B_0/2`$ but is negative at $u=a/p$. An intermediate root gives two full-rank strict profiles with equal positive $v$. Taking $`p\uparrow1`$ and the perturbation sufficiently small yields $`e\to2^+`$. The closed slice construction works with equal signs of $`\dot\chi`$ to match both signed four-forms.
 
 A concrete full-rank pair uses $p=9/10$, $B=1/10$, $a=37/500$, $d=1103/500$. Then
 
@@ -288,7 +288,7 @@ Let $`f_g(M)=S`$ and $`H=\det Df_g`$ on the ten-dimensional space of metric-self
 
 ```math
 H=\tfrac14\bigg(\sum_i\prod_{j\ne i}D_j\bigg)
-\prod_{i<j}(1+t-m_i-m_j).
+\prod_{i\lt j}(1+t-m_i-m_j).
 ```
 
 The trace component has derivative one. On trace-free diagonals the determinant is the cofactor in the all-ones direction and the off-diagonals have the six factors shown. By density this also holds for the singular case. At a strict point with $`e(T)\le1`$ all factors are positive, including when just $`D_3=0`$. Indeed at most one $`D_i`$ can vanish at such a point.

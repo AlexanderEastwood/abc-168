@@ -20,7 +20,7 @@ Write $`F_i(y)=J_i(\exp y)`$ for two candidate profiles and use
 ```math
  u=\log F_i(y),\qquad m_i(u)=F_i'(y)/F_i(y).
 ```
-Each change of variable is an increasing analytic bijection of the line. By [the endpoint equations](curve.md#1-the-curve-is-a-radial-scan), if $Z(m)$ solves $`m=\sqrt{3/2-Z}(1-Z)/Z`$ with $`0<Z<1/2`$, then
+Each change of variable is an increasing analytic bijection of the line. By [the endpoint equations](curve.md#1-the-curve-is-a-radial-scan), if $Z(m)$ solves $`m=\sqrt{3/2-Z}(1-Z)/Z`$ with $`0\lt Z<1/2`$, then
 ```math
  x_i(u)=\log A_i=\log Z(m_i(u))-u .
 ```

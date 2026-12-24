@@ -122,7 +122,7 @@ Write each vector of $D$ digits from $0$ to $B-1$ as a base-$nB$ integer. Let $P
 ```
 since $`(D+2)(2D-2)\ge 2D^2\ge r`$ and $`n^D\ge D`$. If $`v_1+\cdots+v_{n-1}=(n-1)v`$ with every entry in $P$, no digit carries occur. The average of those digit vectors is the vector for $v$. Equal squared norms imply zero variance, so every vector agrees. This is the constant-norm construction of [Behrend](https://doi.org/10.1073/pnas.32.12.331) with enough room for $n-1$ summands.
 
-Mark any $2^r$ distinct pairs $(x,v)$ with $`0\le x<L`$ and $`v\in P`$. The corresponding tuple on the cycle edges is
+Mark any $2^r$ distinct pairs $(x,v)$ with $`0\le x\lt L`$ and $`v\in P`$. The corresponding tuple on the cycle edges is
 ```math
  (x,\ x+v,\ \ldots,\ x+(n-1)v).
 ```

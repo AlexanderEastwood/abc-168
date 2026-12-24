@@ -87,7 +87,7 @@ a\ge A e^{-3y},\quad z\le\sinh(3y),\quad
 p\le\cosh(3y),\quad b\le b(0)e^{6y},\quad h\le h(0)e^{12y}.
 ```
 
-The chosen size keeps both small parameters strictly below $1/12$ through $Y$. The estimates preclude any first failure or singularity there. Thus all $j$ passages occur, with $a>0$ and $`\chi'>0`$, in conformal time at most $Y$. The $k$th signed integral is $`(-1)^{k-1}\deg(n)`$ for $`k=1,\ldots,j`$.
+The chosen size keeps both small parameters strictly below $1/12$ through $Y$. The estimates preclude any first failure or singularity there. Thus all $j$ passages occur, with $a>0$ and $`\chi'>0`$, in conformal time at most $Y$. The $k$-th signed integral is $`(-1)^{k-1}\deg(n)`$ for $`k=1,\ldots,j`$.
 
 ## 3. Why the detector eventually loses a mode
 

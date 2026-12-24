@@ -82,11 +82,11 @@ because $`P_\mu`$ differs from $`V_\mu^0`$ by at most $`2.5\epsilon`$.
 For probabilities $`\mu,\nu`$ on the same tested set, write $x,y$ for their Euclidean means, $`l=|x-y|`$, and $`L=B_\nu(w_\mu)-V_\nu`$. Then
 ```math
  D(w_\mu,w_\nu)^2\le L\le l^2+2a,\qquad
- L\ge (1-r)l^2-2a/r\quad(0<r\le1).
+ L\ge (1-r)l^2-2a/r\quad(0\lt r\le1).
 ```
 For the upper bound, average the variance inequality of $`\mu`$ over $`\nu`$ and compare the cross distances and both variances with their Euclidean values. The error is at most $`(5+2\cdot17.5)\epsilon`$. For the lower bound use $`V_{\mu+r\nu}\le V_\mu+r B_\nu(w_\mu)`$. In Euclidean space $`V^0_{\mu+r\nu}-V^0_\mu-rV^0_\nu=r l^2/(1+r)`$. The error in this identity for the sites is at most $`20(1+r)\epsilon`$, by normalizing the weights in the preceding variance estimate.
 
-A lower bound on $L$ alone does not bound the distance from below. Suppose now $`\mu_i\ge\theta\nu_i`$ for every $i$, $`\theta>0`$. For $`0<t<1`$ contract every site toward $`w_\mu`$ to the fraction $t$ of its original radius. Use a subscript $t$ for the quantities of this new list.
+A lower bound on $L$ alone does not bound the distance from below. Suppose now $`\mu_i\ge\theta\nu_i`$ for every $i$, $`\theta>0`$. For $`0\lt t<1`$ contract every site toward $`w_\mu`$ to the fraction $t$ of its original radius. Use a subscript $t$ for the quantities of this new list.
 
 First, $`V_{\mu,t}=t^2 V_\mu`$. The upper bound holds at $`w_\mu`$. For any candidate center, the root mean square distance to the original list is at least $`\sqrt{V_\mu}`$, and the change from contraction is at most $`(1-t)\sqrt{V_\mu}`$ by the triangle inequality in the weighted Euclidean norm. Also $`t^2 P_v-P_{v,t}`$ has nonnegative coefficients by geodesic comparison from $`w_\mu`$. Thus this quadratic and $`G_t(v)`$ are each nondecreasing in the weights. Both scale quadratically. Consequently
 ```math

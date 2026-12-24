@@ -140,6 +140,6 @@ The differences cancel the constant. Their weighted sum with weight $`\sqrt R`$ 
 ```math
  \tfrac53 RC\ell\epsilon^{2/3}(1-R^{2/3})(R^{2/3}+\sqrt R).
 ```
-By section 3, $`G/T\sim R\ell\epsilon^{2/3}/(2A)`$ and $`(1+\sqrt{F_0})^2 G/(T\Theta_0^2)\to3/4`$. Using $2CA=1-R$ gives the result since $`0<R<1`$. The cancellation uses the same clock throughout. The small differences require increasingly precise readings, and the assumptions about ray selection and the continuation still apply.
+By section 3, $`G/T\sim R\ell\epsilon^{2/3}/(2A)`$ and $`(1+\sqrt{F_0})^2 G/(T\Theta_0^2)\to3/4`$. Using $2CA=1-R$ gives the result since $`0\lt R<1`$. The cancellation uses the same clock throughout. The small differences require increasingly precise readings, and the assumptions about ray selection and the continuation still apply.
 
 Run **python3 -I -B metric/check_flash.py** for [exact algebraic checks](check_flash.py) and [output](flash_results.txt). The limits use the analytical arguments above. See also the [numerical comparison](rayfocus.md#6-three-returns-with-an-oscillating-clock), the [exact fit in a complete spacetime](fit.md) and [a way to tell the two geometries apart](axis.md).

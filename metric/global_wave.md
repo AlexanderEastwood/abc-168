@@ -33,7 +33,7 @@ The limiting argument for timelike observers only needs the smooth local equatio
 
 ## 2. Why the missing top mode can be replaced
 
-Suppose infinitely many $`A_q`$ are positive. For any two occupied weights $`p<q`$ delete from the real axis the interval on which
+Suppose infinitely many $`A_q`$ are positive. For any two occupied weights $`p\lt q`$ delete from the real axis the interval on which
 ```math
  \left|\log(A_q/A_p)+(q-p)x\right|\le 6\log q .
 ```
@@ -45,7 +45,7 @@ In fact the total length is less than eight, since $`3\cdot5^{n-1}\le q_n<6^n`$,
 ```
 There are therefore arbitrarily large remaining cuts $x=R$. At such a cut let $q$ maximize $`A_p e^{pR}`$ over $p$, with $`A=A_q e^{qR}`$. The maximum exists by convergence, is unique and has $`q\to\infty`$ as $`R\to\infty`$, since any fixed term is eventually beaten by a higher term. At the cut,
 ```math
- A_p e^{pR}<A\max(p,q)^{-6}\qquad (p\ne q).
+ A_p e^{pR}\lt A\max(p,q)^{-6}\qquad (p\ne q).
 ```
 Comparing with the first occupied term shows $`A/q^6\to\infty`$. In a derivative of total order $`d\le2`$, all nonmaximizing terms together contribute at most $`O(A q^{d-6}(1+\log q))`$, using the count of earlier indices and the geometric bound on later ones.
 

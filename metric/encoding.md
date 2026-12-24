@@ -143,7 +143,7 @@ Basis perfection forces every Kraus operator of the normalized accepted channel 
  \mathcal N(|i\rangle\langle j|)=c_{ij}|\bar i\rangle\langle\bar j|,\qquad c_{ii}=1 .
 ```
 
-Prepare an equal superposition of labels $i,j$ and project the outputs jointly onto $`(|\bar i\rangle+e^{i\theta}|\bar j\rangle)/\sqrt2`$. Scanning $`\theta`$ gives a fringe with visibility $`|c_{ij}|`$. Tracing out even one site removes the off-diagonal term. On trees with $`m\ge1`$ and $`0<p\le1/Q`$, the best **minimum joint visibility** across all label pairs is
+Prepare an equal superposition of labels $i,j$ and project the outputs jointly onto $`(|\bar i\rangle+e^{i\theta}|\bar j\rangle)/\sqrt2`$. Scanning $`\theta`$ gives a fringe with visibility $`|c_{ij}|`$. Tracing out even one site removes the off-diagonal term. On trees with $`m\ge1`$ and $`0\lt p\le1/Q`$, the best **minimum joint visibility** across all label pairs is
 
 ```math
  \boxed{\max \min_{i\ne j}|c_{ij}|=\frac{QG(p)/p-1}{Q-1}.}

@@ -52,7 +52,7 @@ This prices the formal target after statistical compression. It does not price p
 
 ### Can one detector realize these graphs?
 
-Yes. Fix any single binary effect with distinct minimum and maximum probabilities $`a<b`$. Choose $`p_0`$ strictly between them. For any finite bipartite multigraph without isolated vertices use positive distinct numbers $`\alpha_i`$ close to $`1-p_0`$ on the left and positive distinct numbers $`\beta_j`$ close to $`p_0`$ on the right. On edge $ij$ prescribe
+Yes. Fix any single binary effect with distinct minimum and maximum probabilities $`a\lt b`$. Choose $`p_0`$ strictly between them. For any finite bipartite multigraph without isolated vertices use positive distinct numbers $`\alpha_i`$ close to $`1-p_0`$ on the left and positive distinct numbers $`\beta_j`$ close to $`p_0`$ on the right. On edge $ij$ prescribe
 ```math
  p_{ij}(z)=\frac{\beta_j}{\alpha_i+\beta_j}(1+\alpha_i z),
  \qquad

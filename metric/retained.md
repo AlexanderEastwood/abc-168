@@ -200,7 +200,7 @@ Hölder now gives
  \le w\,2^W\prod_B A_B^{\alpha_B}.
 ```
 
-For $`R\ge2`$ the interpolation of section 1 bounds $`(Qg_t)^{R-1}`$ by the right side times $`p_t^{R-2}`$. For $`1<R<2`$, Hölder against the constant vector bounds $`Qg_t`$ by the right side times $Q^{2-R}$.
+For $`R\ge2`$ the interpolation of section 1 bounds $`(Qg_t)^{R-1}`$ by the right side times $`p_t^{R-2}`$. For $`1\lt R<2`$, Hölder against the constant vector bounds $`Qg_t`$ by the right side times $Q^{2-R}$.
 
 To average the logarithms, let $`H_i`$ be the expected sum under $z$ of conditional bit entropies at the turns of site $i$, given the initial draw and all previous bits. The chain rule on the protocol tree gives $`\mathbb E_z\log_2(w/z_t)\le\sum_i H_i`$ by nonnegativity of relative entropy for the initial draw. For each block, $`\mathbb E_z[-\log_2 A_B]\ge\sum_{i\in B} H_i`$. Indeed, conditional on the draw, run just that block with its specified local state, simulating all other turns from their conditional laws under $z$. The path probability equals $`A_B`$ times the product of the simulated bit probabilities. Relative entropy from the conditional path law under $z$ to this law is nonnegative. The claimed block bound follows after averaging. Insert both estimates, use $`\mathbb E_z\log_2(a_t/z_t)\le0`$ when $`R\ge2`$, and use $`H_i\le y_i`$ to finish.
 

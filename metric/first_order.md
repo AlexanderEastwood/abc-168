@@ -64,7 +64,7 @@ H_v(k)=d_X G[v\otimes k].
 
 Step C of the linked proof uses only linearity of this expression in $k$. It shows $`H_v(k)(w,w)=0`$ when $k$ is null and $k(w)=0$, including when the two metric cones coincide.
 
-For any spacelike $w$ its annihilator is spanned by null covectors. Thus the vanishing holds for **all** covectors annihilating such $w$. Define a quadratic vector polynomial $`P_v(w)`$ by $`k(P_v(w))=H_v(k)(w,w)`$. This vector is parallel to $w$ on an open set, hence the polynomial identity $`P_v(w)\wedge w=0`$ holds everywhere. Its $i$th entry is divisible by $w^i$, and the four linear quotients agree. Polarizing gives
+For any spacelike $w$ its annihilator is spanned by null covectors. Thus the vanishing holds for **all** covectors annihilating such $w$. Define a quadratic vector polynomial $`P_v(w)`$ by $`k(P_v(w))=H_v(k)(w,w)`$. This vector is parallel to $w$ on an open set, hence the polynomial identity $`P_v(w)\wedge w=0`$ holds everywhere. Its $i$-th entry is divisible by $w^i$, and the four linear quotients agree. Polarizing gives
 
 ```math
 \frac{\partial G_{ij}}{\partial X_\ell^a}

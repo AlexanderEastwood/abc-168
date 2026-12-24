@@ -24,7 +24,7 @@ The deterministic triangle rate is known. See [Sun on GHZ networks](https://arxi
 For every such protocol,
 ```math
  \boxed{pF^2\le W/Q^2,\qquad
- F\le\min_{i<j} m_i m_j/Q.}
+ F\le\min_{i\lt j} m_i m_j/Q.}
 ```
 The second bound assumes $p>0$. If $p=0$ interpret the first left side as zero. These bounds hold for separable operations with accepted outcomes consisting of product Kraus branches, a class containing the local protocols here.
 
@@ -34,7 +34,7 @@ Refine all measurement outcomes and unused local registers into individual Kraus
  \qquad \sum_t q_t=1.
 ```
 
-Let $`z_j`$ be the coefficient of $`|j,j,j\rangle`$ in the unnormalized output vector of this branch. It is a contraction of the three $j$th rows over the edge indices, divided by $`\sqrt W`$. Reshape the rows as matrices around the triangle. Cauchy–Schwarz on the trace and the Frobenius product bound give
+Let $`z_j`$ be the coefficient of $`|j,j,j\rangle`$ in the unnormalized output vector of this branch. It is a contraction of the three $j$-th rows over the edge indices, divided by $`\sqrt W`$. Reshape the rows as matrices around the triangle. Cauchy–Schwarz on the trace and the Frobenius product bound give
 ```math
  |z_j|\le W^{-1/2}\|A_j\|_2\|B_j\|_2\|C_j\|_2,\qquad
  \left(\sum_j |z_j|^{2/3}\right)^3\le W q_t,

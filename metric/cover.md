@@ -58,7 +58,7 @@ Take the closed box of maximum-norm radius $10^{-12}$ centered at
 (k_0,e_0)=(2.11016499841736922479,\ 0.76393278658979559895).
 ```
 
-The [interval checker](check_cover.py) encloses all quantities on this box. It checks $`0<a<1`$, $`b,d,t_0,K,\lambda>0`$ and a nonzero slope determinant throughout. Define
+The [interval checker](check_cover.py) encloses all quantities on this box. It checks $`0\lt a<1`$, $`b,d,t_0,K,\lambda>0`$ and a nonzero slope determinant throughout. Define
 
 ```math
 P=10^{-6}\begin{pmatrix}-31792&-29551\\45060&19484\end{pmatrix}.

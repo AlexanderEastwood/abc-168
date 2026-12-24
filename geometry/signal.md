@@ -28,7 +28,7 @@ The generator is central in the block group. Constant simultaneous internal rota
 
 ## 2. A controlled comparison
 
-Take paths $`x_\pm(t)=\pm v\min(t,T-t)`$ on $`0\le t\le T`$, at the same other spatial coordinates. Choose units with light speed one and $`0<v<1`$. Both paths are timelike with equal proper time, common endpoints and mirrored turns. Assume balanced arms with other phase differences calibrated out. The difference of the two integrals of $`f\,dr`$ is
+Take paths $`x_\pm(t)=\pm v\min(t,T-t)`$ on $`0\le t\le T`$, at the same other spatial coordinates. Choose units with light speed one and $`0\lt v<1`$. Both paths are timelike with equal proper time, common endpoints and mirrored turns. Assume balanced arms with other phase differences calibrated out. The difference of the two integrals of $`f\,dr`$ is
 
 ```math
 I=-\frac43 aT\sinh(s_0)\frac{\cosh z-1}{z},

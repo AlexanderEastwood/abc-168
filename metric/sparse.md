@@ -1,6 +1,6 @@
 # What if a second model shares only scattered wave powers?
 
-Suppose two choices of the physical parameters are compared by listing the possible positive powers of a nonuniform curl. There is a sharp alternative for the [middle-move sequence](ladder.md). Either the other list meets it only finitely often, **or the entire other list is obtained by taking every $e$th entry** for some fixed integer $`e\ge1`$. Every spacing occurs. No assumption on how far apart the shared powers are is needed.
+Suppose two choices of the physical parameters are compared by listing the possible positive powers of a nonuniform curl. There is a sharp alternative for the [middle-move sequence](ladder.md). Either the other list meets it only finitely often, **or the entire other list is obtained by taking every $e$-th entry** for some fixed integer $`e\ge1`$. Every spacing occurs. No assumption on how far apart the shared powers are is needed.
 
 ## 1. The finite-or-periodic alternative
 
@@ -27,7 +27,7 @@ This also explains the [neighboring-pair result](spectrum.md#3-infinitely-many-n
 
 ## 2. Which triangle positions survive?
 
-Decode the shared powers by the **original** labels $`(q_n,2h_n)`$ and any of the [eight minimum-index maps](words.md). Its cycle on the 168 records has length 21. Taking every $e$th step therefore visits $`21/\gcd(21,e)`$ positions. For example,
+Decode the shared powers by the **original** labels $`(q_n,2h_n)`$ and any of the [eight minimum-index maps](words.md). Its cycle on the 168 records has length 21. Taking every $e$-th step therefore visits $`21/\gcd(21,e)`$ positions. For example,
 
 | Denominator $b$ | Spacing $e$ | First shared power | Positions per encoding |
 |---:|---:|---:|---:|

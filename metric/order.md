@@ -47,7 +47,7 @@ Equality occurs at $a=3/4$, $N=1$ with $(q,m)=(2,1),(18,11)$. This example also 
 
 For $N=C=1$ the entire sequence is the [middle recurrence](ladder.md#1-the-same-integer-matrix) with $q$ multiplied by $d$. In particular $a=1/d^2$. Write $`b_k`$ for its unscaled first entries $`3,17,99,577,\ldots`$. We have $`b_{k+1}<6b_k`$ by the recurrence $`b_{k+1}=6b_k-b_{k-1}`$ with $`b_0=1`$.
 
-For every model outside this scaled family, its $k$th entry, if present, is at least $`2\cdot9^{k-1}`$. This exceeds $`b_2=17`$ at $k=2$ and thereafter grows faster than $`b_k`$. Within the scaled family, $d=1$ alone minimizes every entry. Since $j=q-1$, the same ordering holds for the powers.
+For every model outside this scaled family, its $k$-th entry, if present, is at least $`2\cdot9^{k-1}`$. This exceeds $`b_2=17`$ at $k=2$ and thereafter grows faster than $`b_k`$. Within the scaled family, $d=1$ alone minimizes every entry. Since $j=q-1$, the same ordering holds for the powers.
 
 Asymptotic density alone leaves a degeneracy. Up to a cutoff $`q\le H`$, every fixed scaled family has $`\log H/\log(3+2\sqrt2)+O(1)`$ positive modes, counting powers once. This follows by writing $`b_k=((3+2\sqrt2)^k+(3-2\sqrt2)^k)/2`$. Other models admit at most $`1+\log(H/2)/\log9`$ for $`H\ge2`$. Counting at large cutoffs to leading order therefore detects the family but cannot distinguish the different integers $d$.
 

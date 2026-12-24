@@ -1,5 +1,6 @@
 """Reproduce the studies and verify the diagram offline."""
 import difflib
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -251,9 +252,28 @@ CASES = (
     ('extension/check_extension.py', 'results.txt'),
 )
 
+def check_markdown_math():
+    """Guard against two GitHub rendering failures that plain TeX accepts."""
+    # Fenced math, protected inline math and ordinary inline math, respectively.
+    pattern = re.compile(r'```math\n([\s\S]*?)\n```|\$`([^\n$]*?)`\$|\$([^\n$]*)\$')
+    for path in ROOT.rglob('*.md'):
+        source = path.read_text(encoding='utf-8')
+        for match in pattern.finditer(source):
+            if re.search(r'<[a-zA-Z]', match[0]):
+                issue = r'Use \lt before letters in math, e.g. i\lt j.'
+            elif match[1] is None and re.match(r'(?:st|nd|rd|th)\b', source[match.end():]):
+                issue = 'Separate the ordinal suffix from math, e.g. $n$-th.'
+            else:
+                continue
+            line = source.count('\n', 0, match.start()) + 1
+            raise SystemExit(f'{path.relative_to(ROOT)}:{line}: {issue}')
+
+
 def main():
     if not __debug__ or sys.version_info < (3, 9):
         raise SystemExit('Use Python 3.9+ without -O.')
+    check_markdown_math()
+    print('PASS GitHub math delimiters and inequalities')
     for name, output in CASES:
         script = ROOT / name
         expected = script.with_name(output).read_text(encoding='utf-8')

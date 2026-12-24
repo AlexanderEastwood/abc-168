@@ -101,7 +101,7 @@ For the proof put $`v_i=u_i-u_1`$ in the polygon recurrence from section 2. Then
 ```math
  v_i\ge \left(1-\frac{s_1^2}{s_i^2}\right)
              \frac{v_{i-1}+v_{i+1}}2
- \qquad(2\le i<m).
+ \qquad(2\le i\lt m).
 ```
 The sequence $`b_i=1-i\tan(h/2)\cot(ih/2)`$ has endpoints $`b_1=0,b_m=1`$ and satisfies the same recurrence with equality. Indeed for $`c_i=\cot(ih/2)`$, elementary angle addition gives
 ```math
@@ -135,7 +135,7 @@ Indeed $F(u)$ is at distances at most $L(1+t)$ and $L(1-t)$ from the two ends. I
 
 ## 5. A control against overinterpretation
 
-The [existence theorem for Euclidean prices](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex#L39-L58) allows any real Hilbert space. For $`0<a\le1`$, take the sites
+The [existence theorem for Euclidean prices](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex#L39-L58) allows any real Hilbert space. For $`0\lt a\le1`$, take the sites
 ```math
  p_a(x)=L\left(a x,\sqrt{\frac{1-a^2}{2}}\,x x^{\mathsf T}\right)
 ```

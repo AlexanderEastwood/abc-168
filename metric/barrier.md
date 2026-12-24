@@ -52,7 +52,7 @@ A finite nonzero polynomial grows in absolute value on the positive axis. An ent
 
 For $R>0$ set $`A_R=\max_q |b_q|R^q`$, attained by convergence. We prove the uniform estimate
 ```math
- \boxed{\displaystyle \max_{0<s\le R}|j(s)|> A_R/20 .}
+ \boxed{\displaystyle \max_{0\lt s\le R}|j(s)|> A_R/20 .}
 ```
 This is a coefficient estimate for a sparse system of powers. For background on approximation by powers see [Borwein and Erdélyi](https://people.tamu.edu/~terdelyi/papers-online/Fullmuntz.pdf). The elementary argument here uses just the specific ratio bound.
 

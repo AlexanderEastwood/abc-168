@@ -16,7 +16,7 @@ At one event of a four-dimensional Ricci-flat metric, use a calibrated unit obse
 ```
 in a parallel orthonormal screen. Here $S$ is symmetric and trace-free. Take a fixed interval $[0,L]$ and assume no focal point through $L$. Each reported area ratio can be in error by at most $`\eta`$, with arbitrary dependence between errors. The aim is to recover the [launch polynomial](nullsky.md#2-the-sky-as-a-spinor) $P$ of degree four in the phase distance of the feedback theorem.
 
-Fix $`r\ge1`$ integral. Assume smooth metrics with a common bound on $`\|S\|_{C^r[0,L]}`$ in every direction, and a known band $`0<a\le\|P\|\le b`$ with $`a<b`$. For the lower examples take bounds admitting the indicated constant profiles in their interior and a common interval sufficiently short to avoid focuses. Constants can depend on these fixed choices. Data along a null cone mean Jacobi data computed along the cone as in [the cone construction](nullsky.md#6-any-four-rays-in-a-one-sided-vacuum), with a smooth ambient metric and vacuum on and inside the local future cone. All directions are labelled.
+Fix $`r\ge1`$ integral. Assume smooth metrics with a common bound on $`\|S\|_{C^r[0,L]}`$ in every direction, and a known band $`0\lt a\le\|P\|\le b`$ with $`a\lt b`$. For the lower examples take bounds admitting the indicated constant profiles in their interior and a common interval sufficiently short to avoid focuses. Constants can depend on these fixed choices. Data along a null cone mean Jacobi data computed along the cone as in [the cone construction](nullsky.md#6-any-four-rays-in-a-one-sided-vacuum), with a smooth ambient metric and vacuum on and inside the local future cone. All directions are labelled.
 
 ## 2. A finite upper bound
 

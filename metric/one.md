@@ -40,7 +40,7 @@ In that case flux removes all angular variation of $D$ at degree $N$, and the tr
 
 ## 2. A component flat at the center
 
-If $`j=\infty`$ we are done. If $`j<k=\infty`$, work to all finite orders with $`W=T=\xi=U_v=0`$. Make a base change from $v$ to a primitive of $d$ in $v$, retaining $u$. The base block now has the form $`-2du\,dv+Hdu^2`$ with $H$ equal to a base function plus the same $U(u,x,y)$. The [explicit Ricci equations](rigid_base.md#3-the-local-alternative) give $`a_{vv}=0`$, and subtraction of the angular mean gives $`U a_v^2=0`$. At an angle where the series of $U$ is nonzero, formal power series have no zero divisors, so $`a_v=0`$. The angular trace then makes the series of $a$ constant, since $`\Lambda a^2+\kappa\sigma+\kappa\gamma/(2a^2)=0`$ has isolated roots. The $uv$ equation and the fluctuating $uu$ equation now give $`\Delta U=0`$. Periodicity and zero mean contradict finite $j$.
+If $`j=\infty`$ we are done. If $`j\lt k=\infty`$, work to all finite orders with $`W=T=\xi=U_v=0`$. Make a base change from $v$ to a primitive of $d$ in $v$, retaining $u$. The base block now has the form $`-2du\,dv+Hdu^2`$ with $H$ equal to a base function plus the same $U(u,x,y)$. The [explicit Ricci equations](rigid_base.md#3-the-local-alternative) give $`a_{vv}=0`$, and subtraction of the angular mean gives $`U a_v^2=0`$. At an angle where the series of $U$ is nonzero, formal power series have no zero divisors, so $`a_v=0`$. The angular trace then makes the series of $a$ constant, since $`\Lambda a^2+\kappa\sigma+\kappa\gamma/(2a^2)=0`$ has isolated roots. The $uv$ equation and the fluctuating $uu$ equation now give $`\Delta U=0`$. Periodicity and zero mean contradict finite $j$.
 
 ## 3. Two finite orders require a critical radius
 
@@ -52,7 +52,7 @@ Assume both are finite. The exact [base equation](tests.md#2-the-two-base-light-
 P_i=\tfrac12 B^{-1}\partial_iB,\quad
 L_B=\Lambda-\frac{\kappa\gamma}{2A^4}.
 ```
-Write $`V=\nabla_b a`$. Subtract the angular average of the $uu$ equation and take the pure $u^{j-1}$ coefficient. The result is $j V^u(0) f/a(0)=0$. Indeed the first and last terms start at order $j$ in this slot. In the Christoffel variation the only surviving term at degree $j-1$ is from $`\partial_u U`$, since $`U_v=O_{N-1}`$. The term $`\xi_{uu}`$ could enter this degree only if $k=1$, and the degree-$N$ monomial then contains $v$. In the $vv$ equation the pure $v^{k-1}$ coefficient likewise gives $k V^v(0) g/a(0)=0$. Even when $`j<k`$, no pure $U$ term affects this slot, as one checks with $`W=T=\xi=0`$.
+Write $`V=\nabla_b a`$. Subtract the angular average of the $uu$ equation and take the pure $u^{j-1}$ coefficient. The result is $j V^u(0) f/a(0)=0$. Indeed the first and last terms start at order $j$ in this slot. In the Christoffel variation the only surviving term at degree $j-1$ is from $`\partial_u U`$, since $`U_v=O_{N-1}`$. The term $`\xi_{uu}`$ could enter this degree only if $k=1$, and the degree-$N$ monomial then contains $v$. In the $vv$ equation the pure $v^{k-1}$ coefficient likewise gives $k V^v(0) g/a(0)=0$. Even when $`j\lt k`$, no pure $U$ term affects this slot, as one checks with $`W=T=\xi=0`$.
 
 Thus $V(0)=0$. At the center the averaged base equation gives
 ```math
@@ -84,7 +84,7 @@ by the divergence formula, and similarly for $W$. More explicitly, writing $`\rh
 ```
 The Hessian and $`U_v`$ terms are $`O_N`$ by sections 1 and 3. Products involving both components with at most one derivative of them multiply either $`O_1`$ first derivatives of $a$ or bounded second derivatives. Terms involving $T$ have the same bounds. Terms with derivatives of $`\xi`$ coupled to the components cost at most two derivatives, giving the last error.
 
-If $k=2$ or $3$, the term of degree $`N-2<j+2`$ forces $`\xi_{[N]}=0`$ because it is mixed. Hence in all cases $`k\ge2`$ we have $`\xi=O_{j+3}`$ or better.
+If $k=2$ or $3$, the term of degree $`N-2\lt j+2`$ forces $`\xi_{[N]}=0`$ because it is mixed. Hence in all cases $`k\ge2`$ we have $`\xi=O_{j+3}`$ or better.
 
 There is one extra step for $j=k=1$. We know $`\xi_{[2]}=0`$, hence $`|\nabla f|\,|\nabla g|=0`$. We show the pure $u^3$ coefficient of $`\xi`$ must also vanish. Write $w(x,y)$ for the pure $u^2$ coefficient of $W$. Then
 ```math

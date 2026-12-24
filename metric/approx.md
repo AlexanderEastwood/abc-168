@@ -45,7 +45,7 @@ This is the probability in the ideally dark port of a balanced comparison of the
 Let $`s=D\bmod H`$, and let $w(a)$ count the ones in the binary expansion of $a$. Then
 ```math
  \boxed{D\sum_{i,j=1}^r p_{ij}\ \ge\ f_r(s),\qquad
- f_r(s)=rs-2\sum_{0\le a<s}w(a).}
+ f_r(s)=rs-2\sum_{0\le a\lt s}w(a).}
 ```
 In particular a uniformly chosen mixed test has mean error at least $`f_r(s)/(Dr^2)`$. For $`D=2^k\le H`$ this is $(r-k)/r^2$. For $D=H-1$ it is $1/[r(H-1)]$.
 
@@ -64,11 +64,11 @@ For $`a+b\le H`$ take disjoint initial and final binary segments, both optimal b
 
 **Attainment.** For $K=I$ use complete $H$-dimensional blocks and a last block indexed by $`0,\ldots,s-1`$. Use diagonal bit signs for $`X_i`$. Each $`Z_j`$ swaps the two ends of every available $j$-edge and fixes each unmatched label. Each boundary edge causes exactly one unit of error in $`D\sum p_{ij}`$. This proves optimality for the stated mixed tests. The last-block swaps may fail to commute with each other. When $s$ is a power of two the last block is a subcube, and the swaps commute and square to the identity. Thus in that case equality even permits both families to obey their internal equations exactly.
 
-**Cube calculation.** Put $`h(t)=\sum_{0\le a<t} w(a)`$. For $`a\ge b\ge0`$ we have
+**Cube calculation.** Put $`h(t)=\sum_{0\le a\lt t} w(a)`$. For $`a\ge b\ge0`$ we have
 ```math
  h(a+b)\ge h(a)+h(b)+b.
 ```
-Induct on $a+b$, with $b=0$ immediate. Let $p=2^k$ be the largest power of two strictly less than $a+b$. If $`a\ge p`$, use $h(p+t)=h(p)+t+h(t)$ for $`0\le t\le p`$, and superadditivity by induction at $a-p,b$. Otherwise set $`x=p-a\le y=p-b`$. Bit complementation gives $h(p-x)=h(p)-kx+h(x)$, and likewise at $2p$. Since $`x+y<a+b`$, the difference $h(a+b)-h(a)-h(b)$ is at least
+Induct on $a+b$, with $b=0$ immediate. Let $p=2^k$ be the largest power of two strictly less than $a+b$. If $`a\ge p`$, use $h(p+t)=h(p)+t+h(t)$ for $`0\le t\le p`$, and superadditivity by induction at $a-p,b$. Otherwise set $`x=p-a\le y=p-b`$. Bit complementation gives $h(p-x)=h(p)-kx+h(x)$, and likewise at $2p$. Since $`x+y\lt a+b`$, the difference $h(a+b)-h(a)-h(b)$ is at least
 ```math
  p-x-y+h(x+y)-h(x)-h(y)\ge p-y=b.
 ```
@@ -79,7 +79,7 @@ Splitting a cube set into two slices of sizes $`a\ge b`$ leaves at most $b$ inte
 Use the same minor, with $m=2r$ unitaries $`U_i`$ consisting of the $X$ rows followed by the $Z$ rows. Let $`c_{ij}=c_{ji}`$ be the required sign exponent, zero on the same side and given by $K$ across sides. Test only squares and pairs. With the normalized Hilbert–Schmidt norm $`\|R\|_2=\|R\|_F/\sqrt D`$, set
 ```math
  \delta_{ii}=\|U_i^2-I\|_2,\qquad
- \delta_{ij}=\|U_iU_j-(-1)^{c_{ij}}U_jU_i\|_2\quad(i<j).
+ \delta_{ij}=\|U_iU_j-(-1)^{c_{ij}}U_jU_i\|_2\quad(i\lt j).
 ```
 Each corresponding dark-port probability is $`\delta_{ij}^2/4`$. If $`\delta`$ is the largest defect then
 ```math
@@ -88,7 +88,7 @@ Each corresponding dark-port probability is $`\delta_{ij}^2/4`$. If $`\delta`$ i
               +\sum_{j\ge i}\delta_{ij}^2\right]
  \le \frac{m(m+1)(m+2)}{24}\,\delta^2 .}
 ```
-For $`D<H`$ the left side is $1-D/H$. If instead every defect in **operator norm** is strictly below $4/[m(m+2)]$, then $H$ divides $D$. The two norms cannot be interchanged in this divisibility test. Exact blocks plus a single scalar block can have arbitrarily small normalized errors at nonmultiple dimensions.
+For $`D\lt H`$ the left side is $1-D/H$. If instead every defect in **operator norm** is strictly below $4/[m(m+2)]$, then $H$ divides $D$. The two norms cannot be interchanged in this divisibility test. Exact blocks plus a single scalar block can have arbitrarily small normalized errors at nonmultiple dimensions.
 
 **Proof.** Write $`U_g=U_1^{g_1}\cdots U_m^{g_m}`$ for a binary word and define an isometry and its range projection by
 ```math

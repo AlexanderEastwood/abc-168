@@ -173,7 +173,7 @@ In particular the four controlled preparations can distinguish the second pulse 
 
 ### Sharp precision for the controlled vacuum experiment
 
-There is a quantitative difference between measuring these four area curves and directly measuring the transverse distortion. On $[0,1]$ assume trace-free $H$ with $`\|H\|_{C^r}\le A`$ for a fixed integer $`r\ge1`$ and $A>0$. Require the four determinants to stay above a fixed $`0<d<1`$. Each area may have arbitrary absolute error at most $`\eta`$ at every parameter value. For these four preparations, the optimal worst-case uniform error in $H$ is of order
+There is a quantitative difference between measuring these four area curves and directly measuring the transverse distortion. On $[0,1]$ assume trace-free $H$ with $`\|H\|_{C^r}\le A`$ for a fixed integer $`r\ge1`$ and $A>0$. Require the four determinants to stay above a fixed $`0\lt d<1`$. Each area may have arbitrary absolute error at most $`\eta`$ at every parameter value. For these four preparations, the optimal worst-case uniform error in $H$ is of order
 ```math
  \boxed{\eta^{r/(r+3)}}.
 ```

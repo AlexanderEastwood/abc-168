@@ -52,11 +52,11 @@ For $b=1$, every paired block generically has nonzero projection to its spatial 
 
 For the diagonal block write $`W_D\subset\mathbb R^4`$ in the $y$ variables of section 2. The required form, up to scale, is
 ```math
- Q_0(y)=\sum_{j<l,\ j,l\ne0} y_j y_l .
+ Q_0(y)=\sum_{j\lt l,\ j,l\ne0} y_j y_l .
 ```
 Suppose it is generically singular on the image of dimension $`1\le d\le3`$. Equivalently all $d$-rowed minors of the Gram matrix on the diagonal image generators vanish identically. Permuting the time index shows the same holds for every $`Q_i`$ omitting index $i$. We show this is impossible.
 
-* **Dimension three.** The projection deleting index $i$ must be singular, because $`Q_i`$ is nondegenerate on the three remaining coordinates. Thus $`W_D`$ contains the $i$th coordinate axis for every $i$, impossible.
+* **Dimension three.** The projection deleting index $i$ must be singular, because $`Q_i`$ is nondegenerate on the three remaining coordinates. Thus $`W_D`$ contains the $i$-th coordinate axis for every $i$, impossible.
 * **Dimension one.** Let $y$ span the line. All $`Q_i(y)`$ vanish. Their sum is twice the sum of all pair products, so $`y_i(\sum_j y_j-y_i)=0`$ for every $i$. Only one entry can be nonzero. Thus the image must lie on a coordinate axis. On an open set of maximal rank that axis is locally constant. Analytic continuation forces the same axis for all diagonal inputs. Permuting axes contradicts nonzero rank.
 * **Dimension two.** Use the ordinary Euclidean orthogonal complement in the four $y$ coordinates. Let $n,m'$ be an orthonormal basis of that complementary plane, and set $`P_{ij}=n_i m'_j-m'_i n_j`$. For projection deleting index $i$, the row $`(P_{ij})_{j\ne i}`$ is a normal to the projected plane. If the projection has smaller dimension this row vanishes, since then $`W_D`$ contains the omitted axis. Otherwise the restriction of $`Q_i`$ to the projected plane is singular exactly when its normal is null for the inverse form. Indeed a radical vector must be the inverse form applied to a normal, up to scale, and must itself lie in the plane. The inverse of the all-ones matrix minus the identity in three dimensions is half the all-ones matrix minus the identity. Thus in either case
 ```math

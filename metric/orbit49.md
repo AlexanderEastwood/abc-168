@@ -34,7 +34,7 @@ For any nonconstant monomial $M$ with nonzero net vector, write $`L_M(M)`$ for i
 
 * A mode and its own conjugate give a nonzero multiple of the squared magnitude.
 * A pair of signed harmonics at distinct weights gives an invertible $`L_M`$ whenever the charges cancel.
-* For a mode whose charge has order $d$, its pure $d$th power gives an invertible $`L_M`$ on an odd ring. For $d=1$ this is the linear response.
+* For a mode whose charge has order $d$, its pure $d$-th power gives an invertible $`L_M`$ on an odd ring. For $d=1$ this is the linear response.
 
 The modular and interval methods in section 4 certify the other maps below.
 
@@ -93,7 +93,7 @@ Thus the only sets of candidate indices are $`\{1\},\{1,2\},\{2\},\{2,3\}`$ acco
 | 2 | 374 | 2 | 18 |
 | 2, 3 | 215 | 4 | 16 |
 
-Since $`D<Q`$ and $`q_{i+1}>2Q`$, the first possible terms involving an unknown are exactly $`z_i`$ times the minimizing product and its conjugate partner at $Q+D$. Two unknown factors, any extra pairs and all speed corrections are excluded. The multiplier of $`z_i`$ is known and nonzero. Invertibility follows from the distinct-weight quadratic calculation or the modular certificate below. If section 2 has already determined the fourth mode, begin at the fifth. This proves the induction even if the coefficient being tested is zero.
+Since $`D\lt Q`$ and $`q_{i+1}>2Q`$, the first possible terms involving an unknown are exactly $`z_i`$ times the minimizing product and its conjugate partner at $Q+D$. Two unknown factors, any extra pairs and all speed corrections are excluded. The multiplier of $`z_i`$ is known and nonzero. Invertibility follows from the distinct-weight quadratic calculation or the modular certificate below. If section 2 has already determined the fourth mode, begin at the fifth. This proves the induction even if the coefficient being tested is zero.
 
 ## 4. Exact coefficient certificates
 
@@ -178,7 +178,7 @@ This is negative if $i>j+1$. For $i=j+1$ the complete table is
 | $e$ | $-3$ | 2 | $-1$ | 1 | $-2$ | 3 |
 | $f$ | $-2$ | 3 | 0 | 2 | $-1$ | $-3$ |
 
-When $`W_2<W_1`$, read $uv$ first. Any terms with the same net exponents at $`W_1`$ are then known, since $`v\bar v`$ is too costly. Recover $u^7$ at $`W_1`$. The remaining seven choices are exactly the shifts preserving $b$, since $`h_i`$ is a unit. Then $uv$ fixes $v$ in the chosen frame.
+When $`W_2\lt W_1`$, read $uv$ first. Any terms with the same net exponents at $`W_1`$ are then known, since $`v\bar v`$ is too costly. Recover $u^7$ at $`W_1`$. The remaining seven choices are exactly the shifts preserving $b$, since $`h_i`$ is a unit. Then $uv$ fixes $v$ in the chosen frame.
 
 ### Exact ties at indices 6 and 12 modulo 21
 
@@ -253,7 +253,7 @@ In each row, the matrix formed by the two listed pairs has determinant of absolu
 
 ### Later modes and verification
 
-For an unknown index $`j\ge i+2`$, including $w$ if still needed, a neutral coefficient is read linearly. Otherwise a balancing product using just $u$ costs at most $`24q<R`$. The minimum therefore uses only $u$ and possibly $v$. Enumerate $`|a|\le24`$, $`|b|\le4`$ with $b=0$ if $v$ is absent. The endpoint test gives a unique minimum for both occupancy choices, all 14 unit classes and all 20 nonneutral residue classes of $j$. The same induction as section 3 works. In particular the first measurement weight for the unknown is strictly less than $`2q_j`$.
+For an unknown index $`j\ge i+2`$, including $w$ if still needed, a neutral coefficient is read linearly. Otherwise a balancing product using just $u$ costs at most $`24q\lt R`$. The minimum therefore uses only $u$ and possibly $v$. Enumerate $`|a|\le24`$, $`|b|\le4`$ with $b=0$ if $v$ is absent. The endpoint test gives a unique minimum for both occupancy choices, all 14 unit classes and all 20 nonneutral residue classes of $j$. The same induction as section 3 works. In particular the first measurement weight for the unknown is strictly less than $`2q_j`$.
 
 For these and the single table comparisons, the script uses linear, quadratic or pure-power recovery in 87 cases. It certifies 430 determinants modulo 4663 and another 981 after taking all lifts modulo 63 at the second prime of section 5 when necessary. Repeated comparisons are included. It also checks the two ties separately. The algebra needed to identify these maps uses only the displayed equations and finite integer computations.
 

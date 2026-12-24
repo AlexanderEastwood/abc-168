@@ -90,7 +90,7 @@ The series
 ```math
  \left(p^2/4+\dot U/2\right)\exp\!\left(\int_0^\tau U\,dt\right)
 ```
-has a strictly positive coefficient $`P_d`$ at $`a^d\tau^{dq-2}`$. The leading term of $`\dot U/2`$ times the $(d-1)$st power from the exponential already gives at least $(q-1)/(2q^{d-1}(d-1)!)$. Reversing $a$ negates $U$ and preserves $p$. Restoring $z=i a$, the pure terms of the real profile at this weight are therefore
+has a strictly positive coefficient $`P_d`$ at $`a^d\tau^{dq-2}`$. The leading term of $`\dot U/2`$ times the $(d-1)$-st power from the exponential already gives at least $(q-1)/(2q^{d-1}(d-1)!)$. Reversing $a$ negates $U$ and preserves $p$. Restoring $z=i a$, the pure terms of the real profile at this weight are therefore
 ```math
  i^d P_d\big((q-k)^2 z^d+(q+k)^2\bar z^d\big).
 ```
@@ -145,7 +145,7 @@ For two inputs put $`X=T^{2q-2}\Delta x`$, $`Y=T^{dq-2}\Delta y`$. The two sampl
 ```math
  s^{2q-2}c_0 X+s^{dq-2}H(Y)+O(T^2)(|X|+|Y|).
 ```
-The leading map has a bounded left inverse because the two time powers differ. Absorb the remainder for short durations. A consistent fit to noisy samples then has $`|\Delta y|\lesssim\varepsilon/T^{dq-2}`$. The orbit distance is at most $`|\Delta y|^{1/d}`$, by factoring the difference of the two $d$th powers into the product of the $d$ shifted differences.
+The leading map has a bounded left inverse because the two time powers differ. Absorb the remainder for short durations. A consistent fit to noisy samples then has $`|\Delta y|\lesssim\varepsilon/T^{dq-2}`$. The orbit distance is at most $`|\Delta y|^{1/d}`$, by factoring the difference of the two $d$-th powers into the product of the $d$ shifted differences.
 
 For the matching lower bound take $z=r$ and $`z'=r\exp(i\pi/d)`$ with $r$ a sufficiently small fixed multiple of the displayed rate. Their orbit distance is $`2r\sin(\pi/(2d))`$. Their $x$ values agree, so the full mean histories differ by at most a constant times $r^d T^{dq-2}$. The midpoint history fits both models within the error allowance.
 

@@ -16,17 +16,17 @@ Measure $`R_a=2\mathrm{Ric}(V,F_a)`$, $a=1,2$, for velocity $V$ and the two para
 ```
 Use infinity if a pair cannot be distinguished. Only compare designs defined for every allowed input over the observation interval. Failure to supply a full record for these inputs cannot improve the guarantee.
 
-**Theorem.** For every $M>0$ there is a $`T_0(M)>0`$ such that for all $`0<T<T_0(M)`$ and every $`n\ge2`$, the axial unit boost uniquely minimizes $L$ up to symmetries of the square. Even replacing the denominator in that design by the maximum over just [its $n$ scheduled readings](flight.md#1-experiment-and-sharp-error-rate) beats every competing boost with a continuous record. The ratio of its amplification to any competitor's tends to zero uniformly in $n$ and in the competing boost.
+**Theorem.** For every $M>0$ there is a $`T_0(M)>0`$ such that for all $`0\lt T\lt T_0(M)`$ and every $`n\ge2`$, the axial unit boost uniquely minimizes $L$ up to symmetries of the square. Even replacing the denominator in that design by the maximum over just [its $n$ scheduled readings](flight.md#1-experiment-and-sharp-error-rate) beats every competing boost with a continuous record. The ratio of its amplification to any competitor's tends to zero uniformly in $n$ and in the competing boost.
 
 ## 2. High angular frequency cannot compensate for late onset
 
-Let $`q<Q`$ be the first and last allowed labels within the first $n$ powers of a competing design. Write $`a=|\eta|^2`$, and $N$ for the squared length of the primitive integer frequency direction. Let $m,m'$ be their positive spatial labels. The [two-power identity](early.md#2-optimizing-over-the-boost) gives
+Let $`q\lt Q`$ be the first and last allowed labels within the first $n$ powers of a competing design. Write $`a=|\eta|^2`$, and $N$ for the squared length of the primitive integer frequency direction. Let $m,m'$ be their positive spatial labels. The [two-power identity](early.md#2-optimizing-over-the-boost) gives
 ```math
  N\delta(2Qm+\delta)=(Q^2-q^2)/2,\qquad \delta=qm'-Qm\ge1 .
 ```
-Hence $`Nm<Q/4`$, and $`a=(1+2Nm^2)/q^2\le Q^2`$. The physical frequency $k$ of the last mode obeys
+Hence $`Nm\lt Q/4`$, and $`a=(1+2Nm^2)/q^2\le Q^2`$. The physical frequency $k$ of the last mode obeys
 ```math
- k=\sqrt{aQ^2-1}<Q^2 .
+ k=\sqrt{aQ^2-1}\lt Q^2 .
 ```
 Here $`\alpha=\sqrt a`$ also satisfies $`\alpha Q\le Q^2`$. This estimate matters because there is no prior upper bound on the boost or the frequencies.
 
@@ -46,7 +46,7 @@ for all small $T$, using $`w_0\le2`$, $`0\le u_0\le2T`$. No uniform control of t
 
 ## 3. Uniform comparison
 
-For the unit axial design let $`b=b_n`$ be the $n$th positive label $`3,17,99,577,\ldots`$. The [sample comparison bound](flight.md#3-a-bound-that-survives-unknown-lower-and-higher-modes) with $`\rho=1`$ gives
+For the unit axial design let $`b=b_n`$ be the $n$-th positive label $`3,17,99,577,\ldots`$. The [sample comparison bound](flight.md#3-a-bound-that-survives-unknown-lower-and-higher-modes) with $`\rho=1`$ gives
 ```math
  L_{\rm axial,sampled}\le \frac{C_M}{b T^{b-1}} .
 ```
@@ -68,7 +68,7 @@ Let $`E(\varepsilon)`$ be the smallest deterministic worst-case error in the max
 
 **For all sufficiently short falls the scheduled unit axial design matches or beats every other boost with continuous data simultaneously for all $`\varepsilon\ge0`$.** For each positive $`\varepsilon`$ the comparison with every other boost, even with a continuous record, is strict unless the scheduled design itself has error $M$. In that case all designs have error $M$. This holds for all $`n\ge2`$ with a common short-time threshold depending on $M$. We compare within the class in section 1. We make no assertion that the particular schedule is best among all schedules for the same boost.
 
-An infinitesimal calculation alone would leave open whether large amplitudes can defeat the comparison. We bound actual nonlinear solutions. In any competing design set only the last sine amplitude to $`\pm d`$ with $`0<d\le M`$. Reflection symmetry leaves the trajectory in $Y=0$. Here $c=0$, $`P_Y=0`$, and
+An infinitesimal calculation alone would leave open whether large amplitudes can defeat the comparison. We bound actual nonlinear solutions. In any competing design set only the last sine amplitude to $`\pm d`$ with $`0\lt d\le M`$. Reflection symmetry leaves the trajectory in $Y=0$. Here $c=0$, $`P_Y=0`$, and
 ```math
  A_X=\mp d k\, e^{\alpha Q X}u^{Q-1},\qquad A_Y=0,\qquad
  \dot P_X=-w^2\partial_u A_X-\dot w A_X .

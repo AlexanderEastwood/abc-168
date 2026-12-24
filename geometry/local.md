@@ -67,14 +67,14 @@ b_i=u^{-1}\alpha_q(\partial_iq)u+u^{-1}\partial_i u=a_i .
 Fix $q(0)$ to the chosen setting and $u(0)=I$. Build the solution successively in one, two, three and four coordinates, setting all higher coordinates to zero at each stage. On the first axis choose an analytic setting curve of initial tangent $`v_1`$ and integrate the frame equation below. To extend from $k-1$ to $k$ coordinates, solve
 
 ```math
-B_c(\partial_j q,\partial_k q)=u F_{jk}u^{-1}\quad(1\le j<k),
+B_c(\partial_j q,\partial_k q)=u F_{jk}u^{-1}\quad(1\le j\lt k),
 \qquad
 \partial_k u=u a_k-\alpha_q(\partial_k q)u .
 ```
 
 The first equations are linear in $`\partial_k q`$, with the full-row-rank minor just constructed at the origin. Hold any free components of $`\partial_k q`$ constant in chart coordinates at their chosen initial values. The resulting right-hand sides are analytic in $x,q,u$ and the earlier spatial derivatives of $q$ on a small neighborhood. The second equation is tangent to the frame group and can be written in analytic group coordinates. These are first-order Cauchy–Kowalevski systems solved for the new derivatives, with analytic data on $x^k=0$ from the previous step. Shrink the neighborhood as needed. Construction preserves the prescribed first derivatives at the origin.
 
-The frame equation enforces $`b_k=a_k`$. The curvature equations then imply for each $`j<k`$
+The frame equation enforces $`b_k=a_k`$. The curvature equations then imply for each $`j\lt k`$
 
 ```math
 \partial_k(b_j-a_j)+[a_k,b_j-a_j]=0 .

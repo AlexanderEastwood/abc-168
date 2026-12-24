@@ -31,7 +31,7 @@ Here $`\Delta V=|\nabla Q|^2+Q^2+2Q_Y`$ and $`\mathrm{div}B=0`$. Put $`w=\lambda
 
 The winding region [constructed for all profiles](degenerate.md) has **strictly negative** total boundary winding for $G$. Indeed each circular dominance argument winds positively for the conjugate representation $F$ there, as does the sector argument with increasing angle on the outer edge. Throughout this region $`|Q|\le S/\sqrt8<1`$, so the trace above is strictly negative. Thus every zero has rank at least one.
 
-We need an isolated negative index even if there are infinitely many zeros. The fields are analytic on this compact region. For instance absolute Fourier convergence at larger $x$ gives analytic convergence on a complex neighborhood since $`k_n<q_n`$. At each rank-one zero, solve one equation by the implicit function theorem. The remaining scalar analytic equation in one variable either vanishes identically locally or has an isolated zero. Thus the compact zero set consists of finitely many isolated points and finitely many smooth closed curves. Indeed every point has a neighborhood meeting only its own component, and these neighborhoods admit a finite subcover. Non-isolated components are compact one-dimensional manifolds without boundary.
+We need an isolated negative index even if there are infinitely many zeros. The fields are analytic on this compact region. For instance absolute Fourier convergence at larger $x$ gives analytic convergence on a complex neighborhood since $`k_n\lt q_n`$. At each rank-one zero, solve one equation by the implicit function theorem. The remaining scalar analytic equation in one variable either vanishes identically locally or has an isolated zero. Thus the compact zero set consists of finitely many isolated points and finitely many smooth closed curves. Indeed every point has a neighborhood meeting only its own component, and these neighborhoods admit a finite subcover. Non-isolated components are compact one-dimensional manifolds without boundary.
 
 Each such curve contributes zero total winding. Take a unit normal along it and two small displacements by opposite signed distances, which exist uniformly by local invertibility and compactness. The two values of $G$ are asymptotic to those signed distances times $A$ applied to the normal, which never vanishes since the kernel is the tangent. Thus their windings in the same parametrization agree, and the two boundary orientations are opposite.
 
@@ -75,7 +75,7 @@ Let $`w=U-U_0(a)`$, reusing the earlier polynomial variable. The equations becom
 ```
 using $`U_0'=O(a)`$ for the derivative in $a$. Choose a quadratic norm with strictly decaying linear flow for $M$. One such squared norm is $`\int_0^\infty|\exp(Mt)w|^2dt`$, whose derivative along $w'=Mw$ is $`-|w|^2`$. Therefore, for sufficiently large fixed $K$ and sufficiently small $`a_*>0`$, the region
 ```math
- 0<a\le a_*,\qquad \|w\|\le K a^{k+1}
+ 0\lt a\le a_*,\qquad \|w\|\le K a^{k+1}
 ```
 is forward invariant until exit at $`a_*`$. Indeed on the curved boundary the norm derivative is at most $`-\eta K a^{k+1}+C a^{k+1}<0`$ for fixed $`\eta,C>0`$ by first restricting to a small neighborhood and then choosing $K$. Meanwhile $a'$ is positive throughout, between two positive multiples of $a^k$ after shrinking $`a_*`$.
 

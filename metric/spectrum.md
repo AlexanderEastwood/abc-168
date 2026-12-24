@@ -2,7 +2,7 @@
 
 Suppose we can identify three allowed powers of the [nonuniform curl](early.md#1-what-is-counted), $2,16,98$. How much do they tell us, even without measuring the spatial frequencies?
 
-* On the primitive square Clifford torus, if $`1/4<Kp<5/8`$, these powers force the ratio $Kp=1/2$ and an axial boost of squared length $1/p$. The two endpoints admit exactly the same **entire** power sequence with different frequency labels.
+* On the primitive square Clifford torus, if $`1/4\lt Kp<5/8`$, these powers force the ratio $Kp=1/2$ and an axial boost of squared length $1/p$. The two endpoints admit exactly the same **entire** power sequence with different frequency labels.
 * A much wider range still forces the entire power sequence up to rescaling of the spatial labels. There is a sharp cutoff for this implication.
 * Without any coupling bound, even infinitely many scattered **neighboring pairs** from that sequence force the whole sequence, with the same rescaling ambiguity.
 
@@ -32,7 +32,7 @@ For $r=2$ the label pair advances by $T$. For $r=1$ it advances by $`\left(\begi
 
 Suppose $q=3,17,99$ occur with positive integer labels $x,y,z$. If
 ```math
-0<B<7533/8,
+0\lt B<7533/8,
 ```
 then **necessarily** $A=B=x^2/8$. To see why this reduces to a small finite proof, put $t=8A$ and $b=8B$. The three equations give
 ```math
@@ -54,7 +54,7 @@ When $y=6x$, $t=b=x^2$, as required. The exception is
 ```
 It fails the next power since $`(845\cdot577^2-7533)/8=35164684`$ lies strictly between $5929^2$ and $5930^2$. All positive $A,B$ used here can be realized along an axis by taking $N=1$, $S=B$ and $a=2A$ with the [positive couplings](early.md#3-the-exact-interval-and-its-limits). Thus the cutoff is sharp. This is an exhaustive integer check, with no assumption of bounded frequencies beyond what follows from the cutoff.
 
-If $`1/4<S<5/8`$, then $B=S/N$ is below the cutoff. We have $8S=Nr^2$ strictly between 2 and 5. A primitive sum of two squares can be neither 3 nor 4. Hence $N=1$, $r=2$, $S=1/2$ and $a=1$. At $S=1/4$ take $w=(1,1)$ and at $S=5/8$ take $w=(1,2)$, both with $r=1$ and $a=2S$. These yield all the same powers.
+If $`1/4\lt S<5/8`$, then $B=S/N$ is below the cutoff. We have $8S=Nr^2$ strictly between 2 and 5. A primitive sum of two squares can be neither 3 nor 4. Hence $N=1$, $r=2$, $S=1/2$ and $a=1$. At $S=1/4$ take $w=(1,1)$ and at $S=5/8$ take $w=(1,2)$, both with $r=1$ and $a=2S$. These yield all the same powers.
 
 ## 3. Infinitely many neighboring pairs
 

@@ -55,7 +55,7 @@ Indeed its derivative has the sign of $`V_a/U-a/q`$, which falls strictly throug
 ```math
  L_*/q^2\to r=\frac{\gamma-\rho^{-1}}{\rho-1}\in[\rho^{-1},1).
 ```
-In particular $`a^2<L_*<ab`$ eventually, and comparison of $`a+L_*/a`$ with $`p+L_*/p`$ shows that $a$ beats every competitor $`p\ne q,a`$. Thus this is the global optimum.
+In particular $`a^2\lt L_*\lt ab`$ eventually, and comparison of $`a+L_*/a`$ with $`p+L_*/p`$ shows that $a$ beats every competitor $`p\ne q,a`$. Thus this is the global optimum.
 
 For the true deficit use this strength $`A=\exp(-L_*)`$ and threshold $`(1+a/q)U(L_*)/2`$. The proof of section 1 still works for absolute errors at most
 ```math

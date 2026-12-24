@@ -12,7 +12,7 @@ Sharing every full record would cost $`\tfrac32 n\log_2 168`$. These costs refer
 
 Let $G$ be the matrix group of [the single-record proof](spinlift.md#3-minimality-among-summaries-of-the-168-states). Require the summary to update under A, B and C in any one slot with the other slots unchanged. A scalar phase for each requested spinor operation may depend on the whole summary. Each slot must obey the original relations. Thus $G^n$ acts on the summaries by the same finiteness argument as for one record.
 
-Take the stabilizer $H$ of the summary of the tuple of first coordinate vectors. If any two equally summarized tuples differ in direction modulo seven in slot $i$, translate the first tuple to the base tuple. By transitivity there is then an element of $H$ moving the base direction in that slot. The argument with upper shears now works **entirely in slot $i$**. Indeed $H$ contains all upper shears and the reflection supported in that slot alone, since they fix the base tuple. Multiply the moving element by such a shear to send the first axis to the second in slot $i$. Conjugating the single-slot upper shears gives every lower shear in just that slot. Other components cancel in conjugation. Hence $H$ contains the full $i$th factor.
+Take the stabilizer $H$ of the summary of the tuple of first coordinate vectors. If any two equally summarized tuples differ in direction modulo seven in slot $i$, translate the first tuple to the base tuple. By transitivity there is then an element of $H$ moving the base direction in that slot. The argument with upper shears now works **entirely in slot $i$**. Indeed $H$ contains all upper shears and the reflection supported in that slot alone, since they fix the base tuple. Multiply the moving element by such a shear to send the first axis to the second in slot $i$. Conjugating the single-slot upper shears gives every lower shear in just that slot. Other components cancel in conjugation. Hence $H$ contains the full $i$-th factor.
 
 That factor is normal in $G^n$, so it fixes every summary by transitivity. The two operations $S,D$ in slot $i$ would then have constant scalar corrections throughout the two orders at any given summary. Those scalars commute and cannot repair the spinor minus sign. This contradiction proves that the entire tuple of directions is determined. Keeping just those directions works by applying the single-record construction separately. This also proves uniqueness of a smallest summary up to relabeling.
 
@@ -48,7 +48,7 @@ If $p+q=2r$ for $`p,q,r\in P`$, no carries occur, and the vector for $r$ is the 
 
 Use a wire of dimension $3L$ on each edge. The three local pairs are $(i,j),(j,k),(i,k)$ with indices starting at zero. Mark any $8^n$ triples of the form
 ```math
- (i,j,k)=(x,x+p,x+2p),\qquad 0\le x<L,\quad p\in P.
+ (i,j,k)=(x,x+p,x+2p),\qquad 0\le x\lt L,\quad p\in P.
 ```
 Each local pair determines its marked triple uniquely if one exists. Each station deletes unmarked pairs by mapping them to zero and sends each marked pair to the label of its triple. A surviving term requires $j-i$, $k-j$ and $(k-i)/2$ all in $P$. The progression property makes them equal, so the three labels must agree. Conversely each marked triple contributes coefficient one. Apply the three local branch permutations to obtain the requested tensor.
 

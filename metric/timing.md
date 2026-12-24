@@ -122,7 +122,7 @@ At times up to $`t_{j,0}`$ we also have $`|P_1-P_2|\lesssim j e_jD_*`$. In fact 
 ```math
  C D_* \sum_i e_i \exp(-a i/(2j))\lesssim j e_jD_* .
 ```
-For $`i<j`$ use $`e_i/e_j\le j/i`$ and summability of $1/i$. For $`i\ge j`$ use $`e_i/e_j\le1`$ and the geometric gaps. The other integrated terms cost $`O(H e_2 D_*)`$ by the exact-clock estimates. The same sum bounds pointwise differences of $U,C$ at common arguments on this interval.
+For $`i\lt j`$ use $`e_i/e_j\le j/i`$ and summability of $1/i$. For $`i\ge j`$ use $`e_i/e_j\le1`$ and the geometric gaps. The other integrated terms cost $`O(H e_2 D_*)`$ by the exact-clock estimates. The same sum bounds pointwise differences of $U,C$ at common arguments on this interval.
 
 At the three sample times, differences between successive values of $`\Delta P=P_1-P_2`$ are $`O(e_j+H e_jD_*)`$. To see this use
 ```math
@@ -141,7 +141,7 @@ Freeze $b$ at $H$ and $`Y_1`$ at $`Y_1(T)`$. The error in freezing $b$ costs at 
  C D_* (H/j) \sum_i e_i (i^2/j)\exp(-a i/(4j))
  \ \lesssim\ H e_jD_* .
 ```
-For the small powers this uses $`\sum_{i<j} i=O(j)`$ and for the large ones exponential decay.
+For the small powers this uses $`\sum_{i\lt j} i=O(j)`$ and for the large ones exponential decay.
 
 Write $`\lambda=T\dot s_1(T)/H`$, which is in $[0.99,1.01]$ for small $T$. Uniformly for the three endpoints,
 ```math

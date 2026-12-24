@@ -6,7 +6,7 @@ The [Hopf result](blocks.md) finds an extra linearized solution on **some** orig
 
 ## 1. One family of original backgrounds
 
-Use the [expanding three-spheres](blocks.md#1-test-one-shift-and-one-shear) with $`\chi=\pi/2`$ at launch. For $`0<t<1`$ set the four orthonormal setting gradient entries to
+Use the [expanding three-spheres](blocks.md#1-test-one-shift-and-one-shear) with $`\chi=\pi/2`$ at launch. For $`0\lt t<1`$ set the four orthonormal setting gradient entries to
 ```math
  (x_0,x_1,x_2,x_3)=(t,t^{\sqrt 2},t^{\sqrt 3},t^{\sqrt 6}).
 ```

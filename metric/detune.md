@@ -15,11 +15,11 @@ Write $`\|C(s)\|_2`$ for the root mean square of this profile over the angular t
 
 ## 2. A sharp bound
 
-Take $R>0$ inside the domain and $`0<r<1`$. With the boost vector $`\eta`$ and $`a=|\eta|^2`$, the integer lower bound $Q$ for $q=j+1$ is as follows.
+Take $R>0$ inside the domain and $`0\lt r<1`$. With the boost vector $`\eta`$ and $`a=|\eta|^2`$, the integer lower bound $Q$ for $q=j+1$ is as follows.
 
 | Change from $`\eta=(1,0)`$ | $Q$ |
 |---|---|
-| Same direction, $`0<a<1`$ | $`\lceil 1/\sqrt{1-a}\rceil`$ |
+| Same direction, $`0\lt a<1`$ | $`\lceil 1/\sqrt{1-a}\rceil`$ |
 | Same direction, $a>1$ | $`\lceil\sqrt{2/(a-1)}\rceil`$ |
 | $a=1$, direction turned by $`\theta`$, $`\sin\theta\ne0`$ | $`\lceil\sqrt{1+8/\sin^2\theta}\rceil`$ |
 

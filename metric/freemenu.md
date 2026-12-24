@@ -55,7 +55,7 @@ Take any eight planar points with no three collinear. We can choose three disjoi
 2. The three lines are not concurrent.
 3. Of the three lines, at least one separates the two spare points and at least one does not.
 
-**Finite proof.** We explain the full reduction to signs and give [executable enumeration](check_freemenu.py). Pick a vertex of the convex hull, label it zero and put it at the origin by translation. Choose oriented orthogonal axes so that the seven remaining points $`(x_i,y_i)`$ have $`x_i>0`$. Sort them by increasing $`t_i=y_i/x_i`$. All ordered triples $(0,i,j)$ with $`i<j`$ have positive orientation. For $`1\le i<j<k\le7`$ the remaining signs equal the orientations of the points
+**Finite proof.** We explain the full reduction to signs and give [executable enumeration](check_freemenu.py). Pick a vertex of the convex hull, label it zero and put it at the origin by translation. Choose oriented orthogonal axes so that the seven remaining points $`(x_i,y_i)`$ have $`x_i>0`$. Sort them by increasing $`t_i=y_i/x_i`$. All ordered triples $(0,i,j)$ with $`i\lt j`$ have positive orientation. For $`1\le i\lt j\lt k\le7`$ the remaining signs equal the orientations of the points
 ```math
  (t_i,1/x_i),\quad(t_j,1/x_j),\quad(t_k,1/x_k).
 ```

@@ -44,7 +44,7 @@ In each branch the fitted coefficients are affine in the first readings. Thus th
 
 ## 4. Why $r$ alarms can fail even with randomness
 
-Choose a branch with equal odds and coefficients uniformly in $[-1,1]^r$ independently of the clock. At the $i$th alarm use the Newton coordinate
+Choose a branch with equal odds and coefficients uniformly in $[-1,1]^r$ independently of the clock. At the $i$-th alarm use the Newton coordinate
 ```math
 z_i=[x_1,\ldots,x_i]f,\qquad 1\le i\le r ,
 ```

@@ -46,7 +46,7 @@ The matrices $U,V,W$ satisfy the relations of $A,S,D$, so this is a representati
 
 The resulting complex units $z,w$ from the two normalized leg pairs satisfy $z^m w^n=1$ for integers $m,n$ only at $(0,0)$. To see this, take any nonzero exponent and consider its triangle $(x,y,h)$. For negative powers use the conjugate. Modulo any prime divisor of $h$, the Gaussian integer $`u=x\pm iy`$ has $u^2=2xu$ and $2x$ is a unit, so every positive power of $u$ is nonzero. The other triangle's numerator is a unit modulo that prime, since its squared norm is relatively prime to $h$. Thus clearing denominators in the proposed relation and reducing modulo that prime gives a nonzero left side and a zero right side.
 
-Consequently the powers of $U$ are dense in the full product of the two circles. Here is an elementary proof. Averaging a character $z^{mj}w^{nj}$ over $`0\le j<N`$ tends to zero for every nonzero integer pair, by the geometric sum. Thus the average of any trigonometric polynomial in the two angles tends to its constant coefficient. Around any desired angles $(a,b)$ take
+Consequently the powers of $U$ are dense in the full product of the two circles. Here is an elementary proof. Averaging a character $z^{mj}w^{nj}$ over $`0\le j\lt N`$ tends to zero for every nonzero integer pair, by the geometric sum. Thus the average of any trigonometric polynomial in the two angles tends to its constant coefficient. Around any desired angles $(a,b)$ take
 ```math
  \left(\frac{1+\cos(\theta-a)}2\frac{1+\cos(\phi-b)}2\right)^k .
 ```

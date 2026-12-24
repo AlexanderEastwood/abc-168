@@ -14,7 +14,7 @@ The error bound is on these dimensionless numbers. For example a measurement err
 
 ## 1. Why the promise of a pure wave matters
 
-Write $`c=c_*`$, $z=3/2-c^2$ with $`1<c<\sqrt{3/2}`$, $`0<z<1/2`$. For a pure weight $q$ the [two endpoint formulas](stretch.md#1-two-readings) give
+Write $`c=c_*`$, $z=3/2-c^2$ with $`1\lt c<\sqrt{3/2}`$, $`0\lt z<1/2`$. For a pure weight $q$ the [two endpoint formulas](stretch.md#1-two-readings) give
 ```math
  z_q=\frac{c_q}{q+c_q},\qquad I_q=\frac1{3-2z_q},\qquad
  E_q=\frac{q}{c_q}+\frac{z_q^2-2z_q}{2c_q^2}.
@@ -23,7 +23,7 @@ They are independent of overall strength. As $q$ increases, $`I_q`$ tends to $1/
 
 By contrast,
 ```math
- q/\sqrt{3/2}-3/8<E_q<q .
+ q/\sqrt{3/2}-3/8\lt E_q\lt q .
 ```
 Consecutive [ladder weights](ladder.md) start at 3 and 17, then obey $`q_{n+1}=6q_n-q_{n-1}`$. Thus $`q_{n+1}/q_n\ge17/3`$ by induction. The gaps in $`E_q`$ exceed 10, since even $`17/\sqrt{3/2}-3/8-3>10`$. Under a purity promise one transverse reading with absolute error at most 5 identifies the label.
 

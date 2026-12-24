@@ -54,7 +54,7 @@ This is a directional Ricci component measurable in principle from the trace of 
 
 The observer knows the shapes, coupling, amplitude and measurement radius. Only the signs are unknown.
 
-Take a smooth nonnegative nonzero bump $`p_*`$ supported in $[a,b]$, $`0<a<b`$. Choose $q>b/a$ and prepare
+Take a smooth nonnegative nonzero bump $`p_*`$ supported in $[a,b]$, $`0\lt a\lt b`$. Choose $q>b/a$ and prepare
 
 ```math
 p(r)=\sum_{i=0}^{N-1}\delta_i p_*(r/q^i),\qquad \delta_i\in\{-1,1\}.
@@ -77,7 +77,7 @@ Both are positive. The increment of $Pm$ in pulse $k$ scales by $q^k t^k$, by th
 
 ```math
 \frac{S}{\epsilon}=\sum_i\delta_i C_i,\qquad
-C_i=t^i C_0+L\sum_{k<i}t^k q^{k-i}
+C_i=t^i C_0+L\sum_{k\lt i}t^k q^{k-i}
 =t^i C_0+L\frac{t^i-q^{-i}}{qt-1}.
 ```
 
@@ -89,7 +89,7 @@ Since $`C_{i+1}=tC_i+Lq^{-i-1}`$, each coefficient exceeds the sum of all preced
 D(r)\ge(1-1/q)\sum_{j\ge0}q^{-j}t^{-j-1}=\frac{q-1}{qt-1}.
 ```
 
-**How precise?** For $t=2$, $`g_i=C_i-\sum_{k<i}C_k=C_0+L(1-q^{-i})/(q-1)`$. With the last sign positive, the smallest signed sum is $`g_{N-1}`$ and the smallest spacing is $`2C_0`$. Flipping only the innermost sign in that smallest sum attains this spacing. For $`N\ge2`$ the smallest curvature separation is therefore
+**How precise?** For $t=2$, $`g_i=C_i-\sum_{k\lt i}C_k=C_0+L(1-q^{-i})/(q-1)`$. With the last sign positive, the smallest signed sum is $`g_{N-1}`$ and the smallest spacing is $`2C_0`$. Flipping only the innermost sign in that smallest sum attains this spacing. For $`N\ge2`$ the smallest curvature separation is therefore
 
 ```math
 \frac{4\alpha\epsilon^2 C_0(g_{N-1}+C_0)}{r^2 P A}.
@@ -111,7 +111,7 @@ Q_i(s)=\int_s^\infty p_i(r)\frac{dr}{r^2}.
 
 This follows by exchanging the two integrations in section 2. We need the following determinant fact.
 
-**Every square minor of the matrix $`B_i(\lambda_j)`$ is positive** for increasing strengths and increasing pulse indices. Expand a minor of size $k$ and symmetrize the $k$ integrals. On $`s_1<\cdots<s_k`$ its integrand against the product of the positive measures $s^2p'^2ds$ is
+**Every square minor of the matrix $`B_i(\lambda_j)`$ is positive** for increasing strengths and increasing pulse indices. Expand a minor of size $k$ and symmetrize the $k$ integrals. On $`s_1<\cdots\lt s_k`$ its integrand against the product of the positive measures $s^2p'^2ds$ is
 
 ```math
 \det[e^{\lambda_j H(s_l)}]_{j,l}\ \det[Q_i(s_l)]_{l,i}

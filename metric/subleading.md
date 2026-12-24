@@ -46,7 +46,7 @@ Write $`y=\log(s/s_*)`$ and use the translated profile
 ```math
  J(y)=j(s_*\exp y)=\sum_q a_q\exp(qy),\qquad a_q=b_q s_*^q .
 ```
-Denote its $l$th derivative by $`J_l(y)`$ and its signed moment at the limit by $`M_l=J_l(0)=\sum_q a_q q^l`$. In particular $`J_0=J`$. These functions are analytic by the [global convergence estimate](barrier.md#1-the-scope-of-the-result). The exact equations are
+Denote its $l$-th derivative by $`J_l(y)`$ and its signed moment at the limit by $`M_l=J_l(0)=\sum_q a_q q^l`$. In particular $`J_0=J`$. These functions are analytic by the [global convergence estimate](barrier.md#1-the-scope-of-the-result). The exact equations are
 ```math
  \begin{aligned}
  y'&=W,\qquad e'=-ce,\qquad W'=-J_1+c(1-J-W),\\
@@ -116,7 +116,7 @@ Now use
 ```
 The first two follow from the equations of motion and the third is the [transverse tidal formula](stretch.md#1-two-readings), which uses no sign assumption in its derivation. The integration for $y$ fixes its constant to zero and divides by the nonzero exponent at every later term.
 
-Through real order $`k\delta`$ for $`k\ge1`$, the scalar data now give $`y,J_1(y)`$ through that order. They determine $`M_0,\ldots,M_{k+1}`$. With the second reading, $`J_2(y)`$ gives through $`M_{k+2}`$. Indeed subtract the previously determined Taylor terms of $`J_l(y)`$ at zero. At order $`r\delta`$ the next term is $`M_{l+r}/r!`$ times the $r$th power of the leading part of $y$, which is not identically zero. One can use its highest frequency coefficient in the oscillatory case. There is no division by a time-dependent oscillation at any of its zeros.
+Through real order $`k\delta`$ for $`k\ge1`$, the scalar data now give $`y,J_1(y)`$ through that order. They determine $`M_0,\ldots,M_{k+1}`$. With the second reading, $`J_2(y)`$ gives through $`M_{k+2}`$. Indeed subtract the previously determined Taylor terms of $`J_l(y)`$ at zero. At order $`r\delta`$ the next term is $`M_{l+r}/r!`$ times the $r$-th power of the leading part of $y$, which is not identically zero. One can use its highest frequency coefficient in the oscillatory case. There is no division by a time-dependent oscillation at any of its zeros.
 
 In particular, the four-mode perturbation in [the matched example](impostor.md#1-matching-the-endpoint) changes $`M_3`$ by exactly $`\theta`$. If its first trace correction agrees with the pure wave, the first correction in the reconstructed $`J_2`$ differs by $`\theta`$ times the common leading part of $y$. Thus at least one of $F,H$ distinguishes the two by relative order $1/2$. More generally the [longer matching lists](impostor.md#4-matching-geometry-to-arbitrary-finite-order-at-both-ends-of-the-experiment) that first differ in $`M_{d+1}`$ separate by order $(d-1)/2$ in the pair, or $d/2$ from the trace alone. These are sufficient orders, since the rates of approach may already differ earlier.
 

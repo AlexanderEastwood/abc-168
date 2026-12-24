@@ -95,7 +95,7 @@ Write $`S=\sum_j y_j^u`$. At an interior maximum on the face of positive entries
 ```
 since $2u h(z)$ is the partial derivative of $L$. For fixed $S$ this function increases and then decreases when $a>0$ and is increasing when $a=0$. Thus there are at most two distinct positive entries. If there are two, the smaller has $`h'(z)>0`$. Two copies of that smaller value would allow opposite perturbations leaving $S$ stationary to first order and giving second derivative $`4u h'(z)>0`$ for $L$, impossible at a maximum.
 
-The remaining case has $m$ equal larger entries and one smaller, proportional to $`(1,\ldots,1,t)`$ with $`0<t<1`$. Along that line of ratios the objective is
+The remaining case has $m$ equal larger entries and one smaller, proportional to $`(1,\ldots,1,t)`$ with $`0\lt t<1`$. Along that line of ratios the objective is
 ```math
  \frac{(m+t^u)^2-a(m+t^{2u})}{(m+t)^{2u}}.
 ```

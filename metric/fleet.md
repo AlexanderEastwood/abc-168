@@ -7,13 +7,13 @@ For a sufficiently short observation, **one ideal observer taking one two-compon
 Compare different spacetime geometries with $p=1$, $Kp=1/2$, the primitive square torus, fixed boost in each geometry and the first $`n\ge2`$ positive nonuniform curl modes. All other profiles vanish. Use the same [coefficient disks of radius $M>0$](select.md#1-what-is-optimized) in a **common reference normalization**. Changing the observer does not change these input amplitudes.
 
 * In the axial unit geometry, one observer launches normally from a marked point with $`ds/d\tau=1`$. Use the [two tidal components and $n$ times](tidal.md) over $`0\le\tau\le T`$.
-* Competitors are inequivalent under square symmetries and must admit at least $n$ such modes. Give a competing geometry all launch points on the torus and all future unit normal launches with $`0<d=ds/d\tau\le D`$. Allow simultaneous continuous access to **every component of the Riemann tensor** in the respective parallel frames. At launch take the velocity, the perpendicular unit normal and the two marked angular axes. The readings are indexed by launch point, velocity and elapsed proper time. No coordinates along the flights are supplied.
+* Competitors are inequivalent under square symmetries and must admit at least $n$ such modes. Give a competing geometry all launch points on the torus and all future unit normal launches with $`0\lt d=ds/d\tau\le D`$. Allow simultaneous continuous access to **every component of the Riemann tensor** in the respective parallel frames. At launch take the velocity, the perpendicular unit normal and the two marked angular axes. The readings are indexed by launch point, velocity and elapsed proper time. No coordinates along the flights are supplied.
 
 Here $`\tau`$ is proper time and $`D\ge1`$. The parameter $d$ is a null-coordinate factor, not a spatial speed. Initially $`dt/d\tau=1/(2d)`$. The Lorentz factor relative to the reference launch is $(d+d^{-1})/2$, so $`\log d`$ is a signed rapidity. The upper bound on $d$ leaves even arbitrarily negative rapidities available.
 
 At each reading allow arbitrary additive error of Euclidean norm at most $`\varepsilon`$, using all frame components for the array. Errors can be correlated across space and time. This rules out a statistical gain from averaging independent noise. Use the deterministic worst-case maximum error in the $n$ amplitude pairs, with best possible estimation for each protocol. As in [the boost comparison](select.md), compare experiments defined on the allowed inputs. There is no detector backreaction in this problem.
 
-**Bounded launch factors.** For every fixed $M,D$ there is $`T_0(M,D)>0`$ working for all $`n\ge2`$ and all competing boosts. For $`0<T<T_0`$ the single observer has strictly smaller worst-case error at every positive noise level for which its own error is below $M$. At error $M$ both experiments have lost all guaranteed improvement over guessing zero. With exact observations the single observer recovers the inputs exactly. The same comparison holds when $D=o(T^{-1/18})$ as $`T\to0`$.
+**Bounded launch factors.** For every fixed $M,D$ there is $`T_0(M,D)>0`$ working for all $`n\ge2`$ and all competing boosts. For $`0\lt T\lt T_0`$ the single observer has strictly smaller worst-case error at every positive noise level for which its own error is below $M$. At error $M$ both experiments have lost all guaranteed improvement over guessing zero. With exact observations the single observer recovers the inputs exactly. The same comparison holds when $D=o(T^{-1/18})$ as $`T\to0`$.
 
 ## 2. How late is the closest competitor?
 
@@ -81,7 +81,7 @@ To prove this choose a fixed geometry attaining $`Q_*`$ and set
 ```
 Then $`H\to0`$ and $`dT^{\gamma_n}\to\infty`$. Reparametrize the normal geodesic by $`\lambda=d\tau`$, keeping the original wave coefficients. The initial $u$ derivative in this parameter is one and the squared speed is $`-\mu=-1/d^2`$. The angular parallel axes remain orthonormal. The electric block formed with derivatives in $`\lambda`$ is the measured one divided by $d^2$ by bilinearity in velocity.
 
-Here only a fixed finite number of powers $`j_i`$ is used. At times $`\lambda=x_l H`$ for any $n$ distinct fixed $`0<x_l\le1`$, the derivative of the rescaled two-component reading with respect to pair $i$ is
+Here only a fixed finite number of powers $`j_i`$ is used. At times $`\lambda=x_l H`$ for any $n$ distinct fixed $`0\lt x_l\le1`$, the derivative of the rescaled two-component reading with respect to pair $i$ is
 ```math
  j_i (x_l H)^{j_i-1} M_{j_i}(0)+O(H^{j_i}),
 ```

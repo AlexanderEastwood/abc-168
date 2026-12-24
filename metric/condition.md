@@ -6,7 +6,7 @@ Two candidate detectors can expose their last unknown mode at the same power of 
 
 Use the [free-fall protocol](select.md#1-what-is-optimized) on the primitive square at $p=1$, now allowing a known coupling $S=Kp>0$ and a known boost of length $`\alpha>0`$. Keep the zero harmonic profile and a central leaf. Use the axes parallel and perpendicular to the boost on the cover. Measure $`R_a=2\mathrm{Ric}(V,F_a)`$ in the two initially angular gyroscope axes $`F_a`$ with unit velocity $V$. The initial proper-time derivative of $s$ is one.
 
-Take any fixed finite list of allowed positive nonuniform powers $`j_1<\cdots<j_n`$, setting all others to zero. The profile is
+Take any fixed finite list of allowed positive nonuniform powers $`j_1<\cdots\lt j_n`$, setting all others to zero. The profile is
 ```math
  C(s,Y)=\sum_i s^{j_i}(a_i\cos(k_iY)+b_i\sin(k_iY)),
  \qquad k_i^2=\alpha^2(j_i+1)^2-2S>0.
@@ -16,7 +16,7 @@ Each unknown coefficient pair $`\theta_i=(a_i,b_i)`$ lies in a closed disk of ra
 Put $`b=j_n`$ and
 ```math
  D=\min_{c_1,\ldots,c_{n-1}}\max_{0\le t\le1}
- \left|t^b+\sum_{i<n}c_i t^{j_i}\right|.
+ \left|t^b+\sum_{i\lt n}c_i t^{j_i}\right|.
 ```
 For $n=1$ put $D=1$. The answer for this fixed design is
 ```math
@@ -74,7 +74,7 @@ where $`\Pi`$ projects each pair separately to its rescaled disk. These Euclidea
 ```
 Restoring the original coordinates costs $T^{-b}$ in that pair. Every earlier pair costs at most $T^{1-b}$. Returning zero instead when advantageous caps the bound at $M$. Comparing any two noiseless inputs by this same estimate gives the upper bound for $L$.
 
-For the converse let $`c_n=1`$ and choose $`c_i`$ from a minimizing polynomial. For any $`0<d\le M`$ take sine coefficients only, with
+For the converse let $`c_n=1`$ and choose $`c_i`$ from a minimizing polynomial. For any $`0\lt d\le M`$ take sine coefficients only, with
 ```math
  b_i=\pm d\,(k_n/k_i)c_i T^{b-j_i}
 ```

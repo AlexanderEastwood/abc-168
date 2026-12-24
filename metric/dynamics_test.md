@@ -192,7 +192,7 @@ Indeed the Ricci difference is $`\dot s+(2h+k)s`$. The difference of the mixed s
  \dot y=\frac{c(t)}{t}y+\frac{2D d}{l^2},\qquad
  c(0)=\frac{C}{K}<1.
 ```
-The strict gap uses the active gauge term $D>0$. Work on a sufficiently short positive interval with $`0<c(t)\le c_*<1`$. Solving from a small positive time $v$ and taking $`v\to0`$, the initial term vanishes since $y(v)=O(v)$ and the growth factor is bounded by $`(t/v)^{c_*}`$. Hence
+The strict gap uses the active gauge term $D>0$. Work on a sufficiently short positive interval with $`0\lt c(t)\le c_*<1`$. Solving from a small positive time $v$ and taking $`v\to0`$, the initial term vanishes since $y(v)=O(v)$ and the growth factor is bounded by $`(t/v)^{c_*}`$. Hence
 ```math
  \boxed{\displaystyle
  \phi(t)=\frac{2D}{l(t)^2d(t)(s(t)/t)}

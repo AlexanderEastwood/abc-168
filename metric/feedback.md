@@ -134,7 +134,7 @@ Choose a radial free solution, in local Minkowski coordinates $U=t-r$, $V=t+r$,
 f=\frac{F(V)-F(U)}{r}
 ```
 
-with $F$ a smooth positive bump on $(a,b)$, zero elsewhere, $`0<a<b`$. This is regular at $r=0$ and has compact Cauchy data. Take $`U_0=-2b`$ and follow the ray from the center $`V=U_0`$ past $V=b$, say to $3b/2$. Translation and small enough $b$ fit this experiment inside the cylinder. There are open zero neighborhoods before and after the pulse on this ray.
+with $F$ a smooth positive bump on $(a,b)$, zero elsewhere, $`0\lt a\lt b`$. This is regular at $r=0$ and has compact Cauchy data. Take $`U_0=-2b`$ and follow the ray from the center $`V=U_0`$ past $V=b$, say to $3b/2$. Translation and small enough $b$ fit this experiment inside the cylinder. There are open zero neighborhoods before and after the pulse on this ray.
 
 Average $`K_\epsilon`$ and $j$ by spatial rotations about the center. Both linear equations of section 3 persist with the same leading terms, since $f$ is radial and the errors remain uniformly small. In what follows use the averaged quantities. Denote the linear variation of the Hawking mass by $`\delta m`$, which is invariant under radial coordinate changes because the background mass vanishes.
 

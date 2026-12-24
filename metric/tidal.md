@@ -97,7 +97,7 @@ Here $`w_1^2 e^{2X_1}`$ is bounded away from zero. This comparison undoes a rota
 
 ## 4. Why the same sample times work
 
-Write $G=29/5$, $R=(15/16)G$ and $`a_-=0.99/3`$, $`a_+=1.01/3`$. For consecutive powers $`p<j`$, $j/p>G$ and $(j-1)/p>R$, since $`j\ge16`$. The [timing estimate](flight.md#3-a-bound-that-survives-unknown-lower-and-higher-modes) gives
+Write $G=29/5$, $R=(15/16)G$ and $`a_-=0.99/3`$, $`a_+=1.01/3`$. For consecutive powers $`p\lt j`$, $j/p>G$ and $(j-1)/p>R$, since $`j\ge16`$. The [timing estimate](flight.md#3-a-bound-that-survives-unknown-lower-and-higher-modes) gives
 ```math
  s_1(\tau_i)/H=\exp(-a_i/i),\qquad a_-\le a_i\le a_+
 ```
@@ -127,7 +127,7 @@ or no samples if none qualifies. Any omitted maximizing mode already gives $`D\l
 
 For the lower bound use a model attaining $H=h(T)$ and change just the chosen pair by distance $`d_0\le M\rho^{-j}`$ within its disk. The same state comparison holds, and now the single term in $`\partial_u S`$ is bounded by a constant times $`D=j L_j H^{j-1}d_0`$ everywhere. Hence the full histories differ by at most a constant times $D$. Taking $`d_0`$ a sufficiently small fixed multiple of the claimed error scale allows their midpoint record to represent both models. One error must be at least $`d_0/2`$.
 
-**Finite cutoff and exact data.** Consider a deterministic adaptive procedure on the zero record with fewer than $N$ queries. Remove duplicates and time zero, leaving $`m<N`$ distinct positive times. The linear response in section 2 gives a Jacobian of rank $2m$. Indeed the two channels separate. After removing nonzero column and row factors, the first $m$ modes give the functions of $`u=u_0(\tau)`$
+**Finite cutoff and exact data.** Consider a deterministic adaptive procedure on the zero record with fewer than $N$ queries. Remove duplicates and time zero, leaving $`m\lt N`$ distinct positive times. The linear response in section 2 gives a Jacobian of rank $2m$. Indeed the two channels separate. After removing nonzero column and row factors, the first $m$ modes give the functions of $`u=u_0(\tau)`$
 ```math
  u^{j-1}\big(8j+(j+2)u^2\big).
 ```

@@ -81,7 +81,7 @@ How much can the control sets hide if we know their sizes and **every exact pair
 
 First consider the general bound with $m$ controls. Write $d=m(m+1)/2$. In a minimum selection the matrices $`v_t v_t^{\mathsf T}`$ are linearly independent over $`\mathbb F_2`$, since a dependent nonempty subfamily sums to zero and can be deleted. Hence $`k\le \min(n,d)`$. The $d$ columns
 ```math
- e_i,\qquad e_i+e_j\quad(i<j)
+ e_i,\qquad e_i+e_j\quad(i\lt j)
 ```
 give a basis of symmetric matrices after taking outer products. Each off-diagonal position forces its pair coefficient, then the diagonal positions force the singleton coefficients. An invertible binary change of coordinates on the columns preserves this basis property by congruence.
 
@@ -99,7 +99,7 @@ The gap of fourteen directions is the largest possible for five controls with id
 
 ## 7. The largest possible gap for infinitely many control counts
 
-Here is a family with the same phenomenon for every $`m\equiv1\pmod4`$ with $`m\ge5`$. Let $r=m-2$, $a=(r-1)/2$ and $`I_0=\{3,\ldots,m\}`$. Thus $r,a$ are both odd. Each table entry counts records having exactly the indicated control membership, per choice of $`i,j\in I_0`$ with $`i<j`$ for the pairs.
+Here is a family with the same phenomenon for every $`m\equiv1\pmod4`$ with $`m\ge5`$. Let $r=m-2$, $a=(r-1)/2$ and $`I_0=\{3,\ldots,m\}`$. Thus $r,a$ are both odd. Each table entry counts records having exactly the indicated control membership, per choice of $`i,j\in I_0`$ with $`i\lt j`$ for the pairs.
 
 | Membership | First schedule | Second schedule |
 | --- | ---: | ---: |

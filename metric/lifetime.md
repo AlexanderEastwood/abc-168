@@ -57,7 +57,7 @@ At $h=0$ the constraint becomes null. At the incoming end $`r\downarrow0`$ this 
 
 ## 3. Uniform control at the incoming end
 
-Let $`b=c-c_b`$. For a small fixed $`r_0>0`$ the following integral equations on $`0<r\le r_0`$ include $h=0$. Write $`K_h(r,t)=p_b(r)/p_b(t)`$.
+Let $`b=c-c_b`$. For a small fixed $`r_0>0`$ the following integral equations on $`0\lt r\le r_0`$ include $h=0$. Write $`K_h(r,t)=p_b(r)/p_b(t)`$.
 ```math
  \begin{aligned}
  X(r)&=-\int_0^r z(t)\,\frac{dt}{t},\\
@@ -86,7 +86,7 @@ In this section use $h=0$. At $`r\downarrow0`$ the integral equations with $`K_0
 ```
 Since $`\delta'=(qj-c)\delta+qj^2`$, we have $`\delta>0`$. We claim
 ```math
- c-1+\delta/4>0,\qquad 3/4<c\le\sqrt{3/2}.
+ c-1+\delta/4>0,\qquad 3/4\lt c\le\sqrt{3/2}.
 ```
 The first expression starts positive. At any first zero its derivative times $`4/\delta`$ equals $`2(z-1)+qjz/\delta-c`$. There $`c<1`$. If $z>3/2$ the derivative is positive. Otherwise $`\delta\le z^2/2`$ by the constraint once $`|c|\le1`$, so $`jz/\delta=z^2/\delta-z\ge2-z`$ and again the derivative is positive. To justify the range simultaneously, at a first contact $c=3/4$ with the first expression nonnegative we have $`\delta\ge1`$, hence $z>1$ and $`2c'=\delta(z-1)>0`$. The upper bound follows from $2c^2+(1-z)^2=3-2j$.
 
@@ -102,7 +102,7 @@ Use $`2c'=\delta(z-1)`$ and $`z^2=2\delta-2(c^2-1)`$ to conclude
  \langle(4c+2)(c-1)\rangle
  =\langle\delta(1-2c/q)\rangle .
 ```
-Pointwise the right integrand strictly exceeds $(4c+2-69/10)(c-1)$ before weighting. For $`c\ge1`$ this follows from $`4\sqrt{3/2}+2<69/10`$. For $`3/4<c<1`$, the latter expression is
+Pointwise the right integrand strictly exceeds $(4c+2-69/10)(c-1)$ before weighting. For $`c\ge1`$ this follows from $`4\sqrt{3/2}+2<69/10`$. For $`3/4\lt c<1`$, the latter expression is
 ```math
  (9/10+4(1-c))(1-c)\le (9/40+1-c)\delta
  <(1-2c/q)\delta .

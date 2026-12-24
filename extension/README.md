@@ -58,7 +58,7 @@ If the added register is itself allowed to transform, two new branch-trivial cha
 
 ## 3. Reproducing the excluded field exactly
 
-Use real rotations inside these complex spaces. Write $`J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}`$, $`R(\phi)=\exp(\phi J)`$. On $`0<x^1<x^3<1`$ put
+Use real rotations inside these complex spaces. Write $`J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}`$, $`R(\phi)=\exp(\phi J)`$. On $`0\lt x^1\lt x^3<1`$ put
 
 ```math
 T=sR(x^2),\qquad \frac{s^2}{1+s^2}=\frac{x^1}{x^3}.

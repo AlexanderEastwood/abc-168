@@ -37,7 +37,7 @@ On a spatial three-torus take
 By direct contraction of the Gaussian-time curvature, with proper time derivative $D$,
 ```math
  R=2\sum_i a_i+\theta^2+\sum_i u_i^2,\qquad
- y_0=\Lambda-\sum_{i<j}u_i u_j,\qquad
+ y_0=\Lambda-\sum_{i\lt j}u_i u_j,\qquad
  y_i=\Lambda+a_i+\theta u_i-R/2 .
 ```
 Indeed the mixed time Ricci entry is $`\sum_i (a_i+u_i^2)`$ and the spatial entries are $`a_i+\theta u_i`$. The full metric equations follow from variation of the reduced action $`\int N L\,dt`$ where
@@ -147,7 +147,7 @@ At fixed $`z,\chi,u`$ the residual entries take the form
  k=\kappa(\sigma+\gamma\sum_j x_j^2),\qquad
  k_i=k-2\kappa\gamma x_i^2 .
 ```
-Here $A$ is the matrix of section 2. Spatial curvature contributes only terms independent of $a,v$. In particular $`C_0=\Lambda-R_{\rm spatial}/2-\sum_{i<j}u_i u_j+\kappa S_{00}|_{v=0}`$. The velocity terms follow by contracting the [Hopf stress](winding.md#2-which-part-of-the-curvature-does-gravity-see). In that frame the scalar kinetic energy contributes $`\sigma v^2/2`$ to $`S_{00}`$ and every $`S_{ii}`$. The gauge term contributes $`\gamma v^2\sum_j x_j^2/2`$ to $`S_{00}`$ and $`\gamma v^2(\sum_j x_j^2-2x_i^2)/2`$ to $`S_{ii}`$. The velocity term of $`L_0`$ is $kv^2$. Again one may prescribe **all four** $y$ entries while holding $v,x$ fixed by taking $`u_1=u_2=1`$, solving for $`u_3`$ and choosing $a$.
+Here $A$ is the matrix of section 2. Spatial curvature contributes only terms independent of $a,v$. In particular $`C_0=\Lambda-R_{\rm spatial}/2-\sum_{i\lt j}u_i u_j+\kappa S_{00}|_{v=0}`$. The velocity terms follow by contracting the [Hopf stress](winding.md#2-which-part-of-the-curvature-does-gravity-see). In that frame the scalar kinetic energy contributes $`\sigma v^2/2`$ to $`S_{00}`$ and every $`S_{ii}`$. The gauge term contributes $`\gamma v^2\sum_j x_j^2/2`$ to $`S_{00}`$ and $`\gamma v^2(\sum_j x_j^2-2x_i^2)/2`$ to $`S_{ii}`$. The velocity term of $`L_0`$ is $kv^2$. Again one may prescribe **all four** $y$ entries while holding $v,x$ fixed by taking $`u_1=u_2=1`$, solving for $`u_3`$ and choosing $a$.
 
 Let $L=wP$. If its four-by-four Hessian in $(a,v)$ is invertible anywhere with $`y\ne0`$, there is an extra local analytic solution there. Indeed in proper time introduce momenta $p$ by adjoining $`p\cdot(\dot z-u)`$ to $`L(z,u,\dot u,\chi,\dot\chi)`$ with $`\dot u=a`$. The equations are
 ```math
@@ -210,7 +210,7 @@ Now the three $`x_i=e^{-z_i}`$ can be prescribed freely at launch. Take them pai
 ```
 The matrix $B$ has independent columns by the Vandermonde determinant and the positivity of the $`x_i`$. Consequently $f$ can be varied independently at fixed metric and rates. The symmetric matrix $`B^\top A B`$ is invertible, since $A$ has signature $(-++)$ and the first column of $B$ has strictly negative squared length
 ```math
- -2\sum_{i<j} x_i^2 x_j^2 .
+ -2\sum_{i\lt j} x_i^2 x_j^2 .
 ```
 Any subspace containing this vector is the orthogonal sum of that line and a positive definite space.
 

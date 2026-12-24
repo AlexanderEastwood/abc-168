@@ -20,7 +20,7 @@ We allow deterministic adaptive choices, even discontinuous ones. Repeating a di
  \text{Uniform linear accuracy on a fixed annulus} & 3m+1 &13
  \end{array}
 ```
-Here and throughout, recovery is **up to a common phase**. For coefficient vectors $c,c'$ in the monomial basis, the error is $`\min_{|\alpha|=1}\|c-\alpha c'\|_2`$. The noisy problem allows every input with $`0<r\le\|c\|_2\le R`$, for fixed $`r<R`$. Each error has absolute value at most $`\eta`$ and can depend on the previous readings. Linear accuracy means a single constant times $`\eta`$ uniformly for sufficiently small $`\eta`$. The exact problem allows all inputs, including zero. The norm itself is never given as an extra datum.
+Here and throughout, recovery is **up to a common phase**. For coefficient vectors $c,c'$ in the monomial basis, the error is $`\min_{|\alpha|=1}\|c-\alpha c'\|_2`$. The noisy problem allows every input with $`0\lt r\le\|c\|_2\le R`$, for fixed $`r\lt R`$. Each error has absolute value at most $`\eta`$ and can depend on the previous readings. Linear accuracy means a single constant times $`\eta`$ uniformly for sufficiently small $`\eta`$. The exact problem allows all inputs, including zero. The norm itself is never given as an extra datum.
 
 ### Two lines of sight
 

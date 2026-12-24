@@ -86,7 +86,7 @@ The coefficient of $1/(t+L)$ is $-L^2(b+L)J$.
 
 For $L>0$, the pole fixes $(b+L)J$. If $`b_1\ne b_2`$, the linear coefficient then forces $`\Lambda=-3/[4(b_1+b_2)]`$. The difference of constant coefficients divided by $`b_1-b_2`$ becomes $`2b_1 b_2/(b_1+b_2)+K/2>0`$, a contradiction.
 
-For $L=0$ the common constant coefficient already excludes distinct $b$ if $`\Lambda\ge0`$. Otherwise write $`h=-\Lambda>0`$ and order $`A=h b_1<B=h b_2`$. Equality of constant coefficients requires
+For $L=0$ the common constant coefficient already excludes distinct $b$ if $`\Lambda\ge0`$. Otherwise write $`h=-\Lambda>0`$ and order $`A=h b_1\lt B=h b_2`$. Equality of constant coefficients requires
 ```math
 hK/2=\tfrac83(A^2+AB+B^2)-2(A+B)>0 .
 ```

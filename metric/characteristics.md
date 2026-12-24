@@ -58,7 +58,7 @@ Choose the symmetric block matrix $S$ by its quadratic form on **arbitrary** tri
 ```math
 \sum_{i,j}\langle w_i,S^{ij}w_j\rangle
 =\sum_i(\sigma |w_i|^2-\gamma|L_0 w_i|^2)
-+\gamma\sum_{i<j}|L_i w_j-L_j w_i|^2 .
++\gamma\sum_{i\lt j}|L_i w_j-L_j w_i|^2 .
 ```
 
 Testing $`w_i=k_i w`$ gives the required spatial coefficient. Both $M$ and $S$ are positive definite under the observer test. Use target coordinates, set $`v=e_0 q,\ w_j=e_j q`$ and take the principal equations

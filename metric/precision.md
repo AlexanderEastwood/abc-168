@@ -34,7 +34,7 @@ D_h=\frac{P_h(u_*+h)-P_h(u_*-h)}{2h} .
 Each admits an expansion of the form
 
 ```math
-T_h=T+\sum_{0<\lambda<s} c_\lambda h^\lambda+O(h^s),
+T_h=T+\sum_{0<\lambda\lt s} c_\lambda h^\lambda+O(h^s),
 \qquad T=OP(u_*),\ OL(u_*),\ (OP)'(u_*)
 ```
 
@@ -43,7 +43,7 @@ respectively, where the positive powers needed are in a known finite set. Here i
 1. The baseline rotation $O$ has uniformly bounded $`C^{m+1,\beta}`$ norm by its transport equation. In each ordered integral set $u=t+h y$ and expand each moving axis at $`u_*`$ through degree $m+1$ with uniform remainder $O(h^{s+1})$, also when $`t=u_*\pm h`$.
 2. Each sine factor, including its integration variable, supplies $h^{1+r}$ times a smooth analytic function of $h^{2r}$. A cosine difference supplies $h^{1+2r}$ times such a function. For $r=0$ these analytic factors are simply constants in $h$. The quantities $`s_h/h^{1+r}`$ and $`l_h/h^{1+2r}`$ are bounded away from zero and their reciprocals have the same analytic dependence. All assertions are uniform on the fixed integration domains.
 3. Only products with an odd number of sines survive the odd combination. After division by $`s_h`$, the first integral has constant term $`OP(u_*)`$ and the next term for the shifted center is $`\pm h(OP)'(u_*)`$, by even weighting and exact normalization. Every product of order at least two has power at least $1+2r$ after division. At $r=0$ its possible order-one term uses frozen axes and cancels upon subtracting the two shifted centers. Thus division by $h$ for $`D_h`$ gives exactly the stated constant term and leaves the axis remainder of order $O(h^s)$.
-4. The even combination keeps only products with an even number of sines. After division by $`l_h`$, the first integral has constant term $`OL(u_*)`$. Any product of at least two factors has power at least one. The zero-factor identity contributes no imaginary part. In both combinations the ordered series can be truncated to finite order for any desired remainder, since its $n$th term has norm at most $`(C_1 h^{1+r})^n/n!`$ before normalization.
+4. The even combination keeps only products with an even number of sines. After division by $`l_h`$, the first integral has constant term $`OL(u_*)`$. Any product of at least two factors has power at least one. The zero-factor identity contributes no imaginary part. In both combinations the ordered series can be truncated to finite order for any desired remainder, since its $n$-th term has norm at most $`(C_1 h^{1+r})^n/n!`$ before normalization.
 5. Consequently all needed positive powers are among $j+2kr$ for integers $`j,k\ge0`$ after dropping zero and powers at least $s$. For $r=0$ use only integer powers. There are finitely many distinct exponents.
 
 To cancel powers take the same estimator at scales $`h, h/2,\ldots,h/2^N`$ where $N$ is the number of distinct positive powers retained. Choose weights from the coefficients of the polynomial

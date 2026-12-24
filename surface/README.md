@@ -28,7 +28,7 @@ For genus $g$ put $h=g-1$ and $`V=\int d\mu`$. Gauss–Bonnet gives $`\int K\,d\
 E_{\min}(h)=2\sqrt{(1+\tau)(1+h^2)}-2h.
 ```
 
-For $`1/4<\tau<(1+\sqrt{5})/2`$ this is increasing for $`h\ge2`$ and $`E_{\min}(2)<E_{\min}(0)<E_{\min}(-1)`$. The classification below gives only $h=-1,0,2$ or $`h\ge4`$ in the stipulated family. The unique minimizing record is therefore $(7,49)$. At $`\tau=1`$ the gap to the runner-up is $`2\sqrt2-2\sqrt{10}+4\approx0.504`$ in model units.
+For $`1/4<\tau<(1+\sqrt{5})/2`$ this is increasing for $`h\ge2`$ and $`E_{\min}(2)\lt E_{\min}(0)\lt E_{\min}(-1)`$. The classification below gives only $h=-1,0,2$ or $`h\ge4`$ in the stipulated family. The unique minimizing record is therefore $(7,49)$. At $`\tau=1`$ the gap to the runner-up is $`2\sqrt2-2\sqrt{10}+4\approx0.504`$ in model units.
 
 ## Why these are the possible genera
 

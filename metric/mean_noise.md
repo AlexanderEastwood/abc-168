@@ -31,7 +31,7 @@ Call the label-zero modes neutral and the others charged, using the [ring conven
 
 Use $`|\mathcal W|`$ different fixed positive fractions of $T$ up to one, for example evenly spaced with the last at $T$. This is a sufficient count. It can exceed the minimum. See [four fixed samples or three adaptive ones](few.md) for the first two modes at seven. We retain a weight only once even if many expressions yield it. The matrix evaluating the powers $t^{w-2}$ at the selected fractions is invertible by the [root argument](tidal.md#5-error-bounds-and-minimum-sample-counts).
 
-Scale each mode coefficient by $`T^{q_i}`$ and multiply the output by $T^2$. By [time rescaling](ring.md#2-the-grading-of-the-nonlinear-signal) this gives the mean at the fixed fractions with squared-speed parameter $`\mu=T^2`$. Write $u$ for the scaled neutral vector. Write $x$ for the scaled charged vector, conjugating the coefficient whenever necessary to give it label $+2$. Then a station shift multiplies every entry of $x$ by the same $L$th root of unity, and all such multipliers occur.
+Scale each mode coefficient by $`T^{q_i}`$ and multiply the output by $T^2$. By [time rescaling](ring.md#2-the-grading-of-the-nonlinear-signal) this gives the mean at the fixed fractions with squared-speed parameter $`\mu=T^2`$. Write $u$ for the scaled neutral vector. Write $x$ for the scaled charged vector, conjugating the coefficient whenever necessary to give it label $+2$. Then a station shift multiplies every entry of $x$ by the same $L$-th root of unity, and all such multipliers occur.
 
 Use the following invariants of the scaled inputs.
 ```math
@@ -53,7 +53,7 @@ There is an important restriction on $`H_0`$. If nonzero it has the form $`\gamm
 ```math
  \|x-\lambda x'\|\le C\|\Delta P\|/r.
 ```
-For example, if $`\|x'\|<r/2`$ use $`\|\Delta P\|\ge r^2-\|x'\|^2`$. Otherwise expand
+For example, if $`\|x'\|\lt r/2`$ use $`\|\Delta P\|\ge r^2-\|x'\|^2`$. Otherwise expand
 ```math
  \|\Delta P\|^2=(r^2-\|x'\|^2)^2+2(r^2\|x'\|^2-|x^*x'|^2)
 ```
@@ -73,7 +73,7 @@ This contradicts the normalization and proves the claim.
 
 ## 4. Passing back to amplitudes
 
-Let $`\zeta`$ be a primitive $L$th root of unity. There is a constant depending only on vector dimension and $L$ such that
+Let $`\zeta`$ be a primitive $L$-th root of unity. There is a constant depending only on vector dimension and $L$ such that
 ```math
  \min_k\|x-\zeta^k x'\|^L\le C\|x^{\otimes L}-(x')^{\otimes L}\|.
 ```

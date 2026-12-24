@@ -8,7 +8,7 @@ Hold $p=1$, $S=Kp=1/2$ and the [two-component free-fall experiment](condition.md
 
 Use a primitive vector $w=(r,s)/d$ of the [dual lattice](transport.md#3-when-can-a-cover-display-the-exact-middle-recurrence), with $`\gcd(r,s)=1`$, and write $J=r^2+s^2$. The smallest degree realizing this primitive vector is $d$. Indeed its class modulo $`\mathbb Z^2`$ has order $d$ in a quotient with size equal to the degree. Conversely adding this vector to $`\mathbb Z^2`$ gives a dual lattice of index $d$ over the original, with the vector primitive by extending $(r,s)$ to an integer basis.
 
-Write $`q<Q`$ for the two labels, so the powers are $q-1,Q-1$. The positive spatial labels $m,M$ specify the vectors $m w,M w$. The physical frequencies are $`\sqrt{2J}m/d`$ and $`\sqrt{2J}M/d`$. The boost is perpendicular to $w$, with squared length $a=(1+2Jm^2/d^2)/q^2$.
+Write $`q\lt Q`$ for the two labels, so the powers are $q-1,Q-1$. The positive spatial labels $m,M$ specify the vectors $m w,M w$. The physical frequencies are $`\sqrt{2J}m/d`$ and $`\sqrt{2J}M/d`$. The boost is perpendicular to $w$, with squared length $a=(1+2Jm^2/d^2)/q^2$.
 
 | Degree budget $D$ | Winning denominator $d$ | $J$ | $(q,Q)$ | $(m,M)$ |
 |---|---:|---:|---|---|
@@ -26,14 +26,14 @@ For every fixed budget, at sufficiently short duration the table gives the best 
 
 The [sharp short-time constant](condition.md) first favors smaller $Q$. For the same $q,Q$ it favors the larger final frequency. The proof uses only the local cover equations and is unchanged on these tori. These rules suffice for all ties at the best $Q$ in the table.
 
-For uniformity against arbitrarily late powers, apply the [uniform comparison](coupling.md#2-turning-a-finite-ordering-into-a-uniform-measurement-guarantee) with $N=J/d^2$. The only change in the frequency bound is that $`N\ge D^{-2}`$, so $`Nm<Q/4`$ implies $`Nm^2\le D^2Q^2/16`$. The constants can depend on the budget, and the same argument gives a uniform comparison over all later $Q$ for each fixed budget. For bounded $Q$ only finitely many tuples are possible.
+For uniformity against arbitrarily late powers, apply the [uniform comparison](coupling.md#2-turning-a-finite-ordering-into-a-uniform-measurement-guarantee) with $N=J/d^2$. The only change in the frequency bound is that $`N\ge D^{-2}`$, so $`Nm\lt Q/4`$ implies $`Nm^2\le D^2Q^2/16`$. The constants can depend on the budget, and the same argument gives a uniform comparison over all later $Q$ for each fixed budget. For bounded $Q$ only finitely many tuples are possible.
 
 In fact every pair satisfies
 ```math
  2J\delta(2Qm+\delta)=d^2(Q^2-q^2),\qquad
  \delta=qM-Qm\ge1 .
 ```
-For $`d\le7`$ the [check](check_degree.py) enumerates $`3\le Q\le17`$, $`2\le q<Q`$ and all primitive sums of two squares $J$ and positive $m$ with $`4Jm<d^2 Q`$. The displayed equation then fixes $M^2$, tested by integer square root. The smallest possible $Q$ for each **individual denominator** $`1,\ldots,7`$ is respectively
+For $`d\le7`$ the [check](check_degree.py) enumerates $`3\le Q\le17`$, $`2\le q\lt Q`$ and all primitive sums of two squares $J$ and positive $m$ with $`4Jm\lt d^2 Q`$. The displayed equation then fixes $M^2$, tested by integer square root. The smallest possible $Q$ for each **individual denominator** $`1,\ldots,7`$ is respectively
 ```math
  17,\quad 6,\quad 13,\quad 4,\quad 5,\quad 6,\quad 6.
 ```
@@ -45,9 +45,9 @@ It suffices to examine $q=2,Q=3$, since the last row already realizes them at $d
 ```math
  u=2M-3m,\qquad v=2M+3m,\qquad 2Juv=5d^2 .
 ```
-We have $`0<u<v`$, $`4\mid u+v`$ and $`6\mid v-u`$. Conversely these conditions recover positive integral $m,M$. For $`z=\sqrt{2J}\,u/d`$ the final frequency is
+We have $`0\lt u\lt v`$, $`4\mid u+v`$ and $`6\mid v-u`$. Conversely these conditions recover positive integral $m,M$. For $`z=\sqrt{2J}\,u/d`$ the final frequency is
 ```math
- k_2=\frac{z+5/z}{4},\qquad 0<z<\sqrt5 .
+ k_2=\frac{z+5/z}{4},\qquad 0\lt z<\sqrt5 .
 ```
 Hence maximizing it means minimizing $`u\sqrt J/d`$.
 

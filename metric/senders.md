@@ -53,7 +53,7 @@ Set $y=H-s$. The communication constraint gives $`0\le y\le f`$. Use $2y$ bits o
 
 ### One pair is too small for that filter
 
-Write $`m=\min_i U_i<x`$ and let $i$ be that weakest edge's opposite station. The two other edges each have at least $h-m$ available. Use the exact filter on $2m$ bits and a star centered at $i$ on the remaining $h-2m$ coherent bits. Only $`s=(h-\lambda-m)_+=D_i`$ of those star bits use messages. Since $`m<\lambda`$, this fits the star size. The budgets guarantee it fits both $`C_i`$ and $c$. On the rest of the star accept only if the difference is zero. Use a product state for the remaining $f$ target bits.
+Write $`m=\min_i U_i\lt x`$ and let $i$ be that weakest edge's opposite station. The two other edges each have at least $h-m$ available. Use the exact filter on $2m$ bits and a star centered at $i$ on the remaining $h-2m$ coherent bits. Only $`s=(h-\lambda-m)_+=D_i`$ of those star bits use messages. Since $`m<\lambda`$, this fits the star size. The budgets guarantee it fits both $`C_i`$ and $c$. On the rest of the star accept only if the difference is zero. Use a product state for the remaining $f$ target bits.
 
 The weak edge uses $m$ and the others $h-m$ each. The total negative log success is $`m+(h-2m-s)\le\lambda`$ and the overlap is $2^{-f}$.
 

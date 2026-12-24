@@ -4,7 +4,7 @@ In the [hidden-wave chart](pell.md) leave **both the strength and the direction 
 
 There is an inverse result too. Even if $S$ is known only to lie in
 ```math
-\frac{38}{77}<S<\frac{20}{39},
+\frac{38}{77}\lt S<\frac{20}{39},
 ```
 two such powers through order 16 force $S=1/2$ and that same boost up to square symmetries. Neither endpoint can be included without losing uniqueness. A [three-power test](spectrum.md) gives a wider interval. See also [how to measure the boost and vary the cover](transport.md) and [how fast a signal can disappear](detune.md).
 
@@ -39,14 +39,14 @@ Conversely choose the indicated boost perpendicular to $w$ and superpose any fin
 
 ## 2. Optimizing over the boost
 
-For two powers write $`2\le q<Q`$ and $`1\le m<M`$. Eliminating $a$ gives
+For two powers write $`2\le q\lt Q`$ and $`1\le m\lt M`$. Eliminating $a$ gives
 ```math
 N\delta(2Qm+\delta)= S(Q^2-q^2),\qquad
 \delta=qM-Qm>0 .
 ```
 Take $S=1/2$. Both $q,Q$ have the same parity by the ratio of their squares, since $1+2Nm^2$ and $1+2NM^2$ are odd. If both are even, $`\delta`$ is even. If both are odd, $(Q^2-q^2)/2$ is divisible by four. As $`4\nmid N`$ by primitivity, an odd $`\delta`$ is again impossible.
 
-Suppose $`Q\le17`$. If $`N\delta\ge4`$, the left side is at least $8Q+8$, greater than $(Q^2-4)/2$ throughout this range. Thus $N=1$ and $`\delta=2`$. Also $`4Qm<Q^2/2`$, so $`m\le2`$.
+Suppose $`Q\le17`$. If $`N\delta\ge4`$, the left side is at least $8Q+8$, greater than $(Q^2-4)/2$ throughout this range. Thus $N=1$ and $`\delta=2`$. Also $`4Qm\lt Q^2/2`$, so $`m\le2`$.
 
 * For $m=1$, $(Q-4)^2-q^2=24$. Factoring gives $(Q,q)=(9,1)$ or $(11,5)$. The former violates $`q\ge2`$ and the latter makes $M=13/5$.
 * For $m=2$, $(Q-8)^2-q^2=72$. The original equation gives $Q>16$, hence $Q=17$, $q=3$ and $M=12$.
@@ -57,9 +57,9 @@ This forces $a=1$ and $w$ along a coordinate axis. Conversely these values give 
 
 For $`Q\le17`$ and $`S\le20/39`$, the same elimination gives
 ```math
-N\delta m<SQ/2\le170/39<5 .
+N\delta m\lt SQ/2\le170/39<5 .
 ```
-Thus $N$ is 1 or 2, since 3 is no sum of two squares and 4 is imprimitive. The following finite check is exhaustive. For $`2\le q<Q\le17`$, try $N$ in $`\{1,2\}`$ and positive $`m,\delta`$ with $`N\delta m\le4`$. Keep integral $`M=(Qm+\delta)/q`$, then evaluate $S$ by the elimination identity. In the **closed** interval only three rows survive.
+Thus $N$ is 1 or 2, since 3 is no sum of two squares and 4 is imprimitive. The following finite check is exhaustive. For $`2\le q\lt Q\le17`$, try $N$ in $`\{1,2\}`$ and positive $`m,\delta`$ with $`N\delta m\le4`$. Keep integral $`M=(Qm+\delta)/q`$, then evaluate $S$ by the elimination identity. In the **closed** interval only three rows survive.
 
 | $S$ | $q$ | $Q$ | $N$ | $m$ | $M$ |
 |---:|---:|---:|---:|---:|---:|

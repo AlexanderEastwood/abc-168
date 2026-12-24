@@ -22,7 +22,7 @@ Here $`A_n\ge0`$ and missing modes have $`p_n=0`$. The thresholds below concern 
 ```
 We prove there is a compact region of nonzero boundary winding of $H$ in $`S<1.49`$, strictly inside $V>0$. At its interior zero the [null orbit](escape.md#1-finding-an-escaping-orbit) and [nearby massive observers](escape.md#4-why-massive-observers-can-fall-into-it) satisfy
 ```math
- \lim_{\tau\uparrow\tau_*}(\tau_*-\tau)^2\mathrm{Ric}(T,T)=1/(2r^2),\qquad 0.1<r<1.76.
+ \lim_{\tau\uparrow\tau_*}(\tau_*-\tau)^2\mathrm{Ric}(T,T)=1/(2r^2),\qquad 0.1\lt r<1.76.
 ```
 Indeed $`r^2=1.5+Q_Y+Q^2/4`$ and $`|Q_Y|\le S`$. The construction needs only the local equations near a zero, even if that zero is degenerate. A compact winding region in $V>0$ also makes the existence conclusion stable under sufficiently small perturbations on that region through two derivatives.
 
@@ -41,7 +41,7 @@ Whenever $`S<1.5`$, $V>0$, $`|Q|\le S/\sqrt8`$, $`r<1.76`$ and $`d_n\le3/\sqrt8`
  |M_n|\le q_n+2.1,\qquad
  |M_n-(q_n+r)\exp(i\theta_n)|\le0.31\quad(n\ge3).
 ```
-For the first bound use $`k_n+r d_n\le q_n+r`$ since $`r<k_n`$. For the second use $`q_n\ge99`$.
+For the first bound use $`k_n+r d_n\le q_n+r`$ since $`r\lt k_n`$. For the second use $`q_n\ge99`$.
 
 ## 2. Why the high harmonics cannot interfere too early
 
@@ -66,7 +66,7 @@ This follows from $`(q_n-0.31)/(q_n+2.1)>0.975`$. The scalar, first two modes an
 Here $b=R-1$. All higher modes together contribute at most
 ```math
  u_n\sum_{\ell\ge1}R^\ell\exp(-0.61\cdot5.82^\ell)
- <u_n(0.029 R+0.0001).
+ \lt u_n(0.029 R+0.0001).
 ```
 The [recurrence](ladder.md#1-the-same-integer-matrix) gives $`q_{n+1}/q_n>5.82`$ for $`n\ge3`$, starting with $577/99$ and using the increasing map $`t\mapsto6-1/t`$. The displayed sum bound uses the first term separately and a geometric bound from the second. Since
 ```math
@@ -97,7 +97,7 @@ This is less than $0.001$ in the first case and $0.122$ in the second. Throughou
 
 ## 4. Winding with just the first two phases
 
-**First case.** At $`X_0`$ write $`\theta_1=\pi+\theta`$ and $`p=p_1=0.34`$. Then $`|Q|\le0.123`$ and $`1.06<r<1.37`$. Compare $F$ with
+**First case.** At $`X_0`$ write $`\theta_1=\pi+\theta`$ and $`p=p_1=0.34`$. Then $`|Q|\le0.123`$ and $`1.06\lt r<1.37`$. Compare $F$ with
 ```math
  F_0=r-p(3+r)\exp(i\theta).
 ```
@@ -109,7 +109,7 @@ Thus $F$ winds like $`F_0`$, which winds nontrivially since $p(3+r)>r$ throughou
 
 **Second case.** Use $`\theta_1=\pi+\theta`$ even if $`p_1=0`$, choosing an arbitrary phase then. Since $`k_2=6k_1`$ we can write $`\theta_2=6\theta+\phi`$. Throughout $`x\le X_0`$ we have
 ```math
- |Q|<0.19,\quad 0.92<r<1.47,\quad
+ |Q|<0.19,\quad 0.92\lt r<1.47,\quad
  E(x)\le(0.122/0.12)p_2(x).
 ```
 Writing $`p=p_1(x)`$, approximate $F$ by

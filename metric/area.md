@@ -29,7 +29,7 @@ Split the queries at $`D_*=N^{-1/2}`$. Compare the zero input to a hybrid experi
 ```math
 C\sqrt N (h^{s+3/2}+h^{s+2}D_*^{\xi-1}).
 ```
-To compare the hybrid to the second input, only $`D<D_*`$ matters. A common final spin rotation is invisible after tracing out that spin. Remove $`e^{iH_0}`$ on both branches to bound the norm change of a query isometry by $`\|H_1-H_0\|`$, by unitary variation of constants. Telescoping gives at most $`CN b(D_*)`$. Both comparisons use fixed endpoint gauges for each input. The hybrid is just an intermediate family of channels, with the rule applied separately on each classical history. It need not describe a field.
+To compare the hybrid to the second input, only $`D\lt D_*`$ matters. A common final spin rotation is invisible after tracing out that spin. Remove $`e^{iH_0}`$ on both branches to bound the norm change of a query isometry by $`\|H_1-H_0\|`$, by unitary variation of constants. Telescoping gives at most $`CN b(D_*)`$. Both comparisons use fixed endpoint gauges for each input. The hybrid is just an intermediate family of channels, with the rule applied separately on each classical history. It need not describe a field.
 
 The sum is bounded by
 ```math

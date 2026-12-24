@@ -21,7 +21,7 @@ For a vector of small normalized times $`s=(s_1,\ldots,s_5)`$ set
 ```math
 D_j(s,\theta)=[0,s_1,\ldots,s_j]A(\cdot,\theta),\qquad 1\le j\le5,
 ```
-using divided differences. These functions are analytic even at coincident nodes. Indeed for the monomial of degree $n$ the divided difference is zero for $`n<j`$ and otherwise the sum of all monomials of degree $n-j$ in the nodes, with coefficient one. This follows by the divided-difference recursion or the generating function $`z^j/\prod_i(1-s_i z)`$ including exactly the nodes in use. Applying this to a convergent Taylor series preserves convergence near zero since the number of monomials grows only polynomially with $n$.
+using divided differences. These functions are analytic even at coincident nodes. Indeed for the monomial of degree $n$ the divided difference is zero for $`n\lt j`$ and otherwise the sum of all monomials of degree $n-j$ in the nodes, with coefficient one. This follows by the divided-difference recursion or the generating function $`z^j/\prod_i(1-s_i z)`$ including exactly the nodes in use. Applying this to a convergent Taylor series preserves convergence near zero since the number of monomials grows only polynomially with $n$.
 
 At the collapsed schedule $s=0$, $`D_j`$ is exactly the coefficient of order $j$. The implicit function theorem supplies a single continuous $`\theta(s)`$ solving all five equations throughout a neighborhood of zero. These equations force $A$ to vanish at each scheduled time by Newton interpolation. Both models stay regular on a common short interval. Crucially there is no condition on the separation of the times.
 
@@ -67,7 +67,7 @@ These are [rational calculations](check_schedule.py). By the same triangular int
 
 The first branch is at $b=0$. Extend locally across this boundary for the inverse function theorem, then move its center slightly into $b>0$. The second branch's image contains a neighborhood of the original common point. We can therefore choose a common closed cube $B$ of positive volume in the interior of both images with
 ```math
-0<b<1/40\quad\text{on branch one},\qquad b>1/15\quad\text{on branch two}.
+0\lt b<1/40\quad\text{on branch one},\qquad b>1/15\quad\text{on branch two}.
 ```
 All other regularity inequalities persist. These separated ranges for $b/t(0)$ survive scaling.
 

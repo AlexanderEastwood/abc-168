@@ -70,7 +70,7 @@ At $s=L$ the minimum is exactly the second derivative of $`\Psi`$ at the critica
 ```math
  q(L)=-SB\epsilon^{2/3}+o(\epsilon^{2/3}).
 ```
-Thus $q$ crosses zero once nearby, at $`s_{\rm ray}<L`$. No earlier prefix has a kernel. This holds just to the left by positivity. It holds for all shorter prefixes by extending a variation by zero to any longer positive prefix. The extended quadratic value is a strictly positive factor times the old value, since the first variation of height at the join vanishes and the derivative of the remaining height flow in the initial height is strictly positive by the scalar variational equation.
+Thus $q$ crosses zero once nearby, at $`s_{\rm ray}\lt L`$. No earlier prefix has a kernel. This holds just to the left by positivity. It holds for all shorter prefixes by extending a variation by zero to any longer positive prefix. The extended quadratic value is a strictly positive factor times the old value, since the first variation of height at the join vanishes and the derivative of the remaining height flow in the initial height is strictly positive by the scalar variational equation.
 
 By the mean value theorem and [the clock focus formula](cutoff.md#7-the-first-focusing-event-always-comes-too-late),
 ```math

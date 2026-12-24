@@ -119,7 +119,7 @@ The script checks the six linear constraints and the kernel formula in exact rat
 
 ### Uniform exclusion at this particular perturbation
 
-Write $x=(X,Y,Z)$ with $`|x|=1`$. The norms of $`H,B,\ell`$ are less than $60,6000,25$ respectively and $`|\gamma|<t/500`$. Hence $`X_t(x)`$ is within $`\eta=2\cdot10^{-8}`$ in operator norm of $`H[x]_\times`$. The least singular value of $H$ exceeds $3/10$ by the determinant and norm of the upper block. This separates the bottom two singular values for every $x$.
+Write $x=(X,Y,Z)$ with $`|x|=1`$. The norms of $`H,B,\ell`$ are less than $60,6000,25$ respectively and $`|\gamma|\lt t/500`$. Hence $`X_t(x)`$ is within $`\eta=2\cdot10^{-8}`$ in operator norm of $`H[x]_\times`$. The least singular value of $H$ exceeds $3/10$ by the determinant and norm of the upper block. This separates the bottom two singular values for every $x$.
 
 Suppose the top two singular values of $`X_t(x)`$ coincide. Then those of $`H[x]_\times`$ differ by at most $`2\eta`$. Their squares differ by less than $`\epsilon=10^{-5}`$. The upper two-by-two block $`G_0`$ of $`H^\top H-I`$ has determinant below $-50^2$ and the remaining row and column vanish. Hence the middle eigenvalue of $`H^\top H`$ is $1$. By interlacing, the compression of $`H^\top H-I`$ to $`x^\perp`$ has norm at most $`\epsilon`$. Its determinant is $`Z^2\det G_0`$, by taking the cofactor in the normal direction. Testing the same compression on $(-Y,X,0)$ gives
 

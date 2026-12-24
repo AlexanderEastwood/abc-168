@@ -62,14 +62,14 @@ after ordering the rows by $`\sigma^{-1}=1,2,4`$. Each row of the table gives tw
 
 For any digit $`j\ne f_W`$, the valuation $k$ for that word is exactly one. Its projected cycle has length $`3\cdot7^{r-2}`$ and visits three different scales modulo seven, returning to the same scale and digit every third step. Consequently it covers every one of the $7^{r-2}$ higher direction lifts over each of those three points. The word's contribution there is constant across the lifts. At $`j=f_W`$, every other word fixing $`\delta`$ is away from its own fixed lift, by the table. Subtracting their contributions from the combined constant mass proves constancy there too. Together with section 2 this proves the claimed uniformity for each word at each eigenline.
 
-The bins $`1\le k<h`$ and $`k\ge h`$ can be read from direction alone once the word is specified. In a uniform lift of an eigenline, one of seven possible next digits continues the root of $`\det(z,Wz)=0`$ at each step. Thus the conditional fraction with exact $k$ is $6/7^k$ for $`1\le k<h`$, and the fraction with $`k\ge h`$ is $1/7^{h-1}$. These fractions hold for every active word and eigenline, so they determine the total mixture masses even before projection.
+The bins $`1\le k\lt h`$ and $`k\ge h`$ can be read from direction alone once the word is specified. In a uniform lift of an eigenline, one of seven possible next digits continues the root of $`\det(z,Wz)=0`$ at each step. Thus the conditional fraction with exact $k$ is $6/7^k$ for $`1\le k\lt h`$, and the fraction with $`k\ge h`$ is $1/7^{h-1}$. These fractions hold for every active word and eigenline, so they determine the total mixture masses even before projection.
 
 Write $`N=24\cdot7^{s+r-2}`$. A cycle of length $L$ can carry weight at most $L/N$ under exact uniformity, since every state has probability $1/N$ and the weights are nonnegative.
 
 | Bin | Required mass | Cycle length | Minimum encodings |
 |---|---:|---:|---:|
 | $k=0$ | $3/4$ | $`3\cdot7^{r-1}`$ | $`6\cdot7^{s-1}`$ |
-| Each $`1\le k<h`$ | $`6/(4\cdot7^k)`$ | $`3\cdot7^{r-1-k}`$ | $`12\cdot7^{s-1}`$ |
+| Each $`1\le k\lt h`$ | $`6/(4\cdot7^k)`$ | $`3\cdot7^{r-1-k}`$ | $`12\cdot7^{s-1}`$ |
 | $`k\ge h`$ | $`1/(4\cdot7^{h-1})`$ | $`3\cdot7^{s-1}`$ | $`14\cdot7^{s-1}`$ |
 
 Summing gives the theorem. Equality requires every used cycle to saturate its weight bound, leaving no room for overlaps.
@@ -109,7 +109,7 @@ Use both signs for $k>0$ and just one at $k=0$. Add the two final seeds $`(3\pm\
 
 All have odd $Y$. A prime dividing both coordinates would have its square dividing the norm, whose absolute value is $7^k$ times 1, 17 or 23. Seven cannot divide both coordinates, since evaluating at one of the two square roots $`\pm3`$ of 2 modulo seven gives a nonzero product. We can make both coordinates positive by applying BB sufficiently often. The real value of each seed is positive and grows under the step while its conjugate tends to zero. Shifting does not affect the cycle or the index.
 
-At $k=0$ the six values of $`D_{BB}`$ modulo seven are distinct and nonzero. At each $`0<k<r`$ the signs select opposite eigenlines, since the vanishing evaluations modulo seven are opposite. On each line the six residues of $`D_{BB}/7^k`$ modulo seven are again distinct and nonzero. These residues are well defined on each record by homogeneity and fixed along each cycle. The last two seeds have $k=r$, one on each eigenline. Thus these cycles are all distinct. Their count $6+12(r-1)+2$ exhausts the cycles of BB. Their maximum index is $`46\cdot7^{r-1}`$, as claimed.
+At $k=0$ the six values of $`D_{BB}`$ modulo seven are distinct and nonzero. At each $`0\lt k\lt r`$ the signs select opposite eigenlines, since the vanishing evaluations modulo seven are opposite. On each line the six residues of $`D_{BB}/7^k`$ modulo seven are again distinct and nonzero. These residues are well defined on each record by homogeneity and fixed along each cycle. The last two seeds have $k=r$, one on each eigenline. Thus these cycles are all distinct. Their count $6+12(r-1)+2$ exhausts the cycles of BB. Their maximum index is $`46\cdot7^{r-1}`$, as claimed.
 
 **How much of the middle move is forced?** At the optimal index limit every eigenline cycle must use BB, so it carries at least a quarter of the probability in total. This fraction is sharp. Retain just the BB eigenline cycles above and replace the six generic BB cycles by these six generic ones.
 
