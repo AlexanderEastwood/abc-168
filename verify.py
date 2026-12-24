@@ -78,6 +78,7 @@ CASES = (
     ('metric/check_mass.py', 'mass_results.txt'),
     ('metric/check_drift.py', 'drift_results.txt'),
     ('metric/check_nut.py', 'nut_results.txt'),
+    ('metric/check_nine.py', 'nine_results.txt'),
     ('metric/check_null.py', 'null_results.txt'),
     ('metric/check_rigid_base.py', 'rigid_base_results.txt'),
     ('metric/check_gap.py', 'gap_results.txt'),

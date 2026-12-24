@@ -1,0 +1,3 @@
+PASS 864 scalar, geodesic and coefficient identities
+PASS 303 excluded massless coincidences with negative Lambda
+PASS 90 derivative quotient checks

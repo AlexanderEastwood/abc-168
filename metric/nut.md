@@ -46,6 +46,8 @@ n^2=\frac{p^2 B^2}{4F},\qquad v=\sqrt{p-n^2}.
 $$
 The formula for $F$ then gives $\mu$. In particular these parameters are genuine local geometric distinctions. For $n>0$ neither null direction in $\ker Q$ is hypersurface orthogonal on this region. Their normal forms can be taken as $\eta$ and $dv-F\eta/2$, and wedging each with its exterior derivative gives a nonzero three-form.
 
+A second option uses [nine readings along one freely falling observer](nine.md) without assuming known couplings or measuring curvature derivatives.
+
 ## 3. One compact manifold for every positive twist parameter
 
 See the [null foliation theorem](null.md) for a condition that excludes twist at zero cosmological constant.
