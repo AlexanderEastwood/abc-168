@@ -30,7 +30,7 @@ $$
 \eta=ds-\alpha s\,dX,\quad \zeta=dt+\alpha t\,dX,\quad
 c=e^{\alpha X}C(s,X,Y),\quad h=e^{2\alpha X}B(s,X,Y).
 $$
-For smooth periodic $C,B$ define
+Let $C,B$ be real, periodic in the two angular coordinates and smooth on a common connected $s$ interval containing zero in its interior. Define
 $$
 D=\partial_X+\alpha(1+s\partial_s),\qquad
 (A_1,A_2)=(-C_Y,DC)/(2K).
@@ -68,7 +68,7 @@ These satisfy the constant-radius condition. Now $\alpha L_Y/(2\pi)=1/\sqrt2$ is
 $$
 q^2-2m^2=1,\qquad q=j+1 .
 $$
-Starting with $(q,m)=(3,2)$, replace the pair by $(3q+4m,2q+3m)$. This preserves the left side by multiplication by $3+2\sqrt2$, whose norm is one, and makes $q$ unbounded. The first three powers are $j=2,16,98$.
+Starting with $(q,m)=(3,2)$, replace the pair by $(3q+4m,2q+3m)$. This preserves the left side by multiplication by $3+2\sqrt2$, whose norm is one, and makes $q$ unbounded. The first three **positive** powers are $j=2,16,98$. The equation also allows a constant curl at $j=0$, $m=0$. We exclude it from the examples below because a nonzero constant term would prevent the central torus from being a leaf. For a [criterion that determines the boost](early.md), consider two distinct nonuniform powers.
 
 Use the real wave
 $$

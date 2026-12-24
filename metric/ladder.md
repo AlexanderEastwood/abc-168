@@ -72,6 +72,8 @@ $$
 $$
 The union has 42 labels. The two encodings are alternatives for the same modes, so this union is not a count of independent waves.
 
+A [classification of all forward words](words.md) gives seven possibilities, with eight minimum-index encodings. A [covering argument](orbits.md) shows exactly how their overlaps constrain what can be read. An [inverse result](early.md) recovers the recurrence from two early powers under explicit restrictions.
+
 The boost, torus periods, positive couplings, negative cosmological constant and the Einstein equations were supplied. Other [allowed parameter choices](pell.md#4-which-fixed-rates-permit-unbounded-orders-of-curl) give different recurrences or finitely many powers. The calculation identifies an exact shared arithmetic structure. It leaves open a physical principle selecting these parameters, the 168-state record or a measurement of the wave labels. The [seven-alarm threshold](seven.md) uses a different model and proof.
 
 Run `python3 -I -B metric/check_ladder.py` for [exact checks](check_ladder.py) and [results](ladder_results.txt).

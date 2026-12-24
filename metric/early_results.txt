@@ -1,0 +1,6 @@
+S q Q N m M a
+38/77 2 9 2 1 5 96/77
+1/2 3 17 1 2 12 1
+20/39 4 17 1 2 9 22/39
+PASS complete closed interval and sharp endpoints
+PASS uniform, cover and alternative boost examples

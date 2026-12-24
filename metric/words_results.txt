@@ -1,0 +1,17 @@
+1 BB index 2 first (x,y) (2, 3)
+2 BB index 2 first (x,y) (5, 7)
+3 AAC index 2 first (x,y) (2, 1)
+4 ACA index 2 first (x,y) (1, 1)
+5 CAA index 2 first (x,y) (2, 5)
+6 ACC index 1 first (x,y) (1, 1)
+7 CAC index 1 first (x,y) (1, 3)
+8 CCA index 1 first (x,y) (1, 5)
+s 1 r 1 covered 15 of 24
+s 1 r 2 covered 105 of 168
+s 1 r 4 covered 5145 of 8232
+s 2 r 2 covered 153 of 1176
+s 2 r 3 covered 1071 of 8232
+s 3 r 3 covered 1161 of 57624
+s 4 r 4 covered 8175 of 2823576
+s 5 r 5 covered 57567 of 138355224
+PASS words, parity, quadratic forms, gradients and orbit multiplicities

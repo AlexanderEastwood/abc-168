@@ -42,6 +42,8 @@ A useful next test would be an independently specified physical system with the 
 
 For one [specific choice of boundary conditions and couplings](metric/pell.md), the ways a gravitational wave can hide near a torus are indexed by an integer recurrence. [The middle triangle move uses exactly that recurrence](metric/ladder.md). At the third step the wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. Two encodings using the three moves each visit 21 of the 168 labels. This leaves the physical choice of model parameters open.
 
+On the primitive square torus at a fixed coupling, [requiring two nonuniform waves to appear as early as possible](metric/early.md) forces that recurrence even with the boost left free. There are [seven possible forward words](metric/words.md) advancing its modes. Eight minimal encodings visit 21 records each, but overlap leaves only **105 distinct records**. [Full coverage takes nine encodings, and uniform sampling takes twenty](metric/orbits.md) under the stated rules.
+
 ## What if the detector moves too?
 
 **A joint measurement can respect the full symmetry and keep information in correlations.** The distinction is familiar from a double slit. When the paths leave distinguishable records, the interference disappears from the unsorted counts even if the detector is never read. The phase can survive in the combined state. In the ABC model a second issue arises because the symmetry itself can rotate one scale into another. With a completely symmetric detector and readout there is no absolute scale signal.
