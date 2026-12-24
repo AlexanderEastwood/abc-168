@@ -50,13 +50,18 @@ In [one fixed model of waves near a torus](metric/pell.md), the allowed powers a
 | What if seven observers share only the average? | Two thirds of modes disappear from the linear response. [The nonlinear average](metric/ring.md) recovers the wave up to a cyclic shift. The answer is [very sensitive to readout errors](metric/mean_noise.md). |
 | Can the wave tell time? | The [shape of a two-component record](metric/selftime.md) usually reveals the missing timestamps. [Two launches a seventh of a turn apart](metric/pair.md) optimally guard against a straight-line ambiguity for the first two modes. They can miss the third. |
 
-For the seven-station average, **halving the worst-case error scale can cost a factor of 128 in precision**. This seventh-root law applies to the charged modes in a fixed finite list, below saturation and at fixed short duration. The [derivation](metric/mean_noise.md) gives the time dependence as well.
+### Same number of readings, very different precision
 
-With [49 observers](metric/orbit49.md), the average loses 20 of every 21 modes at linear order. Exact nonlinear data still determine the whole wave up to shifting the stations, even with infinitely many modes and arbitrary gaps.
+Suppose only the first two wave modes can be present. Each station reports two tidal components and we keep just their average. For short observation times, **four fixed snapshots are necessary and sufficient on both rings**. The precision needed to recover a weak signal changes dramatically.
 
-For the first two wave modes at seven stations, [four evenly spaced snapshots suffice](metric/few.md). Every fixed list of three fails. [One timing decision](metric/binary.md) saves a reading even with bounded noise. Read at one quarter and one half of the interval, then choose between three quarters and the end.
+| Stations | Modes lost at linear order | First two modes, optimal fixed count | Precision factor to halve the error scale |
+|---|---|---|---|
+| [7](metric/ring.md) | 2 out of 3 | [4 evenly spaced](metric/few.md) | [128](metric/mean_noise.md) |
+| [49](metric/orbit49.md) | 20 out of 21 | [4 sufficiently separated in scale](metric/four49.md) | [About 563 trillion](metric/noise49.md) |
 
-With just the first two modes allowed, the [optimal error scales](metric/noise49.md) for 49 stations depend on the 49th root of the error in the mean. Even a perfect inverse can be a poor instrument.
+The last column follows from the worst-case powers of bounded error on the final mean, at fixed short duration below saturation. These are scaling laws. Exact mean histories on both rings recover the whole smooth wave up to a common station shift, even with infinitely many modes.
+
+At seven stations, [one timing decision](metric/binary.md) saves a reading even with bounded noise. Read at one quarter and one half of the interval, then choose between three quarters and the end.
 
 ## What if the detector moves too?
 
@@ -99,7 +104,7 @@ A wave at label 17 and a mixture of labels 3 and 99 can give the same leading di
 
 **Can the other modes cancel the danger?** If all waves share a zero, [the clock launched there has a finite past or future](metric/barrier.md) in every nonzero global Pell wave, even with infinitely many modes. Arbitrarily many derivatives at launch can agree while future lifetimes differ. Near a finite mixture with all slopes negative, [adjusting one launch angle](metric/stability.md) keeps the singular fall even when the shared zero disappears.
 
-On the tuned fall, [a tiny cloud repeatedly focuses in one direction](metric/focus.md). The time gaps shrink geometrically. For the lowest pure wave, each late gap is about 14.63% of the previous one. The calculation uses infinitesimal separations, and the clocks must resolve increasingly short intervals.
+On the tuned fall, [a tiny cloud repeatedly focuses in one direction](metric/focus.md). The time gaps shrink geometrically. For the lowest pure wave, each late gap is about 14.63% of the previous one. A [timing rule](metric/focus.md#choosing-the-window-from-readings-with-timing-error) relates those gaps to the measured rotation without knowing when the fall ends. It assumes infinitesimal separations and correctly identified events.
 
 ### What could a falling clock learn?
 

@@ -98,6 +98,8 @@ The [joint limit for covering degree and duration](metric/joint_budget.md) quant
 
 [One bit of feedback](metric/binary.md) saves a sample with no loss in the optimal error powers at seven stations. Two modes require three adaptive readings and three modes require four. For two modes a continuous rule for the final time can fail even on exact data.
 
+[Four fixed samples at 49 stations](metric/four49.md) suffice for the optimal two-mode error rate. Every triple of fixed times fails even with exact measurements.
+
 [Four fixed readings or three adaptive ones](metric/few.md) are optimal for the first two modes at seven stations with exact data. The four evenly spaced readings retain the error orders of the full history. Adding the third mode raises the fixed count to five.
 
 [Finite multimode recovery](metric/mean_noise.md) has sharp worst-case error exponents for three, five and seven stations. The proof allows higher-order products of different modes to enter the same coefficient.

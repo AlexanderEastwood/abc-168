@@ -6,7 +6,7 @@ Use the [bounded-error experiment](mean_noise.md#1-experiment-and-result) with 4
 $$
  \boxed{\displaystyle E\asymp\min\left(M,\left(\frac{\varepsilon}{T^{831}}\right)^{1/49}\right).}
 $$
-Any 18 distinct fixed positive fractions of $T$ suffice for this rate. Almost every choice of eight fractions also suffices. These counts are upper bounds. The constants and short-duration threshold can depend on $M$ and the schedule.
+Any 18 distinct fixed positive fractions of $T$ suffice for this rate. Almost every choice of eight fractions also suffices. These counts are upper bounds. [Four carefully spaced readings](four49.md) suffice and attain the minimum for fixed times. The constants and short-duration threshold can depend on $M$ and the schedule.
 
 For fixed short duration, halving the error **scale** below saturation takes a factor $2^{49}=562\,949\,953\,421\,312$ in precision. In the [seven-station version](mean_noise.md) the corresponding factor is 128. These numbers describe the powers in the bounds. They are not exact finite-noise performance guarantees.
 

@@ -246,6 +246,30 @@ $$
 $$
 Equivalently one may target event number $\omega\log(1/|\delta|)/(\pi(p+1/2))$ up to a bounded integer offset, by the zero count. This is an existence and scaling result with the exponents given. It is not an optimality claim or a bound on observation noise.
 
-The checks evaluate the angular matrix identities on rational jets, and enclose the pure-mode ratios by bisection, integer square roots, the alternating series for $\arctan$ and Taylor bounds on the exponential. They use $\pi/4=4\arctan(1/5)-\arctan(1/239)$, verifying the tangent and angle range by rational inequalities. The focusing and zero-count assertions rely on the proof above.
+### Choosing the window from readings with timing error
+
+Here is a version that does not require the clock to know $p$ in order to select events. Give the observer a target gap $h$ in the fixed time units. **Start with the first observed gap at most $h$ and keep the following gap as well.** This uses three consecutive focusing events.
+
+Assume that the events are identified and correctly ordered, with absolute time errors at most $\eta$. Suppose the peak volumes on the two actual intervals and the tidal trace at the first event have relative errors at most $\epsilon$, and the unwrapped angular increment between the first two events has absolute error at most $\epsilon$. These are bounds on the supplied quantities. They do not model locating a zero or tracking a complete turn from a noisy stream. Assume
+$$
+ h\to0,\qquad \eta/h\to0,\qquad |\delta|/h^p\to0,\qquad\epsilon\to0.
+$$
+Then the selected intervals occur before departure. All four dimensionless readings above, with the measured ratio substituted for $r$ in the trace statistic, have error
+$$
+ O\left(\sqrt h(1+|\log h|)+|\delta|h^{-p}+\eta/h+\epsilon\right).
+$$
+
+Indeed for large fixed $t$ up through $c_*^{-1}\log(1/h)+C_1$ with any fixed $C_1$, the departure threshold has not been reached and the error terms stay small. On this range there is one zero near each successive zero of the leading sinusoid. The true gaps are comparable to $\exp(-c_* t_n)$ and consecutive gaps have a ratio bounded away from zero and one. Choose $C_1$ large enough to get a true gap below $h/2$ with a further event still in range. The finitely many initial gaps are bounded below uniformly by the simple-zero argument of section 4. As each measured gap has absolute error at most $2\eta$, the first selected true gap lies between a fixed positive multiple of $h$ and $h+2\eta$. Thus $\exp(-c_*t_n)\asymp h$. Substitution in the previous estimates and ordinary quotient bounds give the stated error.
+
+In particular let $\hat r$ be the observed gap ratio, $\hat v$ the observed peak ratio, $\hat I$ the trace statistic and $\hat a$ the angular increment. Compute
+$$
+ \hat\omega=-\frac{\pi}{\log\hat r},\qquad
+ \hat p=\frac12-\frac{\log\hat v}{\log\hat r},\qquad
+ \hat\beta=\frac{\hat a\hat\omega}{\pi},\qquad
+ \widehat Q=\frac{2\hat\beta}{\sqrt{2\hat I}} .
+$$
+All four estimates have the same error bound, since the transformations are smooth at the limiting values. The consistency residual $\hat\omega^2+1/4-\hat p(\hat p+1)-\hat I-2\hat\beta^2$ must vanish at least this fast up to constants. For a known upper bound $p\le P$ and launch tolerance $|\delta|\le d$, one possible choice is $h=\max(\eta^{2/3},d^{2/(2P+1)})$ when at least one tolerance is positive. These are local asymptotic guarantees. They give no uniform constants across all allowed frequencies.
+
+The checks include nine synthetic examples of the window rule and signed inversion. They also evaluate the angular matrix identities on rational jets, and enclose the pure-mode ratios by bisection, integer square roots, the alternating series for $\arctan$ and Taylor bounds on the exponential. They use $\pi/4=4\arctan(1/5)-\arctan(1/239)$, verifying the tangent and angle range by rational inequalities. The focusing and zero-count assertions rely on the proof above.
 
 Run `python3 -I -B metric/check_focus.py` for [checks](check_focus.py) and [results](focus_results.txt).

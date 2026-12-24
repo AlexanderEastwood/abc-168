@@ -129,3 +129,31 @@ for cstar, curl in [(Fraction(9,8), Fraction(-2,3)),
     beta = curl/(2*cstar)
     assert I*(1+curl**2) == I+2*beta**2
 print("Angular error balance and gyroscope consistency identities passed")
+
+# Synthetic data with known limits. Check reconstruction and first-gap rule.
+from math import exp, log, pi, sqrt
+
+for p, c, Q in [(1.2,1.1,0.), (1.7,1.2,-0.26), (3.2,1.14,0.37)]:
+    I = 1/(2*c*c)
+    beta = Q/(2*c)
+    omega = sqrt(p*(p+1)+I+2*beta**2-0.25)
+    ratio = exp(-pi/omega)
+    gaps = [(1-ratio)*ratio**n for n in range(150)]
+    for h in (1e-3, 1e-5, 1e-7):
+        eta = h**2
+        # Event times have alternating errors. Work with differences.
+        obs = [x-2*eta*(-1)**n for n,x in enumerate(gaps)]
+        i = next(i for i,x in enumerate(obs) if x <= h)
+        assert gaps[i] > ratio*(h-2*eta) and gaps[i] <= h+2*eta
+        r = obs[i+1]/obs[i]
+        trace = I/ratio**(2*i)
+        Ihat = obs[i]**2*trace/(1-r)**2
+        v = ratio**(0.5-p)
+        angle = pi*beta/omega
+        ohat = -pi/log(r)
+        phat = 0.5-log(v)/log(r)
+        bhat = angle*ohat/pi
+        Qhat = 2*bhat/sqrt(2*Ihat)
+        # Finite examples only. This constant is not a theoretical bound.
+        assert max(abs(phat-p), abs(Ihat-I), abs(ohat-omega), abs(Qhat-Q)) < 300*h
+print("First-gap selection and signed inversion: nine synthetic examples")

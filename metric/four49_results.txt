@@ -1,0 +1,4 @@
+(6, 1) C+ exceeds C- by interval arithmetic
+(1, 8) C+ exceeds C- by interval arithmetic
+Even and odd parts modulo 4663 [632, 3404, 33, 636, 1573] [3866, 4006, 1065, 1928]
+No common polynomial factor modulo 4663

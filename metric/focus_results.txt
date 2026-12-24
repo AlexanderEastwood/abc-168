@@ -5,3 +5,4 @@ q=99 ratio in (70571,70572)/100000, log-count coefficient in (33664,33665)/10000
 q=577 ratio in (86530,86531)/100000, log-count coefficient in (32575,32576)/100000
 q=3363 ratio in (94181,94182)/100000, log-count coefficient in (32136,32137)/100000
 Angular error balance and gyroscope consistency identities passed
+First-gap selection and signed inversion: nine synthetic examples
