@@ -1,0 +1,2 @@
+Time change, angular equations, mode variables and output derivative: 256 jets
+Exact Taylor matrix inversion and residual control: dimensions 1 through 12

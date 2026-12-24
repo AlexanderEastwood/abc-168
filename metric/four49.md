@@ -1,6 +1,6 @@
 # Four fixed readings are optimal at 49 stations for the first two modes
 
-Use the [same two-mode mean experiment](noise49.md). **Four fixed times suffice for the sharp error rate. Every list of three fixed times in a sufficiently short interval fails even with exact data.** The times in the upper bound are $T$ times the fractions $\delta^3,\delta^2,\delta,1$, for sufficiently small fixed $\delta>0$ and then sufficiently small $T$. Conditioning constants may be large. The question of optimal adaptive schedules is separate.
+Use the [same two-mode mean experiment](noise49.md). **Four fixed times suffice for the sharp error rate. Every list of three fixed times in a sufficiently short interval fails even with exact data.** The times in the upper bound are $T$ times the fractions $\delta^3,\delta^2,\delta,1$, for sufficiently small fixed $\delta>0$ and then sufficiently small $T$. Conditioning constants may be large. With [adaptive timing](adapt49.md) three exact readings suffice.
 
 ## 1. The two lists of invariants
 

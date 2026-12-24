@@ -86,6 +86,8 @@ The [leading precision constant](metric/condition.md) resolves tied powers. [Var
 
 [Arbitrary phases on the full chart](metric/global_wave.md) generically allow singular falls even for infinite mixtures. [The pure-mode lifetime](metric/lifetime.md) decreases strictly near both extremes of the amplitude range. The first weak-wave correction has exponent $1/q$.
 
+[The whole tidal record](metric/contact.md) cannot agree beyond every power of the remaining time for distinct bounded falls of equal lifetime, modulo reflection. For a bounded number of modes even a finite cluster of exact measurements at common elapsed times suffices under the stated bounds.
+
 [A mixed-sign counterexample](metric/impostor.md) matches the lifetime and leading focusing and tidal statistics of a pure wave. Matching the marked geometry through order $d$ on the limiting orbit requires at least $d+2$ distinct weights across two different scaled lists, and this suffices for $d\ge2$.
 
 [Two tidal limits](metric/stretch.md) give the mean and second moment of a distribution on the allowed modes when they share a node with all slopes negative. Its variance detects mixtures. A neighboring launch has a growing infinitesimal separation with an explicit exponent in the fixed model.
@@ -102,7 +104,7 @@ The [joint limit for covering degree and duration](metric/joint_budget.md) quant
 
 [One bit of feedback](metric/binary.md) saves a sample with no loss in the optimal error powers at seven stations. Two modes require three adaptive readings and three modes require four. For two modes a continuous rule for the final time can fail even on exact data.
 
-[Four fixed samples at 49 stations](metric/four49.md) suffice for the optimal two-mode error rate. Every triple of fixed times fails even with exact measurements.
+[Four fixed samples at 49 stations](metric/four49.md) suffice for the optimal two-mode error rate. Every triple of fixed times fails even with exact measurements. [Three adaptive times](metric/adapt49.md) suffice for exact recovery and two fail.
 
 [Four fixed readings or three adaptive ones](metric/few.md) are optimal for the first two modes at seven stations with exact data. The four evenly spaced readings retain the error orders of the full history. Adding the third mode raises the fixed count to five.
 

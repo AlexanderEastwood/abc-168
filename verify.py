@@ -122,6 +122,8 @@ CASES = (
     ('metric/check_stability.py', 'stability_results.txt'),
     ('metric/check_focus.py', 'focus_results.txt'),
     ('metric/check_impostor.py', 'impostor_results.txt'),
+    ('metric/check_adapt49.py', 'adapt49_results.txt'),
+    ('metric/check_contact.py', 'contact_results.txt'),
     ('metric/check_lifetime.py', 'lifetime_results.txt'),
     ('metric/check_global_wave.py', 'global_wave_results.txt'),
     ('metric/check_binary.py', 'binary_results.txt'),

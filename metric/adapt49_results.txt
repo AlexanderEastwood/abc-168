@@ -1,0 +1,4 @@
+All 34 generators: partner signs and chart costs agree
+U V coefficients (2686, 0, 6) (332, 0, 34)
+degrees 8 9 coprime at 2 mod 4663 leading 2728 4237
+degrees 6 7 coprime at 2 mod 4663 leading 2728 1063

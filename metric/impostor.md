@@ -2,6 +2,8 @@
 
 **A pure wave and a mixture of four modes can have the same lifetime and the same leading tidal and focusing measurements.** We can prescribe any finite order of agreement of the metric derivatives at launch. With more modes we can also [match the limiting orbit geometry](#4-matching-geometry-to-arbitrary-finite-order-at-both-ends-of-the-experiment) to any finite order. The construction changes the signs of some slopes at a common node. This explains why the sign hypothesis in the [two-moment purity test](stretch.md) matters.
 
+See [which measurements can still distinguish them](contact.md).
+
 Use the [global Pell model](barrier.md#1-the-scope-of-the-result), with $\alpha=1$, the normal clock at the shared zero and all other conventions fixed. The equations of gravity and the full chart are assumed. Write
 $$
  j(s)=\sum_{i} b_i s^{q_i},\qquad
