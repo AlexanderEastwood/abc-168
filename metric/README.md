@@ -16,6 +16,8 @@ Take the [five-dimensional joint space](../joint/README.md) from the ABC experim
 
 ## 1. A Hopf geometry in the five levels
 
+The [dynamical Hopf test](winding.md) uses the same two natural bundle connections at equal scale in the Lorentzian composite theory. It proves that different winding numbers can give indistinguishable gravitational histories over a common time interval.
+
 Select four complex levels, identify them with $\mathbb H^2$ and leave the fifth as a spectator. A quaternion is represented by a complex two-by-two matrix with $\bar q=q^\dagger$ and $\operatorname{tr}q=2\operatorname{Re}q$. Write
 
 $$

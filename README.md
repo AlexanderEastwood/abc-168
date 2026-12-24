@@ -38,6 +38,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
+**A complete gravitational history can miss a winding number.** On the [Hopf four-sphere](metric/winding.md), separated preparations can have different integer degrees and identical spacetime metrics over an arbitrarily long finite interval if the setup is scaled up. Both gauge blocks are active. An electric curvature derivative or an internal acceleration measurement can tell the preparations apart.
+
 **Can spacetime curvature tell us about the geometry inside the detector?** In a [two-pulse experiment](metric/section.md), every initial spacetime curvature component agrees while one tidal slope reads how strongly two generators fail to commute. Under ideal geodesic controls, weak experiments recover the local metric of an analytic wave-map target. Einstein gravity is supplied throughout. The gauge curvature is zero in this test.
 
 **Gravity must be allowed to change the wave.** A [local contradiction in the spacetime equations](metric/feedback.md) rules out a differentiable rule that assigns a metric to every weak free scalar wave while leaving the whole wave unchanged. The rule can know the entire future and can break rotation symmetry. The proof uses a single setting direction after testing the response to arbitrary wave shapes. Coupled evolution remains possible.

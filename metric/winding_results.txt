@@ -1,0 +1,6 @@
+36 setting directions: normal cancellation and observer norm verified
+512 block Gram entries and trace-square densities +3 and -3 verified
+Initial electric derivative recovers the volume form in 24 oriented frames
+Hermitian derivative coefficient 15 verified on all four Hopf directions
+Finite laboratory acceleration coefficient 10 verified for both drive signs
+PASS
