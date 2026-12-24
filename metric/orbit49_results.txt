@@ -1,0 +1,14 @@
+Four net-exponent enumerations passed.
+((1, 6), (2, -1)) determinant mod 4663 = 1875
+((1, 14), (3, 1)) determinant mod 4663 = 4077
+((2, -14), (3, 1)) determinant mod 4663 = 1027
+((2, 7), (3, 3)) determinant mod 4663 = 440
+((2, 15), (4, 1)) determinant mod 4663 = 1675
+(1, 8, 0) singular values between 22 and 23 times 10^ -6
+(2, 2, 1) singular values between 16 and 17 times 10^ 5
+(7, 7, 0) singular values between 18 and 19 times 10^ -3
+(8, 1, 1) singular values between 84 and 85 times 10^ 6
+bases (1,) max cost 66 quadratic 2 modular 18 neutral 1
+bases (1, 2) max cost 63 quadratic 4 modular 16 neutral 1
+bases (2,) max cost 374 quadratic 2 modular 18 neutral 1
+bases (2, 3) max cost 215 quadratic 4 modular 16 neutral 1

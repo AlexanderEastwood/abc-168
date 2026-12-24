@@ -4,6 +4,8 @@ Launch equally spaced copies of the [tidal experiment](tidal.md) around one angu
 
 **The complete nonlinear mean history nevertheless determines every amplitude and phase, up to a common cyclic shift of the seven stations.** This holds even when many modes are present simultaneously. The distinction can be extremely delicate. When only the lowest mode is present, changing its phase can leave the mean unchanged through order 18 of proper time, first appearing at order 19. When the second mode is present too, a cross term can reveal a change at order 18. The [finite multimode error bound](mean_noise.md) quantifies this sensitivity.
 
+For a larger ring see [what survives averaging 49 stations](orbit49.md).
+
 ## 1. The array and its linear blind spots
 
 Take the launch normalization and marked parallel axes of the [two-component tidal experiment](tidal.md#1-what-is-measured). Each observer measures the same two angular components of the electric tidal tensor, removing the trace of the angular block. Identify the pair with

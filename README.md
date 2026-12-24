@@ -52,6 +52,8 @@ In [one fixed model of waves near a torus](metric/pell.md), the allowed powers a
 
 For the seven-station average, **halving the worst-case error scale can cost a factor of 128 in precision**. This seventh-root law applies to the charged modes in a fixed finite list, below saturation and at fixed short duration. The [derivation](metric/mean_noise.md) gives the time dependence as well.
 
+With [49 observers](metric/orbit49.md), the average loses 20 of every 21 modes at linear order. Exact nonlinear data still determine the whole wave if either of its first two modes is present, up to shifting the stations.
+
 ## What if the detector moves too?
 
 **A joint measurement can respect the full symmetry and keep information in correlations.** The distinction is familiar from a double slit. When the paths leave distinguishable records, the interference disappears from the unsorted counts even if the detector is never read. The phase can survive in the combined state. In the ABC model a second issue arises because the symmetry itself can rotate one scale into another. With a completely symmetric detector and readout there is no absolute scale signal.

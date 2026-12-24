@@ -84,6 +84,8 @@ The [leading precision constant](metric/condition.md) resolves tied powers. [Var
 
 The [joint limit for covering degree and duration](metric/joint_budget.md) quantifies the cost of larger tori. The [clock error bounds](metric/timing.md) include unknown drift. In the exact experiment the wave itself can reveal [proper time](metric/selftime.md), [alignment and common gain](metric/unaligned.md). A [two-launch placement theorem](metric/pair.md) explains when a seventh of a turn works.
 
+[A ring of 49](metric/orbit49.md) resolves a phase ambiguity at proper-time order 138 when the first two modes are present and the third is unknown. Either of the first two suffices to recover an arbitrary smooth tail from the exact mean.
+
 [Finite multimode recovery](metric/mean_noise.md) has sharp worst-case error exponents for three, five and seven stations. The proof allows higher-order products of different modes to enter the same coefficient.
 
 ### Reading curvature on a falling clock
