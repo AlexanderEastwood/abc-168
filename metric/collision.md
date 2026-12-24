@@ -1,6 +1,6 @@
 # When the hidden orientations meet
 
-In the [Hopf preparation](winding.md) separate regions can hide different twists from every gravitational observation before their signals meet. **Can gravity read those twists later?** Yes, for an explicit family. A little after first overlap, one measurement of the spatial Ricci tensor at each midpoint determines the relative signs. One more nearby measurement per pair, at the same time, determines all the relative orientations.
+In the [Hopf preparation](winding.md) separate regions can hide different twists from every gravitational observation before their signals meet. **Can gravity read those twists later?** Yes, for an explicit family. A little after first overlap, one measurement of the spatial Ricci tensor at each midpoint determines the relative signs. One more nearby measurement per pair, at the same time, determines all the relative orientations. With a flux component available, [one observer and six numbers](event.md) suffice at a suitably chosen location.
 
 This is a comparison of classical waves. The role of overlap is reminiscent of an interference experiment. There is no quantum measurement rule or loss of global quantum coherence in this calculation. Both gravitational and gauge interactions come from the specified action.
 
@@ -81,7 +81,7 @@ The first moment is zero at $d-R$ and strictly negative for $d-R<s<d$ because th
 
 ## 4. One midpoint reveals relative parity
 
-In the transported orthonormal spatial frame the matrix $A^2\mathrm{Ric}_{ij}/(\kappa\sigma)$ converges to the spatial Gram matrix of $\partial_i U$. At the midpoint the component along $n_0$ is even and has zero spatial derivative. Write $C=O_R^\top O_L$. The limiting reading is therefore
+By the rescaled Einstein equation of section 2, in the transported orthonormal spatial frame the matrix $A^2\mathrm{Ric}_{ij}/(\kappa\sigma)$ converges to the spatial Gram matrix of $\partial_i U$. At the midpoint the component along $n_0$ is even and has zero spatial derivative. Write $C=O_R^\top O_L$. The limiting reading is therefore
 
 $$
 M^\top(2I-C-C^\top)M .

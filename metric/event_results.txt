@@ -1,0 +1,5 @@
+Exact calibration: rank 6, singular-value and kernel tests on 124 directions
+Exact reflection pair differs only in normal flux. Three indefinite restrictions verified.
+r=1.55 c=1.0880784 l=0.0018225
+r=1.65 c=1.0375752 l=0.0003427
+PASS
