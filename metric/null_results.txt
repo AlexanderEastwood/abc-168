@@ -1,0 +1,2 @@
+PASS 64 direct Ricci checks including arbitrary angular shifts
+PASS 100 conformal Hessian and pole identities

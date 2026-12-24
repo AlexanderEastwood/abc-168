@@ -48,6 +48,8 @@ The formula for $F$ then gives $\mu$. In particular these parameters are genuine
 
 ## 3. One compact manifold for every positive twist parameter
 
+See the [null foliation theorem](null.md) for a condition that excludes twist at zero cosmological constant.
+
 For $n>0$ put $z=(u-\int dv/F)/n$ and $ds=dv/\sqrt F$. Then
 $$
 g=-ds^2+n^2 F(dz+2x\,dy)^2+pQ .

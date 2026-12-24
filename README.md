@@ -40,6 +40,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 **The model still assumes Einstein's equations.** Even complete knowledge of the setting and both gauge connections [leaves a continuous gravitational parameter free](metric/mass.md). It changes how far light travels. We [derive an extra symmetry](metric/rigid_base.md) in a class of orthogonal metrics and isolate an exception with two arbitrary tidal polarizations.
 
+**Which symmetries actually follow?** If two different Clifford angles solve the equations on the same spacetime and one family of light fronts follows constant settings, [the warped form is forced](metric/null.md) at zero or positive cosmological constant. The compact twisting solutions show why the light-front condition matters.
+
 **Even matching the initial spatial metric and overall expansion leaves two geometries.** Two [compact twisting solutions](metric/nut.md) with identical detector histories differ in how fast each direction expands. In the separate [pulse experiment](metric/drift.md) one freely falling observer can recover the angle relative to the shear, both effective couplings and the background constants, even with unknown initial velocity and cosmological constant.
 
 **A signal that returns around the torus can supply the missing direction.** A [sharp limit on travel](metric/compass.md) shows when one observer can recover the orientation of the rectangular periods before the shear arrives.

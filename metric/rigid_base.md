@@ -4,6 +4,8 @@ The [expanding torus](torus.md) uses two spatial translations. **Within a larger
 
 This is a restriction on solutions of given Einstein and Hopf equations. It leaves open more general metrics with cross terms or angle-dependent transverse scale.
 
+An [alternative theorem](null.md) allows angular variation of the scale and cross terms in exchange for a hypothesis on one family of light fronts.
+
 ## 1. Assumptions and the missing symmetry
 
 Take the [Clifford setting](torus.md#2-an-exact-expanding-solution) with $Q=dx^2+dy^2$, and write $x^1=x,x^2=y$. The other two coordinates $z^A$ form a Lorentzian base. Consider
