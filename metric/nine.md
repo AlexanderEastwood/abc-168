@@ -7,7 +7,7 @@ $$
 R,\qquad \operatorname{Ric}_{ab}\operatorname{Ric}^{ab},\qquad
 \operatorname{Ric}(T,T).
 $$
-Only the first three times need all three numbers. After that the scalar curvature and elapsed proper times suffice. No gyroscope, spatial directions, derivatives of curvature, initial velocity estimate or knowledge of the torus periods is needed. Access to Ricci is an ideal local gravity measurement, beyond simply reading a wristwatch. As in [geometric matter reconstruction](https://arxiv.org/abs/1503.06311), a matter model is specified.
+In fact the Ricci square is needed only at the first three times and $\operatorname{Ric}(T,T)$ only once. That gives 13 scalar values and eight elapsed times. No gyroscope, spatial directions, derivatives of curvature, initial velocity estimate or knowledge of the torus periods is needed. Access to Ricci is an ideal local gravity measurement, beyond simply reading a wristwatch. As in [geometric matter reconstruction](https://arxiv.org/abs/1503.06311), a matter model is specified.
 
 ## 1. The observable parameters
 
@@ -45,7 +45,7 @@ $$
 Then $tF/C=P_b(t)+m\sqrt{t-b}$. In particular, with $t>b$,
 $$
 G(t)=\frac{t^2\dot t^2}{4(t+L)}
-=(t-b)P_b(t)+m(t-b)^{3/2}+J\frac{t(t-b)}{t+L}.
+=(t-b)P_b(t)+m(t-b)^{3/2}+J\frac{t^2(t-b)}{t+L}.
 $$
 All candidates must have $F>0$ throughout the observation interval. Proper time between consecutive samples equals
 $$
@@ -59,7 +59,7 @@ The difference of two candidate curves has the form
 $$
 q_2(t)+d/(t+L)+m_1(t-b_1)^{3/2}-m_2(t-b_2)^{3/2}
 $$
-with $q_2$ a polynomial of degree at most two. The common cubic cancels. If $b_1=b_2$, dividing the difference by $(t-b_1)^{3/2}$ leaves a constant plus a multiple of $t/((t+L)\sqrt{t-b_1})$. This last function can have at most two critical points, by taking a logarithmic derivative and clearing denominators. It is nonconstant. Thus eight coincidences already force equal $J,m$.
+with $q_2$ a polynomial of degree at most two. The common cubic cancels. If $b_1=b_2$, dividing the difference by $(t-b_1)^{3/2}$ leaves a constant plus a multiple of $t^2/((t+L)\sqrt{t-b_1})$. Its logarithmic derivative vanishes only when $t^2+(3L-2b_1)t-4Lb_1=0$, giving at most two critical points. It is nonconstant. Thus eight coincidences already force equal $J,m$.
 
 Suppose $b_1\ne b_2$. After three derivatives and division by $(t-b_2)^{-3/2}$ we have a linear combination of
 $$

@@ -4,6 +4,8 @@ For the same pair of indistinguishable [Clifford settings](torus.md), how far ca
 
 The assumption on light rays is substantive. The [twisting compact solution](nut.md) violates it at every point in its expanding region, even though all angular settings give matching gauge transports. The theorem concerns geometry **within** the Einstein–Hopf equations.
 
+[Removing hypersurface orthogonality](geodesic.md) allows the twisting alternative. There is a [curvature test](criterion.md) for the resulting classification on open sets.
+
 ## 1. Precise statement
 
 Use positive $\kappa,\sigma,\gamma$ and allow the term $\Lambda g$ in the [trace-reversed Einstein equation](silent.md#1-field-equations). The setting is $\Phi_\theta$ of [the torus example](torus.md#2-an-exact-expanding-solution) for independent coordinates $x,y$ and $Q=dx^2+dy^2$. Assume $g^{-1}$ on $dx,dy$ is $R^{-2}I$, $R>0$. This is exactly the scalar strain condition forced by two constant Clifford angles distinct modulo $\pi/2$ solving the setting equations together. Indeed in the rotated angular coordinates the two diagonal strains must coincide from the normal component of the setting equation. The quartic part is proportional to the identity by the [two-dimensional cofactor identity](torus.md#what-the-dynamical-equations-add). Two angles distinct modulo $\pi/2$ therefore force both trace-free components to vanish. The common strain is positive since the ambient index is one. It allows every rotation provided the tangential equations hold.

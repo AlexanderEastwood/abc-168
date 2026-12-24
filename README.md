@@ -40,6 +40,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 **The model still assumes Einstein's equations.** Even complete knowledge of the setting and both gauge connections [leaves a continuous gravitational parameter free](metric/mass.md). It changes how far light travels. We [derive an extra symmetry](metric/rigid_base.md) in a class of orthogonal metrics and isolate an exception with two arbitrary tidal polarizations.
 
+**Can the shape be derived?** For [one compact class of preparations](metric/closed.md), an ambiguity between different associated settings forces the image to be a Clifford torus. The field equations still leave the winding number open. In the Clifford model [one family of light rays](metric/geodesic.md) permits a twisting alternative. A [test on curvature](metric/criterion.md) detects the condition on open sets.
+
 **Which symmetries actually follow?** If two different Clifford angles solve the equations on the same spacetime and one family of light fronts follows constant settings, [the warped form is forced](metric/null.md) at zero or positive cosmological constant. The compact twisting solutions show why the light-front condition matters.
 
 **Moving sideways makes two arriving waves distinguishable.** With a fixed calibration, one observer can recover [the incoming shear profile](metric/pulse.md). A sideways component of velocity allows [two waves arriving together](metric/both.md) to be separated on a short interval, with both polarizations. At rest, exchanging the sides can give identical measurements.

@@ -1,0 +1,2 @@
+PASS 72 nonflat angular Ricci tests and 72 trace perturbations
+PASS 65 Veronese speed and normal radius tests

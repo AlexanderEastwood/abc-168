@@ -31,6 +31,8 @@ $$
 $$
 For instance use $g^{-1}=-2\partial_u\partial_v-F\partial_v^2+p^{-1}[\partial_x^2+(\partial_y-2nx\partial_u)^2]$ as a symmetric tensor and $\Gamma^\lambda_{\lambda i}=\partial_i\log p$. The required coefficients of $b,Q$ are $\Lambda-\kappa\gamma/(2p^2)$ and $S=\Lambda p+\kappa\sigma+\kappa\gamma/(2p)$ because $g^{-1}Q$ has two eigenvalues $1/p$ and two zeros. The angular equation is $v(pF)'-(pF)=pS$, with exactly the solution above. Differentiating the angular coefficient gives $2v$ times the first coefficient, so the remaining equation holds too.
 
+One can also [derive this twisting family](geodesic.md) from the equations on a patch with an aligned twisting null geodesic congruence.
+
 ## 2. Local discrimination by gravity
 
 For fixed model constants a local observer can recover $n,\mu$ from the metric, Ricci tensor and its first covariant derivative. Scalar curvature $\mathcal R=4\Lambda+2\kappa\sigma/p$ determines $p$. The larger mixed Ricci eigenvalue singles out the spacelike plane $\mathcal H$ spanned by

@@ -62,6 +62,8 @@ $$
 
 is flat. Replacing $e$ by $R_\alpha e$ preserves the off-diagonal flatness equations by the tangential and normal calculation above. The other equations are unchanged because $e\wedge e^\top$ is unchanged. Integrating the resulting flat system gives the new map and frame. The common $\Omega$ lifts locally to the same two spin connections. Its pullback metric is unchanged, the tangential setting equation is simply rotated, and the normal equation vanishes by the displayed test. Thus the common spacetime metric still solves Einstein's equations. Global descent is an additional issue.
 
+A [compact-surface argument](closed.md) identifies a class of preparations in which an inequivalent associated pair forces the Clifford image used below.
+
 ## 2. An exact expanding solution
 
 See the [warped classification](mass.md) for the free gravitational parameter and the [translation theorem](rigid_base.md) for a wider class.

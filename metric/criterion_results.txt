@@ -1,0 +1,2 @@
+PASS 32 projected curvature identities including nonzero shifts in derivatives
+PASS 161 pairs of trace-free vertical operators with a shared null kernel

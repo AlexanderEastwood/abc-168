@@ -22,6 +22,9 @@ for C0,n,x,m,L,J,K,lam in product((Q(2,3),Q(4)),(Q(0),Q(3,5)),
     F = (lam*(v**4/3+2*N*N*v*v-N**4)+C*(v*v-N*N)-C*C*K/2+mass*v)/p
     vdot2 = F*(1+L/t)+C*J
     G = t*t*v*v*vdot2/(C*C*(t+L))
+    P = lam*(t*t+4*b*t-8*b*b)/3+t-2*b-K/2
+    assert G == (t-b)*P+m*x**3+J*t*t*(t-b)/(t+L)
+    assert (2/t-1/(t+L)-1/(2*(t-b)))*2*t*(t+L)*(t-b) == t*t+(3*L-2*b)*t-4*L*b
     assert G == poly(t,b,L,J,K,lam)+m*x**3
     low, high = lam-K/(2*t*t), lam+1/t+K/(2*t*t)
     scalar, square = 2*(low+high), 2*(low*low+high*high)

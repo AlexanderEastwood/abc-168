@@ -1,0 +1,2 @@
+PASS 28 Ricci tests in coordinate jets including nonconstant twist
+PASS 50 transverse determinants, twist recovery and null shifts
