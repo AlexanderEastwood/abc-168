@@ -169,6 +169,12 @@ Suppose there are at most two unknown modes. [Three fixed strengths always suffi
 
 A [single prescribed sequence](metric/family.md) of model universes works for every law in this rotation test. [Any finite subgroup](metric/finitehopf.md) alone still permits hidden quadratic corrections. A different test asks for [exactly the same local solutions](metric/exactlaw.md), even far from the original ones. That excludes modifications of arbitrarily high order in two analytic classes. It assumes complete knowledge of which histories are possible.
 
+### Can a clock catch its own flash of light?
+
+In the specified wave, [one ray returns](metric/fold.md) just before a cloud of freely falling particles first focuses. A combination of the frequency change, angle and clock readings tends to $3/4$. [Three consecutive returns](metric/flash.md#4-three-consecutive-returns) give another test approaching $5/4$ without the cloud.
+
+A [different spacetime](metric/echovacuum.md) can reproduce the single-return limits even when the observer lives forever and the light travels entirely through vacuum. The [distinction](metric/echocontrol.md#5-what-the-clock-can-still-establish) is whether shorter and shorter focusing intervals pile up in a finite lifetime.
+
 ### What could a falling clock learn?
 
 In the [clock experiment](metric/crossings.md) the observer measures three numbers describing spacetime curvature. The graph follows two different models at the same curvature levels. Each white circle marks a time when all three numbers match. The orange point marks a place where one extra reading would expose the difference.

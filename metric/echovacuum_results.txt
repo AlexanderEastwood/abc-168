@@ -1,0 +1,1 @@
+Endpoint slopes, transverse Laplacian and defocusing: 256 rational trials

@@ -1,0 +1,4 @@
+Moving clock, null lift and quadratic coefficients: 256 jets
+Cubic peak, weighted derivative, nonzero oscillatory response: 100 fixtures
+Radial and transverse tidal trace: 100 moving fixtures
+Four-mode perturbation moments match the generating function through degree 20

@@ -6,6 +6,8 @@ How much of a fall can one keep inside a globally hyperbolic open region of the 
 
 This is a statement about open subsets of the specified continuation with their inherited metric. It does not impose global hyperbolicity on nature. It does not address changing the metric outside a laboratory. The comparison allows all causal paths within the region, without a resource or acceleration bound.
 
+The [next two corrections](cutoff.md) locate the boundary more precisely. A [returning light ray](fold.md) connects the clock events at the exact cutoff for sufficiently late starts.
+
 ## 1. The threshold
 
 Use the same [unit normal fall](barrier.md#1-the-scope-of-the-result) on a shared zero of a nonzero wave with all occupied slopes negative. Finite sums and positive entire series are allowed. Both the unwrapped cover and the angularly periodic quotient give the result. Put $`\xi=\log u`$, $`x=\log s`$, $h=uv$, and along the clock write

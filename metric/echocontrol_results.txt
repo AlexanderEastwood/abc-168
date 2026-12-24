@@ -1,0 +1,1 @@
+Pulse coefficients, both time ratios and boost pullback: 256 rational trials

@@ -1,0 +1,3 @@
+Null endpoint energy, angle and frequency gain: 256 rational tests
+Both limiting time ratios reduce to 3/4: 256 rational tests
+Three-return cancellation and ratio 5/4: 256 rational tests

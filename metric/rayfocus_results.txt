@@ -1,0 +1,11 @@
+Peak elimination, Hessian reduction and affine ratio 3/2: 256 rational tests
+Initial rate     Frequency gain     Angle ratio     Affine ratio
+1e-02         6.45261         0.73665         1.52537
+1e-04         6.81660         0.74936         1.50126
+1e-06         6.83415         0.74997         1.50006
+1e-08         6.83496         0.75000         1.50000
+Initial rate     Three-return ratio
+1e-03                1.247350
+1e-05                1.249951
+1e-07                1.250023
+1e-08                1.250013
