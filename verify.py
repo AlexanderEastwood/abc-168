@@ -115,6 +115,7 @@ CASES = (
     ('metric/check_mean_noise.py', 'mean_noise_results.txt'),
     ('metric/check_few.py', 'few_results.txt'),
     ('metric/check_orbit49.py', 'orbit49_results.txt'),
+    ('metric/check_noise49.py', 'noise49_results.txt'),
     ('metric/check_escape.py', 'escape_results.txt'),
     ('metric/check_stretch.py', 'stretch_results.txt'),
     ('metric/check_stability.py', 'stability_results.txt'),

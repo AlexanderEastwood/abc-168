@@ -2,9 +2,17 @@
 
 Use the same [freely falling ring](ring.md) with **49 stations**, keeping only the equal-weight mean of the two marked tidal components at each proper time. The linearized mean misses 20 out of every 21 modes. Can nonlinear motion restore the missing phases?
 
-**Theorem.** Within the [smooth Pell wave family](pell.md), if either of the first two modes is present, the exact mean history on any sufficiently short interval from launch determines the entire profile up to one common cyclic relabeling. Infinitely many higher modes are allowed. The condition on the first two modes is itself observable. The same conclusion holds whenever the first occupied mode missed by the linearized mean has charge of order seven, and also when no occupied mode is missed. In particular **any one of the first three modes may serve as the first occupied mode**.
+**Theorem.** The exact mean history on any sufficiently short interval from launch determines every coefficient of a [smooth Pell wave](pell.md#2-one-fixed-model-with-unbounded-orders) up to one common cyclic relabeling. We take the nonuniform modes only, so the curl vanishes on the central torus. Infinitely many such modes may be present, with arbitrary gaps.
 
-The hardest early ambiguity occurs when the first two modes are present and the third is unknown. Two different products give their first phase signal at exactly the same time order, 137. There is a continuous family giving identical data through that order. **One more Taylor coefficient separates them.** The proof uses both real channels and a finite arithmetic check that applies to the whole infinite tail.
+There is a [sharp finite version](#7-the-exact-worst-case-taylor-order). To determine the first $N$ coefficients even in the presence of an unknown tail, let $k$ be the largest index at most $N$ not divisible by three. The necessary and sufficient worst-case Taylor order at launch is $49q_k-2$.
+
+| Number of modes requested | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---:|---:|---:|---:|---:|---:|
+| Order needed | 145 | 831 | 831 | 28271 | 164785 | 164785 |
+
+Order refers to the highest derivative of the mean at launch. The sampling problem is separate. With all 49 stations contributing, even the first nonzero mode can be invisible to linear approximation. A phase may take much longer to appear than its magnitude.
+
+An early ambiguity occurs when the first two modes are present and the third is unknown. Two different products give their first phase signal at exactly the same time order, 137. There is a continuous family giving identical data through that order. **One more Taylor coefficient separates them.** The proof uses both real channels and a finite arithmetic check that applies to the whole infinite tail.
 
 ## 1. What survives averaging
 
@@ -28,7 +36,7 @@ For any nonconstant monomial $M$ with nonzero net vector, write $L_M(M)$ for its
 * A pair of signed harmonics at distinct weights gives an invertible $L_M$ whenever the charges cancel.
 * For a mode whose charge has order $d$, its pure $d$th power gives an invertible $L_M$ on an odd ring. For $d=1$ this is the linear response.
 
-The other maps needed below are certified in section 4.
+The modular and interval methods in section 4 certify the other maps below.
 
 ## 2. The first modes and a collision
 
@@ -85,7 +93,7 @@ Thus the only sets of candidate indices are $\{1\},\{1,2\},\{2\},\{2,3\}$ accord
 | 2 | 374 | 2 | 18 |
 | 2, 3 | 215 | 4 | 16 |
 
-Since $D<Q$ and $q_{i+1}>2Q$, the first possible terms involving an unknown are exactly $z_i$ times the minimizing product and its conjugate partner at $Q+D$. Two unknown factors, any extra pairs and all speed corrections are excluded. The multiplier of $z_i$ is known and nonzero. Invertibility follows from the distinct-weight quadratic calculation or the modular certificate below. This proves the induction even if the coefficient being tested is zero.
+Since $D<Q$ and $q_{i+1}>2Q$, the first possible terms involving an unknown are exactly $z_i$ times the minimizing product and its conjugate partner at $Q+D$. Two unknown factors, any extra pairs and all speed corrections are excluded. The multiplier of $z_i$ is known and nonzero. Invertibility follows from the distinct-weight quadratic calculation or the modular certificate below. If section 2 has already determined the fourth mode, begin at the fifth. This proves the induction even if the coefficient being tested is zero.
 
 ## 4. Exact coefficient certificates
 
@@ -125,6 +133,13 @@ $$
 The singular values are $\big||C_+|-|C_-|\big|$ and $|C_+|+|C_-|$. For the four colliding products, enclose $\sqrt2$ between consecutive multiples of $2^{-280}$ using integer square root, then round every product and division outwards on the same grid. The check verifies the strict bounds of section 2 by integer comparisons.
 
 For other mixed products only nonvanishing of $C_+^2-C_-^2$ is needed. Reduce modulo the prime 4663 with $\sqrt2\mapsto676$. Every divisor in the requested recurrences is checked to be a unit by modular inversion. A nonzero image certifies a nonzero exact value. This same finite test works for arbitrarily high $i$ because $(q_i,m_i)$ also returns after 21 steps modulo 4663. For the powers of $U$ it suffices to reduce the exponent modulo 4663, since $U$ has constant term one and $U^{4663}=1$ through every tested total degree in that field. The check treats the higher input as independent even when its reduced label coincides with a lower one. Quadratic cases use the real proof for distinct **actual** weights, since the modular reduction can make those weights coincide.
+
+To speed up the modular calculations the script replaces each high power of $U$ by a differentiated product. With $D_j=E_jU^{q_j-2}$ and $v_0=w/U-1$, the same equations give
+$$
+ \partial D_j=D_j(q_j a-k_j b+(q_j-2)v_0),\qquad
+ U v_0=w-U .
+$$
+Use $U D_j$ and $(q_j-1)D_j$ for the two field factors before multiplication by $t_j\tau^{q_j}$. Because $U$ has constant term one and $v_0$ has constant term zero, this is triangular with the same divisors. In particular the modular test depends only on the reduced pairs $(q_j,m_j)$ at each independent input. The optional flag `--cross-check` compares every successful modular series, coefficient by coefficient, with the slower direct-power recurrence.
 
 ## 5. When the first hidden charge has order seven
 
@@ -177,6 +192,89 @@ Every later nonunit uses its unique cheapest power of $b$. For a later unit, mul
 
 The check enumerates all six residues of $j$, all nonzero charge classes of the new input, all seventh-power products for units, and all mixed unit pairs up to interchange and conjugation. Quadratics again use the analytic argument. The prime 4663 suffices for 576 higher products. Where a divisor is not invertible, check every lift of the indices modulo 63 instead. This gives 756 further tests at the prime $471978251263$, with $\sqrt2$ mapped to $471823795403$ and Pell period 63. For the tied products use this latter prime directly at all three lifts of each tied class. To compute speed order one, add $\mu\tau^2/2$ to the right side for $(\partial-1)h$ in section 4 and assign the new variable weight two. The script verifies both determinants at every lift.
 
-This leaves profiles whose first hidden mode is a unit at index four or later outside the general recovery results here.
+## 6. When the first hidden charge is a unit at any later index
+
+Let $i\ge4$ be the first occupied hidden index and suppose $3\nmid i$. As in section 5 all earlier modes are known and neutral. Put
+$$
+ (u,v,w)=(z_i,z_{i+1},z_{i+2}),\quad
+ (q,Q,R)=(q_i,q_{i+1},q_{i+2}),\quad R=6Q-q.
+$$
+Multiply the charges by $h_i^{-1}$ modulo 49, which just permutes the shifts. The three charges become $1,r,6r-1$. Now
+$$
+ q\ge577,\qquad 5.828 < Q/q = 3+2\sqrt{2}\sqrt{1-q^{-2}} < 5.829.
+$$
+These bounds follow by squaring. The next weight exceeds $190q$. No term involving a fourth new mode can affect the comparisons below.
+
+### Determining two magnitudes
+
+We already know $|u|$ by weight $2q$. Describe the three-mode products by signed counts $(a,b,c)$, with notation $u^{[a]}v^{[b]}w^{[c]}$ as in section 5. Their survival condition and minimum cost are
+$$
+ a+rb+(6r-1)c=0\pmod{49},\qquad
+ W=(|a|-|c|)q+(|b|+6|c|)Q.
+$$
+Up to conjugation we may assume the first nonzero entry of $(c,b,a)$ is positive. Through weight $49q$ and even two units farther we need only $|a|\le49$, $|b|\le8$, $0\le c\le1$.
+
+If $r=0$, read $v$ at $Q$ by linear response. Otherwise $|v|^2$ follows at $2Q$. Indeed in the indicated box the only nontrivial product that can occur up to $2Q$ for $r\ne0$ is $uv$ at $q+Q$ in class $i\equiv10$ modulo 21. Its map is invertible and it contributes no unknown correction at $2Q$, since an extra pair involving $v$ would exceed that weight.
+
+### If $v=0$
+
+Let $a$ be the representative of $1-6r$ in $[-24,24]$. The only possible nontrivial products through $49q$ are $u^{49}$ and possibly $u^{[a]}w$. Indeed with $c=1$ there is room for fewer than 16 copies of $u$, and $c\ge2$ is too costly. Their weights are distinct. If the second product intervenes it is recoverable by the same cheapest-product test as for the later modes below. Then $u^{49}$ fixes $u$ up to shift.
+
+### If $v\ne0$
+
+Use the following table of minimum-weight comparisons. The first two pairs denote net exponents on $(u,v)$ with $c=0$. The last column gives any additional product involving $w$ required on or before the second comparison. A tie means two still unknown products enter together. All rows index $i\bmod21$.
+
+| Class | $r$ | First pair | Second pair | Additional triple |
+|---:|---:|---:|---:|---|
+| 1 | 6 | $(-6,1)$ | $(1,8)$ | $(2,2,1)$ tied |
+| 2 | 14 | $(-14,1)$ | $(7,3)$ | |
+| 4 | 20 | $(9,2)$ | $(-20,1)$ | |
+| 5 | 28 | $(-7,2)$ | $(21,1)$ | |
+| 7 | 34 | $(15,1)$ | $(-4,3)$ | |
+| 8 | 42 | $(7,1)$ | $(0,7)$ | $(-6,0,1)$ earlier |
+| 10 | 48 | $(1,1)$ | $(49,0)$ | $(7,0,1)$ earlier |
+| 11 | 7 | $(-7,1)$ | $(0,7)$ | $(1,1,1)$ tied |
+| 13 | 13 | $(-13,1)$ | $(-3,4)$ | |
+| 14 | 21 | $(7,2)$ | $(-21,1)$ | |
+| 16 | 27 | $(-5,2)$ | $(22,1)$ | |
+| 17 | 35 | $(14,1)$ | $(-7,3)$ | |
+| 19 | 41 | $(8,1)$ | $(-1,6)$ | $(0,0,1)$ earlier |
+| 20 | 0 | $(0,1)$ | $(49,0)$ | $(1,0,1)$ earlier |
+
+Here are the precise verification rules for the table.
+
+1. Sort the surviving triples in the box by minimum weight. The costs divided by $q$ are affine in $Q/q$. The script checks ordering at both endpoints of the displayed interval. Distinct costs used by the comparison are separated by more than two units of actual weight, using $q\ge577$.
+2. Skip any $c=0$ product whose pair is an integer multiple of the first pair already read. For $c=1$, subtract an earlier known triple with $c=1$ if available and apply the same test to the difference. These products are known because we can multiply or divide the **phase** factors of $u,v$ with their fixed nonzero magnitudes. No division by $w$ occurs. For example, in class 8 the triple $(1,1,1)$ ties $(0,7,0)$ in weight but is already determined by $(7,1,0)$ and $(-6,0,1)$.
+3. At each remaining weight read the new product, or the two products at a tie. Stop at the second independent pair. This gives exactly the listed comparisons, including the already measured linear or quadratic first pair in classes 20 and 10. All corrections from earlier weights are known once the two magnitudes have been read. In particular $w\bar w$ costs more than $49q$ and earlier neutral factors are known.
+
+For a single product use section 1 or the modular check below. At a tie the two products are $uv^8,u^2v^2w$ in class 1 or $v^7,uvw$ in class 11. Their degrees differ by four. Both ties occur below $48q$, with no distinct net cost within two. Any earlier neutral weight exceeds two. Thus the next comparison at $W+2$ uses precisely the speed correction of each unknown product, after subtracting known terms. The two speed determinants of section 5 are nonzero for all three lifts of each tied class modulo 63. The argument is valid even if $w=0$.
+
+In each row, the matrix formed by the two listed pairs has determinant of absolute value 49. Thus the two pairs span the lattice of all $(a,b)$ with $a+rb=0$ modulo 49, since this lattice has index 49. In particular we know the phases of the products for $(49,0)$ and $(-r,1)$. The first fixes $u$ up to shift and the second then fixes $v$.
+
+### Later modes and verification
+
+For an unknown index $j\ge i+2$, including $w$ if still needed, a neutral coefficient is read linearly. Otherwise a balancing product using just $u$ costs at most $24q<R$. The minimum therefore uses only $u$ and possibly $v$. Enumerate $|a|\le24$, $|b|\le4$ with $b=0$ if $v$ is absent. The endpoint test gives a unique minimum for both occupancy choices, all 14 unit classes and all 20 nonneutral residue classes of $j$. The same induction as section 3 works. In particular the first measurement weight for the unknown is strictly less than $2q_j$.
+
+For these and the single table comparisons, the script uses linear, quadratic or pure-power recovery in 87 cases. It certifies 430 determinants modulo 4663 and another 981 after taking all lifts modulo 63 at the second prime of section 5 when necessary. Repeated comparisons are included. It also checks the two ties separately. The algebra needed to identify these maps uses only the displayed equations and finite integer computations.
+
+## 7. The exact worst-case Taylor order
+
+Let $N\ge1$ and let $k$ be the last index at most $N$ not divisible by three. Put $d_j=49/\gcd(49,h_j)$. Then
+$$
+ W_N=\max_{1\le j\le N} d_j q_j=49 q_k.
+$$
+Indeed the unit charges are precisely at indices not divisible by three. Each intervening charge has order at most seven, and consecutive weight ratios are less than six. In particular $W_N>8q_N$.
+
+All the comparisons needed for the first $N$ coefficients fit within weight $W_N$, **without setting higher coefficients to zero**.
+
+* Neutral and magnitude comparisons through index $N$ fit by the bound $2q_N$. If no hidden index through $N$ is occupied, compare just those neutral coefficients.
+* If the first hidden mode is a unit at index $i\le N$, its initial comparisons through $49q_i$ fit. For $i=1,2$ these are exactly the cutoffs 147 and 833 of section 2, and section 6 covers every other unit. An initial comparison may already determine the next one or two modes even if they are outside the requested list. Each further comparison required through $N$ costs less than $2q_N$.
+* If the first hidden mode has order seven, its seventh power costs at most $7q_N$. Each later nonunit before the first unit costs less than twice its own weight. If a first occupied unit of weight $Q$ occurs within the requested list, section 5 uses at most $7Q+3B+2<8Q$, since $Q>5B$ and $B\ge99$. This includes the next mode's possible interference and the speed correction. Later required comparisons again cost less than twice the corresponding weight.
+
+Thus the first $N$ coefficients are determined up to a common shift by the Taylor coefficients of the mean through order $W_N-2$. Conversely take only mode $k$ with a fixed nonzero magnitude and vary its phase. The first possible phase-dependent term has weight $49q_k$. Any lower cutoff misses inequivalent phases. This proves sharpness, even for profiles known to end at $N$.
+
+For full histories the same single shift works throughout. Alternatively, the sets of shifts aligning successive finite prefixes are nested nonempty subsets of a finite group, so their intersection is nonempty. The [Fourier classification](pell.md#1-the-mass-term-in-the-mode-equation) then identifies the whole profile.
+
+The [two-mode noise law](noise49.md) quantifies the loss of accuracy when the first two modes alone are allowed.
 
 The result is an exact inverse for a prescribed measurement protocol and metric family. It gives no uniform stability claim for the multimode 49-station experiment. Even a single second mode can hide phase until proper-time order 831. The geometry and free-fall dynamics are inputs, and recoverability supplies no selection rule for the number of stations or states.

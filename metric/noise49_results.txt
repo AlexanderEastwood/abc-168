@@ -1,0 +1,16 @@
+(-6, 1) weight 35 nonzero determinant mod 4663 2788
+(1, 8) weight 139 nonzero determinant mod 4663 1242
+(7, 7) weight 140 nonzero determinant mod 4663 1770
+(13, 6) weight 141 nonzero determinant mod 4663 2415
+(19, 5) weight 142 nonzero determinant mod 4663 1473
+(25, 4) weight 143 nonzero determinant mod 4663 2932
+(31, 3) weight 144 nonzero determinant mod 4663 2692
+(37, 2) weight 145 nonzero determinant mod 4663 2416
+(43, 1) weight 146 nonzero determinant mod 4663 1008
+(-5, 9) weight 168 nonzero determinant mod 4663 3284
+(-4, 17) weight 301 nonzero determinant mod 4663 1250
+(-3, 25) weight 434 nonzero determinant mod 4663 4399
+(-2, 33) weight 567 nonzero determinant mod 4663 4071
+(-1, 41) weight 700 nonzero determinant mod 4663 2468
+Distinct weights: [6, 34, 35, 139, 140, 141, 142, 143, 144, 145, 146, 147, 168, 301, 434, 567, 700, 833]
+Noise exponent 1/49, precision factor 562949953421312

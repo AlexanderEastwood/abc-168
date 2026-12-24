@@ -52,9 +52,11 @@ In [one fixed model of waves near a torus](metric/pell.md), the allowed powers a
 
 For the seven-station average, **halving the worst-case error scale can cost a factor of 128 in precision**. This seventh-root law applies to the charged modes in a fixed finite list, below saturation and at fixed short duration. The [derivation](metric/mean_noise.md) gives the time dependence as well.
 
-With [49 observers](metric/orbit49.md), the average loses 20 of every 21 modes at linear order. Exact nonlinear data still determine the whole wave if any of its first three modes is present, up to shifting the stations.
+With [49 observers](metric/orbit49.md), the average loses 20 of every 21 modes at linear order. Exact nonlinear data still determine the whole wave up to shifting the stations, even with infinitely many modes and arbitrary gaps.
 
 For the first two wave modes at seven stations, [four evenly spaced snapshots suffice](metric/few.md). Every fixed list of three fails. With perfect data, **three suffice if the third time is chosen after seeing the first two readings**.
+
+With just the first two modes allowed, the [optimal error scales](metric/noise49.md) for 49 stations depend on the 49th root of the error in the mean. Even a perfect inverse can be a poor instrument.
 
 ## What if the detector moves too?
 

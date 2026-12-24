@@ -25,3 +25,25 @@ anchor class 12 exponents 1 2
   class 54 mod 63, speed determinants 402954102359 238079959758
 anchor class 15 exponents -2 -1
 anchor class 18 exponents 3 -3
+unit 1 r 6 basis (-6, 1) (1, 8) single [(-6, 1, 0)] tie ((1, 8, 0), (2, 2, 1))
+  class 1 mod 63, speed determinants 128948937963 219231186889
+  class 22 mod 63, speed determinants 296563471770 384898371823
+  class 43 mod 63, speed determinants 187680229706 69121066637
+unit 2 r 14 basis (-14, 1) (7, 3) single [(-14, 1, 0), (7, 3, 0)] tie None
+unit 4 r 20 basis (9, 2) (-20, 1) single [(9, 2, 0), (-20, 1, 0)] tie None
+unit 5 r 28 basis (-7, 2) (21, 1) single [(-7, 2, 0), (21, 1, 0)] tie None
+unit 7 r 34 basis (15, 1) (-4, 3) single [(15, 1, 0), (-4, 3, 0)] tie None
+unit 8 r 42 basis (7, 1) (0, 7) single [(7, 1, 0), (-6, 0, 1), (0, 7, 0)] tie None
+unit 10 r 48 basis (1, 1) (49, 0) single [(1, 1, 0), (7, 0, 1), (49, 0, 0)] tie None
+unit 11 r 7 basis (-7, 1) (0, 7) single [(-7, 1, 0)] tie ((0, 7, 0), (1, 1, 1))
+  class 11 mod 63, speed determinants 378495120528 117265469584
+  class 32 mod 63, speed determinants 19880589773 444741263651
+  class 53 mod 63, speed determinants 348443820337 191948010253
+unit 13 r 13 basis (-13, 1) (-3, 4) single [(-13, 1, 0), (-3, 4, 0)] tie None
+unit 14 r 21 basis (7, 2) (-21, 1) single [(7, 2, 0), (-21, 1, 0)] tie None
+unit 16 r 27 basis (-5, 2) (22, 1) single [(-5, 2, 0), (22, 1, 0)] tie None
+unit 17 r 35 basis (14, 1) (-7, 3) single [(14, 1, 0), (-7, 3, 0)] tie None
+unit 19 r 41 basis (8, 1) (-1, 6) single [(8, 1, 0), (0, 0, 1), (-1, 6, 0)] tie None
+unit 20 r 0 basis (0, 1) (49, 0) single [(0, 1, 0), (1, 0, 1), (49, 0, 0)] tie None
+Unit products at 4663 and 471978251263 and analytic: 430 981 87
+First six sharp Taylor orders: 145 831 831 28271 164785 164785

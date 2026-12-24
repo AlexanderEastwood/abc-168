@@ -118,6 +118,14 @@ The array geometry, equal weighting, launch convention and gravity equations are
 
 No. At three and five stations all signed spatial labels are also zero or $\pm 2$ modulo the ring size. Indeed the sequences starting at $m_0=0$ repeat the blocks $(0,2,0,-2)$ and $(0,2,2,0,-2,-2)$ respectively by the same recurrence. Repeat the proof of section 5 with $L=3$ or $5$ in place of seven. The first possible nonzero total charge now occurs at $Lq_*$, still odd and below the next ladder weight since $q_{n+1}>5q_n$ for $n\ge1$. The same quadratic argument aligns the coefficients provisionally. The pure term of section 4 at $Lq_*$ then leaves just a station shift. Thus all three rings admit the exact recovery theorem. They exhaust the odd sizes above one with this particular residue pattern, since $m_2=12$ must reduce to $0,2$ or $-2$. This does not rule out recovery by a different argument on larger rings.
 
+### Exact Taylor cutoff for any finite prefix
+
+For $L=3,5,7$ let $d_i=1$ on neutral modes and $d_i=L$ otherwise. The first $N$ coefficients, up to a common shift, need precisely the following Taylor order in the worst case, even with arbitrary unknown higher modes.
+$$
+ \max_{i\le N} d_i q_i -2.
+$$
+Indeed all neutral comparisons in the requested list cost at most this maximum weight before subtracting two. If the list has a first occupied charged weight $q_*$, its phase requires $Lq_*$ and every requested later charged weight $Q$ costs $Q+q_*\le LQ$. Include any earlier comparisons involving higher modes as in section 5. To detect absence of charged modes through $N$ just test magnitudes in succession at twice their weights, with no interference from later charged modes until the first occupied one is found. The lower bound follows by varying the phase of one maximizing mode alone. The [49-station result](orbit49.md#7-the-exact-worst-case-taylor-order) proves the same formula with the actual orders of the charges, allowing three different orders.
+
 ### Two samples and a sharp error law for a single mode
 
 Fix one known mode, a ring with odd $d=L/\gcd(L,m)>1$, and a disk $|z|\le M$ with $M>0$. Measure error by the shortest distance between coefficients after allowing the $d$ station shifts acting on this mode. For all sufficiently short durations $T>0$, **two mean samples are necessary and sufficient** for deterministic exact recovery on this disk. With arbitrary error of norm at most $\varepsilon$ in each complex reading, the optimal deterministic worst-case error is
