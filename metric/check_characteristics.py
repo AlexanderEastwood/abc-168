@@ -85,9 +85,17 @@ def moment_test(x, y, u, h1, h2, winv):
     # Nine points on the circle, enough for trigonometric degree 4.
     circle = [(F(1-k*k,1+k*k), F(2*k,1+k*k)) for k in range(-4,5)]
     assert len(set(circle)) == 9 and all(a*a+b*b == 1 for a,b in circle)
-    for rho in [1,2,3]:
+    def reflect(q):
+        signs = (1,-1,1,-1,1)
+        return [[s*t*z.conjugate() for t,z in zip(signs,row)]
+                for s,row in zip(signs,q)]
+    for q, sign in [(T,1),(lin((1j,T)),-1),(u,-1),(h1,-1),(h2,1)]:
+        assert reflect(q) == lin((sign,q))
+
+    def check_slice(rho, tilt):
         inv = eliminate(add(v, scale(rho, energy)), True)
-        z = [[mul(left, inv, transpose(right), winv) for right in l] for left in l]
+        terms = [add(l[0], scale(tilt,x)), l[1], l[2]]
+        z = [[mul(left, inv, transpose(right), winv) for right in terms] for left in terms]
         # Work with Z/rho. Relative to H2 the difference of these matrices
         # is independent of rho, so the difference of second moments only
         # needs one copy of the degree-two denominator.
@@ -96,11 +104,19 @@ def moment_test(x, y, u, h1, h2, winv):
             return add(*(scale(s*t,z[i][j]) for i,s in enumerate(factors)
                          for j,t in enumerate(factors)))
         base = at(0, 1)
+        if not tilt:
+            assert trace(base) == F(5*(7900*rho**2+13187*rho+2911),
+                                    144*(1+rho)*(1+4*rho))
         for a,b in circle:
             cur = at(a,b)
             assert trace(cur) == trace(base)
-            assert trace(mul(base,base))-trace(mul(cur,cur)) == 7*a*(rho+3)/(6*(rho+1))
-    print("Continuous family: cubic identity, two supports, 9 circle points x 3 ratios")
+            gap = 7*a*(rho+3)/(6*(rho+1))
+            gap -= 32*tilt*(1-b)*(3*rho+1)/((rho+1)*(4*rho+1))
+            assert trace(mul(base,base))-trace(mul(cur,cur)) == gap
+    for ratio in [1,2,3]:
+        for tilt in [0,1]:
+            check_slice(ratio, tilt)
+    print("Continuous family: cubic identity, axial reflection, 9 points x 3 ratios x 2 slices")
 
 
 def main():

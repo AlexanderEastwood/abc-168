@@ -122,7 +122,7 @@ v_d^2=1-\frac{8\gamma c^2\lambda^2}{9\sigma}
 \qquad \nu=\sqrt2\lambda .
 $$
 
-Take $\nu>1$ and $t_0>t_c$. At $t_0$ every mode passes the observer test. The ordinary modes remain hyperbolic for $t\ge t_0$. The function $e^{-r}\sinh(\nu r)$ increases strictly from zero to infinity on $r\ge0$, now using $r=\log(t/t_0)$ as a time variable. The central speed squared crosses zero exactly once, with nonzero derivative. Meanwhile the orthonormal components of the spacetime curvature decay as $t^{-2}$. We may start arbitrarily late. Thus **no positive universal cutoff of the form in section 1 survives this phase law** without controlling the preparation. The interaction coefficient is unbounded along this trajectory.
+Take $\nu>1$ and $t_0>t_c$. At $t_0$ every mode passes the observer test. The ordinary modes remain hyperbolic for $t\ge t_0$. The function $e^{-r}\sinh(\nu r)$ increases strictly from zero to infinity on $r\ge0$, now using $r=\log(t/t_0)$ as a time variable. The central speed squared crosses zero exactly once, with nonzero derivative. Meanwhile the orthonormal components of the spacetime curvature decay as $t^{-2}$. We may start arbitrarily late with the couplings fixed. Thus **no positive universal cutoff of the form in section 1 survives this phase law** without controlling the preparation. The interaction coefficient is unbounded along this trajectory.
 
 For $\kappa=1,\sigma=1/3,\gamma=1/12,c=16/5,t_0=2$ the exact crossing is at $t=4$. Removing the phase term keeps the same homogeneous history regular from $t=2$ onward. The couplings here are examples in model units.
 

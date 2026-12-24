@@ -156,7 +156,7 @@ $$
 =\frac{7\rho^2(\rho+3)}{6(\rho+1)}\,a\ }.
 $$
 
-Thus, within this known family in the specified frame, a speed spectrum determines $a$ at **every** positive coupling ratio. Recover the eigenvalues from speeds $s$ by $\lambda=2(1+s)/(1-s)$ after removing the universal 36 forward and 24 backward roots. Extra backward roots correspond to zeros and do not affect the moment. We do not assert that this determines the sign of $b_2$, all settings, or a real laboratory protocol. At the two tabulated choices the moment gap also persists near the event by continuity.
+Thus, within this known family in the specified frame, a speed spectrum determines $a$ at **every** positive coupling ratio. Recover the eigenvalues from speeds $s$ by $\lambda=2(1+s)/(1-s)$ after removing the universal 36 forward and 24 backward roots. Extra backward roots correspond to zeros and do not affect the moment. At the two tabulated choices the moment gap also persists near the event by continuity.
 
 **Finite proof.** Write $P_\perp=L_x^*L_x+L_y^*L_y$ and $L_u=L_{u,0}+L_H$ where $L_H w=B(w,H)$. The [exact calculation](check_characteristics.py) checks $P_\perp^3=5P_\perp^2-4P_\perp$ and $L_{H_j}P_\perp=0$. Thus
 
@@ -166,4 +166,37 @@ $$
 
 Entries have common denominator $(1+\rho)(1+4\rho)$ with numerators of degree at most two, by the spectrum $0,1,4$. All terms containing $L_H$ are independent of $\rho$ in this normalized expression. In the difference of traces of squares, cyclicity lets one take the trace of the product of a difference and a sum. The difference is constant in $\rho$, so only one copy of the denominator is needed. After clearing it, three ratios $1,2,3$ suffice to prove the identity. Each side at a fixed ratio is a trigonometric polynomial of degree at most four on the circle because the normalized matrix is quadratic in $a,b_2$. Nine distinct points therefore suffice by the degree-eight polynomial bound after multiplying by the fourth power of the unit complex coordinate. The script verifies both identities by exact fractions on the full three-by-nine grid.
 
-For backgrounds where the same action loses hyperbolicity see the [expanding solutions](cosmology.md).
+## 6. One direction misses a sign that a second measurement recovers
+
+**Exact ambiguity.** Let $R=\operatorname{diag}(1,-1,1,-1,1)$ and let $\mathcal C(V)=R\overline V R$. This real isometry on the setting and gauge matrices respects the bracket and block projection. At the event $df=0$, so it intertwines the full curvature map. It fixes $T,H_2$ and negates $iT,X_{u,0},H_1$, where $X_{u,0}$ is the original unmodified tangent. Thus it preserves $G$ and carries $X_u(a,b_2)$ to $-X_u(a,-b_2)$. The sign cancels in $Z$. **Every axial speed**, including its multiplicity, is identical for the two signs of $b_2$.
+
+**Calibration.** Even $\rho$ can be inferred here. At the same fixed preparation and pulse normalization,
+
+$$
+\operatorname{tr}Z_H=\frac{5\rho(7900\rho^2+13187\rho+2911)}{144(1+\rho)(1+4\rho)} .
+$$
+
+The three-ratio check proves this by the same degree bound for $Z_H/\rho$. Differentiating the matrix formula gives $L_u(I+\rho P_\perp)^{-2} L_u^*$ with strictly positive trace since $L_u\ne0$. Thus the axial first moment fixes the ratio uniquely. This does not determine the absolute energy scale.
+
+**Tilted test.** Sample the setting characteristic polynomial along two lines of covectors defined by
+
+$$
+k^\sharp=\partial_u+\eta\,\partial_x+h\,\partial_v,\qquad \eta=0,1 .
+$$
+
+These are slices of the full dispersion relation. In particular the second test varies the longitudinal wavenumber and frequency together. It is not a speed at one fixed spatial angle. Here $k^2=\eta^2-2h$ and $L_{k^\sharp}=L_u+\eta L_x$. After the universal 24 roots at $2h=\eta^2$ are removed, the remaining twelve values $\eta^2-2h$, counted with multiplicity, are the eigenvalues of
+
+$$
+Z_H(\eta)=\gamma(L_u+\eta L_x)G^{-1}(L_u+\eta L_x)^* .
+$$
+
+Define $m_\eta=\operatorname{tr}(Z_{H_2}(\eta)^2)-\operatorname{tr}(Z_H(\eta)^2)$. With an oriented transverse axis, the calibrated ratio and the known family, the two measurements give
+
+$$
+a=\frac{6(\rho+1)m_0}{7\rho^2(\rho+3)},\qquad
+b_2=1+\frac{(\rho+1)(4\rho+1)(m_1-m_0)}{32\rho^2(3\rho+1)} .
+$$
+
+For the second identity repeat the exact polynomial test of section 5 with $L_{u,0}$ replaced by $L_{u,0}+L_x$. The supports of $L_{H_j}$ are unchanged, hence the same degree bounds apply. The script checks the reflection on the five input matrices and performs both interpolation proofs. At $\rho=1$ the two opposite choices $\pm H_2$ have identical axial spectra but their tilted second moments differ by $128/5$.
+
+Within this circle the two spectral moments therefore recover the whole hidden setting parameter. This takes ideal knowledge of characteristic roots and multiplicities. It does not imply unique reconstruction of general settings, or establish an experimental readout. For backgrounds where the same action loses hyperbolicity see the [expanding solutions](cosmology.md).

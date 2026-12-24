@@ -38,7 +38,7 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 ## Does gravity emerge?
 
-**Can identical gravitational and gauge fields hide different physics?** In the [wave-speed test](metric/characteristics.md) a continuous family agrees in the full gauge connection, spacetime geometry and stress throughout a region. At one event a disturbance against the beam can carry 14 independent light-speed gauge amplitudes on one history and 13 on another. The speed spectrum recovers one hidden parameter at every positive coupling ratio. These beams admit locally causal evolution.
+**Can identical gravitational and gauge fields hide different physics?** In the [wave-speed test](metric/characteristics.md) a continuous family agrees in the full gauge connection, spacetime geometry and stress throughout a region. At one event a disturbance against the beam can carry 14 independent light-speed gauge amplitudes on one history and 13 on another. Every axial speed misses one sign. A [second spectral measurement](metric/characteristics.md#6-one-direction-misses-a-sign-that-a-second-measurement-recovers) recovers it for any positive coupling ratio. These beams admit locally causal evolution.
 
 **Is evolution always predictable?** The [expanding solutions](metric/cosmology.md) give counterexamples. One phase rule can lose real wave speeds even while spacetime curvature decreases toward zero. Even the original law can cross into trouble with arbitrarily little total initial detector energy. These are limits of the proposed equations.
 
