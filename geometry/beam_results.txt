@@ -1,0 +1,5 @@
+Five-level frame, exact-phase condition and stress coefficients checked
+Transverse Laplacian cancels on both harmonic factors
+Fine commutator norm squared 10, Lie rank 8 modulo 101
+Two pulse orders: pair overlap 0, same-order overlap 1
+PASS

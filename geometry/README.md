@@ -88,6 +88,8 @@ They determine second time derivatives. On the initial surface, prescribe an ana
 
 The [first-derivative study](current.md) strengthens this result to arbitrary curvature and first covariant derivative data consistent with Bianchi at finitely many simultaneous points. It also tests the source-free equation directly.
 
+The [non-Abelian wave](beam.md) solves both the setting and source-free gauge equations on a region. The [propagation obstruction](propagation.md) shows why other gauge fields cannot be obtained by a regular wave-map realization.
+
 The spacetime metric is an input. Around a constant setting this action has 36 scalar perturbations with a positive kinetic form. There is no dynamical spacetime spin-two field in this linearization. The internal comparison and its curvature by themselves do not imply Einstein equations.
 
 ## 5. A restriction that survives over a region
