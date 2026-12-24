@@ -1,0 +1,2 @@
+Exact frame products and projected rotation coefficients: 324
+PASS

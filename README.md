@@ -13,7 +13,9 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 **A single relative phase changes the regional result.** A [second comparison law](geometry/local.md) makes all 36 settings available. With freely programmed settings it can locally reproduce generic real-analytic paired connections in four dimensions. The number of independent setting functions meets the lower bound for this task. Its phase law is an added interaction. Imitating a field this way does not produce the equations that make the field move.
 
-The distinction between internal geometry and spacetime is essential. The original curvature identity does not involve a spacetime metric. Changing that metric alone leaves it intact. Three tests help separate the possibilities.
+Two special cases sharpen the conclusion. Even without the added phase, the first law reproduces [every analytic connection on a three-dimensional patch](geometry/local.md#5-a-spatial-snapshot-works-even-without-the-extra-phase). It also reproduces [any smooth four-dimensional potential rotating a single internal plane](geometry/plane.md). The four-dimensional obstruction concerns general profiles.
+
+The distinction between internal geometry and spacetime is essential. The original curvature identity does not involve a spacetime metric. Changing that metric alone leaves it intact. These tests separate the possibilities.
 
 | What changes? | What can be learned? |
 |---|---|

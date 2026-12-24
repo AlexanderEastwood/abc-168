@@ -3,7 +3,7 @@ from fractions import Fraction
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check_geometry import hermitian, projected, rank, unit
+from check_geometry import hermitian, projected, rank, unit, zero_jet, basis
 
 
 def unpack(x):
@@ -63,6 +63,19 @@ def determinant(rows):
 
 
 def test():
+    # A zero-curvature pair giving full successive ranks for three axes.
+    H, Y = zero_jet()
+    hs, ys = basis()
+    assert projected(H[0], H[1]) == projected(Y[0], Y[1])
+    rows = []
+    ranks = []
+    for j in (0, 1):
+        columns = [[-x for x in projected(H[j], h)] for h in hs]
+        columns += [projected(Y[j], y) for y in ys]
+        rows.extend(zip(*columns))
+        ranks.append(rank(rows))
+    assert ranks == [12, 24]
+    print('Original law, zero pair, successive ranks mod 101', ranks)
     for j in range(36):
         h, _ = unpack(unit(36, j))
         dm, dn = -8*h[0][0], -2*h[1][1]

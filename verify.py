@@ -21,6 +21,7 @@ CASES = (
     ('joint/check_joint.py', 'results.txt'),
     ('geometry/check_geometry.py', 'results.txt'),
     ('geometry/check_local.py', 'local_results.txt'),
+    ('geometry/check_plane.py', 'plane_results.txt'),
     ('ambient/check_ambient.py', 'results.txt'),
     ('ambient/check_projector.py', 'projector_results.txt'),
     ('metric/check_metric.py', 'results.txt'),

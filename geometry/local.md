@@ -18,6 +18,8 @@ Here $r$ denotes this observable on settings, distinct from the local coordinate
 
 The curvature changes by $ciD\,df\wedge dr$. There is no independent one-form to prescribe. The phase law and the distinction between the reference coarse and fine sectors are assumptions. At $c=0$ one setting function is invisible. We will see that **any nonzero $c$** suffices at a suitable setting. The linear response coefficient is not predicted.
 
+**Where the construction starts matters.** If $M$ is proportional to the identity, $df=0$. At the fully symmetric resting metric the extra area term vanishes, and the rank argument below cannot start there. We use an anisotropic prepared setting. The law remains equivariant under the original block rotations. General left translations of $g$ need not preserve this added interaction.
+
 ## 2. A rank certificate
 
 Take $g_0=\mathrm{diag}(1/2,1,1,1,2)$ so $M=\mathrm{diag}(4,1)$. Identify a tangent to the setting space with a pair $(H,Y)$ at $g_0$ by $g^{-1}\delta g=H+iY$ modulo a block anti-Hermitian term. The differentials of the diagonal entries of $M$ are $-8H_{11},-2H_{22}$. Thus
@@ -52,6 +54,8 @@ To see this, start with $v_1$ in the certificate. Solve $T_1 v_2=F_{12}$ using a
 
 The condition is sufficient and depends on this choice of chart and initial frame. The all-zero spatial triple fails this test because every $v_i$ would belong to the kernel of $T_3$. That does not imply impossibility for flat connections. A constant setting already realizes zero. No claim covers all exceptional triples. The open set for $c=1$ works for any nonzero $c$ by dividing only the $D$ components of the chosen tangents by $c$. This leaves the original bracket unaffected and compensates the coefficient in the area term.
 
+There is a physically important exception to the rank test. If the three curvature values are multiples of one Lie algebra element at the point, the corresponding scalar two-form on three axes has a null vector $b$. Then $\sum_i b_i v_i$ would lie in the kernel of $T_3$. If the sum itself vanishes, the three block rows of $T_3$ are dependent. Either way the required determinant vanishes. A [separate explicit construction](plane.md) handles arbitrary smooth potentials rotating one internal plane, even where the field is zero.
+
 ## 4. From one point to analytic connections on a neighborhood
 
 Use a local analytic section of the setting space near the chosen frame, with connection form $\alpha$ and curvature $B_c$. We seek a setting map $q(x)$ and a block frame $u(x)$ such that
@@ -80,7 +84,15 @@ The initial difference vanishes by induction, so all earlier equations persist. 
 
 For background on earlier universal constructions see [Massamba and Thompson](https://arxiv.org/abs/math/0311198). Universality of suitable larger connection models is established mathematics. Priority for this particular dimension and comparison law has not been established.
 
-## 5. What the theorem costs
+## 5. A spatial snapshot works even without the extra phase
+
+The original law $c=0$ can match **every** analytic connection locally in three dimensions. Here is why the exceptional-set issue disappears. In the [zero-curvature certificate](check_geometry.py) take the first two tangent vectors $v,w$. They satisfy $B_0(v,w)=0$. The maps stacked for $v$ and then for $v,w$ have exact ranks 12 and 24 by the [additional check](local_results.txt).
+
+For any $F_{12}$ solve $B_0(v,z)=F_{12}$. Use $v_1=v$ and $v_2=z+\lambda w$. This preserves the desired value. A 24-column minor for $T_2(v,z+\lambda w)$ is polynomial in $\lambda$ with nonzero coefficient of degree 12, given by the corresponding minor for $v,w$. Choose $\lambda$ away from its finitely many roots. Now solve for $v_3$ to match $F_{13},F_{23}$ and apply section 4 with only three axes. There are no further rank requirements. This includes a flat target.
+
+One can even choose the metric model's initial spatial profile to be the resulting analytic setting map on a time slice and specify any analytic velocity. The wave equation then evolves the settings. This argument makes **no promise about the time evolution of the imitated connection**. Across four dimensions the [derivative count](README.md#5-a-restriction-that-survives-over-a-region) rules out generic profiles. Thus the spatial-versus-spacetime distinction is sharp for this law. It presupposes the number of base coordinates and gives no selection rule for nature's dimension.
+
+## 6. What the theorem costs
 
 **Functional dimension.** In a fixed pullback model with $s$ unconstrained scalar setting functions and 12 frame functions, target coefficients through order $k$ number $48\binom{k+4}{4}$. Source coefficients number at most $(s+12)\binom{k+5}{4}$. If $s<36$, the latter is eventually smaller. No such analytic model can realize an open set of arbitrary local connection data. This argument also works for dependence on any fixed finite number of derivatives. The 36-setting construction reaches that lower bound for the stated generic analytic problem. This does not minimize the physical dimension of the Hilbert space or the effort of programming the controls.
 

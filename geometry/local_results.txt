@@ -1,3 +1,4 @@
+Original law, zero pair, successive ranks mod 101 [12, 24]
 Phase coefficient 0 successive ranks mod 101 [12, 24, 35]
 Phase coefficient 1 successive ranks mod 101 [12, 24, 36]
 Exact minor of size 12 4608
