@@ -78,6 +78,10 @@ On the primitive square at the central coupling [one boost minimizes every power
 
 [Angular stretch and shear](metric/tidal.md) show the hidden powers one order earlier. In the [array comparison](metric/fleet.md), the launch advantage needed to overturn the optimal geometry changes sharply with the number of modes.
 
+The [leading precision constant](metric/condition.md) resolves tied powers. [Varying the couplings](metric/coupling.md) can switch the best design when a third mode is added. The [covering degree](metric/degree.md) also matters. Eight sheets first allow powers one and two together.
+
+[Seven normal launches with only their mean retained](metric/ring.md) determine the wave up to cyclic shifts, despite exact cancellation of most modes in the linear response.
+
 ### Reading curvature on a falling clock
 
 **Moving sideways makes two arriving waves distinguishable.** With a fixed calibration, one observer can recover [the incoming shear profile](metric/pulse.md). A sideways component of velocity allows [two waves arriving together](metric/both.md) to be separated on a short interval, with both polarizations. With a bound on the first derivative of the shear, the best worst-case error scales as the square root of the measurement error. At rest, exchanging the sides can give identical measurements.

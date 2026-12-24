@@ -2,6 +2,8 @@
 
 An ideal observer can detect the wave one power earlier in proper time by comparing the relative acceleration of nearby freely falling test bodies. In the [fixed wave family](pell.md#2-one-fixed-model-with-unbounded-orders), a mode whose first effect on the [mixed Ricci readings](flight.md) is proportional to $\tau^{98}$ first affects the angular tidal tensor at $\tau^{97}$. The same times work for both experiments. For the first $N$ possible modes, **$N$ two-component tidal readings are necessary and sufficient** with exact data.
 
+[Averaging these measurements around the torus](ring.md) raises a different question about losing and recovering phase.
+
 ## 1. What is measured
 
 Use the [normal launch, chart and mode coefficients](phase.md#1-what-is-fixed-and-what-is-recovered) with $K=1/2$, boost length one and zero curl on the central torus. Write $V$ for unit velocity and $F_1,F_2$ for the parallel transports of the initially marked angular axes. Define

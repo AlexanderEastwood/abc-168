@@ -50,7 +50,9 @@ On the primitive square torus at a fixed coupling, the same boost [minimizes eve
 
 **A reason to prefer that recurrence.** Suppose a detector has a short time to recover at least two unknown wave amplitudes. On the fixed square model, [the boost giving the middle recurrence best protects against bounded measurement errors](metric/select.md). One reading per mode can beat continuous observation in every competing boost. This comparison assumes exact timing and a common amplitude scale.
 
-With [two tidal readings per sample](metric/tidal.md), a single falling observer in that geometry can even outperform [an entire array in a competing geometry](metric/fleet.md) on sufficiently short falls. The comparison concerns pointwise bounded errors. Giving the array enough initial motion can reverse it.
+With [two tidal readings per sample](metric/tidal.md), a single falling observer in that geometry can even outperform [an entire array in a competing geometry](metric/fleet.md) on sufficiently short falls. The comparison concerns pointwise bounded errors. Giving the array enough initial motion can reverse it. [Changing the couplings](metric/coupling.md) or [allowing a larger cover](metric/degree.md) can also change the best geometry.
+
+**What if seven observers share only the average?** [A seven-station ring](metric/ring.md) loses two out of every three modes in the linear response. Its exact nonlinear average still identifies the wave up to cyclic relabeling. For the lowest mode alone, phase first appears at order 19.
 
 ## What if the detector moves too?
 

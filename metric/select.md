@@ -110,6 +110,8 @@ uniformly in $n$. Use $h(T)$ from the [precision theorem](flight.md#1-experiment
 
 The [array comparison](fleet.md) considers observers who can measure the full curvature and vary their launch velocities.
 
+Changing the [allowed couplings](coupling.md) or the [number of sheets of the torus](degree.md) can change the winner. The comparison uses a [sharp short-time error constant](condition.md) when powers tie.
+
 ## 5. Limits
 
 * For one mode, $a=3/4$ admits power one, earlier than power two in the axial unit model. For either fixed single-mode design the response at $T$ is $-T^j(-k b_1,\alpha q a_1)+O(T^{j+1})$, with $(a_1,b_1)$ the mode coefficients. The remainder is also $O(T^{j+1})$ in the first coefficient derivatives, by smooth dependence on the closed disk and the leading force. Thus the inverse amplification is of order $T^{-j}$, using the leading invertible linear map for the upper bound and the zero-wave derivative for the lower. The order-one design wins this comparison.

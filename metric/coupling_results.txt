@@ -1,0 +1,15 @@
+n 2 S 38/77 a 96/77 N 2 modes ((2, 1), (9, 5))
+n 2 S 1/2 a 1 N 1 modes ((3, 2), (17, 12))
+n 2 S 20/39 a 22/39 N 1 modes ((4, 2), (17, 9))
+n 2 S 79/153 a 182/153 N 1 modes ((4, 3), (13, 10))
+n 3 S 85/171 a 2/171 N 1 modes ((16, 1), (79, 6), (92, 7))
+n 3 S 1/2 a 1 N 1 modes ((3, 2), (17, 12), (99, 70))
+n 3 S 57/112 a 1/56 N 1 modes ((13, 1), (43, 4), (85, 8))
+n 4 S 85/171 a 2/171 N 1 modes ((16, 1), (79, 6), (92, 7), (497, 38))
+n 4 S 1/2 a 1 N 1 modes ((3, 2), (17, 12), (99, 70), (577, 408))
+n 4 S 57/112 a 1/56 N 1 modes ((13, 1), (43, 4), (85, 8), (307, 29))
+n 4 S 41/80 a 1/40 N 1 modes ((11, 1), (19, 2), (179, 20), (331, 37))
+D( 2 ,16) times 10^8 strictly between 37791538 and 37791539
+D( 3 ,16) times 10^8 strictly between 33449732 and 33449733
+PASS two-node annihilation and sharp coefficient norm
+PASS four seed orbits, first 400 labels and block growth
