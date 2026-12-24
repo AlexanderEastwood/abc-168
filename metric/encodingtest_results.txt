@@ -1,0 +1,6 @@
+CCAC cyclic. 336 frames, 56 shifts. All 81 matrix-space moments match.
+Minimum shift pass rates for k = 1, 2, 3: 1/4, 1/16, 0
+Loss comparison: 10500 rational examples and both limiting signs
+Controlled addition: 504 of 576 products entangled, mean entropy 3/8
+24 full Fourier supports. Sharp minimum entangled output count 441.
+216 permutation triples: extrema 3/8 and 1/2. Count bound 324.

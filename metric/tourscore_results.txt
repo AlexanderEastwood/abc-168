@@ -1,0 +1,3 @@
+One stored bit, second input erased: 0.41061 < score < 0.41063
+Ordered pairs reachable at exactly 1 to 5 moves: 60 150 360 570 576
+Four trials, all 8 report schedules: independent bases across blocks

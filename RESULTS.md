@@ -4,6 +4,11 @@ Start with [the experiment and its assumptions](README.md). The links below lead
 
 ## Can a physical principle select the gravitational law?
 
+* **Count possible wave amplitudes.** In a family of analytic chiral connection theories, [two amplitudes in three null directions on every nearby test background](metric/nullscore.md) plus one cubic brightness comparison uniquely select the square-root action near isotropy. The comparison measures a known polynomial discriminant within this model. Both assumptions are needed.
+* **Protect a clock.** With a fixed reference and a programmed phase, [suppressing quadratic visibility loss](metric/phaseaction.md) against enough weak disturbances is equivalent to stationarity. Two different phase laws have the same local resource scaling and disagree on a Lorentzian field.
+* **Use finite ABC controls.** The [four-letter shift CCAC](metric/encodingtest.md) in independent random arithmetic frames selects the entanglement fidelity score under the encoding comparison. Every unitary that implements the comparison entangles at least 441 of the 576 pairs of model rays.
+* **Let the decoder remember.** A [single bit defeats the 168-step preparation schedule](metric/tourscore.md) on the second trial. For repeated individual scores, an exact law with the smallest support uses one random trit per trial and a new three-bit basis choice initially and after each public report.
+
 * **Score the recovered state.** For [rotation-invariant preparations](metric/recordaction.md), optimal state recovery gives a loss whose integral has the same stationary equations as the definite Riemannian pure connection action. An alternative score based on purity separates the theories. A phase example obstructs the direct Lorentzian extension.
 * **Move the detector.** If a [three-setting protection test](metric/recordsym.md) passes for one observer, it fails in every other rest frame for nonzero fields. With the source-free Yang–Mills law the test restricts the spacetime to a conformally flat family and leaves its local scale free.
 * **Measure the source.** [Nine null flux readings](metric/recordhorizon.md) recover the gauge stress from timelike path comparisons. A local horizon balance would imply the Einstein equation. The click record by itself does not enforce that balance.

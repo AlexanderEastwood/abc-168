@@ -1,0 +1,7 @@
+Exact square root and two rates at 31 rational shears
+Linear readout at the reference ray: 121 complex directions
+Square-root harmonics 2 through 64 have a noncancelling leading term
+Independent polynomial estimators: 62 exact bias and second-moment checks
+H stationary, R residual (-1/6,-1/6,1/12)
+Lorentzian Ricci differences times lapse squared: -17/32 and -31/48
+Sign-symmetric phase averaging: squared visibility loss tests the slopes

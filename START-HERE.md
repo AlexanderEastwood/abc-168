@@ -20,6 +20,12 @@ Try twice. “Flash, dark” and “dark, flash” both give one flash. If the d
 
 We choose a particular kind of field, called SU(2), and score how often the restored signal fails a check. Then we add a rule called *stationarity*. Picture the flat spot at the top of a hill. We ask the total score to have zero slope like that, whichever way we nudge the field. The math then gives [a known Einstein geometry](metric/recordaction.md) for the field. That geometry treats all four directions like space. A different way of scoring can give a different answer. We still need to explain how time fits in and why nature would choose this rule.
 
+## Why compare one light with two?
+
+Imagine three lights. Turn up one of them a little. Then start over and turn up the other two by the same amount. A particular rule for protecting information gives exactly the same loss both ways.
+
+That comparison alone leaves many possible laws. In one mathematical family, also requiring room for two independent wave patterns along three light directions on every nearby test background [leaves the formula used for Einstein gravity](metric/nullscore.md). We had to supply the light directions to ask the question. We still have to explain why nature would follow both rules.
+
 ## Back to the marbles
 
 We built [two mathematical worlds](metric/recordshadow.md) with matching clock readings at every chosen station, identical light travel times between stations and the same detector records. Yet if we release two marbles side by side halfway between stations, they can start drifting **apart** in one world and **together** in the other.

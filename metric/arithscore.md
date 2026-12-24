@@ -133,3 +133,5 @@ For the complex design, the assigned states can be prepared from known classical
 One extra classical orientation bit allows a changed encoding. Store $`K^r\psi_x`$ together with bit $r$. For a move represented by $V$ of conjugation parity $d$, flip the bit to $`s=r\oplus d`$ and apply the fixed controlled unitary block $K^s V K^r$ on the old bit's sector. This transports the encoded rays. Reading both orientations as the same unknown qutrit would still require conjugation.
 
 Run [check_arithscore.py](check_arithscore.py) with Python 3.9+ for the [results](arithscore_results.txt). The check omits scalar normalizations in ray comparisons, uses integer coefficients modulo the seventh cyclotomic polynomial for the moment, and certifies independence for the explicit realization by a nonzero full rank minor after reduction at $`\zeta=16\bmod29`$.
+
+For repeated trials see [what a decoder with one bit can learn](tourscore.md). For a separate comparison that uses the same arithmetic gates see [changing the encoding](encodingtest.md).

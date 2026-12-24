@@ -1,0 +1,4 @@
+Root ratios (4, 5, 6) modes (time, three null axes): [[0, 2, 2, 2], [0, 2, 2, 2], [0, 1, 1, 1]]
+Root ratios (19, 20, 21) modes (time, three null axes): [[0, 2, 2, 2], [0, 2, 2, 2], [0, 1, 1, 1]]
+Root ratios (99, 100, 101) modes (time, three null axes): [[0, 2, 2, 2], [0, 2, 2, 2], [0, 1, 1, 1]]
+25 cubic jets. Contrast coefficient: square root 0, determinant -1/27
