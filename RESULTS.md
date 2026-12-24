@@ -21,6 +21,18 @@ The default for general claims in this index is a **written argument under the s
 
 **Priority for independent checking.** Compare the [five-page example](paper/Bianchi-I.pdf) with the real metric and canonical conventions of [Krasnov and Mitsou, Eqs. (5.66) and (6.1)](https://arxiv.org/pdf/2012.05706#page=29). Compare the homogeneous solution with [earlier work](https://arxiv.org/pdf/1510.05820#page=21). The [six-component Lorentz theory](https://arxiv.org/pdf/2106.05803#page=16) has a different determinant density and counts modes on generic fields.
 
+## Can increasing prime precision give spacetime?
+
+[Overview and the example at seven](arithmetic/precision.md). The following arguments use three different spaces. The finite checks illustrate each proof.
+
+| Setting | Results |
+|---|---|
+| One compatible orbit | [Exact factors and a uniform order obstruction](arithmetic/limit.md), [approximate real coordinates](arithmetic/stability.md). |
+| Motions | [Null test and order classification](arithmetic/arrow.md), [four-conjugate cancellation](arithmetic/motions.md). |
+| Additive displacements | [What one reversible word forces](arithmetic/orders.md), [the cost of changing a separate label](arithmetic/labels.md). |
+| Short integer representatives | [Sign and real cone](arithmetic/window.md), [first loop](arithmetic/threshold.md), [single histories](arithmetic/sampling.md), [common calibration](arithmetic/bridge.md), [elapsed time from interval counts](arithmetic/intervals.md). |
+| Two columns | [Fourth coordinate and opposite pulses](arithmetic/area.md), [exact information cost of a separate trial](arithmetic/framecost.md). |
+
 ## Can a physical principle select the gravitational law?
 
 * **Two copies of one device.** [An entangled input](metric/parallelclock.md) selects the rotation rule without a private quantum memory, given the notebook benchmark. The extra error from a turn can start at fifth order when testing several copies together. Without a record the [independent two-slot optimum](metric/coin.md) has a sharp threshold, and a shared coin can improve it.

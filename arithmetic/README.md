@@ -29,6 +29,10 @@ The [rotation construction](../metric/densehopf.md) uses the angles of two child
 - [Recovering a full triangle](triangles.md) explains why three compatible partial labels recover the missing scale and how B selects one gluing out of seven.
 - [Surface and dimension tests](surface.md) separate a classical triangulation, its compressed labels and the more demanding question of a smooth action of the entire finite group.
 
+## What changes with precision?
+
+[Start with the example at seven](precision.md). One construction keeps a dense set of displacements and every odd-prime residue. The [clock test](intervals.md), [sampling rule](sampling.md) and [common calibration](bridge.md) share a threshold. Requiring a continuous deterministic reading of a fixed orbit gives a different [obstruction](limit.md).
+
 ## Where seven first appeared
 
 Take the only determinant-negative move, B. Ask for the shortest positive number of repetitions at which **some** reachable triple readings return and others do not. At an odd modulus above one, put $s=a+b$, $d=a-b$. The move negates $d$ and acts on $(s,c)$ by

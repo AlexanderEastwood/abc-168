@@ -1,0 +1,2 @@
+seven 2610 dyadic samples, 8625 bits in final modulus, error bounded by 2^(-714)
+all odd 2610 dyadic samples, 10471 bits in final modulus, error bounded by 2^(-867)

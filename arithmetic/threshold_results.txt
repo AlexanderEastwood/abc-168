@@ -1,0 +1,14 @@
+P 49 first outside PSD (6, -6, -5, 4) first loop (6, -6, -5, 4)
+P 343 first outside PSD (17, -6, -17, 9) first loop (19, -19, -18, 1)
+p 3 n 113 negative trace pulse verified, H/sqrt(P) 0.70714626
+p 3 n 114 negative trace pulse verified, H/sqrt(P) 0.70714633
+p 3 n 115 negative trace pulse verified, H/sqrt(P) 0.70714649
+p 3 n 116 negative trace pulse verified, H/sqrt(P) 0.70714668
+p 7 n 113 negative trace pulse verified, H/sqrt(P) 0.70710678
+p 7 n 114 negative trace pulse verified, H/sqrt(P) 0.70710678
+p 7 n 115 negative trace pulse verified, H/sqrt(P) 0.70710678
+p 7 n 116 negative trace pulse verified, H/sqrt(P) 0.70710678
+p 11 n 113 negative trace pulse verified, H/sqrt(P) 0.70710678
+p 11 n 114 negative trace pulse verified, H/sqrt(P) 0.70710678
+p 11 n 115 negative trace pulse verified, H/sqrt(P) 0.70710678
+p 11 n 116 negative trace pulse verified, H/sqrt(P) 0.70710678

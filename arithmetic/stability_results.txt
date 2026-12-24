@@ -1,0 +1,21 @@
+projection identity at 7, all three branches, ranks 1 through 5
+p 3 depth 1 eigenvalue orbit 2
+p 3 depth 2 eigenvalue orbit 6
+p 3 depth 3 eigenvalue orbit 18
+p 5 depth 1 eigenvalue orbit 2
+p 5 depth 2 eigenvalue orbit 10
+p 5 depth 3 eigenvalue orbit 50
+p 7 depth 1 eigenvalue orbit 6
+p 7 depth 2 eigenvalue orbit 42
+p 7 depth 3 eigenvalue orbit 294
+p 11 depth 1 eigenvalue orbit 10
+p 11 depth 2 eigenvalue orbit 110
+p 11 depth 3 eigenvalue orbit 1210
+p 13 depth 1 eigenvalue orbit 6
+p 13 depth 2 eigenvalue orbit 78
+p 13 depth 3 eigenvalue orbit 1014
+modulus 9 reduction 3 kernel 27
+modulus 25 reduction 5 kernel 125
+modulus 27 reduction 3 kernel 729
+modulus 27 reduction 9 kernel 27
+naturally labelled strict orders, n = 2 through 6 [2, 7, 40, 357, 4824]

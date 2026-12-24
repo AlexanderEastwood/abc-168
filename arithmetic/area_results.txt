@@ -1,0 +1,9 @@
+6561 integer pairs checked for pulse identities and all branches
+q=3: 48 basis reflections verified
+q=5: 480 basis reflections verified
+q=7: 2016 basis reflections verified
+q=9: 3888 basis reflections verified
+q=7: (a,b)=(2,3) gives (-I,-1)
+q=49: (a,b)=(23,3) gives (-I,-1)
+q=343: (a,b)=(317,3) gives (-I,-1)
+height-one loops verified at 24 odd primes, depths 1..64

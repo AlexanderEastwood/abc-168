@@ -1,0 +1,7 @@
+5230 naturally labelled strict orders passed the degree bounds.
+points 12 pair orbits 3 lex order losses, ABC and group 31/144 11/48
+points 60 pair orbits 8 lex order losses, ABC and group 197/1080 59/240
+points 168 pair orbits 15 lex order losses, ABC and group 2137/12096 1489/6048
+All 219 strict partial orders on four points passed.
+points 4 pair orbits 2 lex order losses, ABC and group 3/16 3/16
+Digit, recurrence and cyclic comparison tests passed.

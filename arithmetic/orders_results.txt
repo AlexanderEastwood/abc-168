@@ -1,0 +1,10 @@
+Signed ratios, nonnegative forward coordinates and second differences verified.
+modulus 3 positive image sizes for contents 1,1,3,7 [27, 27, 1, 27]
+modulus 5 positive image sizes for contents 1,1,3,7 [125, 125, 125, 125]
+modulus 7 positive image sizes for contents 1,1,3,7 [343, 343, 343, 1]
+modulus 9 positive image sizes for contents 1,1,3,7 [729, 729, 27, 729]
+modulus 15 positive image sizes for contents 1,1,3,7 [3375, 3375, 125, 3375]
+modulus 21 positive image sizes for contents 1,1,3,7 [9261, 9261, 343, 27]
+modulus 25 positive image sizes for contents 1,1,3,7 [15625, 15625, 15625, 15625]
+modulus 49 positive image sizes for contents 1,1,3,7 [117649, 117649, 117649, 343]
+Triangle actions, odd-odd reduction and bounded corrections verified.

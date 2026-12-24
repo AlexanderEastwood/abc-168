@@ -1,0 +1,17 @@
+Eight positive word images sum to the zero matrix over the integers.
+Open-cell example mod 81, distinct triples of entries 6561
+p = 3 four conjugations cancel and inversions checked 26
+p = 3 fixed directions, s = 1, n = 1..5
+  q = 0 [3, 9, 9, 27, 27]
+  q = 9 [3, 9, 18, 18, 18]
+  q = 27 [3, 9, 9, 0, 0]
+p = 5 four conjugations cancel and inversions checked 124
+p = 5 fixed directions, s = 1, n = 1..5
+  q = 0 [5, 25, 25, 125, 125]
+  q = 25 [5, 25, 50, 50, 50]
+  q = 125 [5, 25, 25, 0, 0]
+p = 7 four conjugations cancel and inversions checked 342
+p = 7 fixed directions, s = 1, n = 1..5
+  q = 0 [7, 49, 49, 343, 343]
+  q = 49 [7, 49, 98, 98, 98]
+  q = 343 [7, 49, 49, 0, 0]

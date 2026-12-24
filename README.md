@@ -18,6 +18,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 **Can geometry arise from points?** [Three points moved together](arithmetic/frames.md) distinguish 343 configurations over the field of seven elements. One point distinguishes seven. With a particular adjacency rule, [three partially recorded vertices](arithmetic/triangles.md) recover every digit of a compatible face modulo 49. This gives a finite geometry without assuming spacetime. The [Lean proof](arithmetic/Guide.md) verifies the underlying record classification and counts for every odd prime power.
 
+**Does higher precision give continuous spacetime?** [Exact digits](arithmetic/precision.md) alone give no continuous path between different readings. With an added short-step rule and a choice of scale, [one compatible encoding](arithmetic/bridge.md) preserves every odd-prime residue on a dense set of events. [Counting intermediate events](arithmetic/intervals.md) recovers a flat 2+1 clock under the same spacing condition. The encoding cannot extend additively to the whole real continuum.
+
 ### Five results worth checking
 
 | Question | Result and evidence |

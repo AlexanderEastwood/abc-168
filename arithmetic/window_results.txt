@@ -1,0 +1,6 @@
+mod 9 H 2 pulses 4 reachable PSD 19
+mod 27 H 3 pulses 4 reachable PSD 44
+mod 25 H 3 pulses 8 both signs present
+mod 49 H 4 pulses 8 reachable PSD 89
+mod 343 H 13 pulses 16 reachable PSD 2198
+mod 121 H 7 pulses 8 reachable PSD 384

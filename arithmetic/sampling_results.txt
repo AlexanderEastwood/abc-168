@@ -1,0 +1,6 @@
+p 3 gaps [0, 0, 0] final depth 324 maximum entry error 1.78e-34
+p 3 gaps [3, 6, 9, 12, 15] final depth 3453 maximum entry error 0.00617
+p 7 gaps [0, 0, 0] final depth 324 maximum entry error 5.69e-61
+p 7 gaps [3, 6, 9, 12, 15] final depth 3453 maximum entry error 8.92e-05
+p 11 gaps [0, 0, 0] final depth 324 maximum entry error 4.19e-75
+p 11 gaps [3, 6, 9, 12, 15] final depth 3453 maximum entry error 9.31e-06

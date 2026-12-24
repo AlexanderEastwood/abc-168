@@ -1,0 +1,4 @@
+modulus 27 labels 19683 minimum positive cost 1/27
+modulus 25 labels 15625 minimum positive cost 1/25
+modulus 49 labels 117649 minimum positive cost 1/49
+modulus 3, checked ordered sums 77841
