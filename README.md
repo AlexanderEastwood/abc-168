@@ -11,6 +11,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 * All 72 real curvature components can be prescribed at a point, even on solutions of a chosen wave equation. An [exact integer calculation](geometry/check_geometry.py) certifies the key rank.
 * Across a region one of the apparent setting variables is invisible to the connection. A count of derivatives rules out generic field profiles. This model presupposes spacetime and its linear waves are scalars.
 
+**A single relative phase changes the regional result.** A [second comparison law](geometry/local.md) makes all 36 settings available. With freely programmed settings it can locally reproduce generic real-analytic paired connections in four dimensions. The number of independent setting functions meets the lower bound for this task. Its phase law is an added interaction. Imitating a field this way does not produce the equations that make the field move.
+
 The distinction between internal geometry and spacetime is essential. The original curvature identity does not involve a spacetime metric. Changing that metric alone leaves it intact. Three tests help separate the possibilities.
 
 | What changes? | What can be learned? |

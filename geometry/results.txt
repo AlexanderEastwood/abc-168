@@ -1,6 +1,8 @@
 Metric example: two matching fine rotations, trace-square sum -4
 Certified zero curvature in all 72 real coordinates
 Exact derivative columns 144 rank mod 101 72
+Independent columns, zero based [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 77, 78, 79, 80, 81, 85]
 Order 47 derivative count: at most 11995153 versus 11995200
 Wave solutions, order 5: at most 5748 versus 6048
+Excluding top relative-size derivatives gives 5712
 PASS

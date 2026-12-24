@@ -6,6 +6,9 @@ complex. No numerical rank thresholds are used. Elimination is over F_101.
 from itertools import combinations
 from math import comb
 
+if not __debug__:
+    raise SystemExit('Checks require Python without -O.')
+
 N = 5
 PLAIN = list(combinations(range(4), 2))
 BLOCK = [(0, 1), (2, 3), (2, 4), (3, 4)]
@@ -102,15 +105,17 @@ def jacobian(H, Y):
                 yield col
 
 
-def rank(columns, p=101):
+def rank(columns, p=101, certificate=None):
     pivots = {}
-    for col in columns:
+    for index, col in enumerate(columns):
         v = [x % p for x in col]
         for i in sorted(pivots):
             if v[i]:
                 v = [(a-v[i]*b) % p for a, b in zip(v, pivots[i])]
         i = next((j for j, x in enumerate(v) if x), None)
         if i is not None:
+            if certificate is not None:
+                certificate.append(index)
             inv = pow(v[i], -1, p)
             pivots[i] = [x*inv % p for x in v]
     return len(pivots)
@@ -137,9 +142,12 @@ if __name__ == '__main__':
     print('Certified zero curvature in all 72 real coordinates')
     cols = list(jacobian(H, Y))
     assert len(cols) == 144 and all(len(c) == 72 for c in cols)
-    r = rank(cols)
+    selected = []
+    r = rank(cols, certificate=selected)
     print('Exact derivative columns', len(cols), 'rank mod 101', r)
     assert r == 72
+    assert rank([cols[i] for i in selected]) == 72
+    print('Independent columns, zero based', selected)
     k = 47
     count = comb(k+4, 4)
     source = 35*(count-1)+12*(comb(k+5, 4)-1)
@@ -149,4 +157,7 @@ if __name__ == '__main__':
     wave = 36*(comb(k+3, 3)+comb(k+2, 3)-1)+12*(comb(k+5, 4)-1)
     assert wave == 5748 and 48*comb(k+4, 4)-wave == 300
     print('Wave solutions, order 5: at most', wave, 'versus', 48*comb(k+4, 4))
+    wave -= comb(k+2, 2)+comb(k+1, 2)
+    assert wave == 5712
+    print('Excluding top relative-size derivatives gives', wave)
     print('PASS')

@@ -1,0 +1,9 @@
+Phase coefficient 0 successive ranks mod 101 [12, 24, 35]
+Phase coefficient 1 successive ranks mod 101 [12, 24, 36]
+Exact minor of size 12 4608
+Exact minor of size 24 -9704186880
+Exact minor of size 36 2276133803016192
+F12 [6, 10, -4, -6, -1, -2, -1, 2, 7, 10, 2, -2]
+F13 [6, 2, -8, 0, 0, 1, -2, -1, -1, 0, 3, -4]
+F23 [-8, -4, 2, 4, -2, 7, 4, -5, 3, 2, 1, 0]
+PASS
