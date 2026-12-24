@@ -1,0 +1,16 @@
+PASS spin convention on four tangent axes and both solutions
+Rank 2, ordinary target -1.52445 recovered -1.52445 noisy -1.50209
+Rank 2, repeated target -1.52445 recovered -1.52445 noisy -1.51626
+Rank 2, ordinary target  1.52445 recovered  1.52442 noisy  1.52619
+Rank 2, repeated target  1.52445 recovered  1.52439 noisy  1.51986
+Rank 3, ordinary target -1.52445 recovered -1.52445 noisy -1.52977
+Rank 3, repeated target -1.52445 recovered -1.52445 noisy -1.52342
+Rank 3, ordinary target  1.52445 recovered  1.52445 noisy  1.51293
+Rank 3, repeated target  1.52445 recovered  1.52445 noisy  1.52207
+Bump test, ordinary transport differences shrink by about 8 per halving
+Bump test, repeated transport differences shrink by about 4 per halving
+Rank 2 bounded travel: signed reconstruction and noisy stencils verified
+Rank 2 shared endpoint inside pulse: halving ratios approach 2^(7/2)
+Rank 3 bounded travel: signed reconstruction and noisy stencils verified
+Rank 3 shared endpoint inside pulse: halving ratios approach 2^(7/2)
+PASS
