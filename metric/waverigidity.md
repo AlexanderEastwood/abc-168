@@ -4,6 +4,10 @@
 
 This route does **not** require the earlier [frozen wave bound](wavebound.md), a detector contrast comparison, a postulate about which two signals exist, or a reality propagation formula for a special polynomial family. The individual waves are exact solutions for **every** candidate. We test a sum only to first order. The finite fields can interact in any way consistent with the equations.
 
+**Relation to prior work.** [Krasnov](https://arxiv.org/abs/1103.4498) gave the pure connection action for GR. [Krasnov and Mitsou, Sec. 5.9.2](https://arxiv.org/pdf/2012.05706#page=28) study Lorentzian reality constraints in a chiral polynomial class. The [homogeneous example](onshell.md) tests existence of a special real solution. Here we require that combinations of distinct first variations extend to real solutions. Existence alone cannot supply this premise.
+
+A separate [Krasnov and Mitsou paper, Sections 5.2.2–5.4](https://arxiv.org/pdf/2106.05803#page=15) works with a real $`\mathrm{SO}(1,3)`$ connection and six internal components. Their determinant action in (5.27) involves a sixth root. They distinguish two degrees of freedom in the linearization about a symmetric background from five on generic configurations of their special deformations. Here there are three complex chiral components, a cube root in the determinant alternative, and a different question about real solution families. The arguments do not establish equivalence between the two classes. Neither selection test depends on A, B or C.
+
 **Follow-up.** A [separated pulse experiment](preparation.md) derives the addition property from a continuation assumption. One can [allow the scale to depend on conjugate curvature](realscale.md), or [drop the scale prescription altogether](conformalphase.md) by testing a neighborhood. A separate [measurement converse](wavescore.md) shows when a score is already fixed by detector assumptions.
 
 ## 1. What we assume

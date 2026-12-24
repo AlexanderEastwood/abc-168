@@ -1,6 +1,6 @@
 # ABC-168 · Symmetry, measurement and gravity
 
-[Read the three-page summary (PDF)](paper/ABC-168.pdf) · [LaTeX source](paper/ABC-168.tex) · [Proofs and checks](RESULTS.md)
+[Read the four-page summary (PDF)](paper/ABC-168.pdf) · [LaTeX source](paper/ABC-168.tex) · [Proofs and checks](RESULTS.md)
 
 **[Open the public explorer](https://abc-168.awake-rose-7336.chatgpt.site/)** · [Try the notebook](https://abc-168.awake-rose-7336.chatgpt.site/#notebook) · [Try two waves](https://abc-168.awake-rose-7336.chatgpt.site/#wavepair) · [Compare three lights](https://abc-168.awake-rose-7336.chatgpt.site/#contrast) · [Start with two marbles](https://abc-168.awake-rose-7336.chatgpt.site/#marbles) · [Read the short explanation](START-HERE.md)
 
@@ -13,6 +13,25 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 [Arithmetic](#why-study-168-states) · [Double slit and symmetry](#what-if-the-detector-moves-too) · [Gravity](#does-gravity-emerge) · [All geometry results](RESULTS.md) · [Reproduce](#reproduce)
 
 ## What we found
+
+**The arithmetic and gravity questions are independent.** The triangle moves give an exact finite record. Choosing 168 requires a criterion. The gravity calculations start with a connection, a spacetime model and a reality condition. No implication from the record count to a gravitational law has been established.
+
+### Five results worth checking
+
+| Question | Result and evidence |
+|---|---|
+| What does seven mean? | [Cayley–Hamilton and the finite records](arithmetic/README.md) explain the coefficient seven from a trace of six. Direct enumeration gives 168 mixed records and 1,176 full triples at 49. |
+| Does seven win independently of the score? | [No. An exact comparison](response/README.md#what-if-we-compensate-for-crowding) reverses the ranking of seven and eleven when we compensate for packing more rates into the same interval. The raw-gap optimum has a written proof. |
+| What does ATG contribute? | [Sharing a measurement record](metric/cost.md) costs $9n/2$ in the specified unit-triangle model for independent controls. [Joint controls](metric/overlap.md) can change the number of directions needed. The bounds use a written argument and finite checks. This cost has no physical units of energy. |
+| Can the modified theory admit a real anisotropic solution? | [Five-page calculation](paper/Bianchi-I.pdf) · [LaTeX](paper/Bianchi-I.tex) · [Detailed proof](metric/onshell.md). A homogeneous family appears to satisfy the chiral determinant equations. Exact polynomial checks support the calculation. Its interpretation needs independent review. |
+| Can weak waves select the Einstein action? | [A conditional argument](metric/waverigidity.md) imposes an ability to combine real first variations near de Sitter space. Its analytic steps are in prose. The script checks supporting algebra only. |
+
+**The gravity question for review.** [Herfray, Krasnov and Shtanov](https://arxiv.org/pdf/1510.05820#page=12) already discuss exceptional real solutions. The specific issue is how the example fits the inference after [Krasnov and Mitsou, Eq. (5.66)](https://arxiv.org/pdf/2012.05706#page=29). A special solution need not admit arbitrary perturbations. The [real Lorentz group analysis](https://arxiv.org/abs/2106.05803) studies a different field content.
+
+[Read the evidence guide](RESULTS.md#how-to-read-the-evidence) · [Run the checks](#reproduce)
+
+<details>
+<summary>More results on detectors, geometry and waves</summary>
 
 **What can two detectors do together?** Give two copies of a device a pair of qubits that may be entangled. In one [transport test](metric/parallelclock.md) this selects a unique rule for each copy. In a different test [a shared coin can beat every pair of independent detectors](metric/coin.md). The coin sometimes tells both devices to erase the input. Designing the experiment to minimize the worst error can reward losing information.
 
@@ -28,7 +47,7 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 **What if we can turn on two weak waves together?** We found a [conditional route to the Einstein action](metric/waverigidity.md) that needs no comparison of detector scores. Every candidate in our analytic class allows the same [individual waves](metric/commonwave.md). Require a real spacetime and the freedom to combine their first effects near de Sitter space. Eight fixed wave families with freely varying mixtures are enough. The [simplest example](metric/wavepair.md) takes just two waves to rule out the determinant alternative. This argument starts with a stationary chiral field and a class of metric prescriptions. We have no derivation of those assumptions from ABC or information preservation.
 
-**The same arithmetic appears twice.** The middle triangle move acts on the sum of the legs and the hypotenuse by the matrix below. In [one gravitational wave model](metric/ladder.md), it also generates the allowed wave labels. The initial vectors differ.
+**The same arithmetic appears twice.** The middle triangle move acts on the sum of the legs and the hypotenuse by the matrix below. In [one gravitational wave model](metric/ladder.md), it also generates the allowed wave labels. The initial vectors differ. Multiplication by the same Pell unit explains this recurrence.
 
 ```math
 T=\begin{pmatrix}3&4\\2&3\end{pmatrix},\qquad
@@ -71,6 +90,8 @@ On the original solutions $`\mathcal E=0`$. The added term can [hide from pertur
 
 **A clock can see what curvature summaries miss.** In the same model wave, [two free falls](metric/escape.md) can last for radically different amounts of time. One clock falls forever. The other encounters unbounded tidal forces in finite time. [Causality limits](metric/causal.md) make it important to distinguish this mathematical example from a model of our universe.
 
+</details>
+
 ## The experiment in one picture
 
 Imagine a dial with seven positions. A hidden setting controls how far the pointer jumps when a detector taps it. The sign of the jump is random. Starting from zero, a single tap reveals the setting because the three possible pairs of landing points never overlap.
@@ -97,6 +118,9 @@ At equal attempt rates the optimized model predicts three dimensionless rates ne
 For the simplest tap in the picture, the spacing is already about 0.67845. A small mixture of two tap lengths raises the worst separation to the optimum. Measuring a full jump histogram, measuring a single Fourier mode, and averaging all frequencies are three different experiments.
 
 ## What the matrices provide
+
+<details>
+<summary>Arithmetic, detector memory, shared records and communication</summary>
 
 The [arithmetic note](arithmetic/README.md) starts with the classical Berggren matrices at the primitive triangle (3, 4, 5). It proves the earliest partial return at seven and classifies every branch-compatible refinement retaining the base triple at one odd prime. The same note gives a counterexample to unique selection by equilibrium alone.
 
@@ -208,7 +232,12 @@ The last column follows from the worst-case powers of bounded error on the final
 
 At [seven](metric/binary.md) and [49 stations](metric/menu49.md), one timing decision saves a reading even with bounded noise. Both designs retain the worst-case error rate of continuous observation. Read at one quarter and one half of the interval, then choose between three quarters and the end.
 
+</details>
+
 ## What if the detector moves too?
+
+<details>
+<summary>Measurements, joint symmetry and hidden information</summary>
 
 In a [classical ring instrument](metric/device.md), each station can compare its reading with a moving ripple in the detector. Shifting both rings leaves the result unchanged. A prepared reference can turn a seventh-root dependence on readout noise into a linear one. Motion alone does not guarantee that gain.
 
@@ -233,6 +262,8 @@ S(U(2)\times U(3))\simeq
 
 This is [one possible global form of the Standard Model gauge group](https://arxiv.org/abs/1705.01853). The group here describes what happens after a closed cycle of **detector settings**. The [field test](joint/README.md#4-a-field-configuration-the-detector-cannot-generate) shows exactly where that correspondence stops. No measured force or particle spectrum has been derived.
 
+</details>
+
 ## Can a changing geometry lift the curvature restriction?
 
 The answer depends on what moves. An [independent internal connection](ambient/README.md) can break the original curvature identity, while a change of spacetime metric alone leaves it intact. A moving detector can reproduce some [exact gauge waves](geometry/beam.md). Other fields agree with the detector at launch and then [accelerate differently](geometry/propagation.md). Matching a symmetry group or a snapshot leaves the dynamics open.
@@ -241,7 +272,12 @@ See [the geometry guide](RESULTS.md#can-a-changing-geometry-lift-the-curvature-r
 
 ## Does gravity emerge?
 
-**We still have to supply Einstein’s equations.** In one family, two [model universes](metric/nut.md) share the full detector record, starting spatial geometry and total expansion rate. They stretch differently in individual directions. A falling observer with a way to measure curvature can tell them apart.
+Information preservation alone has not selected a spacetime law. A [conditional wave test](metric/waverigidity.md) singles out a gravitational action in a restricted class. Several [other models](metric/nut.md) begin with the Einstein equations as input.
+
+<details>
+<summary>Spacetime assumptions, candidate field equations, clocks and horizons</summary>
+
+**Some experiments assume Einstein’s equations.** In one family, two [model universes](metric/nut.md) share the full detector record, starting spatial geometry and total expansion rate. They stretch differently in individual directions. A falling observer with a way to measure curvature can tell them apart.
 
 **Could every Einstein solution fit a different law too?** [Yes, in a specified class of actions](metric/dynamics_test.md). An extra term can allow a scalar wave that changes clock rates while the detector fields and light paths agree. Another term can [hide from perturbation tests to every order](metric/branch.md). If we require a nontrivial metric equation that stays second order for arbitrary fields, the classification leaves only the original dynamics up to normalization and terms with no local effect. This test assumes all Einstein solutions as input.
 
@@ -317,6 +353,8 @@ On the [expanding branch with three periodic spatial coordinates](metric/periodi
 
 The [full guide](RESULTS.md#does-gravity-emerge) covers these assumptions, [wave measurements](metric/both.md), [hidden information in spin comparisons](metric/spins.md) and the limits of reconstructing gravity from the detector.
 
+</details>
+
 ## Reproduce
 
 Use Python 3.9 or later with the standard library. Run from the repository root without optimization.
@@ -324,6 +362,8 @@ Use Python 3.9 or later with the standard library. Run from the repository root 
 ```sh
 python3 verify.py
 ```
+
+Each `MATCH` means the program reproduced its saved output or diagram. Read [the evidence guide](RESULTS.md#how-to-read-the-evidence) for the distinction between numerical samples, exact finite statements and general proofs.
 
 The runner checks for common GitHub math rendering errors. It then executes each study, compares its output with the committed results and checks both diagrams against their generators. Exact checks cover the finite actions, partitions, commutants, comparison measurement, curvature ranks and trace identity. Numerical checks include response rates, actuator amplitudes and products of moving projectors. No network, account or external data are needed.
 
@@ -343,6 +383,7 @@ The PDF and its editable source are in [paper](paper/ABC-168.tex). To compile wi
 
 ```sh
 tectonic paper/ABC-168.tex
+tectonic paper/Bianchi-I.tex
 ```
 
 ## Background

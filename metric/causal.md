@@ -1,5 +1,7 @@
 # Does unwrapping the angles repair causality?
 
+**Evidence.** The causal arguments below are written proofs. The script samples supporting identities at 512 seeded rational jets. It cannot establish the global causal statements by sampling.
+
 It removes closed causal loops. **It still leaves every two events with different null coordinate $u$ connected by timelike paths of arbitrarily long duration**, in the direction of increasing $u$. Events with the same $u$ have exactly the same chronological past and future. This holds for **every nonzero global wave** in the fixed model with constant curl excluded, including infinite sums and arbitrary phases. The zero wave on the cover admits a smooth time function with timelike gradient.
 
 This is a serious limit on the global physical interpretation of the model. It also gives a measurement counterexample. A record of which events can be joined by a timelike signal, even supplemented by their maximum possible elapsed time understood as a supremum, is identical for all these nonzero waves when matching events by $(u,v,X,Y)$. Their [freely falling records](phase.md) can be different.

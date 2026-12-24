@@ -228,3 +228,105 @@ def four_dimensional():
 
 if __name__ == "__main__":
     four_dimensional()
+
+
+def laurent_bianchi():
+    """Coefficient identities for the determinant example in paper/Bianchi-I.tex.
+
+    Real Laurent polynomials in the positive a_i. The connection A = i a
+    has its imaginary unit factored out. No numerical sample points.
+    """
+    one = (0, 0, 0)
+
+    class L(dict):
+        def __init__(self, z):
+            super().__init__({u: Q(v) for u, v in z.items() if v}
+                             if isinstance(z, dict) else {one: Q(z)} if z else {})
+
+        def __add__(self, other):
+            z = dict(self)
+            for u, v in L(other).items():
+                z[u] = z.get(u, 0)+v
+            return L(z)
+
+        __radd__ = __add__
+
+        def __neg__(self):
+            return L({u: -v for u, v in self.items()})
+
+        def __sub__(self, other):
+            return self + (-other)
+
+        def __rsub__(self, other):
+            return -self + other
+
+        def __mul__(self, other):
+            z = {}
+            for u, v in self.items():
+                for w, c in L(other).items():
+                    j = tuple(b+d for b, d in zip(u, w))
+                    z[j] = z.get(j, 0)+v*c
+            return L(z)
+
+        __rmul__ = __mul__
+
+        def inv(self):
+            assert len(self) == 1
+            (u, v), = self.items()
+            return L({tuple(-b for b in u): 1/v})
+
+        def prime(self):
+            out = L(0)
+            for u, v in self.items():
+                for i in I:
+                    w = tuple(e-3*int(j == i) for j, e in enumerate(u))
+                    out += L({w: v*u[i]/3})
+            return out
+
+    a = [L({tuple(int(i == j) for j in I): 1}) for i in I]
+    z = [b*b*b for b in a]
+    m = prod(a)
+    x = [m*t.inv() for t in z]
+    w = [t.inv() for t in x]
+    E = [b*b for b in a]
+    B = [-m*b.inv() for b in a]
+    N = (3*m).inv()
+    dens = N*m.inv()
+    lengths2 = [E[i]*x[i] for i in I]
+    assert prod(w) == L(1) and prod(E)+prod(B) == L(0)
+    assert prod(lengths2) == m*m and N*m == L(Q(1, 3))
+
+    def dot(p):
+        return p.prime()*N.inv()
+
+    rate = [dot(r)*r.inv()*Q(1, 2) for r in lengths2]
+    S = sum(x)
+    V = sum(x[i]*x[(i+1) % 3] for i in I)
+    R00 = -sum(dot(h)+h*h for h in rate)
+    T00 = sum((dot(t)*t.inv())*(dot(t)*t.inv()) for t in x)
+    assert R00 == T00*Q(1, 4)-V
+    for i in I:
+        j, k = (i+1) % 3, (i+2) % 3
+        # Canonical equations and q q^{ii}.
+        assert a[i].prime() == dens*prod(E)*E[i].inv()
+        assert E[i].prime() == -2*dens*prod(B)*a[i].inv()
+        assert -E[i]*B[i]*lengths2[i] == m*m
+        # D_A B_aux, spatial component of B_aux, and i B_aux^2/2.
+        time = [w[r]*a[r].prime() for r in I]  # coefficient of -i
+        assert E[i].prime() == a[j]*time[k]+a[k]*time[j]
+        assert E[i] == -w[i]*B[i] and E[i]*time[i] == w[i]*Q(1, 3)
+        # Both components of curvature in the orthonormal coframe.
+        assert a[i].prime()*a[i].prime() == N*N*lengths2[i]*x[i]
+        assert B[i]*B[i] == lengths2[j]*lengths2[k]*x[i]
+        assert dot(x[i]) == (S-3*x[i])*x[i]
+        assert 2*rate[i] == S-x[i]
+        Rii = dot(rate[i])+sum(rate)*rate[i]
+        Tii = -2*(x[j]-x[k])*(x[j]-x[k])*E[i]*lengths2[i].inv()*w[j]*w[k]
+        assert Rii == V+Tii*Q(1, 4)
+        assert 4*(R00+Rii) == (4*(x[j]-x[k])*(x[j]-x[k])
+                               +6*(x[i]-x[j])*(x[i]-x[k]))
+    print("Determinant Bianchi I: exact Laurent identities in three variables")
+
+
+if __name__ == "__main__":
+    laurent_bianchi()

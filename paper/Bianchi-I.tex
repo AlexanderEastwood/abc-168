@@ -1,0 +1,167 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.93in,top=.77in,bottom=.75in]{geometry}
+\usepackage{amsmath,amssymb,xcolor,hyperref}
+\definecolor{ink}{HTML}{192C40}
+\definecolor{sea}{HTML}{006961}
+\definecolor{pale}{HTML}{E7F2EE}
+\definecolor{rulecol}{HTML}{B7CDC7}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={A real Bianchi I family in the\\chiral determinant model},pdfauthor={ABC-168 research notes}}
+\pagestyle{empty}
+\setlength\parskip{6pt}
+\setlength\parindent{0pt}
+\setlength\abovedisplayskip{6pt}
+\setlength\belowdisplayskip{6pt}
+\raggedright
+\newcommand{\heading}[2]{{\sffamily\small\bfseries\color{sea}GRAVITY\quad / \quad EQUATION CHECK\hfill 24 DEC 2026 \quad / \quad #1 of 5}\par
+{\color{rulecol}\hrule height .8pt}\vspace{12pt}
+{\sffamily\bfseries\fontsize{21}{24}\selectfont #2\par}\vspace{3pt}}
+\newcommand{\topic}[1]{\par\vspace{3pt}{\sffamily\bfseries\large\color{sea}#1\par}\nopagebreak}
+\newcommand{\strip}[1]{\par{\setlength{\fboxsep}{8pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-16pt}{#1}}}\par}
+\newcommand{\bottomline}[1]{\vfill{\color{rulecol}\hrule}\vspace{3pt}{\small\sffamily #1\hfill ABC-168 research notes}\par}
+\newcommand{\ar}[2]{\href{https://arxiv.org/pdf/#1\#page=#2}{#1}}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Ric}{\mathrm{Ric}}
+\newcommand{\calB}{\mathcal B}
+\begin{document}\color{ink}
+\heading{1}{A real Bianchi I family in the\\chiral determinant model}
+
+\strip{\textbf{Question for review.} Do the displayed field equations and metric reality conditions in Krasnov and Mitsou [1] allow a spatially homogeneous solution with nonzero discriminant and unequal sectional curvatures? The following calculation gives a candidate with three elementary functions.}
+
+\topic{What is at issue}
+Immediately after (5.66) on printed page 28, [1] infers from a constraint count that the modified models with $\Delta\ne0$ admit only a maximally symmetric solution, with electric momentum proportional to magnetic field. The distinction to check is between the existence of a special solution and the freedom to perturb its initial data. The calculation here tests only the first statement.
+
+Herfray, Krasnov and Shtanov [2, Secs.~2--4] already describe real Lorentzian solutions in special sectors of modified chiral gravity. They give the homogeneous equations and an implicit integral for general densities. Here we specialize that construction to [1, Eq.~(4.29)] and check the precise normalization of [1]. We make no priority claim.
+
+\topic{The family}
+Choose real constants $d_i$ and an interval on which $z_i=u+d_i>0$ for $i=1,2,3$. Write
+\[
+ a_i=z_i^{1/3},\quad m=a_1a_2a_3,\quad
+ w_i=z_i/m,\quad x_i=w_i^{-1},\quad V=\dd u\wedge\dd y^1\wedge\dd y^2\wedge\dd y^3 .
+\]
+The spatial coordinates are $y^i$. Repeated $i$ in a component formula is fixed unless a sum is shown. The connection and candidate physical metric are
+\[
+ A^i=\ii a_i\,\dd y^i,\qquad
+ g=-\frac{\dd u^2}{9m^2}+\sum_i\frac{a_i^2}{w_i}(\dd y^i)^2 .
+\]
+The metric is Lorentzian, smooth and real on that interval. Its volume is $V/3$. Equality of the $d_i$ gives isotropy. Unequal $d_i$ can be arbitrarily close, so this branch approaches the isotropic example without a singular change of variables.
+
+\topic{What to check first}
+Pages 2 and 3 verify the same solution from the auxiliary fields and the canonical action. Page 4 computes a curvature obstruction to maximal symmetry. Page 5 compares the literature and states exactly what is left open.
+\bottomline{AI-assisted working calculation for independent review}
+\newpage
+\heading{2}{The auxiliary fields and the real metric}
+
+Use the chiral conventions of [1, Eqs.~(2.7)--(2.10), (4.15)--(4.21)]. Let $\psi$ denote the matrix with upper internal indices. Set
+\[
+ \widetilde H=1+\det\psi,\qquad
+ H=\frac{\widetilde H}{\det(\partial_\psi\widetilde H)},\qquad
+ \psi=-\mathrm{diag}(x_1,x_2,x_3).
+\]
+The four polynomial coefficients are $(1,0,0,1)$. Hence $(\lambda_E,\lambda_S,\lambda_B)=(0,-1,0)$ and $\Delta=\lambda_S^2-4\lambda_E\lambda_B=1$. Since $\prod_i x_i=1$, the numerator vanishes and the derivative matrix $\partial_\psi\widetilde H$ is $\mathrm{diag}(w_i)$ of determinant one. Thus $C=\partial_\psi H=\mathrm{diag}(w_i)$ here.
+
+\topic{Curvature and two-forms}
+Take $i,j,k$ cyclic, use the positive spatial orientation $123$ and write primes for $\dd/\dd u$. We have $a_i'=1/(3a_i^2)$ and
+\begin{align*}
+ F^i&=\dd A^i+A^j\wedge A^k
+ =\frac{\ii}{3a_i^2}\,\dd u\wedge\dd y^i-a_j a_k\,\dd y^j\wedge\dd y^k,\\
+ B_i&=-w_i F^i
+ =-\frac{\ii a_i}{3m}\,\dd u\wedge\dd y^i+a_i^2\,\dd y^j\wedge\dd y^k .
+\end{align*}
+Consequently $F^i=\sum_j\psi^{ij}B_j$. The only possible coefficient in $D_A B_i$ is that of $\dd u\wedge\dd y^j\wedge\dd y^k$. Its value is
+\[
+ (a_i^2)'-\frac{2a_j a_k}{3m}=\frac{2}{3a_i}-\frac{2}{3a_i}=0 .
+\]
+Thus the differential equation holds as a full three-form. The wedge products are
+\[
+ \frac{\ii}{2}B_i\wedge B_j=\frac V3 C_{ij},\qquad
+ \frac{\ii}{2}F^i\wedge F^j=\frac V3(\psi C\psi)^{ij}.
+\]
+Together with $H=0$ these give the field equations with multiplier $\phi=V/3$.
+
+\topic{Reality including the volume}
+Let $e^0=\dd u/(3m)$ and $e^i=a_i\,\dd y^i/\sqrt{w_i}$. Direct substitution yields
+\[
+ F^i=\sqrt{x_i}\,(\ii e^0\wedge e^i-e^j\wedge e^k).
+\]
+These forms span the chiral plane of the displayed real coframe. In particular $B_i\wedge\overline{B_j}=0$ for all $i,j$. The prescription [1, Eq.~(3.16)] gives $(\ii/6)\sum_{ij}(C^{-1})^{ij}B_i\wedge B_j=V/3$, precisely the coframe volume.
+\bottomline{The internal metric and multiplier remain nonsingular}
+\newpage
+\heading{3}{A check against the canonical action}
+
+The spatial magnetic field $\calB$ is obtained from $F$ and is distinct from the auxiliary two-form $B$. Take the three diagonal entries of each canonical matrix. In the notation of [1, Eqs.~(4.21), (4.24), (5.45)--(5.47), (6.1)] set
+\[
+ A_i=\ii a_i,\qquad \calB_i=-m/a_i,\qquad E_i=a_i^2,\qquad
+ \widehat N=\frac{1}{3m^2}.
+\]
+Set the shift, internal gauge multiplier and multiplier of the imaginary spatial metric to zero. The densitized lapse $\widehat N$ is real. When varying the action we hold this multiplier independent of the canonical variables.
+
+\topic{Constraints}
+The Gauss constraint holds because spatial derivatives vanish and the internal commutator on each spatial axis is zero. The diffeomorphism constraint vanishes for spatially constant data. The Hamiltonian constraint and inverse metric density reduce to
+\[
+ \widehat H=\det E+\det\calB=m^2-m^2=0,\qquad
+ \widetilde q^{ii}=-E_i\calB_i=m a_i>0 .
+\]
+The other entries vanish. With $\ell_i=a_i/\sqrt{w_i}$ and spatial determinant $q_{\rm sp}=\prod_i\ell_i^2=m^2$, we have $\widetilde q^{ii}=q_{\rm sp}/\ell_i^2$. The lapse is $N=\widehat N\sqrt{q_{\rm sp}}=1/(3m)$. Reality of the spatial metric holds identically in time, as do its differentiated conditions.
+
+\topic{Evolution}
+The kinetic density in [1] is $\sum_i E_i A_i'/\ii$. On these diagonal fields $\det\calB=(A_1 A_2 A_3)^2$. With the signs of (6.1), the proposed solution must obey
+\begin{align*}
+ A_i'&=\ii\widehat N\,\frac{\det E}{E_i}=\frac{\ii}{3a_i^2},\\
+ E_i'&=-\ii\widehat N\,\frac{2\det\calB}{A_i}=\frac{2}{3a_i}.
+\end{align*}
+Both equalities are just differentiation of the proposed data. Off-diagonal variations give zero because the cofactors are diagonal and the connection products entering each diagonal magnetic component have zero first variation in off-diagonal directions. Terms with spatial derivatives of the variation integrate to zero against spatially constant coefficients for compact support.
+
+\strip{The ratio $E_i/\calB_i=-w_i$ depends on $i$ whenever the constants differ. Thus there is no single proportionality constant. The next check uses the metric itself to remove any ambiguity from the choice of canonical variables.}
+\bottomline{All three constraint types and the metric reality multiplier are included}
+\newpage
+\heading{4}{An invariant test of the geometry}
+
+Let a dot denote $\dd/\dd\tau=3m\,\dd/\dd u$ in proper time, and use the curvature sign for which the expanding isotropic solution has positive spatial sectional curvature. Set $S=\sum_i x_i$ and $H_i=\dot\ell_i/\ell_i$. Since $\dot z_i=3m$ and $\dot m/m=S$,
+\[
+ \dot x_i=(S-3x_i)x_i,\qquad
+ H_i=(S-x_i)/2,\qquad \sum_i H_i=S .
+\]
+For the diagonal, spatially flat metric the only nonzero Christoffel coefficients in proper time are $\Gamma^0_{ii}=\ell_i\dot\ell_i$ and $\Gamma^i_{0i}=\Gamma^i_{i0}=H_i$. The spatial sectional curvatures in an orthonormal frame are $H_iH_j$. Each $H_i$ is positive. Unequal constants produce unequal products.
+
+\strip{\textbf{A point to reproduce.} At $u=0$ choose $(d_1,d_2,d_3)=(1/2,1,2)$. Then $m=1$, $x=(2,1,1/2)$ and $H=(3/4,5/4,3/2)$. The three spatial curvatures are $15/16,9/8,15/8$. A maximally symmetric spacetime would give the same number for all three.}
+
+\topic{Cross-check of the effective stress and equation (5.66)}
+The orthonormal Ricci components computed from the metric are
+\[
+ R_{00}=-\sum_i(\dot H_i+H_i^2),\qquad
+ R_{ii}=\dot H_i+S H_i,\qquad R_{ab}=0\quad(a\ne b).
+\]
+Define $T_{ab}=\mathrm{tr}(C D_a\psi\, C D_b\psi)$ and $\mathcal V=\sum_{i<j}x_ix_j$ as in [1, Eqs.~(4.57), (4.65)] before trace reversal. The temporal derivative is real diagonal. The spatial derivative along $i$ has only the symmetric $jk$ entries, purely imaginary, of magnitude $(a_i/\ell_i)|x_j-x_k|$. Consequently
+\[
+ T_{00}=\sum_i(S-3x_i)^2,\qquad T_{ii}=-2(x_j-x_k)^2,\qquad T_{ab}=0\quad(a\ne b),
+\]
+since $w_jw_k(a_i/\ell_i)^2=1$. Inserting the rates above gives
+\[
+ R_{00}-T_{00}/4=-\mathcal V,\qquad R_{ii}-T_{ii}/4=\mathcal V .
+\]
+Thus the trace-reversed source agrees with the direct curvature calculation and is real throughout, including the mixed components. The imaginary part required to vanish in [1, Eq.~(5.66)] is zero here. At the example point $R_{00}+R_{11}=5/2$, excluding even an Einstein metric at that point.
+\bottomline{The stress calculation cross-checks the solution independently of its construction}
+\newpage
+\heading{5}{What this example can settle}
+
+\topic{Relation to the earlier homogeneous solution}
+Use the time choice of Herfray, Krasnov and Shtanov [2, Eqs.~(51)--(70)]. Their diagonal velocities in this example are $X_i=a_i'/a_i=1/(3z_i)$. In a convenient overall normalization the density $f(X)=(X_1X_2X_3)^{1/3}$ obeys
+\[
+ m f(X)=1/3,\qquad \partial_i f(X)=f(X)/(3X_i)=f(X)(u+d_i).
+\]
+These are the conditions in [2, Eqs.~(68)--(69)] with $\tau_i=-d_i$. The elementary solution is a specialization of that earlier integration method. Pages 2 and 3 check the normalization and reality constraints of [1] directly. The point for review is their compatibility with the inference on printed page 28 of [1].
+
+\topic{Two different uniqueness questions}
+Krasnov and Mitsou [3, Secs.~5.2.2--5.4] study a real Lorentz connection with a six-dimensional internal algebra. Their determinant action uses a sixth root, and their constraint analysis distinguishes generic configurations from the linearization at a symmetric background. This example has a three-component complex chiral connection and a cube root. It does not contradict their count in [3].
+
+The \href{https://github.com/AlexanderEastwood/abc-168/blob/main/metric/waverigidity.md}{wave argument} in this repository asks whether real weak disturbances can be combined freely near de Sitter space. Our example only supplies a homogeneous family with a few constants. It gives no such freedom, no count of local degrees of freedom, and no well-posed evolution theorem. Neither argument uses the triangle matrices or derives a gravitational law from a memory cost.
+
+\topic{References and checks}
+{\small
+[1] K. Krasnov and E. Mitsou, \emph{Deformations of GR, Geometrodynamics and Reality Conditions}, \href{https://arxiv.org/abs/2012.05706v2}{arXiv:2012.05706v2}, especially Sec.~5.9.2, Eq.~(5.66) and the paragraph following it. See also the canonical action (6.1).\par
+[2] Y. Herfray, K. Krasnov and Y. Shtanov, \emph{Anisotropic singularities in chiral modified gravity}, \href{https://arxiv.org/abs/1510.05820v2}{arXiv:1510.05820v2}, Secs.~2--4.\par
+[3] K. Krasnov and E. Mitsou, \emph{Pure Lorentz spin connection theories and uniqueness of General Relativity}, \href{https://arxiv.org/abs/2106.05803v2}{arXiv:2106.05803v2}, Secs.~3--6.\par
+\textbf{Reproduction.} Run \texttt{python3 metric/check\_onshell.py}. The function \texttt{laurent\_bianchi} compares coefficients in three independent Laurent variables for the diagonal identities. It assumes the transcribed field equations. The variation argument, interpretation of the conventions and comparison with prior work require human review.\par}
+\bottomline{No independent expert review or experimental confirmation is claimed}
+\end{document}

@@ -27,6 +27,46 @@ def multipliers(p, s, r, law, order):
                 for z,w in enumerate(law) if w)
             for a in sorted(scales)]
 
+def check_crowding():
+    """Certify a reversal by (h-1)D using only integer rational intervals."""
+    from fractions import Fraction as Q
+
+    def bracket(degree, coefficients, starts):
+        def poly(x):
+            a = 0
+            for b in coefficients:
+                a = x*a+b
+            return a
+        # Roots in decreasing order are cos(2 pi j / (2 degree+1)).
+        assert len(starts) == degree == len(coefficients)-1
+        bounds = [(Q(k, 1000), Q(k+1, 1000)) for k in starts]
+        assert all(poly(lo)*poly(hi) < 0 for lo, hi in bounds)
+        assert all(u[0] > v[1] for u, v in zip(bounds, bounds[1:]))
+        return bounds
+
+    a, b, _ = bracket(3, (8, 4, -4, -1), (623, -223, -901))
+    upper7 = 2*Q(7, 12)/(a[0]-b[1])
+    assert upper7 < Q(7, 5)
+    cos11 = bracket(5, (32, 16, -32, -12, 6, 1),
+                    (841, 415, -143, -655, -960))
+
+    def idx(z):
+        return min(z % 11, -z % 11)-1
+
+    scales = {k*k % 11 for k in range(1, 11)}
+    assert len(scales) == 5
+    for freq in range(1, 11):
+        rates = []
+        for scale in scales:
+            j = freq*pow(scale, -1, 11)
+            rates.append(tuple((11*x+y)/12 for x, y in
+                               zip(cos11[idx(j)], cos11[idx(3*j)])))
+        rates.sort(reverse=True)
+        assert all(u[0]-v[1] > Q(39, 100)
+                   for u, v in zip(rates, rates[1:]))
+    print("Exact (h-1)D comparison: p=7 optimum < 1.40, p=11 witness > 1.56")
+
+
 def check_kernel():
     """Build the two endpoint transition matrices on the actual 168 records.
     Show each has row sum one, is symmetric, and commutes with A, B and C.
@@ -130,7 +170,7 @@ def main():
         if p>=11:assert delta<=4/(p-3)+1e-12
         assert separation(multipliers(p,2,2,law,1))<1e-12
         print(f"{p:5}   {p*(p*p-1)//2:6}   {delta:.9f}")
-    print("PASS")
+    check_crowding()
 
 if __name__=="__main__":
     main()

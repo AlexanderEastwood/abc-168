@@ -31,6 +31,14 @@ T=\begin{pmatrix}3&4\\2&3\end{pmatrix},\quad
 \det(T-I)=-4,\quad\det(T+I)=8,\quad I+T+T^2=7T.
 ```
 
+**Why the coefficient is seven.** Cayley–Hamilton gives a general identity for any two-by-two matrix of determinant one,
+
+```math
+ T^2-\mathrm{tr}(T)T+I=0,\qquad I+T+T^2=(1+\mathrm{tr}(T))T .
+```
+
+Here the trace is six. On coordinates of $`q+m\sqrt2`$ the matrix multiplies by $`3+2\sqrt2`$, the least unit greater than one of norm one in $`\mathbb Z[\sqrt2]`$. The [Pell recurrence](../metric/ladder.md#1-the-same-integer-matrix) follows whenever that same norm equation occurs. A second occurrence is weak evidence for a physical link. The return calculation also needs primitivity and the action on $d$.
+
 A return after one or two steps would imply $s=c=0$ modulo every odd prime divisor. The cone gives $d=0$ too, contradicting primitivity. After three steps the conditions are $d=0$ and $7s=7c=0$ modulo the modulus, forcing it to divide 7. Both outer children $(5,12,13)$ and $(15,8,17)$ qualify, while the root takes six steps. One short cycle of remainders is
 
 ```math

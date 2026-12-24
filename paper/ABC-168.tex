@@ -23,9 +23,9 @@
  {\small\sffamily\textbf{Proofs}\enspace #1\hfill\repo{RESULTS.md}{Research index}}\par}
 \newcommand{\eqbox}[1]{\par{\setlength{\fboxsep}{8pt}\colorbox{pale}{\makebox[\dimexpr\linewidth-16pt\relax]{\(\displaystyle #1\)}}}\par}
 \begin{document}\color{ink}
-\head{ARITHMETIC AND MEASUREMENT}{01 / 03}{From right triangles to 168 records}
+\head{ARITHMETIC AND MEASUREMENT}{01 / 04}{From right triangles to 168 records}
 
-Three integer matrices send one right triangle to three more. A surprising part of the calculation is where seven appears. The choice to stop at 168 records takes an extra assumption.
+Three integer matrices send one right triangle to three more. The trace of the middle update on two coordinates explains the factor seven. The choice to stop at 168 records takes an extra assumption.
 
 \begin{center}
 \begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\sffamily}]
@@ -54,7 +54,7 @@ Record the triple modulo seven and refine its direction modulo 49. There are eig
  \underbrace{8\cdot 7\cdot 3}_{\text{mixed record}}=168,\qquad
  \underbrace{8\cdot 7\cdot 21}_{\text{full triple modulo 49}}=1176.
 \]
-Two specified detector comparisons favor 168. Change the cost of storage and a different record can win.
+Two specified comparisons favor 168. The raw rate gap rewards smaller sets. See page 4 for a reversal.
 
 \sub{Where quantum information goes}
 In a model with a moving detector, the system and its reference can each look random while the pair tells two paths apart perfectly. Cycles of a chosen measurement with bands of sizes two and three generate the group
@@ -68,7 +68,7 @@ In a model with a moving detector, the system and its reference can each look ra
 \repo{joint/README.md}{Symmetry}\quad
 \repo{geometry/beam.md}{Path records}}
 \newpage
-\head{GRAVITATIONAL DYNAMICS}{02 / 03}{Can two laws agree on every test?}
+\head{GRAVITATIONAL DYNAMICS}{02 / 04}{Can two laws agree on every test?}
 
 Imagine a library containing every solution of one proposed gravity law. A second law could allow every history in that library and also allow new ones. We can describe this ambiguity for a precise class of theories.
 
@@ -104,9 +104,9 @@ The added scalar can change the rate of an ideal clock while leaving the paths o
 \repo{metric/riccilaw.md}{Ricci tensor}\quad
 \repo{metric/branch.md}{Perturbations}}
 \newpage
-\head{FREE FALL AND CAUSALITY}{03 / 03}{What can a falling clock tell us?}
+\head{FREE FALL AND CAUSALITY}{03 / 04}{What can a falling clock tell us?}
 
-The same matrix $T$ from the triangle tree appears in one Einstein--Hopf wave model. The recurrence follows from the chosen coupling and angular periods. The wave labels and triangle coordinates start from different seeds. Here $q_n-1$ is a power of the radial coordinate and $m_n$ counts oscillations around a circle.
+The same matrix $T$ from the triangle tree appears in one Einstein--Hopf wave model. Both recurrences come from the same Pell equation. The wave labels and triangle coordinates start from different seeds. Here $q_n-1$ is a power of the radial coordinate and $m_n$ counts oscillations around a circle.
 \eqbox{q_n^2-2m_n^2=1,\qquad
  \binom{q_{n+1}}{m_{n+1}}=T\binom{q_n}{m_n},\qquad
  (q_0,m_0)=(1,0).}
@@ -144,4 +144,25 @@ For a common zero with all occupied slopes negative, no globally hyperbolic open
 \repo{metric/escape.md}{Two clocks}\quad
 \repo{metric/subleading.md}{Reconstruction}\quad\repo{metric/curvepure.md}{Two runs}\quad
 \repo{metric/diamond.md}{Causal limit}}
+\newpage
+\head{BACKGROUND AND EVIDENCE}{04 / 04}{Two questions, two kinds of evidence}
+
+\sub{What selects the number of records?}
+The identity on page 1 is Cayley--Hamilton in dimension two. For a determinant-one matrix $T$, $I+T+T^2=(1+\mathrm{tr}\,T)T$. The middle move has trace six. It also represents multiplication by $3+2\sqrt 2$ on $q+m\sqrt 2$. Finding the same recurrence in a Pell equation on page 3 does not independently select seven.
+
+There is a choice in how an instrument compares $h$ response rates. With a fixed range $[0,2]$, at least one gap is at most $2/(h-1)$. The raw minimum gap $D$ rewards fewer rates. The adjusted score $(h-1)D$ changes the comparison. At seven, even the optimum gives less than $1.40$. At eleven, mixing step classes 1 and 3 with probabilities $11/12$ and $1/12$ gives more than $1.56$. Both statements have \repo{response/README.md}{rational bounds}. A proposed application must specify its calibration independently.
+
+\sub{What can gravitational solutions tell us?}
+A separate question concerns which chiral connection actions admit real Lorentzian solutions. The \repo{paper/Bianchi-I.pdf}{five-page calculation} specializes the earlier homogeneous solution of Herfray, Krasnov and Shtanov [2]. It checks the metric normalization of Krasnov and Mitsou [3] against their inference after Eq.~(5.66). A special anisotropic solution can exist even if generic perturbations fail to preserve reality.
+
+The \repo{metric/waverigidity.md}{wave argument} tests whether weak real solutions can be combined near de Sitter space within a specified analytic class. It assumes both the type of field and the allowed combinations. The real Lorentz connection analysis [4] uses a different internal algebra and a different uniqueness criterion. Neither argument needs the triangle matrices.
+
+\sub{Selected references}
+{\small
+[1] J. Kocik, \emph{Clifford Algebras and Euclid's Parameterization of Pythagorean Triples}, \href{https://arxiv.org/abs/1201.4418}{arXiv:1201.4418}. See also the \repo{arithmetic/README.md}{matrix conventions}.\par
+[2] Y. Herfray, K. Krasnov and Y. Shtanov, \emph{Anisotropic singularities in chiral modified gravity}, \href{https://arxiv.org/abs/1510.05820}{arXiv:1510.05820}, Secs.~2--4.\par
+[3] K. Krasnov and E. Mitsou, \emph{Deformations of GR, Geometrodynamics and Reality Conditions}, \href{https://arxiv.org/abs/2012.05706}{arXiv:2012.05706}, Sec.~5.9.2.\par
+[4] K. Krasnov and E. Mitsou, \emph{Pure Lorentz spin connection theories and uniqueness of General Relativity}, \href{https://arxiv.org/abs/2106.05803}{arXiv:2106.05803}, Secs.~5--6.\par
+[5] K. Krasnov, \emph{New Action Principle for General Relativity}, \href{https://arxiv.org/abs/1103.4498}{arXiv:1103.4498}.\par}
+\foot{\repo{metric/onshell.md}{Homogeneous fields}\quad\repo{metric/waverigidity.md}{Weak waves}\quad\repo{response/README.md}{Response rates}}
 \end{document}

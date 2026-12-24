@@ -1,5 +1,7 @@
 # Testing the two wave amplitudes on actual solutions
 
+**Start with the [five-page determinant calculation](../paper/Bianchi-I.pdf) or its [LaTeX source](../paper/Bianchi-I.tex).** The homogeneous integration is already in [Herfray, Krasnov and Shtanov, Sections 3–4, equations (51)–(70)](https://arxiv.org/pdf/1510.05820#page=18). They explicitly discuss [special real Lorentzian solutions](https://arxiv.org/pdf/1510.05820#page=12). The question here is narrower. Does that special family pass the particular canonical and metric reality tests of [Krasnov and Mitsou, printed page 28, immediately after (5.66)](https://arxiv.org/pdf/2012.05706#page=29)? The example below appears to pass. An independent check of the conventions and admissible sector is needed. This calculation is separate from the triangle matrices.
+
 **The algebraic backgrounds in the [wave test](nullscore.md) can be replaced by solutions.** Every nearby positive diagonal curvature shape occurs on a spatially homogeneous solution of the candidate theory with a real Lorentzian metric. Its principal symbol has the same amplitude count as the algebraic test, after a phase conversion described below. The symbol test still counts complex amplitudes before linearized reality constraints. Real backgrounds alone do not show that physical perturbations can propagate on them.
 
 There are two different senses of how much this tests. With arbitrary nearby preparations, watching the shape change through just one fixed expansion factor determines the normalized analytic law. With **any finite list of preparations**, even complete homogeneous histories, all their principal symbols and exact one-versus-two brightness comparisons can agree with general relativity while the law elsewhere differs.
@@ -234,4 +236,4 @@ It is analytic, rotation invariant, homogeneous of degree one, nonnegative on th
 
 Thus no finite set of such histories alone justifies extrapolating the two-amplitude condition to the full neighborhood. The statement concerns the full analytic class before imposing that condition universally.
 
-Run [the finite checks](check_onshell.py) for the [results](onshell_results.txt). The local existence, reconstruction and identifiability arguments are analytic.
+Run [the finite checks](check_onshell.py) for the [results](onshell_results.txt). The last check compares Laurent polynomial coefficients for the determinant example over the whole positive family. The earlier finite samples cover additional examples. Transcription of the field equations, the treatment of unrestricted variations, local existence, reconstruction and identifiability require the written arguments.

@@ -18,4 +18,4 @@ Prime   states   single-step-class gap
    23     6072   0.073474645
    29    12180   0.000000000
    31    14880   0.040730067
-PASS
+Exact (h-1)D comparison: p=7 optimum < 1.40, p=11 witness > 1.56

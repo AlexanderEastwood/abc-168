@@ -2,6 +2,23 @@
 
 Start with [the experiment and its assumptions](README.md). The links below lead to individual derivations, counterexamples and checks. Each result uses the particular measurement rule and equations stated in its own note.
 
+## How to read the evidence
+
+Start with the [five results](README.md#five-results-worth-checking). The longer entries below form a research notebook. The arithmetic and sensor questions can be read separately from the chiral gravity calculations.
+
+The default for general claims in this index is a **written argument under the stated hypotheses**. No proof assistant has checked those arguments. A result file records what the associated program reproduced. A program can use exact arithmetic on a sample without checking a universal statement.
+
+| Evidence | Example | What it covers |
+|---|---|---|
+| Exhaustive finite enumeration | [Return checks](arithmetic/returns.py) | The explicitly enumerated residue systems. The all-prime classification needs the accompanying argument. |
+| Exact identities | [Bianchi I calculation](metric/check_onshell.py) | Laurent polynomial coefficients for the displayed diagonal equations. Choosing and transcribing the equations requires separate scrutiny. |
+| Exact inequalities | [Response comparison](response/check_response.py) | Rational brackets certify one score reversal. Other decimal outputs come from floating-point arithmetic. |
+| Sampled checks | [Causal example](metric/check_causal.py) | 512 seeded rational jets. Global claims about causal paths require the proof. |
+| Numerical calculations | [Probe responses](response/results.txt) | Numerical spectra, weights and small-prime examples. |
+| Written local theorem | [Combining weak waves](metric/waverigidity.md) | The [script](metric/check_waverigidity.py) tests component identities, spanning and polarization. It cannot verify analytic existence or the argument at every order. |
+
+**Priority for independent checking.** Compare the [five-page example](paper/Bianchi-I.pdf) with the real metric and canonical conventions of [Krasnov and Mitsou, Eqs. (5.66) and (6.1)](https://arxiv.org/pdf/2012.05706#page=29). Compare the homogeneous solution with [earlier work](https://arxiv.org/pdf/1510.05820#page=21). The [six-component Lorentz theory](https://arxiv.org/pdf/2106.05803#page=16) has a different determinant density and counts modes on generic fields.
+
 ## Can a physical principle select the gravitational law?
 
 * **Two copies of one device.** [An entangled input](metric/parallelclock.md) selects the rotation rule without a private quantum memory, given the notebook benchmark. The extra error from a turn can start at fifth order when testing several copies together. Without a record the [independent two-slot optimum](metric/coin.md) has a sharp threshold, and a shared coin can improve it.

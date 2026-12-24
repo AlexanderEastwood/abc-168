@@ -2,7 +2,7 @@
 
 **A conditional optimization theorem.** Take a single odd prime at a time. Keep the complete triangle reading at that prime. Permit every finer grouping of its prime-power readings for which the three branch updates remain well defined. Apply a stochastic probe that treats the branches as symmetries and preserves the coarse direction. Compare the initial loss of contrast in a single, resolved angular Fourier mode for different hidden scales. At equal attempt rate, maximize the smallest separation over all scale pairs and all nonconstant modes.
 
-The unique maximizing **record** is the triangle modulo 7 and direction modulo 49, up to relabeling. The optimal dimensionless separation is about **0.689510557**. No preference for small state counts enters this test. The choice of test is a hypothesis about what a detector would value.
+The unique maximizing **record** is the triangle modulo 7 and direction modulo 49, up to relabeling. The optimal dimensionless separation is about **0.689510557**. The score implicitly favors fewer scales because more rates must fit into the same interval. It also rewards shallower resolution when the same total attempt rate must serve more shells. [Changing the score](#what-if-we-compensate-for-crowding) lets a particular eleven-based record beat the optimum at seven.
 
 ## What an observer measures
 
@@ -93,6 +93,25 @@ D(P)\le D_*\min_i m_i\le\frac{D_*}{r-1}.
 This proves strict loss at every deeper resolution. Equal mass on the shells realizes the bound at the level of displacement laws. It can also be implemented by choosing the shell, drawing the optimal leading digit with a fair sign, and drawing every remaining digit uniformly in the jump coefficient. In detail, replace $pc$ by $p^{i+1}w$. A change of complement $`y\mapsto y+b x`$ acts on $w$ by $w/(1+b p^{i+1}w)$, a bijection preserving its leading digit. Rescaling the representative by $`a\equiv\pm1\bmod p`$ multiplies $w$ by $a^{-2}$, another such bijection. This gives a covariant kernel.
 
 For a record that is a product of several prime components, a Fourier mode confined to one component is insensitive to a change of scale on another, by independent determinant-one diagonal changes. Our theorem compares **single odd primes**. Appending a spectator with no extra scale or resolved frequency can produce redundant ties outside this class.
+
+## What if we compensate for crowding?
+
+For one resolved mode there are $h-1$ adjacent gaps between $h$ sorted rates. The available interval has length two. As a sensitivity test consider $(h-1)D$ on the same one-step records. This scores the fraction of the packing bound used, up to a common factor. It is a different objective. It also has a different winner in a head-to-head comparison.
+
+| Prime | Scales | Raw worst gap | Gap times number of intervals |
+|---|---:|---:|---:|
+| 7 | 3 | optimum $`0.68951055659\ldots`$ | below $1.40$ |
+| 11 | 5 | above $0.39$ for one explicit probe | above $1.56$ |
+
+**Exact witness.** At eleven mix step classes 1 and 3 with weights $11/12$ and $1/12$, each with a fair sign. Put $`c_j=\cos(2\pi j/11)`$. Every nonzero mode permutes the five cosines because the five nonzero squares give exactly one representative of each opposite pair. Thus the five responses, before subtraction from one, are $`(11c_j+c_{3j})/12`$ for $`1\le j\le5`$. From the geometric sum of eleventh roots of unity, pairing conjugates and using the cosine recurrence, the $`c_j`$ are the five roots of
+
+```math
+ 32z^5+16z^4-32z^3-12z^2+6z+1=0.
+```
+
+In decreasing order they lie in $(k/1000,(k+1)/1000)$ for $k=841,415,-143,-655,-960$ by opposite signs at the endpoints. Substitution gives every adjacent gap above $0.39$. The cubic bounds at seven give $`2D_*<1.40`$ directly. The [integer and rational checks](check_response.py) repeat the comparison at all ten nonzero frequencies. We need no estimate of the optimum at eleven.
+
+For depth the parallel issue is division of a fixed attempt budget across $r-1$ shells. The proof above gives a tie at seven for all $`r\ge2`$ if the raw gap is multiplied by $r-1$. Neither adjustment follows from the matrices. The measurement noise, allowed modes and cost of more attempts must come from the proposed instrument before interpreting a score as evidence.
 
 ## What this does and does not predict
 

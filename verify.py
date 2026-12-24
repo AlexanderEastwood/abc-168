@@ -325,7 +325,8 @@ def main():
     if not __debug__ or sys.version_info < (3, 9):
         raise SystemExit('Use Python 3.9+ without -O.')
     check_markdown_math()
-    print('PASS GitHub math delimiters and inequalities')
+    print('CHECKED Markdown math delimiters and inequalities')
+    print('MATCH means recorded output reproduced. Read each argument for its scope.')
     for name, output in CASES:
         script = ROOT / name
         expected = script.with_name(output).read_text(encoding='utf-8')
@@ -336,9 +337,9 @@ def main():
             print(''.join(difflib.unified_diff(expected.splitlines(True),
                                                got.splitlines(True))))
             raise SystemExit('Unexpected output from '+name)
-        print('PASS', name)
+        print('MATCH', name)
     assert draw()==(ROOT/'probes/cycles.svg').read_text(encoding='utf-8')
-    print('PASS probes/cycles.svg')
+    print('MATCH probes/cycles.svg')
 
 if __name__ == '__main__':
     main()

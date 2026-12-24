@@ -1,4 +1,4 @@
-"""Exact tests for the causal paths and the temporal function."""
+"""Sampled identities on 512 seeded rational jets. See causal.md for the proof."""
 from fractions import Fraction as F
 from random import Random
 
