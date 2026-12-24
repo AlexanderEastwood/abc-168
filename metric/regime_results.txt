@@ -1,0 +1,7 @@
+100 turning boosts preserving a vertical pair
+100 tangent differences and scalar quaternion moments
+408 message comparisons including the unclaimed cases as bounds
+4140 deterministic classical message partitions
+702 symmetric-power multiplicity checks through 36 spins
+96 nonzero shrinking commutators for transverse rotations
+4851 strict partial-dimension gaps, 8 unbalanced residual splits

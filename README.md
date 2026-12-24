@@ -14,6 +14,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 ## What we found
 
+**What can two detectors do together?** Give two copies of a device a pair of qubits that may be entangled. In one [transport test](metric/parallelclock.md) this selects a unique rule for each copy. In a different test [a shared coin can beat every pair of independent detectors](metric/coin.md). The coin sometimes tells both devices to erase the input. Designing the experiment to minimize the worst error can reward losing information.
+
 **How much does a private notebook change?** On a single trip, a paper record and a quantum record give the same best error. Require the device to work on every leg of a trip and [they come apart](metric/notebooktime.md). For a turning boost the extra error can scale with the fifth power of a short trip’s duration with a notebook. A quantum reference detects a discrepancy at the third power. The notebook advantage requires giving up some information in the qubit. We still have to specify what the receiver should reproduce.
 
 **Five directions and a missing bit.** For one local test of free fall, [five carefully chosen velocities suffice](metric/fiveclock.md). The triangle word AABC gives a design at two speeds. We can also [use a single speed](metric/launchcube.md). The test only becomes sensitive to the clock scale at [third order in the trip duration](metric/clockerror.md) when a detector tries to match the best possible qubit transport with a private quantum reference. In a different experiment, [forgetting one common momentum choice](metric/sharednoise.md) can leave a lasting error even when independent errors disappear. Neither result tells us which detector nature must use.

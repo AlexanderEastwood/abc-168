@@ -62,6 +62,8 @@ If a controller knows the branch and sends a register of prescribed dimension $`
 
 ### When is guessing already optimal?
 
+For unequal priors, arbitrary records and a case where measuring the record first loses information, see the [general criterion](priors.md).
+
 For $`m\ge2`$ distinct equally likely unitaries $`V_j`$ in any finite dimension, with **no record**, the invariant test above is also necessary after normalizing $`V_1=I`$ by a known output unitary. Thus the optimal error is $1-1/m$ exactly when some density $`\tau`$ satisfies
 
 ```math

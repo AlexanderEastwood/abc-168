@@ -1,0 +1,3 @@
+2 through 14 slots: both Pauli compressions, including cancellation at two
+26 witnesses: squared excess coefficient m^2/(m-1) for delta = a^3
+1694 spectral slack identities and pole populations

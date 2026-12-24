@@ -1,0 +1,4 @@
+2 spins: threshold strictly between 458602778 and 458602779 billionths
+3 spins: threshold strictly between 338823600 and 338823601 billionths
+Path and complete graph: same priors, success 135/158. Path needs 3 spins.
+Two spins, weakly overlapping pure records: strict joint advantage verified.

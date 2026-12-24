@@ -1,0 +1,5 @@
+E through degree ten: 4 -16 68 -320 1620 -8624 47604 -270016 1564260 -9216240 55053156
+256 triangle second-moment identities
+6 rational boost brackets narrower than 2^-40 for E
+858 Bell tests including 610 outside points
+Explicit optimality interval through 1/200: rational bounds pass

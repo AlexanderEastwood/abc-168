@@ -14,6 +14,8 @@ Use the [split-trip assumptions](routeclock.md), in particular trace-preserving 
 
 ## 1. Three nearby inputs
 
+Testing [two independent copies on a joint input](parallelclock.md) can select the unitary rule even without a private quantum reference.
+
 Use [rotating frames](clockerror.md#3-the-cubic-price) removing the anti-Hermitian generator. The transport equation becomes
 
 ```math

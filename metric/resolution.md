@@ -56,6 +56,8 @@ For one control shared by all slots there is one type. For $r$ independently con
 
 ## 4. What a longer row can resolve
 
+A [second transition calculation](regime.md) covers the intermediate scale for all eight vertices along a coordinate axis.
+
 Consider the straight boost $b(s)=s v$ with fixed nonzero $v$. If two first-order projections agree and equal $w$, then
 
 ```math

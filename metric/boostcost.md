@@ -192,6 +192,8 @@ The joint trace norm is the mean of the block norms. Dividing by two proves the 
 
 ## 4. Joint controls and a protected subspace
 
+For two qubits tested without any reference, see the [independent-channel threshold and the shared coin](coin.md).
+
 For $n$ slots with invertible target $`L_1\otimes\cdots\otimes L_n`$, put $`\eta_j=-\log q_j`$ and $`\beta=-\tfrac12\log p`$, using natural logarithms. Singular values multiply, so with a private record the joint optimum is
 
 ```math

@@ -196,6 +196,8 @@ Go back to the original complex matrices. The product $La$ already equals the sq
 
 ## 6. Clock interpretation
 
+The [three-message optimum](trine.md) uses three equally spaced directions and has a different leading power.
+
 For fixed positive launch bound $T$, lab proper duration $`\ell`$ and the [assumed common boost](unknownboost.md#6-what-this-tests-about-a-clock), let $`c=T|A_u|/2`$ where $`A_u`$ is the spatial gradient of the log scale in the lab. Then $`\beta=c\ell+O(\ell^2)`$. The optimized quantum-reference errors with one and two possible messages differ by
 
 ```math
