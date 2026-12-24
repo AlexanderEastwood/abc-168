@@ -1,0 +1,2 @@
+PASS 24 Ricci and gauge intensity tests at ranks two and three
+PASS both block derivative tests for zero and signed profiles
