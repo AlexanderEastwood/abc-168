@@ -6,7 +6,9 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 ## Can a changing geometry lift the curvature restriction?
 
-**Start with [two pulses crossing](geometry/current.md#4-two-pulses-that-agree-separately-and-disagree-when-combined).** Each pulse alone obeys the vacuum field equation. During overlap a detector driven by two scalar waves gives a different answer from the freely propagated sum. The [two-path experiment](geometry/signal.md) gives a second operational test. Both are predictions for designed models.
+**Two fields can start exactly alike and accelerate differently.** In the [propagation test](geometry/propagation.md), a detector wave matches a vacuum gauge field on an entire initial patch and passes the vacuum equation at the center. Their electric signals still part ways. No regular choice of detector waves can reproduce these particular vacuum solutions beyond the initial slice. Singular choices remain open.
+
+For an elementary example see [two pulses crossing](geometry/current.md#4-two-pulses-that-agree-separately-and-disagree-when-combined). Each pulse alone obeys the vacuum field equation. During overlap a detector driven by two scalar waves gives a different answer from the freely propagated sum. The [two-path experiment](geometry/signal.md) gives a second operational test. Both are predictions for designed models.
 
 **Matching a field and its slope does not determine the force law.** The [wave-map theorem](geometry/current.md) shows that either five-level comparison can fit the curvature and all first covariant derivatives consistent with the Bianchi identity at finitely many simultaneous points. At the same curvature the effective current can take any value. Requiring every unconstrained wave solution to yield a vacuum field would force the comparison to be flat.
 

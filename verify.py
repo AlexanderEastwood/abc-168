@@ -26,6 +26,7 @@ CASES = (
     ('geometry/check_plane.py', 'plane_results.txt'),
     ('geometry/check_signal.py', 'signal_results.txt'),
     ('geometry/check_current.py', 'current_results.txt'),
+    ('geometry/check_propagation.py', 'propagation_results.txt'),
     ('geometry/check_energy.py', 'energy_results.txt'),
     ('ambient/check_ambient.py', 'results.txt'),
     ('ambient/check_projector.py', 'projector_results.txt'),

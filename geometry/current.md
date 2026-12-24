@@ -4,6 +4,8 @@
 
 A practical distinction emerges in a restricted, exactly solvable example. Two isolated pulses each follow the vacuum equation. When they cross, the detector and a freely propagating field predict different answers. This is a proposed test within a simulator. It assumes a specified detector action, flat spacetime and negligible probe backreaction.
 
+The [propagation test](propagation.md) goes further. It gives vacuum solutions that no regular wave-map realization can reproduce on a neighborhood, even when the entire initial gauge data can be matched.
+
 ## 1. What is being tested?
 
 Let $q$ be the setting map into the [space of internal metrics and splittings](README.md). Use its positive target metric and ordinary wave-map dynamics. Let $\alpha$ be a fixed smooth connection on the setting space, $B$ its curvature, and $A=q^*\alpha$ the observed connection in a local frame. The [phase term](local.md) is allowed. Denote the four tangent vectors by $X_\mu=\partial_\mu q$ and their covariant derivatives by $S_{\rho\mu}=\nabla_\rho X_\mu$ using the target Levi-Civita connection. With signature $(-+++)$ they satisfy

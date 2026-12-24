@@ -1,0 +1,5 @@
+Noncommuting magnetic triple, squared commutator norm 30720
+Cubic coefficient of detector minus vacuum intensity 1452
+Spatial Hessian formulas checked on 18 symmetric basis inputs per color
+Independent polynomial wave and Maxwell acceleration checks at 4 strengths
+PASS
