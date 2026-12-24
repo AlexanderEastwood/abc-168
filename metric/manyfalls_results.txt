@@ -1,0 +1,2 @@
+Dominance sum below 10 and rate squared below 2
+Ladder beginning at 99 and 70 verified through 100 steps

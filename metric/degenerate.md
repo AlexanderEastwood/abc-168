@@ -6,6 +6,8 @@ The [generic argument](global_wave.md) required regularity of the level $V=0$. W
 
 The result uses the full continuation of the assumed Einstein–Hopf metric, with the [causality qualifications](escape.md). The observers can start away from the central torus. In particular, finding this orbit does not prove that any specified launch encounters it.
 
+[At least one escaping orbit is unstable](saddle.md), even if the linearized system has no growing direction. [Starting higher on the ladder](manyfalls.md) forces many such positions.
+
 ## 1. The vector to be wound
 
 Use the [notation and convergence](global_wave.md#1-precise-statement) on $s>0$, $x=\log s$. Number the modes by $n=1,2,\ldots$, writing $q_n=3,17,99,\ldots$, $k_n=\sqrt{q_n^2-1}$ and

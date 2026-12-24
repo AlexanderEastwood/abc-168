@@ -1,0 +1,3 @@
+Full transverse metric jet: 128 fixtures
+Bent sine identity, positive remainders and strict margins: 512 fixtures
+Limiting log span is less than two

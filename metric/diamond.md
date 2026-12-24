@@ -6,6 +6,8 @@ Why does this matter? In a globally hyperbolic spacetime the possible routes bet
 
 We assume the prescribed [full Einstein–Hopf metric](pell.md) and the [positive finite or infinite profile](lifetail.md#1-result-and-assumptions) in its fixed units. At least one coefficient is positive. The result concerns **open subsets with the inherited metric**. It does not rule out a different global spacetime agreeing just along a narrow tube, with different equations or data outside. It also leaves intact short local experiments.
 
+The [sharp time window](diameter.md) identifies the exact limiting ratio for this test.
+
 ## 1. A compactness test
 
 Use the characterization of global hyperbolicity by causality and compact diamonds, see [Bernal and Sánchez, Theorem 3.2](https://arxiv.org/pdf/gr-qc/0611138#page=3). Suppose an open set $O$ contains a future timelike path from $p$ to $q$ and its intrinsic causal diamond $J_O^+(p)\cap J_O^-(q)$ is compact. In a jointly continuous family of future timelike paths in the ambient spacetime with those endpoints, parametrized by $d\in[0,\infty)$ and starting at the given path, **every path stays in $O$**. Indeed the set of such parameters is open by compactness of the path interval. It is closed because the images for those parameters lie in the intrinsic diamond, a compact and hence closed set in the ambient spacetime. Connectedness finishes the proof. In particular no continuous real coordinate can become unbounded on the family.

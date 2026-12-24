@@ -1,0 +1,3 @@
+Equilibrium jets, Jacobian identities and characteristic polynomials: 162
+Null constraint derivative and cancellation of the rotation term verified
+Degenerate escaping orbits of orders 3, 5, 7, 9 verified

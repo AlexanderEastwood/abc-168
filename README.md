@@ -133,6 +133,8 @@ The result extends to [laws that use the entire Ricci tensor](metric/riccilaw.md
 
 **There is a serious limit on prediction.** [Unwrapping the angles](metric/causal.md) removes closed paths through time, yet different events can still have exactly the same past and future. Even inside a smaller region with a good time coordinate, [no globally hyperbolic region can contain the whole singular fall](metric/diamond.md) at a common zero with all slopes negative. This qualification matters whenever we use measurements arbitrarily close to that endpoint.
 
+For the lowest pure wave, [the limiting cutoff is about 14.63%](metric/diameter.md). Start late enough and a clock segment leaving 15% of the remaining time can fit inside a globally hyperbolic region. A segment leaving 14% cannot. The same ratio governs how quickly the gaps between focusing events shrink.
+
 A wave at label 17 and a mixture of labels 3 and 99 can give the same leading divergence in the tidal trace. With negative slopes at a common zero, [one more tidal component](metric/stretch.md) distinguishes every pure wave from every mixture in this class. Both readings are ideal limits.
 
 **Can the other modes cancel the danger?** If all waves share a zero, [the clock launched there has a finite past or future](metric/barrier.md) in every nonzero global Pell wave, even with infinitely many modes. Arbitrarily many derivatives at launch can agree while future lifetimes differ. Near a finite mixture with all slopes negative, [adjusting one launch angle](metric/stability.md) keeps the singular fall even when the shared zero disappears.

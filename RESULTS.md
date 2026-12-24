@@ -88,6 +88,8 @@ The [leading precision constant](metric/condition.md) resolves tied powers. [Var
 
 [A shared node](metric/barrier.md) forces a finite end in at least one direction with arbitrary signed, even infinite, Pell mixtures on the full chart. Independent fair signs on an infinite tail give two finite ends almost surely. [One adjustment of the launch angle](metric/stability.md) preserves a singular fall under small profile changes near finite mixtures with all slopes negative. Missing the angle gives a power law for the tidal trace at departure.
 
+[The sharp limiting time window](metric/diameter.md) for a globally hyperbolic neighborhood agrees with the focusing ratio. [Unstable null orbits](metric/saddle.md) can depart at any prescribed odd order starting at three. [A sharp count](metric/manyfalls.md) gives at least 70 such positions if the first occupied weight is 99.
+
 [The winding proof](metric/degenerate.md) gives a singular null and timelike fall for every nonzero global wave in the fixed Pell model without constant curl. [The generic result](metric/global_wave.md) also studies instability. [The pure-mode lifetime](metric/lifetime.md) decreases strictly near both extremes of the amplitude range. The first weak-wave correction has exponent $1/q$.
 
 For up to $N$ unknown weights, [one tidal limit per run](metric/curvecount.md) needs $2N-1$ fixed strengths or $N$ adaptively. [One final choice](metric/curvemenu.md) retains linear accuracy on a finite dictionary. [Two limiting channels](metric/curvepair.md) give the strength derivative as well, with separate sharp counts.
