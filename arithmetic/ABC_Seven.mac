@@ -1,0 +1,66 @@
+/* Standalone arithmetic checks for the three Berggren matrices.
+   In Maxima use batchload("ABC_Seven.mac")$
+   All powers below use matrix products. No extra packages needed. */
+block([aa,bb,cc,seed,unit,phi,b3,mv,cycle,w,x,s,r,i,u,v,n,d,m,t,pp,tag,
+       key0,key1,bag,periods,target,fx,ha,hb,hc,mat,err,ct,example,word,idx],
+  aa:matrix([1,-2,2],[2,-1,2],[2,-2,3]),
+  bb:matrix([1,2,2],[2,1,2],[2,2,3]),
+  cc:matrix([-1,2,2],[-2,1,2],[-2,2,3]),
+  seed:transpose(matrix([3,4,5])),unit:ident(3),
+  phi:unit+bb+bb.bb,b3:bb.bb.bb,
+  print("I+B+B.B",phi,"det",determinant(phi)),
+  if determinant(phi)#49 or determinant(bb-unit)#8 then error("determinants"),
+  if not is(equal((bb-unit).phi,b3-unit)) then error("factorization"),
+  mv:lambda([x,r],map(lambda([z],mod(z,r)),list_matrix_entries(x))),
+  for w in [aa,cc] do (
+    x:w.seed,cycle:[apply(mv,[x,7])],
+    for i thru 3 do (x:bb.x,cycle:endcons(apply(mv,[x,7]),cycle)),
+    if first(cycle)#last(cycle) or cardinality(setify(cycle))#3 then error("cycle"),
+    print("B cycle modulo 7",cycle)),
+  /* Basis of the fixed spinor lines of A and C, in that order. */
+  ha:matrix([1,2],[0,1]),hb:matrix([1,2],[1,1]),hc:matrix([1,0],[1,1]),
+  for w in [ha.hb,hc.hb] do (
+    mat:invert(w).hb.w,err:matrix([0,mat[1,2]],[mat[2,1],0]),
+    print("B in transported frame",mat,"round trip",err.err),
+    if gcd(abs(mat[1,2]),abs(mat[2,1]))#7 or not is(equal(err.err,(-98)*ident(2)))
+      then error("frame test")),
+  fx:sublist(makelist(i,i,0,48),lambda([t],is(mod(t*t-2*t-1,49)=0))),
+  if fx#[11,40] then error("direction lifts"),
+  print("Fixed directions [1,t] modulo 49 for t in",fx),
+  /* One representative of each line, then each unit scale up to sign.
+     Tag records the direction modulo m and the triple modulo d.
+     Iterate the spinor B until this record returns. */
+  for target in [[7,7,24,6],[7,49,168,6],[49,49,1176,0]] do (
+    d:first(target),m:second(target),pp:[],
+    for r thru (d-1)/2 do if mod(r,7)#0 then (
+      for t:0 thru m-1 do pp:cons([r,r*t],pp),
+      for t:0 thru m/7-1 do pp:cons([r*7*t,r],pp)),
+    tag:lambda([u,v],block([s,h:(d+1)/2],
+      if mod(u,7)#0 then s:mod(v*inv_mod(mod(u,m),m),m)
+      else s:m+mod(u*inv_mod(mod(v,m),m),m)/7,
+      [s,mod(u*v,d),mod((v*v-u*u)*h,d),mod((u*u+v*v)*h,d)])),
+    if d=7 and m=49 then (
+      /* Read the button list left to right. Verify the two surviving cycles. */
+      for example in [[["A","A","A","C","B","B"],[40,5,5,6]],
+                     [["A","A","A","A","B"],[11,1,1,3]]] do (
+        word:first(example),u:1,v:3,
+        for w in word do (
+          if w="A" then x:[u,2*u+v] else if w="B" then x:[v,u+2*v] else x:[v,2*v-u],
+          u:first(x),v:second(x)),
+        key0:apply(tag,[u,v]),
+        if key0#second(example) then error("lifted witness"),
+        print("Buttons",word,"give [slope mod 49, triple mod 7]",key0),
+        for idx thru 3 do (
+          s:u+2*v,u:v,v:s,key1:apply(tag,[u,v]),
+          if (idx<3 and key0=key1) or (idx=3 and key0#key1) then error("period of witness")))),
+    bag:[],periods:makelist(0,i,1,42),
+    for x in pp do (
+      u:first(x),v:second(x),key0:apply(tag,[u,v]),push(key0,bag),n:0,
+      do (s:mod(u+2*v,m),u:mod(v,m),v:s,n:n+1,
+        if n>42 then error("period bound"),
+        if apply(tag,[u,v])=key0 then return(done)),
+      periods[n]:periods[n]+1),
+    if cardinality(setify(bag))#target[3] or periods[3]#target[4] then error("label count"),
+    ct:[],for i thru 42 do if periods[i]>0 then ct:endcons([i,periods[i]],ct),
+    print("triple and line moduli",[d,m],"number of states",length(bag),"[period, states]",ct)),
+  print("PASS. All checks used only integer arithmetic."))$

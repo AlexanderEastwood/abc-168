@@ -1,0 +1,11 @@
+mod 7 commutant dimension 6 after retaining all scale actions 4
+mixed commutant dimension 15 after retaining all scale actions 7
+mod 49 commutant dimension 51 after retaining all scale actions 25
+mod 7 character Hom matrix [[2, 0, 0], [0, 1, 1], [0, 1, 1]]
+mixed character Hom matrix [[3, 1, 1], [1, 2, 2], [1, 2, 2]]
+full row sums [(2, 18), (5, 3)]
+step 1 joint commutant dimension 9
+step 2 joint commutant dimension 9
+step 3 joint commutant dimension 9
+uniform reset joint commutant dimension 15
+PASS. The uniform reset agrees with averaging all seven signed or idle moves.

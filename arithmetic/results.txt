@@ -1,0 +1,23 @@
+Direct partial returns across moduli 2 through 80 {1: [], 2: [], 3: [7, 14]}
+I+B+B^2 ((11, 10, 14), (10, 11, 14), (14, 14, 21)) det 49
+Smith (2, 2, 2) det 8
+Smith (4, 4, 0) det 0
+Smith (2, 14, 14) det 392
+Smith (1, 7, 7) det 49
+(5, 12, 13) mod 7 [(5, 5, 6), (6, 6, 3), (3, 3, 5), (5, 5, 6)]
+(15, 8, 17) mod 7 [(1, 1, 3), (2, 2, 6), (4, 4, 5), (1, 1, 3)]
+d,m = 7 7 states 24 period:states {3: 6, 6: 18}
+d,m = 7 49 states 168 period:states {3: 6, 6: 36, 42: 126}
+Actual outer child, mixed label ((5, 5, 6), (1, 5)) period 6
+Actual outer child, mixed label ((1, 1, 3), (1, 18)) period 6
+Press in order AAACBB to reach ((5, 5, 6), (1, 40)) period 3
+Press in order AAAAB to reach ((1, 1, 3), (1, 11)) period 3
+d,m = 49 49 states 1176 period:states {21: 42, 42: 1134}
+All 48 possible root identifications respecting mod 7, closure sizes {24: 42, 168: 6}
+The two resulting equivalences are nested. Their joins give no more cases.
+Full lifts over six short-return labels {21: 42, 42: 252}
+d,m = 7 343 states 1176 period:states {3: 6, 6: 36, 42: 252, 294: 882}
+d,m = 49 343 states 8232 period:states {21: 42, 42: 2016, 294: 6174}
+d,m = 343 343 states 57624 period:states {147: 294, 294: 57330}
+d,m = 7 5 states 144 period:states {3: 36, 6: 108}
+PASS

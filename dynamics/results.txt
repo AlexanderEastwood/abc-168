@@ -1,0 +1,7 @@
+ p   fixed   null   split   fixed+null   full   reachable slope lifts mod p^3
+ 3       4      8      24           12     36          7 / 9
+ 5      12     48     240           60    300         21 / 25
+ 7      24    144    1008          168   1176         43 / 49
+11      60    600    6600          660   7260        111 / 121
+PASS. Exact commutators through depth six, Fourier eigenvalues,
+      one-step reset, omitted-zero and alternative-lift controls.

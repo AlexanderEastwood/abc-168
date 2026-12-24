@@ -1,0 +1,21 @@
+Exact checks passed on 168 records, 56 directions, three symmetric kernels.
+One step class, minimum separation 0.678447934
+Optimal weights for step classes 1,2,3: 0.933979245, 0, 0.066020755
+Optimal gap 0.689510557, all odd primes >= 11 bounded by 0.5
+Normalized decay rates: 0.477156110, 1.166666667, 1.856177223
+Direction mod 49, weakest gap 0.689510557
+Direction mod 343, weakest gap 0.344755278
+Direction mod 2401, weakest gap 0.229836852
+Direction mod 16807, weakest gap 0.172377639
+Prime   states   single-step-class gap
+    3       12   0.000000000
+    5       60   0.000000000
+    7      168   0.678447934
+   11      660   0.304632240
+   13     1092   0.000000000
+   17     2448   0.000000000
+   19     3420   0.106887552
+   23     6072   0.073474645
+   29    12180   0.000000000
+   31    14880   0.040730067
+PASS
