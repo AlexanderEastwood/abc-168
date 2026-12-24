@@ -1,0 +1,4 @@
+Product maps: both overlap bounds checked on 324 integer examples.
+Every correction branch saturates the product bound: 36 outcomes.
+Weighted resource bounds: 1824 grid optima including lines and equal sides.
+Exact success-threshold inequalities at 44 large finite budgets.

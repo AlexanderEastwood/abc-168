@@ -285,6 +285,57 @@ footer .muted{font-weight:400}
 @media(max-width:380px){.return-legend{font-size:.75rem}.return-legend strong{font-size:.8rem}}
 #wire-perim{font-family:var(--mono);font-size:.95em;color:var(--deep)}
 @media(max-width:380px){nav a{font-size:.70rem}}
+
+/* Independent-pair quantum trial, with a classical message budget. */
+.comm{grid-column:1/-1;scroll-margin-top:1rem;margin-top:clamp(1.6rem,3.7vw,3.2rem);border-block:1px solid #bcd2ca}
+.comm summary{margin:0;padding:1.1rem .25rem;width:100%;display:flex;align-items:center;gap:.9rem;list-style:none}
+.comm summary::-webkit-details-marker{display:none}
+.comm summary:hover{text-decoration:none}
+.comm summary:hover span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.23em}
+.comm summary svg{flex:none}
+.comm summary span{font:normal clamp(1.33rem,2.5vw,1.95rem)/1.1 var(--serif);letter-spacing:-.035em;color:var(--ink)}
+.comm summary small{margin-left:auto;font:500 .75rem var(--mono)}
+.comm summary:after{content:"+";display:grid;place-items:center;flex:none;width:1.92rem;height:1.92rem;border:1px solid #98bab0;border-radius:50%;font:400 1.3rem/1 var(--sans)}
+.comm[open] summary:after{content:"−";color:#fff;background:var(--deep);border-color:var(--deep)}
+.comm[open] summary small{visibility:hidden}
+.comm-content{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:clamp(1.6rem,6.8vw,6.25rem);align-items:center;padding:1rem 0 2rem}
+.comm-copy{font-size:.91rem;color:#324c4e}
+.comm-copy strong{color:var(--ink)}
+.comm-prices{border-block:1px solid var(--line);margin:1rem 0 .7rem;padding:.78rem 0;font-size:.82rem}
+.comm-prices p{color:var(--deep);font-weight:600;margin-bottom:.4rem}
+.comm-prices>div{display:grid;grid-template-columns:10.2em 2.4em 1fr;align-items:center;gap:.55rem;line-height:1.45;padding-block:.2rem}
+.comm-prices b{font:600 .83rem var(--mono);text-align:right}
+.comm-prices i{display:block;height:.5rem;border-radius:1rem;background:#dce8e0}
+.comm-prices i i{width:75%;background:var(--teal)}
+.comm-prices div+div i i{width:100%;background:#bf4b22}
+.comm-note{font-size:.8rem;line-height:1.5;color:var(--muted)}
+.comm-copy .refs{margin-top:.8rem;gap:.28rem 1rem}
+.comm-demo .switch{grid-template-columns:1fr 1fr}
+.comm-out{text-align:center;padding:1.2rem 0 1.6rem}
+.comm-out .tiny{color:var(--muted);letter-spacing:.075em}
+.comm-out strong{display:block;font:400 clamp(2.3rem,4vw,3rem)/1.23 var(--serif);letter-spacing:-.04em;color:var(--teal)}
+.comm-out p{font-size:.83rem;line-height:1.42;text-wrap:balance}
+.comm-chart{position:relative;margin:0 10px 1.4rem 3.25rem;height:clamp(75px,8.5vw,120px)}
+.comm-chart svg{width:100%;height:100%;overflow:visible}
+.comm-chart span{position:absolute;right:calc(100% + .6rem);transform:translateY(-50%);font:.69rem var(--mono);color:var(--muted)}
+.comm-chart span:nth-child(2){top:50%}
+.comm-chart span:nth-child(3){top:100%}
+#comm-dot{position:absolute;left:0;top:100%;width:13px;height:13px;transform:translate(-50%,-50%);background:#bf4b22;border:2px solid white;border-radius:50%;box-shadow:0 0 0 1px #bf4b22}
+.comm-range{display:grid;grid-template-columns:1fr auto;gap:.1rem .36rem;align-items:center;margin-bottom:.9rem}
+.comm-range label{font-size:.86rem;font-weight:600}
+.comm-range b{font:600 .85rem var(--mono);color:var(--deep)}
+.comm-range span:first-of-type{padding-left:calc(3.25rem - 10px)}
+.comm-range span{font-size:.75rem;color:var(--muted)}
+.comm-range b,.comm-range span:last-child{text-align:right}
+@media(max-width:480px){.comm-out p{min-height:2.84em;display:grid;align-items:center}}
+#comm-bits{--amount:0%;grid-column:1/-1;display:block;appearance:none;-webkit-appearance:none;width:calc(100% - 3.25rem + 10px);margin:0 0 0 calc(3.25rem - 10px);cursor:pointer;height:32px;background:linear-gradient(to right,var(--teal) var(--amount),#d8e5dc var(--amount)) left center/100% 5px no-repeat;border:0}
+#comm-bits:focus-visible{outline:3px solid var(--orange);outline-offset:1px}
+#comm-bits::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;background:var(--deep);border:2px solid white;border-radius:50%;height:20px;width:20px;box-shadow:0 0 0 1px var(--deep)}
+#comm-bits::-moz-range-thumb{background:var(--deep);border:2px solid white;border-radius:50%;height:16px;width:16px;box-shadow:0 0 0 1px var(--deep)}
+@media(max-width:1080px){.comm-content{gap:4vw}}
+@media(max-width:760px){.comm{margin-top:0}.comm-content{grid-template-columns:minmax(0,1fr);gap:1.3rem;padding-top:.3rem}.comm summary small{display:none}.comm summary:after{margin-left:auto}.comm-copy{display:contents}.comm-content{row-gap:.88rem}.comm-copy p+p{margin-top:0}.comm-demo{grid-row:3}.comm-copy .refs,.comm-prices{margin:0}.comm-out{padding:1rem 0 1.4rem}.comm summary{gap:.7rem}.comm summary svg{width:30px}.comm-range label,.comm-range b{font-size:.78rem}}
+@media(max-width:380px){.comm-range label,.comm-range b{font-size:.738rem}.comm-out .tiny{font-size:.61rem}.comm-prices>div{gap:.45rem}}
+@media(forced-colors:active){#comm-bits{appearance:auto}#comm-dot{background:Highlight;border-color:CanvasText}}
 </style>
 </head>
 <body>
@@ -461,12 +512,6 @@ footer .muted{font-weight:400}
           <p>If any difference is zero, the gap is zero. The most wire length we can recover per bit is <var>S</var> minus the gap. Multiply both quantities by log₂(label count) for the whole label.</p>
         </div>
       </details>
-      <details>
-        <summary>Would it work on every quantum trial?</summary>
-        <div class="rules">
-          <p>Suppose independent quantum pairs connect the stations and no messages pass during preparation. Keep only trials that produce a perfect coherent shared state. For ten independent eight-direction records, success is at most one in 32,768. The algebraic maps can discard outcomes. <a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/filter.md">See the probability bound ↗</a></p>
-        </div>
-      </details>
       <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/cost.md">Sharing a label ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/return.md">Getting wires back ↗</a></div>
     </div>
     <div class="instrument wire">
@@ -505,6 +550,58 @@ footer .muted{font-weight:400}
         </div>
       </div>
     </div>
+    <details id="messages" class="comm">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none">
+          <path d="M5 28L19 6L33 28Z" stroke="currentColor" stroke-width="1.5"/>
+          <g stroke="currentColor" stroke-width="1.7" fill="#fbfaf5"><circle cx="5" cy="28" r="4"/><circle cx="19" cy="6" r="4"/><circle cx="33" cy="28" r="4"/></g>
+          <path d="M12 21L21 21M18 18L21 21L18 24" stroke="#b3401c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>What if the stations can talk?</span>
+        <small>Try the message budget</small>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Imagine three stations connected by independent quantum pairs. They want one shared quantum state that keeps all label possibilities in superposition. They can discard failed trials, but every trial they keep must be perfect.</p>
+          <p>Each record has eight possible directions, so its label takes three bits. <strong>How many classical bits must the stations send to succeed every time?</strong> Move the slider to find out.</p>
+          <div class="comm-prices">
+            <p>Wire cost for <span id="comm-n">10 records</span> at unit separation</p>
+            <div><span>Algebraic limit</span><b id="comm-min">45</b><i><i></i></i></div>
+            <div><span>Every trial succeeds</span><b id="comm-sure">60</b><i><i></i></i></div>
+          </div>
+          <p class="comm-note">This comparison uses an equilateral triangle. The first price is a large-batch rate that lets maps discard outcomes. The second is the minimum for certainty with the full message budget.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/messages.md">Message bound ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/price.md">Wire cost ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/filter.md">Silent trials ↗</a></div>
+        </div>
+        <div class="instrument comm-demo">
+          <div class="switch" role="group" aria-label="Independent records">
+            <button type="button" data-records="1" aria-pressed="false">1 record</button>
+            <button type="button" data-records="10" aria-pressed="true" class="is-active">10 records</button>
+          </div>
+          <div class="comm-out" role="status" aria-atomic="true">
+            <div class="tiny">Success probability · upper bound</div>
+            <strong id="comm-prob">0.003052%</strong>
+            <p id="comm-rate">At most one in 32,768 on average.</p>
+          </div>
+          <div class="comm-chart" aria-hidden="true">
+            <span>100%</span><span>50%</span><span>0%</span>
+            <svg viewBox="0 0 300 90" preserveAspectRatio="none">
+              <path d="M0 0H300 M0 45H300 M0 90H300" fill="none" stroke="#adbfba" stroke-dasharray="2 3" vector-effect="non-scaling-stroke"/>
+              <path id="comm-area" fill="#b8e2d5" opacity=".55"/>
+              <path id="comm-curve" fill="none" stroke="#08796e" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+              <path id="comm-guide" fill="none" stroke="#b3401c" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>
+            </svg>
+            <i id="comm-dot"></i>
+          </div>
+          <div class="comm-range">
+            <label for="comm-bits">Classical message budget</label>
+            <b id="comm-count">0 of 30 bits</b>
+            <input id="comm-bits" type="range" min="0" max="30" step="1" value="0" aria-describedby="comm-explain">
+            <span>Silent</span><span id="comm-max">30 bits</span>
+          </div>
+          <p class="comm-note" id="comm-explain">Each pair of added bits doubles the ceiling. The actual chance can be lower. Percentages are rounded up.</p>
+        </div>
+      </div>
+    </details>
   </section>
   <section id="gravity" aria-labelledby="gravity-heading">
     <div class="wrap chapter">
@@ -951,6 +1048,65 @@ footer .muted{font-weight:400}
     e.preventDefault();
   });
   update(...layouts.equal);
+})();
+
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const bits = byId('comm-bits');
+  const choices = [...document.querySelectorAll('#messages button[data-records]')];
+  const fmt = n => n.toLocaleString('en-US');
+  function showBound() {
+    const b=Number(bits.max), c=Number(bits.value), deficit=b-c;
+    const at=100*c/b, percent=100*2**(-deficit/2);
+    // Show an upper bound even after rounding the displayed percentage.
+    const scale=10**(3-Math.floor(Math.log10(percent)));
+    const ceiling=Math.ceil(percent*scale)/scale;
+    byId('comm-prob').textContent=ceiling+'%';
+    byId('comm-rate').textContent=deficit===0
+      ? 'Enough bits to succeed every time.'
+      : deficit%2===0
+        ? 'At most one in '+fmt(2**(deficit/2))+' on average.'
+        : deficit===1 ? 'One more bit makes certainty possible.'
+        : 'One more bit would raise the limit to 1 in '+fmt(2**((deficit-1)/2))+'.';
+    byId('comm-explain').textContent=deficit===0
+      ? 'One station measures the difference between its two labels. Sending that difference lets a neighbor correct its label, so all three match.'
+      : 'Each pair of added bits doubles the ceiling. The actual chance can be lower. Percentages are rounded up.';
+    byId('comm-count').textContent=c+' of '+b+' bits';
+    bits.setAttribute('aria-valuetext',c+' of '+b+' message bits');
+    bits.style.setProperty('--amount',at+'%');
+    const dot=byId('comm-dot');
+    dot.style.left=at+'%';
+    dot.style.top=(100-percent)+'%';
+    byId('comm-guide').setAttribute('d','M'+(300*c/b)+' 90V'+(90-.9*percent));
+  }
+  function choose(n) {
+    const b=3*n;
+    for(const el of choices){
+      const chosen=Number(el.dataset.records)===n;
+      el.setAttribute('aria-pressed',String(chosen));
+      el.classList.toggle('is-active',chosen);
+    }
+    byId('comm-n').textContent=n===1?'1 record':n+' records';
+    byId('comm-min').textContent=String(1.5*b);
+    byId('comm-sure').textContent=String(2*b);
+    byId('comm-max').textContent=b+' bits';
+    const curve=Array.from({length:b+1},(_,k)=>(k?'L':'M')+(300*k/b)+' '+(90-90*2**((k-b)/2))).join(' ');
+    byId('comm-curve').setAttribute('d',curve);
+    byId('comm-area').setAttribute('d',curve+' L300 90H0Z');
+    const fraction=bits.valueAsNumber/Number(bits.max);
+    bits.max=String(b);
+    bits.value=String(Math.round(b*fraction));
+    showBound();
+  }
+  bits.addEventListener('input',showBound);
+  for(const button of choices)button.addEventListener('click',()=>choose(Number(button.dataset.records)));
+  choose(10);
+  function reveal() {
+    if(location.hash==='#messages')byId('messages').open=true;
+  }
+  window.addEventListener('hashchange',reveal);
+  reveal();
 })();
 </script>
 </body>

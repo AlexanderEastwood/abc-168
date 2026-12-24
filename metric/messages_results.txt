@@ -1,0 +1,3 @@
+Uniform central correction, tight transcript law for dimensions 1 to 33.
+Interactive three-step trees: original and decoupled inputs for 9 source sizes.
+All message budgets through 42 independent records: exponent bounds verified.

@@ -60,6 +60,8 @@ A [second-moment calculation](metric/arrows.md) gives a signed area detectable a
 
 [How many exact measurements suffice?](metric/mesh.md) With freely chosen pair probes the worst undetected error scales as the inverse square root of the budget. Perfect agreement also forces an exact flat inner ball in the extension.
 
+[Classical messages](metric/messages.md) make a perfect coherent label possible. [Pricing reliable preparation](metric/price.md) interpolates between the semiperimeter and the shortest spanning tree. The [individual-edge theorem](metric/frontier.md) gives the exact leading success exponent with all three capacities and the communication budget fixed.
+
 ## Does gravity emerge?
 
 [Allowing rotation of the detector relative to the spatial axes](metric/noncommuting.md) gives a ten-variable Hessian test for extra exact solutions. It detects every nonzero analytic correction built from the two stated commutator invariants, including examples invisible to diagonal histories and formal perturbations.

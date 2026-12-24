@@ -1,0 +1,3 @@
+Half-bit block allocations: 1966 feasible rate budgets, 3896 impossible by cuts.
+Six target bits, equal total capacity, no messages: limiting exponents 3 and 6.
+Exact deterministic star test: 4845 sorted integer budgets through 16 common bits.

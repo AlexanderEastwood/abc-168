@@ -114,6 +114,8 @@ The equilateral layout takes 4.5 units of weighted wire length per independent s
 
 A [quantum preparation test](metric/filter.md) asks how often those algebraic maps could succeed. With independent pair sources and no messages during preparation, the probability of producing a perfect coherent label for ten independent records is at most **one in 32,768**. This restriction concerns the quantum preparation protocol.
 
+**What changes if the stations can talk?** For one independent sign record, [three classical bits](metric/messages.md) and [six units of pair capacity](metric/price.md) suffice for a perfect coherent label every time. Both totals are necessary at unit separation. For ten such records the totals are 30 and 60. With a restricted message budget even [the weakest pair](metric/frontier.md) can set the success rate.
+
 ### Can sharing costs reveal the shape of a detector?
 
 Imagine turning three sensors together and measuring the cost of sharing one bit. In the [calibrated spectral model](metric/flat.md), average the cost over all orientations. If it reaches half the triangle’s straight-line perimeter in calibrated units, [one triangle fixes the cost between every pair of settings](metric/costsphere.md#what-a-single-rotating-triangle-can-certify-without-pair-symmetry). The settings then bound a flat five-dimensional ball in the space of information costs. A lower reading can stay constant while individual distances change. The result describes the detector. It leaves the dynamics of spacetime open.
