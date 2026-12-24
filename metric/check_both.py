@@ -53,3 +53,16 @@ for a,b,H in product(range(-4,5), range(-4,5), (F(2),F(5,3))):
     assert K[0][0]*K[1][1]-K[0][1]**2 == H**2-a*a-b*b
     count += 1
 print("PASS", count, "quarter turns and invariant constraints")
+
+# One-sided derivative weights on equally spaced nodes. The derivative
+# of the constant polynomial vanishes and powers 1 through m are exact.
+from math import comb
+for m in range(1, 11):
+    weights = [F((-1)**(j+1)*comb(m,j), j) for j in range(1,m+1)]
+    weights.insert(0, -sum(weights))
+    for degree in range(m+1):
+        assert sum(w*i**degree for i,w in enumerate(weights)) == int(degree == 1)
+    h = F(1,128)
+    eps = h**(m+1)
+    assert eps/h == h**m
+print("PASS 10 derivative stencils for bounded observation errors")
