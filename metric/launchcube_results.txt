@@ -1,0 +1,4 @@
+Cube: AABC, AABAA and AABCC confirmed, 20 shortest all-start words of length 7
+Cube: both 16-coefficient systems have rank 14; all 256 subsets classified by sign counts
+Icosahedron: 792 sets of five, 240 with every four independent, all fail
+BBBBB gives three antipodal pairs from all 12 labels

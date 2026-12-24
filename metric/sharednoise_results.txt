@@ -1,0 +1,4 @@
+10 exact Schur certificates, 9 independent tensor certificates
+1445 rational angle thresholds, both two-spin orderings
+448 pure-record polar certificates and one mixed measurement obstruction
+343 spatial gradients and all six invertible omission kernels

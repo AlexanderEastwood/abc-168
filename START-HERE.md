@@ -40,6 +40,10 @@ Picture three ripples heading toward the same spot. While they’re apart, every
 
 That lets us [test the rules using only a light cone](metric/conformalphase.md). We can leave the speed of a clock undecided. Different clocks can still give different answers about gravity, even if they agree on every direction light can travel. We have a mathematical test for these rules. We do not know that any real device can make the required ripples.
 
+## What happens if everyone forgets the same thing?
+
+Imagine one coin toss deciding which way a whole row of tiny spins turns. Then lose the coin. Compare this with tossing a separate coin for each spin and losing all of them. [The single missing answer can do more harm](metric/sharednoise.md). A tiny turn repeated across many spins can add up in a way that independent turns do not. A readable record of that one toss lets us undo every turn. This depends on how the spins were prepared and what the detector gets to keep.
+
 ## A detector with a notebook
 
 [Try the experiment](https://abc-168.awake-rose-7336.chatgpt.site/#notebook). Set the filter to 25% and keep every trial. Then choose **Find the exact limit**.

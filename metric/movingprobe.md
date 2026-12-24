@@ -108,6 +108,8 @@ For a short segment of duration $s$ in the clock model, $`|b|=\tanh(\eta/2)=s|A_
 
 ## 4. How much of a record helps?
 
+For follow-ups see [unknown momentum distributions](unknownboost.md) and [one lost bit across many spins](sharednoise.md).
+
 For a classical message of at most $K$ values computed from the momentum label, with recovery conditional on the message, the optimal error is
 
 ```math

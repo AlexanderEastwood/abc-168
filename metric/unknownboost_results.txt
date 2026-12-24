@@ -1,0 +1,6 @@
+496 momentum settings, boundary and disk inequality
+123 optimal probabilities and witness biases
+2583 Bell matrix inequalities and spin-only bounds
+189 simplex mixtures for one through nine independent controls
+3780 one-bit inverse inequalities and endpoint determinants
+4650 three-message mixtures and shared-coin comparisons

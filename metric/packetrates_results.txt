@@ -1,0 +1,15 @@
+5 to 1: zero Kraus space
+7 to 2: zero Kraus space
+8 to 3: zero Kraus space
+9 to 5: zero Kraus space
+10 to 11: zero Kraus space
+6 to 1: success 3/5, Kraus rank 2, dual rank 4, uniqueness rank 4
+7 to 1: success 3/5, Kraus rank 4, dual rank 2, uniqueness rank 16
+8 to 1: success 4/5, Kraus rank 6, dual rank 4, uniqueness rank 36
+8 to 2: success 4/5, Kraus rank 3, dual rank 4, uniqueness rank 9
+9 to 2: success 9/10, Kraus rank 6, dual rank 6, uniqueness rank 36
+9 to 3: success 9/10, Kraus rank 4, dual rank 6, uniqueness rank 16
+9 to 4: success 9/10, Kraus rank 2, dual rank 6, uniqueness rank 4
+Four rays: four phase spectra and 900 exact rate comparisons
+Two copies of the 3-to-3 task: independent 9/16, common label 1
+44 nondeterministic compression residues. Faster decay at [(6, 1), (7, 1), (8, 1), (8, 2), (9, 2), (9, 3), (9, 4)]

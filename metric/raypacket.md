@@ -17,6 +17,8 @@ The detector has no preparation label or correlated side information. These are 
 
 ## 1. A finite test for an operation
 
+For several output copies see [packet conversion rates](packetrates.md).
+
 Undo the known unitary part of B. Its target is complex conjugation in the chosen basis. Any change of basis can be absorbed into the input and output unitaries. Use the unnormalized spinor $(1,z)$, with the second basis state denoted by $`z=\infty`$. In the symmetric input space use one basis vector for each $`j=0,\ldots,m`$, the sum of computational strings with $j$ ones. Thus
 
 ```math

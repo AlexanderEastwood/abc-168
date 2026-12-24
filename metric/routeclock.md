@@ -135,6 +135,8 @@ On any open region where $F=0$ but $`Z\ne0`$, the identity for $dF$ gives $a=0$.
 
 ## 5. Six launch directions suffice
 
+A follow-up gives the [exact five-direction criterion](fiveclock.md) and [one-speed schedules](launchcube.md). A separate [approximation theorem](clockerror.md) replaces exact optimality by a third-order comparison for quantum references.
+
 At each event choose a $g$-orthonormal frame and take six distinct numbers $t$ in $[-1/2,1/2]$. Normalize the following six future timelike vectors to launch the test paths. The wedge condition is homogeneous so we can keep the unnormalized vectors in the proof.
 
 ```math

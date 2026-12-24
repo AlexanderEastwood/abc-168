@@ -1,0 +1,2 @@
+729 Pauli pairs: the cubic polar term has the stated sign and factor
+1000 pure witnesses: normalization, overlap, exact squared remainder

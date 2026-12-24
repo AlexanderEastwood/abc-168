@@ -1,0 +1,2 @@
+10 indeterminates, 12 cycles: triangle and Pfaffian determinants match
+AABC: all four-row determinants and cyclic polynomial in two time components
