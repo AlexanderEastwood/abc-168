@@ -74,4 +74,6 @@ There are eight such lines. This proves minimality and uniqueness of the smalles
 
 For any odd prime $p$, ask for the same construction on the $p+1$ coarse directions using **signs after the constant factors $i$**. It works exactly when $`p\equiv3\pmod4`$. In this case the same character formula works. If $`p\equiv1\pmod4`$, take a square root $t$ of $-1$. Then $St=Dt$. The involution equations require each sign to agree at $t$ and that common image. Their products in the two orders necessarily agree, so they cannot cancel the Clifford sign. The criterion on the prime follows from cyclicity of the nonzero residues. This last obstruction concerns the specified sign convention, with arbitrary complex phases outside its scope.
 
+[The sharing problem](cost.md) extends the minimality argument to many records and gives the wire cost under arithmetic tensor geometry.
+
 Run **python3 -I -B metric/check_spinlift.py** for the [checks](check_spinlift.py) and [output](spinlift_results.txt).

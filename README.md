@@ -82,6 +82,18 @@ Here $S=A^{-1}B$ and $D=B^{-1}C$ compare the branches using inverse moves. A til
  \widehat S\widehat D=\widehat D\widehat S .
 ```
 
+### What does arithmetic tensor geometry add?
+
+[The three-station calculation](metric/cost.md) starts with a precise task. Each station needs a shared label that lets it apply the spinor correction. It then updates its label by A, B or C. With $n$ independently movable records, the smallest such label has $8^n$ possible values. Coding the records together cannot reduce this count.
+
+Put the stations at the corners of a unit equilateral triangle. Arithmetic tensor geometry (ATG) gives the label a cost. A construction using three pairwise wires reaches the same rate in the limit.
+
+```math
+ w_{\min}=\tfrac12\,\mathrm{perimeter}\cdot\log_2(8^n)=\tfrac92 n .
+```
+
+This is a cost for reproducing a tensor. It depends on the layout and which moves are possible. Two independently movable records need 64 labels. If they always move together, the spinor signs cancel and a single label suffices.
+
 ### Where the same matrix appears in a wave equation
 
 In [one fixed model of waves near a torus](metric/pell.md), the allowed powers and frequencies follow [the recurrence in the middle triangle move](metric/ladder.md). The third wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. The model assumes Einstein gravity and specific couplings.
@@ -249,4 +261,4 @@ tectonic paper/ABC-168.tex
 - [Quadratic forms and their Berggren trees](https://www.sciencedirect.com/science/article/pii/S0022314X1730344X) gives the original matrix convention.
 - [Zywina, Example 1.5](https://pi.math.cornell.edu/~zywina/papers/AtkinLehner/AtkinLehner.pdf#page=5) studies the related level 49 and 7 modular curve. Its 168 automorphisms and this 168-element record are distinct actions.
 - [Nevins on branching rules](https://doi.org/10.4153/CJM-2005-026-1) provides context for the repeated representation layers.
-- [Arithmetic tensor geometry](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md) motivated the question of what arithmetic information to retain. Neither optimization criterion is taken from that framework.
+- [Arithmetic tensor geometry](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md) supplies the sharing cost and the asymptotic wire bound in [the three-station problem](metric/cost.md). The earlier sensor optimization criteria are separate assumptions.

@@ -44,6 +44,8 @@ A [second-moment calculation](metric/arrows.md) gives a signed area detectable a
 
 [The joint spinor action](metric/spinlift.md) uses the same triangle group relations. Its smallest phase-controlling summary of the 168 records has exactly eight states. This assumes the prescribed rotations and allows reversible moves.
 
+[Sharing the spinor correction](metric/cost.md) requires exactly $8^n$ labels for $n$ independently movable records. With three stations at unit separation the optimal ATG rate is $9/2$ per record in the stated tensor model. Jointly controlled pairs show why independent operation matters.
+
 ## Does gravity emerge?
 
 [Allowing rotation of the detector relative to the spatial axes](metric/noncommuting.md) gives a ten-variable Hessian test for extra exact solutions. It detects every nonzero analytic correction built from the two stated commutator invariants, including examples invisible to diagonal histories and formal perturbations.

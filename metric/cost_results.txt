@@ -1,0 +1,6 @@
+Corrected joint signs for group sizes 1 through 12 and all eight directions
+Independent direction pairs: 63 nontrivial identifications checked
+Three local inverses and all cut ranks checked through 4096 diagonal terms
+Two separate slots require 64 labels, one synchronized pair requires 1
+Exact three-wire diagonal extraction checked for nine sets of marked triples
+Integer capacity bound checked for 1 through 512 records
