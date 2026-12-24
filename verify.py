@@ -63,6 +63,7 @@ CASES = (
     ('metric/check_loss.py', 'loss_results.txt'),
     ('metric/check_smooth.py', 'smooth_results.txt'),
     ('metric/check_distance.py', 'distance_results.txt'),
+    ('metric/check_area.py', 'area_results.txt'),
     ('metric/check_discard.py', 'discard_results.txt'),
     ('metric/check_pairs.py', 'pairs_results.txt'),
     ('metric/check_spins.py', 'spins_results.txt'),

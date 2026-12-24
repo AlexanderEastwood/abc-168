@@ -88,4 +88,4 @@ Take $h$ proportional to $N^{-1/(2s+3)}$. The middle term is no larger in order 
 
 ## 4. Reproduction and boundary
 
-Run `python3 -I -B metric/check_distance.py` for [checks](check_distance.py) and [recorded results](distance_results.txt). The rank-three argument for general two-angle arms uses the velocity bound in $L^2$. It leaves the lower bound open for $p<2$ with unbounded $v$ travel.
+Run `python3 -I -B metric/check_distance.py` for [checks](check_distance.py) and [recorded results](distance_results.txt). The rank-three argument for general two-angle arms uses the velocity bound in $L^2$. The [two-angle argument](area.md) gives a different sharp law for $p<2$ with unbounded $v$ travel.
