@@ -102,6 +102,10 @@ Suppose we encode records as pure quantum states and allow different labels to o
 
 [Two overlapping controls](metric/qproj.md) change that answer. Let one move slots 1 and 3 together, and the other move slots 2 and 3 together. The sign correction works with 512 distinct states in exactly **256 dimensions**. That saves one qubit. The price is that some states can no longer be perfectly distinguished in a single measurement.
 
+**Guessing and knowing differ.** With [two preparations of the same unknown label](metric/decode.md), the best guess is right 99.78% of the time for a uniform prior. Yet no test can name a single label while ruling out every error. With three preparations an error-free test succeeds with probability $342/343$ and otherwise reports that it cannot tell.
+
+If the auxiliary system [can move independently of the record](metric/approx.md), the same signs can be corrected in four dimensions for this example. That system has no obligation to follow the 512 labels. This distinction matters when interpreting any proposed minimum.
+
 ### Where the same matrix appears in a wave equation
 
 In [one fixed model of waves near a torus](metric/pell.md), the allowed powers and frequencies follow [the recurrence in the middle triangle move](metric/ladder.md). The third wave has frequency label 70 and leading power 98, divisible by 7 and 49 respectively. The model assumes Einstein gravity and specific couplings.

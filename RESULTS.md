@@ -50,6 +50,8 @@ A [second-moment calculation](metric/arrows.md) gives a signed area detectable a
 
 [Pure quantum record labels](metric/qray.md) need exactly $8^n$ dimensions for $n$ independent slots, with orthogonality forced at equality. [Overlapping controls](metric/qproj.md) admit a smaller quantum encoding. The proof gives an exact dimension formula and a projection attaining it.
 
+[Reading the label](metric/decode.md) separates confident guesses from conclusive measurements. [Free auxiliary systems](metric/approx.md) have a separate exact dimension formula and quantitative error bounds for imperfect interferometer tests.
+
 ## Does gravity emerge?
 
 [Allowing rotation of the detector relative to the spatial axes](metric/noncommuting.md) gives a ten-variable Hessian test for extra exact solutions. It detects every nonzero analytic correction built from the two stated commutator invariants, including examples invisible to diagonal histories and formal perturbations.

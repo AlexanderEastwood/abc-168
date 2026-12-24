@@ -153,6 +153,8 @@ CASES = (
     ('metric/check_overlap.py', 'overlap_results.txt'),
     ('metric/check_qray.py', 'qray_results.txt'),
     ('metric/check_qproj.py', 'qproj_results.txt'),
+    ('metric/check_decode.py', 'decode_results.txt'),
+    ('metric/check_approx.py', 'approx_results.txt'),
     ('metric/check_cutoff.py', 'cutoff_results.txt'),
     ('metric/check_fold.py', 'fold_results.txt'),
     ('metric/check_flash.py', 'flash_results.txt'),

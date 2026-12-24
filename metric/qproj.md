@@ -119,4 +119,6 @@ Summing over disjoint supports proves
 ```
 This completes the lower bound and the induction. In particular 256 is optimal for section 4. The conclusion uses pure record labels and exact unitary updates. A freely prepared auxiliary system with no record-label requirement is a different resource.
 
+See [how many preparations allow a conclusive readout](decode.md) and [the separate bounds for a freely moving auxiliary](approx.md).
+
 Run **python3 -I -B metric/check_qproj.py** for [finite checks](check_qproj.py) and [results](qproj_results.txt). The general lower bound is analytical.

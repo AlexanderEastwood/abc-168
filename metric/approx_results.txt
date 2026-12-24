@@ -1,0 +1,5 @@
+Coset coordinates and Pauli cancellation: 4,096 incidence matrices
+Exact edge minima and modular subadditivity: all cubes of ranks 1 to 4
+Sharp mixed-test constructions: all remainders for ranks 1 to 7
+Projection, trace loss and all-row bounds: 54 signed permutation systems
+Odd-dimensional example: all three squared singular spectra are (2,2,0)
