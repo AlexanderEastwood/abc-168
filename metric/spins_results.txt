@@ -1,0 +1,3 @@
+PASS 6400 singlet amplitudes and common-axis statistics
+PASS 731 twirled binary tests including 261 separable simulations
+PASS 1200 Haar moment and variance checks for one and two estimators

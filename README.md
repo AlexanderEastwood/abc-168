@@ -46,6 +46,8 @@ The distinction between internal geometry and spacetime is essential. The origin
 
 **How much can the measurement records leave out?** When a Hopf setting varies in three or four independent directions, [one labelled gauge connection](metric/rigidity.md) determines it up to a common rotation. With two directions, [arbitrarily many different settings](metric/torus.md) can have identical spacetime metrics and identical gauge transport in both bands, even around every closed path. The number here depends on the imposed periods.
 
+**What if every route is recorded?** For the two null waves, the [shared spin experiment](metric/spins.md) can still recover the hidden motion. Each particle follows a predetermined path. Even the two groups can be prepared separately with shared random directions. [Loss of a whole probe](metric/loss.md) has a different effect, with sharp precision bounds even for unknown loss probability.
+
 **How much does an imperfect path record cost?** In a [two-path experiment](metric/precision.md) with bounded angular energy, the error for a hidden motion of bounded slope scales as $N^{-1/7}$ with $N$ ideal binary measurements. Discarding a perfect path record wipes out that interference signal. Reading the marker jointly with the path can recover it.
 
 **Comparing two paths can recover a hidden motion.** For [two families of waves](metric/wilson.md), traces in one gauge band reveal an arbitrary function that spacetime curvature misses. Two future-directed paths with the same endpoints suffice per comparison. The precision depends on how far the paths can travel.

@@ -60,6 +60,8 @@ CASES = (
     ('metric/check_cover.py', 'cover_results.txt'),
     ('metric/check_silent.py', 'silent_results.txt'),
     ('metric/check_wilson.py', 'wilson_results.txt'),
+    ('metric/check_loss.py', 'loss_results.txt'),
+    ('metric/check_spins.py', 'spins_results.txt'),
     ('metric/check_rigidity.py', 'rigidity_results.txt'),
     ('metric/check_torus.py', 'torus_results.txt'),
     ('metric/check_remote.py', 'remote_results.txt'),

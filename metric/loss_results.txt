@@ -1,0 +1,4 @@
+PASS 5409 erasure isometry overlap bounds
+PASS 729 exact spin swap and debiasing identities
+PASS 392 exact dyadic fallback sums and costs
+PASS 1920 finite pilot risk and depth allocation checks
