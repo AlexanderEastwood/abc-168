@@ -1,0 +1,7 @@
+Seven stations, success exponents: 3 2 5 3
+Unknown input, unrestricted sender exponents: 9 6 3 3 3 3 0
+Exhaustive unit-delay path cases: 912
+Unknown input, two-sender deficit tests: 25377
+Directed path cases: 600
+Coherent assignments, source sets: 247
+Directed branching trees, silent vertices and nearest-source routing: 1000

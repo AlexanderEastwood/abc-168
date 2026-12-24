@@ -1,0 +1,5 @@
+Hopf, Weyl, direct screen and interpolation identities: 1280 tests
+Exact static vacuum metric jets, Ricci and both transverse axes: 36
+Independent axial tides: 3 -4 0 -7 5
+Cone metric powers and equal area spectra under Q to iQ: 720 screen tests
+Constant screen log-area / L^4 at L=1/32: 0.166667

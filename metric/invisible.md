@@ -165,6 +165,8 @@ A common positive lower bound on $L$ suffices. If the three launch directions ar
 ```
 For fixed bounds, taking $h$ proportional to the fifth root of a common small area log deficit gives a tidal bound of order $d^{1/5}$. For any three fixed distinct lines, the linear map from trace-free tides to the three screens is injective by the plane argument above. Its inverse on the range is bounded, with a constant that may deteriorate as directions coalesce. We make no sharpness claim. The exact zero test requires neither the derivative bound nor knowledge of $L$.
 
+See also [five directions in a changing geometry](nullsky.md), [the arithmetic scanner](skyrecord.md) and [the information in beam histories](polarwaves.md).
+
 ## 7. Checks
 
 Run **python3 -I -B metric/check_invisible.py** for [finite checks](check_invisible.py) and [results](invisible_results.txt). The script verifies full row rank for sample arrays using modular arithmetic on rational derivatives, a polynomial right inverse of the planar Laplacian, and the three-axis identity. Analytic existence and nonlinear matching rely on the proof. No priority claim is made.

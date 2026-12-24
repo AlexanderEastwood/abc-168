@@ -1,0 +1,8 @@
+Out of 6561 words: 32 closed full scans, all repeat the triple
+Changed fine direction: 16 scans
+Coarse stops: 3 4 0 inf 2 5 6 1
+Integer-pair slope products: 615/13 481431/14965
+Hermitian row ranks for rational, shifted, repeated and equal-product scans: 16 16 15 15
+Zero trace, divergence and correct curl on five magnetic basis elements
+Changing the second word: product ratio 9/5, only 24 states needed
+Four laps of BBBB: product ratio 9/5, only 12 states needed

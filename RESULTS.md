@@ -2,6 +2,13 @@
 
 Start with [the experiment and its assumptions](README.md). The links below lead to individual derivations, counterexamples and checks. Each result uses the particular measurement rule and equations stated in its own note.
 
+## Can a light beam read out curvature?
+
+* **Detect it.** For infinitely thin, initially parallel beams with no focus, [five sky directions](metric/nullsky.md) guarantee detection of nonzero Weyl curvature at one event in an Einstein spacetime. Four may miss it. In a one-sided vacuum, even the full sky can hide a change of phase that reverses the sign of a curvature invariant.
+* **Measure it at one event.** [Sixteen fixed launch directions](metric/skyrecord.md) are necessary and sufficient for recovery up to phase from the leading area-loss coefficients in Ricci-flat spacetime. A two-pass scanner connects this count to the triangle moves. Changing the lap requirement changes the optimum from 168 records to 12.
+* **Track it on one ray.** [The full area histories](metric/polarwaves.md) from four calibrated launches determine its transverse curvature in a specified parallel frame. Any three fixed twist-free preparations can fail for unrestricted smooth vacuum profiles. The note gives exact plane waves that defeat a variety of measurements with no preferred transverse direction.
+* **Deliver a shared record on time.** The [joint deadline and sender test](metric/timepairs.md) gives exact probabilities for a line of quantum stations. Deadlines and message limits sometimes multiply their costs. In other placements a single obstruction explains both.
+
 ## What can a clock network actually tell us?
 
 * **A finite blind spot.** [The static vacuum construction](metric/invisible.md) preserves every station rate, link time and endpoint direction of any finite flat array. It allows independent small changes of all five tidal components at every station. [Three beam areas](metric/invisible.md#6-three-more-readings-that-can-expose-a-hidden-tide) test for a nonzero tide at their common origin under a no-focus condition.

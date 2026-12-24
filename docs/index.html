@@ -432,6 +432,48 @@ footer .muted{font-weight:400}
   #tides .switch button,#tides label,#tides label span{font-size:.76rem}
   #tides table,#tides td{font-size:.78rem}
 }
+
+/* Two passes, one controller. Readings follow the order of the moves. */
+#scanner{border-color:#49716e;border-bottom:0;margin-top:0;padding-bottom:1.4rem}
+#scanner summary{color:#91decd;text-wrap:balance}
+#scanner summary span,#scanner strong{color:var(--paper)}
+#scanner[open] summary:after{background:#91decd;border-color:#91decd;color:var(--ink)}
+#scanner .comm-copy{color:#d8e7e3}
+#scanner .comm-content{padding-top:.6rem}
+#scanner .comm-demo{padding:1rem 1.15rem 1.2rem;background:#102829;border:1px solid #49716e;border-radius:.7rem}
+#scanner .switch{background:#203f41}
+#scanner .switch button{color:#d8e7e3;font-size:.85rem}
+#scanner .switch button:not(.is-active):hover{background:#315356}
+#scanner .switch button.is-active{background:#91decd;color:var(--ink);font-weight:600}
+#scanner code{color:#91decd;letter-spacing:.12em;font:500 .93em var(--mono)}
+.scan-title,#scanner label{display:flex;justify-content:space-between;align-items:baseline;gap:.3rem;flex-wrap:wrap;font-size:.81rem;font-weight:500}
+.scan-title{margin-top:.85rem}
+.scan-title b,#scan-value{font:500 .8rem var(--mono);color:#91decd}
+.scan-track,#scan-word{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));justify-items:center;align-items:center}
+.scan-track{background:linear-gradient(#49716e,#49716e) center/87.5% 1px no-repeat;margin:.37rem 0}
+.scan-track span{display:grid;place-items:center;width:min(2.1rem,88%);aspect-ratio:1;border-radius:50%;border:1px solid #6da39b;color:#f6f9ed;background:#1a383a;font:500 .94rem var(--mono)}
+#scan-word{color:#91decd;font:500 .75rem var(--mono);margin:.5rem 0}
+#scan-second span:first-child{background:#ffc2a4;border-color:#ffc2a4;color:#102829;font-weight:600}
+#scan-second span[data-repeat]{outline:1px dashed #ffc2a4;outline-offset:2px}
+#scanner label{margin-top:1rem;border-top:1px solid #49716e;padding-top:.78rem}
+#scan-value{color:#ffc2a4}
+#scan-memory{margin-top:.76rem;border-bottom:1px solid #49716e;padding-bottom:.65rem;font-size:.8rem;text-align:center;text-wrap:balance}
+#scan-memory b{font:500 .81rem var(--mono);color:#ffc2a4}
+#scan-dial{display:block;cursor:pointer;width:100%;margin:0;height:32px;accent-color:#91decd;color-scheme:dark}
+#scan-dial:disabled{cursor:default}
+#scan-dial:focus-visible{outline:3px solid #ffa17e}
+#scanner figcaption{text-align:center;line-height:1.46;font-size:.81rem;text-wrap:balance;padding-top:.55rem}
+#scanner figcaption b{display:block;color:#ffc2a4;font-size:.92rem;margin:.2rem 0}
+#scan-ratio{font:500 .76rem var(--mono);color:#91decd}
+@media(max-width:760px){
+  #scanner .comm-demo{grid-row:3}
+  #scanner .comm-content{padding-bottom:1.2rem}
+}
+@media(max-width:430px){
+  #scanner .comm-demo{padding:.66rem .74rem .8rem}
+  #scanner .switch button,.scan-title,.scan-title b,#scanner label,#scan-value{font-size:.75rem}
+  .scan-track span{font-size:.8rem}
+}
 </style>
 </head>
 <body>
@@ -858,7 +900,7 @@ footer .muted{font-weight:400}
           </table>
           <p>Release a tiny ring of beads at rest around one clock, <var>q</var>. In this curved model they start to fall together along one axis and apart along the other. This reveals a <strong>tidal force</strong>.</p>
           <p class="comm-note">The slider adjusts the tidal matrix <var>E</var> on an illustrative scale. Both models obey Einstein’s vacuum equation in a local region. For any finite clock layout, sufficiently small tides can hide even when every departure and arrival direction matches. Light paths between clocks may differ.</p>
-          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/invisible.md">The finite array proof ↗</a></div>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/invisible.md">The finite array proof ↗</a><a href="#scanner">Try a beam scan ↓</a></div>
         </div>
         <figure class="comm-demo">
           <div class="switch" role="group" aria-label="Static vacuum model">
@@ -880,6 +922,47 @@ footer .muted{font-weight:400}
           <label for="tide-strength">Tidal strength δ <span id="tide-diag">E = diag(δ, −δ, 0)</span></label>
           <input type="range" id="tide-strength" min="1" max="100" value="72" aria-describedby="tide-scale">
           <div id="tide-scale" class="tide-scale"><span id="tide-min">Weaker</span><span id="tide-max">Stronger</span></div>
+        </figure>
+      </div>
+    </details>
+    <details class="wrap comm" id="scanner" open>
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.45">
+          <circle cx="19" cy="17" r="14"/>
+          <path d="M19 3C4 11 4 23 19 31M19 3C34 11 34 23 19 31"/>
+          <path d="M19 3V31M5 17H33" stroke-dasharray="2.4 2.4"/>
+          <circle cx="30.25" cy="17" r="3" fill="#ffa17e" stroke="none"/>
+        </svg>
+        <span>What can one extra digit reveal?</span>
+        <small>Scan 16 directions</small>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Send thin beams of light from one event in empty spacetime. Their loss of area over very short distances reveals curvature. Aim along two meridians of the sky, with eight stops on each. The 5–12–13 triangle sets the angle between them.</p>
+          <p>Run <code>CCCCCCAB</code> twice without resetting. Before each move, the stored record sets the beam’s slope along its meridian. Switch between coarse and fine memory. <strong>Watch the first slope of pass 2.</strong></p>
+          <p>Multiply the slopes in each row. For this pair of meridians, recovery requires eight distinct slopes per row and different products. In fine mode, try a slope between 2 and 8.</p>
+          <p class="comm-note">The scanner keeps the triangle modulo 7 and uses one lookup table for both passes. With one lap through the eight coarse directions on each meridian, the scanner needs the extra direction digit modulo 49. That gives 168 reachable records. The scan visits only 16. Two laps per meridian permit a 12-record design using moduli 3 and 9.</p>
+          <p class="comm-note">A successful scan with ideal data recovers the Weyl spinor polynomial encoding vacuum curvature. One phase remains unknown. It mixes the electric and magnetic parts of curvature.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/skyrecord.md">The two-pass proof ↗</a></div>
+        </div>
+        <figure class="comm-demo">
+          <div class="switch" role="group" aria-label="Memory available to the scanner">
+            <button type="button" data-scanner="coarse" aria-pressed="false">Coarse · 24</button>
+            <button type="button" data-scanner="fine" aria-pressed="true" class="is-active">Fine · 168</button>
+          </div>
+          <p id="scan-memory"><span id="scan-modulus">First direction mod 49</span> &nbsp; <b id="scan-keys">3 → 31</b></p>
+          <div class="scan-title"><span>Pass 1 · slopes</span><b id="scan-p1">Product 40,320</b></div>
+          <div class="scan-track" id="scan-first" role="img"></div>
+          <div id="scan-word" aria-hidden="true"></div>
+          <div class="scan-track" id="scan-second" role="img"></div>
+          <div class="scan-title"><span>Pass 2 · slopes</span><b id="scan-p2">Product 362,880</b></div>
+          <label for="scan-dial">Highlighted slope <span id="scan-value">9</span></label>
+          <input id="scan-dial" type="range" min="1" max="9" step="1" value="9" aria-describedby="scan-detail">
+          <figcaption role="status" aria-atomic="true">
+            <span id="scan-ratio">Product ratio · 9 to 1</span>
+            <b id="scan-result">Recovery up to phase</b>
+            <span id="scan-detail">One record changes the first slope from 1 to 9. The rows now have different products.</span>
+          </figcaption>
         </figure>
       </div>
     </details>
@@ -1222,6 +1305,80 @@ footer .muted{font-weight:400}
     select(2);
   }
 
+
+  // The meridian is set externally. The slope table sees only a stored record.
+  function mountScanner() {
+    const word='CCCCCCAB';
+    const choices=all('#scanner button[data-scanner]');
+    const dial=byId('scan-dial');
+    const stops=[];
+    let u=1n, v=3n, fine=true, setting=9;
+    for(const letter of word.repeat(2)) {
+      const coarse=triple(u,v).map(value=>value%7n).join(',');
+      stops.push({coarse,u,v});
+      [u,v]=moves[letter](u,v);
+    }
+    const table=new Map(stops.slice(0,8).map((stop,j)=>[stop.coarse,j+1]));
+    const target=stops[8];
+    function initialDirection(stop,modulus) {
+      // Both starting pairs have a unit first coordinate.
+      for(let t=0n;t<modulus;t++)if((t*stop.u-stop.v)%modulus===0n)return t;
+    }
+    const slope=stop=>{
+      // The determinant vanishes modulo 49 precisely for equal primitive directions.
+      const sameFine=(stop.u*target.v-stop.v*target.u)%49n===0n;
+      return fine && stop.coarse===target.coarse && sameFine ? setting : table.get(stop.coarse);
+    };
+    function cells(id,items){
+      const row=byId(id);
+      row.replaceChildren(...items.map(value=>{
+        const cell=document.createElement('span');
+        cell.textContent=value;
+        return cell;
+      }));
+    }
+    cells('scan-word',[...word]);
+    function draw(){
+      const modulus=fine?49n:7n;
+      show('scan-modulus','First direction mod '+modulus);
+      show('scan-keys',[stops[0],target].map(stop=>initialDirection(stop,modulus)).join(' → '));
+      const rows=[stops.slice(0,8).map(slope),stops.slice(8).map(slope)];
+      const product=rows.map(row=>row.reduce((a,b)=>a*b,1));
+      for(const [i,id] of ['scan-first','scan-second'].entries()){
+        cells(id,rows[i]);
+        byId(id).setAttribute('aria-label','Pass '+(i+1)+' slopes in order: '+rows[i].join(', '));
+        show('scan-p'+(i+1),'Product '+product[i].toLocaleString('en-US'));
+      }
+      const a=rows[1][0];
+      const duplicate=new Set(rows[1]).size<8;
+      if(duplicate) {
+        const cells=all('#scan-second span');
+        cells.forEach((el,j)=>el.toggleAttribute('data-repeat',rows[1][j]===a));
+      }
+      dial.disabled=!fine;
+      dial.value=String(a);
+      show('scan-value',fine?String(a):'1 · fixed');
+      show('scan-ratio','Product ratio · '+(product[1]/product[0])+' to 1');
+      const unique=!duplicate && product[1]!==product[0];
+      show('scan-result',unique?'Recovery up to phase':'Curvature can be ambiguous');
+      show('scan-detail',unique
+        ? 'Direction 31 selects 9 instead of 1. The slopes are distinct within each row and the products differ.'
+        : duplicate
+          ? 'Slope '+a+' occurs twice on pass 2. Only 15 distinct directions remain. Try 9.'
+          : fine
+            ? 'The second row repeats the first. Try 9 to change the product without repeating a slope.'
+            : 'Both passes see the same records. A single lookup must repeat every slope.');
+    }
+    for(const button of choices)button.addEventListener('click',()=>{
+      fine=button.dataset.scanner==='fine';
+      choose(choices,b=>b===button);
+      draw();
+    });
+    dial.addEventListener('input',()=>{if(fine)setting=Number(dial.value);draw()});
+    draw();
+  }
+
+  mountScanner();
   mountExplorer();
   mountModels();
   mountReadout();
@@ -1353,8 +1510,17 @@ footer .muted{font-weight:400}
   for(const button of choices)button.addEventListener('click',()=>choose(Number(button.dataset.records)));
   choose(10);
   function reveal() {
-    if(location.hash==='#messages' || location.hash==='#deadline' || location.hash==='#fringes' || location.hash==='#tides')byId(location.hash.slice(1)).open=true;
+    if(!['#messages','#deadline','#fringes','#tides','#scanner'].includes(location.hash))return;
+    const panel=byId(location.hash.slice(1));
+    if(!panel.open){
+      panel.open=true;
+      // The collapsed panel may have hit the end of the page during the anchor jump.
+      panel.scrollIntoView({block:'start'});
+    }
   }
+  byId('tides').querySelector('a[href="#scanner"]').addEventListener('click',()=>{
+    byId('scanner').open=true;
+  });
   window.addEventListener('hashchange',reveal);
   reveal();
 })();

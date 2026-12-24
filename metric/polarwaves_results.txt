@@ -1,0 +1,6 @@
+4 profiles: parallel Gram through degree 6, point source through 5
+4 controlled area histories: transfer identities through degree 10
+4 polarization speeds: common exponential area through degree 11
+25 nontrivial reflection-symmetric transfers of opposite kick trains
+9 vanishing moments and 24 trace-free determinant cancellations
+Quadratic invariant and reflection: 2187 exact tests

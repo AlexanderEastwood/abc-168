@@ -22,6 +22,8 @@ I_2+T+T^2=7T,\qquad
 
 The first three wave pairs are $(3,2)$, $(17,12)$ and $(99,70)$. The identity helps explain a short return modulo seven. Keeping the triangle modulo seven and its direction modulo 49 gives $`8\times7\times3=168`$ records. The arithmetic alone leaves other choices open.
 
+**A beam scanner can need exactly 168 records.** To read curvature at one event, aim along two arcs on the sky. A [sixteen-direction experiment](metric/skyrecord.md) works with the word CCCCCCAB repeated twice. At one stop, changing the stored direction from modulo 7 to modulo 49 lets the scanner tell two visits apart. The remaining uncertainty is a rotation between the electric and magnetic parts of curvature. Change the rule from one lap to two per arc and [12 records suffice for the same task](metric/skyrecord.md#allowing-one-more-lap-makes-12-states-optimal). The number 168 depends on how the scanner operates. Try **What can one extra digit reveal?** in the explorer.
+
 **A pair can remember what each part forgets.** In one [two-path experiment](geometry/beam.md), neither register alone reveals which path was taken. Together they reveal it perfectly. The experiment supplies the detector coupling.
 
 **Two gravity laws can agree on every original solution.** Write $G$ for the Einstein tensor, $S$ for the original matter stress and $`L_0`$ for the original Lagrangian. One example of an alternative law is
@@ -47,6 +49,7 @@ The dial represents seven nearby directions. The hidden setting is the scale of 
 
 | Question | Result | What must be assumed |
 |---|---|---|
+| [How much memory does a curvature scan need?](metric/skyrecord.md) | The optimal one-lap design uses 16 directions and 168 possible records. Two laps reduce the memory to 12. | Vacuum geometry, two calibrated meridians, one repeated word through all coarse directions, a shared lookup and full base triples. |
 | [Which record best separates response rates?](response/README.md) | The unique winner among all eligible odd prime-power refinements is the triple modulo 7 and direction modulo 49. | Equal attempt rates, a branch-covariant local probe, and the worst separation over resolved angular modes and scale pairs. |
 | [Which one-step probe gives the most information per mode?](probes/README.md) | The same record uniquely maximizes bits per state, up to redundant parity. This comparison includes composite moduli. | Every distinguishable state costs one unit. If storage costs bits, a 660-state competitor beats 168. |
 | [Which waves have zero quadratic invariant?](dynamics/README.md) | At seven the 24 coarse modes and 144 additional null modes span precisely the mixed record. | Invisible increments act through commuting phases. The same construction works at other odd primes. |
@@ -124,6 +127,8 @@ A [quantum preparation test](metric/filter.md) asks how often those algebraic ma
 
 **More entanglement cannot replace every message.** On the same line, give each link one Bell pair per round and aim for one shared coherent bit per round. Over ten rounds, cap each interior station at five outgoing bits. The [best squared overlap with the ten-bit target](metric/purepairs.md) is exactly 1/32, even with more pairs. Allow five bits on average and the stations can run the full protocol half the time. This test puts no deadline on delivery.
 
+**The same message limit can have different effects.** Give the seven-station line one tick to prepare the known eight-way state. Limit the second station to sending one bit. The best chance of perfect success on selected runs [drops from 1/8 to 1/32](metric/timepairs.md). Move the same budget to the fourth station and the chance returns to 1/8.
+
 ### Can sharing costs reveal the shape of a detector?
 
 Imagine turning three sensors together and measuring the cost of sharing one bit. In the [calibrated spectral model](metric/flat.md), average the cost over all orientations. If it reaches half the triangle’s straight-line perimeter in calibrated units, [one triangle fixes the cost between every pair of settings](metric/costsphere.md#what-a-single-rotating-triangle-can-certify-without-pair-symmetry). The settings then bound a flat five-dimensional ball in the space of information costs. A lower reading can stay constant while individual distances change. The result describes the detector. It leaves the dynamics of spacetime open.
@@ -137,6 +142,8 @@ Send a pulse around three stations in both directions and average the elapsed ti
 **Even empty space can hide a tide.** Suppose every clock runs at its flat-space rate and every flash arrives at the expected time from the expected direction. [Two local solutions of Einstein’s vacuum equation](metric/invisible.md) can still stretch a ring of free beads differently at the very same clock. Try **Can perfect clocks miss a tide?** in the explorer. In a static vacuum, [three initially parallel beams sent along distinct lines](metric/invisible.md#6-three-more-readings-that-can-expose-a-hidden-tide) can expose a nonzero tide by a loss of beam area, provided no beam has passed through a focus.
 
 **What if the clock readings have errors?** Under [specified smoothness bounds](metric/finiteclock.md), 45 well-placed clocks can estimate the tidal matrix from averages. With 46, keeping the two directions separately improves how the error falls as timing precision improves. These experiments allow the spacing to change with the error bound.
+
+In a changing vacuum, [five beams can test for curvature at their source](metric/nullsky.md). Four can miss it even over a whole flight. To recover curvature along a ray, [four specially prepared beams](metric/polarwaves.md) can provide the transverse part from the way their areas change. This requires reference axes and a calibrated affine parameter along the ray.
 
 ### Where the same matrix appears in a wave equation
 
