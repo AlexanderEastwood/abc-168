@@ -1,0 +1,13 @@
+Sign changes checked. Rank at zero is 25.
+G 39 terms 11092
+Degree 78 positive away from three axes and two additional squared directions.
+Both exceptional charts have the same six positive lowest terms.
+Axis 1 minimum powers of t by transverse degree 0 through 4: [9, 5, 3, 1, 0]
+Axis 2 minimum powers of t by transverse degree 0 through 4: [11, 7, 3, 1, 0]
+Axis 3 minimum powers of t by transverse degree 0 through 4: [9, 5, 3, 1, 0]
+G 41 terms 12946
+Degree 82 positive away from three axes and two additional squared directions.
+Both exceptional charts have the same six positive lowest terms.
+Axis 1 minimum powers of t by transverse degree 0 through 4: [8, 4, 2, 1, 0]
+Axis 2 minimum powers of t by transverse degree 0 through 4: [8, 4, 2, 1, 0]
+Axis 3 minimum powers of t by transverse degree 0 through 4: [8, 4, 2, 1, 0]

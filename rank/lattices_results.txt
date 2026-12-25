@@ -1,0 +1,2 @@
+Three integral slope shifts with determinant one verified.
+The integral cubic norm and irreducible polynomial verified.

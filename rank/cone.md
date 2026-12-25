@@ -9,6 +9,8 @@ Take the same matrix $M=M(x,n,z)$ at $X=I$, $E=\operatorname{diag}(1/2,1,2)$ as 
 ```
 Thus the quadratic growth at a transverse offset of one persists out to a fixed fraction of the axial frequency. The argument does not give a numerical aperture or a conclusion on all directions.
 
+The [global calculation](directions.md) uses these degree bounds to handle every other direction at this background.
+
 ## Two global degree bounds
 
 Let $P_s$ be the vector of all minors of size $s$. We first certify bounds on the **total** degree in $x,n,z$,

@@ -23,6 +23,8 @@ For exact assignment of the sectors we have
 ```
 This gives a lower bound of about 0.868 for uniform matching of all words. It exceeds the [attained distance](finite.md) of about 0.382 for a different test of one word. No optimality is claimed for the new bound.
 
+A [workspace in a prescribed initial state](blank.md) changes this comparison. A [program supplied with the test](program.md) grants a different resource.
+
 ## Why a common unitary matters
 
 For unitaries use the angular distance $d(L,M)=2\arcsin(\|L-M\|_{\rm op}/2)$. It is the largest spherical distance between $Lx$ and $Mx$ over unit vectors $x$, viewing the complex Hilbert space as a real space. In particular it satisfies the triangle inequality and is invariant under left and right unitary multiplication.

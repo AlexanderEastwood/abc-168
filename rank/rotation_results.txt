@@ -1,0 +1,4 @@
+Proper orthogonal after division by 1+2a+a^2.
+Column 1 has integer coefficient matrix of determinant -16
+Column 2 has integer coefficient matrix of determinant 8
+Column 3 has integer coefficient matrix of determinant 4
