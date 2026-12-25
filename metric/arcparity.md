@@ -6,6 +6,8 @@ Use the [many-answer cost](multiread.md) with $m$ equally weighted branches, a p
 
 **If conservation is required at every time, the free minimum can be reached on some such detector exactly for even $m$.** With only endpoint conservation every number of answers is possible on a suitable detector.
 
+**Sharper counts.** For eight labels the [exact minimum](levels.md) is fourteen occupied energies. Requiring the controls to act covariantly on the whole motion gives [28 levels for one address and 448 for two](orbit448.md). A [stability argument](robustodd.md) handles approximate conservation. The simple-spectrum results allow the final readout to mix energies.
+
 ## The obstruction
 
 For the uniform optimum put $a_i=\sqrt m Q_i b$ and

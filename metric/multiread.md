@@ -50,6 +50,8 @@ Put $a_i=Q_i b/\sqrt{s_i}$ and $c_i=(I-Q_i)b/\sqrt{1-s_i}$. At equality each eig
 
 ## A comparison with arithmetic records
 
+A [local detector chain](localread.md) tests which physical restrictions make the cost grow. A separate [covariance calculation](orbit448.md) counts occupied energies when the measuring apparatus transforms with the controls.
+
 Use as distinct data branches the direction summaries from the [independent](cost.md) or [overlapping](overlap.md) controls. Their permutations can also act on a pointer with one basis vector per summary. Uniform branch weights suffice. For $m=8^n$ independent summary values or $m=8^k$ values from a choice of $k$ retained types, at zero error,
 ```math
  T A_{\min}=\arccos^2(1/\sqrt m)<\pi^2/4,

@@ -1,0 +1,5 @@
+Answers 8 pair requirement 3 lower bound 14
+Answers 64 pair requirement 17 lower bound 72
+Answers 512 pair requirement 129 lower bound 520
+Answers 4096 pair requirement 1025 lower bound 4104
+Eight answers, 70 candidate lists, 14-list construction, 28 pair checks

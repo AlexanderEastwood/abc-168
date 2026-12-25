@@ -851,6 +851,25 @@ footer .muted{font-weight:400}
 .sa-axis{display:flex;justify-content:space-between;gap:.12rem .5rem;flex-wrap:wrap;font-size:.71rem;color:var(--muted)}
 #sa-plot{display:block;width:100%;height:140px}
 #sa-note{margin-top:1rem;min-height:4.5em}
+#levels{border-top:0;margin-top:0}
+#levels .comm-demo{padding:1.12rem;border:1px solid #bed4cd;border-radius:.8rem;background:#f7fbf8;min-width:0}
+#levels .comm-copy p+p{margin-top:.82rem}
+#levels .switch{grid-template-columns:repeat(3,minmax(0,1fr))}
+.lv-row,.lv-key{display:flex;justify-content:space-between;align-items:center;gap:.15rem .5rem;flex-wrap:wrap}
+.lv-row{font-weight:600;margin:.85rem 0 .32rem;font-size:.86rem}
+.lv-row strong,.lv-row output{font:600 .84rem var(--mono);color:var(--deep)}
+.lv-strip{display:grid;grid-template-columns:repeat(14,1fr);gap:4px}
+.lv-strip i,.lv-key span:before{background:var(--teal);height:15px;border-radius:3px}
+.lv-strip i.left,.lv-key span+span:before{background:repeating-linear-gradient(125deg,#b3401c,#b3401c 3px,#f2c9b0 3px,#f2c9b0 6px)}
+.lv-strip i.current{outline:2px solid #102829;outline-offset:1px}
+.lv-key{font-size:.73rem;color:var(--muted);margin:.72rem 0 1.1rem}
+.lv-key span:before{content:"";display:inline-block;width:12px;height:12px;vertical-align:middle;margin-right:.32rem}
+#lv-index{display:block;width:100%;margin:0 0 .5rem;height:30px;accent-color:var(--teal);cursor:pointer}
+.lv-flags{display:grid;grid-template-columns:3.5rem 1fr;align-items:center;font-size:.8rem;margin:.3rem 0}
+.lv-flags div{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px}
+.lv-flags b{font:600 .98rem/1.8 var(--mono);text-align:center;color:#244445;background:#e1ebe6;border-radius:3px}
+.lv-flags b.plus{color:white;background:#19635e}
+#lv-result{margin-top:.8rem;min-height:3em}
 </style>
 </head>
 <body>
@@ -1282,6 +1301,39 @@ footer .muted{font-weight:400}
           </svg>
           <div class="sa-axis"><span>0°</span><span>Phase · 180°</span><span>360°</span></div>
           <p class="comm-note" id="sa-note" aria-live="polite"></p>
+        </div>
+      </div>
+    </details>
+    <details id="levels" class="comm">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 7H35M3 17H35M3 27H35"/><path d="M11 4v6m13 4v6m-8 4v6" stroke="#b3401c" stroke-width="4"/></svg>
+        <span>Why do eight answers need 14 or 28 levels?</span>
+        <small>Test the moves</small>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Imagine a detector that reads one of eight directions. At the lowest cost, each occupied energy level carries a pattern of four plus and four minus signs. The signs tell the detector which way to turn its phase for each answer.</p>
+          <p><strong>Fourteen patterns suffice.</strong> Now ask for the whole detector motion to respect the triangle moves. Choose a move to rearrange the eight signs of every pattern. Does each result still belong to the same set?</p>
+          <p>The larger set passes all three tests. The proof shows that no smaller set can do that and meet the measurement requirements. With two independently controlled directions the minimum is 448 occupied levels.</p>
+          <p class="comm-note">These are two example designs at their respective minima. We count initially occupied levels only. Levels have distinct energies. The measuring interaction conserves energy. Relabeling and the final readout may mix levels.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/levels.md">Why 14 ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/orbit448.md">Why 28 and 448 ↗</a></div>
+        </div>
+        <div class="comm-demo">
+          <div class="switch" role="group" aria-label="Apply one triangle move to each design">
+            <button type="button" data-lv="0" aria-pressed="true" class="is-active">Move A</button>
+            <button type="button" data-lv="1" aria-pressed="false">Move B</button>
+            <button type="button" data-lv="2" aria-pressed="false">Move C</button>
+          </div>
+          <div class="lv-row"><span>14 levels</span><strong id="lv-small"></strong></div>
+          <div class="lv-strip" id="lv-14" aria-hidden="true"></div>
+          <div class="lv-row"><span>28 levels</span><strong id="lv-big"></strong></div>
+          <div class="lv-strip" id="lv-28" aria-hidden="true"></div>
+          <div class="lv-key"><span>Stays in the set</span><span>Leaves the set</span></div>
+          <div class="lv-row"><label for="lv-index">Inspect the 14-level set</label><output for="lv-index" id="lv-id"></output></div>
+          <input type="range" min="1" max="14" step="1" value="1" id="lv-index">
+          <div class="lv-flags"><span>Start</span><div id="lv-from"></div></div>
+          <div class="lv-flags"><span id="lv-name">After A</span><div id="lv-to"></div></div>
+          <p class="comm-note" id="lv-result" aria-live="polite"></p>
         </div>
       </div>
     </details>
@@ -2787,7 +2839,7 @@ footer .muted{font-weight:400}
   })();
 
   function reveal() {
-    if(!['#messages','#deadline','#fringes','#readout','#sameanswer','#tides','#scanner','#feedback','#gauge','#flags','#marbles','#contrast','#wavepair','#notebook','#ranktest','#routing','#digitclock'].includes(location.hash))return;
+    if(!['#messages','#deadline','#fringes','#readout','#sameanswer','#levels','#tides','#scanner','#feedback','#gauge','#flags','#marbles','#contrast','#wavepair','#notebook','#ranktest','#routing','#digitclock'].includes(location.hash))return;
     const panel=byId(location.hash.slice(1));
     if(!panel.open){
       panel.open=true;
@@ -3073,6 +3125,49 @@ footer .muted{font-weight:400}
   }
   buttons.forEach(b=>b.addEventListener('click',()=>draw(b.dataset.keepRd)));
   draw('all');
+})();
+</script>
+<script>
+(()=>{
+  const get=id=>document.getElementById('lv-'+id), buttons=[...document.querySelectorAll('[data-lv]')];
+  // Positions are slopes 0 through 6 and infinity. Push each sign to its new position.
+  const moves=[[2,3,4,5,6,0,1,7],[7,3,6,0,4,5,1,2],[7,1,5,4,0,6,3,2]];
+  const push=(x,j)=>{let y=0;moves[j].forEach((t,i)=>{if(x&(1<<i))y|=1<<t});return y};
+  const small=[];
+  for(let a=1;a<8;a++)for(let b=0;b<2;b++){
+    let x=0;
+    for(let i=0;i<8;i++)if(((i&a).toString(2).split('1').length-1+b)%2===0)x|=1<<i;
+    small.push(x);
+  }
+  const big=[232];
+  for(const x of big)for(let j=0;j<3;j++){let y=push(x,j);if(!big.includes(y))big.push(y)}
+  let move=0;
+  function show(id,n){
+    get(id).replaceChildren(...Array.from({length:8},(_,i)=>{
+      const tag=document.createElement('b');const plus=(n>>i)&1;
+      tag.textContent=plus?'+':'−';tag.className=plus?'plus':'';return tag
+    }));
+  }
+  function draw(){
+    const sel=Number(get('index').value)-1;
+    buttons.forEach((b,j)=>{b.classList.toggle('is-active',j===move);b.setAttribute('aria-pressed',String(j===move))});
+    for(const list of [small,big]){
+      let kept=0;
+      get(list.length).replaceChildren(...list.map((x,i)=>{
+        const ok=list.includes(push(x,move)), tag=document.createElement('i');
+        if(ok)kept++;else tag.classList.add('left');
+        if(list===small&&i===sel)tag.classList.add('current');
+        return tag;
+      }));
+      get(list===small?'small':'big').textContent=kept+' of '+list.length+' stay';
+    }
+    get('id').textContent='#'+(sel+1);
+    const name='ABC'[move],x=small[sel],y=push(x,move),pos=small.indexOf(y);
+    show('from',x);show('to',y);get('name').textContent='After '+name;
+    get('result').textContent='Move '+name+' takes pattern '+(sel+1)+(pos<0?' outside the 14-level set.':' to pattern '+(pos+1)+' in the same set.');
+  }
+  buttons.forEach((b,j)=>b.addEventListener('click',()=>{move=j;draw()}));
+  get('index').addEventListener('input',draw);draw();
 })();
 </script>
 </body>

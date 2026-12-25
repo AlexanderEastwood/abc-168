@@ -1,0 +1,8 @@
+Group orders 336 168
+Four-subset orbit sizes [28, 42]
+Four-subset orbit sizes [14, 42]
+Row equality patterns 4140
+Matching orbit sizes [14, 21, 28, 42]
+448 tables verified, 64 mean signs zero and 2016 pair moments -1/63
+14 patterns. A, B, C retained counts 2 0 2
+28 patterns. A, B, C retained counts 28 28 28

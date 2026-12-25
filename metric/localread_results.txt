@@ -1,0 +1,4 @@
+Dual basis and three-cell window actions, prefix tests 11968
+Independent tangent velocities at positive coordinates, lengths 1 to 32
+Direction permutations and local prefix covariance 30720
+Strength overlaps, distance bands and finite propagation tails verified

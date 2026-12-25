@@ -1,0 +1,6 @@
+Two-time reconstruction and sign rounding samples 2904
+Mean arc identities and odd sign obstruction for 3 to 13 answers
+Outcomes 9 endpoint drift 0, midpoint L1 drift 1/9
+Outcomes 25 endpoint drift 0, midpoint L1 drift 4/75
+Outcomes 49 endpoint drift 0, midpoint L1 drift 3/98
+Eight-answer rounding, pair capacity, and tail constants verified
