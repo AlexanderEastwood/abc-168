@@ -1,0 +1,21 @@
+== onepattern.py ==
+Spatial tensor is real, transverse and traceless, with curl and Laplacian eigenvalue -1.
+Temporal wave equation, nodal data and single complex frequency verified.
+Chiral closure, curvature, mixed reality and U variation 2 h S verified.
+Conformal initial momentum, trace and extrinsic curvature norm verified.
+Closure has rank 12 and the temporal symbol on symmetric inputs has rank 6.
+The two-direction invariants, determinant 1/2 and nonzero Jacobian -1 are verified.
+Initial scalar constraint verified at second order with mean H2=1/3.
+Squared timelike gap is a sum of nonnegative terms for arbitrary multiplicities.
+== cone.py ==
+Conformal curl cancellation and the two time solutions verified.
+Frequency gaps at n are 2n, n+1 and n-1.
+Curl symbol minor = w^7 (w^2-k^2)^4 / 32 on traceless symmetric inputs.
+Cubic density coefficient -c, Einstein c=3/4 and nonzero mixed harmonic verified.
+== limits.py ==
+Shape determinant gradient and chain rule verified.
+Finite-order estimates attained on algebraic paths for m=2,3,4.
+Initial momentum and polarized conjugation symmetry verified.
+The real scale deformation produces a nonconstant scalar curvature at order two.
+The nonholomorphic action has a nonzero second variation off the wave sector.
+All three algebra checks passed.
