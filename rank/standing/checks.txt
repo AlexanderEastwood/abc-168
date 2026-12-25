@@ -1,0 +1,32 @@
+
+== quadratic.py ==
+Both evolution matrices close in the real coefficient space.
+Standing wave, first-order curvature and evolution verified for every temporal phase.
+All spatial equations and their propagation identities verified.
+Periodic zero and second harmonics solve all initial constraints.
+Covariant algebraic equations, curvature and closure through order two verified.
+
+== einstein.py ==
+Exact evolution and momentum propagation verified for all ten Ricci components.
+The seed, homogeneous Green basis and nonzero Wronskian are verified.
+Orders 0, 1 and 2 pass for all ten Ricci components, including the spatial mean.
+Omitting the quadratic mean gives -(v**2 + k**2*q**2) in the summed base rows.
+Orders 0 through 3 pass for all ten Ricci components as Laurent identities.
+
+== cubic.py ==
+Cubic coefficients cancel identically from the wave operator.
+W = 6 s Z2 + 8 y (h_P^2 - s^2) under the necessary lower-order equations.
+The sin(3kz) coefficient at phase zero and -k eta = pi equals 16 pi^8 / k^9.
+Reduced harmonic and derivative identities verified for every temporal phase.
+
+== cubic_witness.py ==
+Exact +3k identity verified. At p = pi, delta = 0: 8*pi**8
+The third-time-jet combination gives -p times the derivative of the +3k source.
+Exact +k identity verified. At p = pi, delta = 0: -8*pi**9
+Linear spatial constraints and arbitrary-phase simple-zero identities verified.
+
+== einstein_chiral.py ==
+Einstein chiral Gauss, symmetry, trace and metric reality pass in both sectors.
+All 40 amplitude, harmonic and time blocks agree through cubic amplitude and time degree 3.
+
+All five symbolic checks passed.

@@ -6,6 +6,8 @@
 
 The paper starts from the covariant equations. It gives an explicit perturbation that passes through the second derivative on every eigendirection and fails the third. The accompanying programs compare two symbolic derivations of all 364 entries of the reduced matrix. The [short calculation](axial_example.py) added after publication checks a reciprocal family directly and shows how the third derivative approaches zero near isotropy.
 
+**[Beyond the linearized test at isotropy](standing/README.md)** · For a single spatial standing wave with fixed linear polarization, every nonzero real temporal profile extends through second order in amplitude and fails at third order in the determinant theory. The [Einstein control](standing/einstein.md) passes both orders. This follow-up uses the isotropic background and is separate from the archived paper.
+
 **Computer-assisted theorem for the [specified linearized system](ranks-review.md).** At any positive diagonal Bianchi I event let $m=\det X$, $\det E=m^2$ and $d_i=E_iX_i/m$. Suppose the three $d_i$ are not all equal. For every real spatial wave vector $k\ne0$, the cumulative complex rank reaches 26 by the third time derivative of metric reality and stays there. The remaining kernel is exactly the ten-dimensional span of [the transported generators](transport.md).
 
 Here “eventually” means adding derivative rows at **one event**. It does not mean waiting for the universe to evolve. There are 36 columns for the doubled Fourier mode. Start with 14 canonical equations, then add six reality rows at each order, beginning with order zero. The theorem asks how many independent tests this generates.

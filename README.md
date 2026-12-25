@@ -6,6 +6,8 @@
 
 For each nonzero real Fourier mode on the positive anisotropic backgrounds studied here, 26 independent constraints leave ten directions. All ten are changes of coordinates or internal frame. The third time derivative of metric reality is necessary exactly along an eigendirection. This AI-assisted preprint has not been peer reviewed.
 
+**[Standing-wave test on de Sitter spacetime](rank/standing/README.md)** · Both the determinant model and Einstein gravity admit a second-order correction to the same linear wave. At cubic order the determinant model fails the metric reality condition for every temporal phase of this wave. Einstein gravity passes. [Derivations and five reproducible checks](rank/standing/README.md#reproduce-the-checks) accompany this separate working note.
+
 [Read the four-page summary (PDF)](paper/ABC-168.pdf) · [LaTeX source](paper/ABC-168.tex) · [Proofs and checks](RESULTS.md)
 
 **[Open the public explorer](https://abc-168.awake-rose-7336.chatgpt.site/)** · [Try the notebook](https://abc-168.awake-rose-7336.chatgpt.site/#notebook) · [Try two waves](https://abc-168.awake-rose-7336.chatgpt.site/#wavepair) · [Compare three lights](https://abc-168.awake-rose-7336.chatgpt.site/#contrast) · [Start with two marbles](https://abc-168.awake-rose-7336.chatgpt.site/#marbles) · [Read the short explanation](START-HERE.md)
