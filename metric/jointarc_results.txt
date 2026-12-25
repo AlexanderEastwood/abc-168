@@ -1,0 +1,9 @@
+168 requests isolate a shear by 9 modulo 49.
+Squared Frobenius error below 511/1000000. Sum of principal angles below 24/1000.
+The same source word is available in 184 forward requests.
+Integer pair and rotation checks passed on all eight types.
+All 343 relative line actions over the coarse identity checked.
+Target average below 0.560. Source average above 0.5669.
+Ten positive powers suffice. The angular consistency threshold is 2 pi / 7.
+Each individual optimization gives error below 0.65.
+Record matching within three steps confirmed.

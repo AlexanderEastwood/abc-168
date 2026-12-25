@@ -1,0 +1,2 @@
+Unequal transverse entries. Ranks 14, 20, then 23 when D vanishes and 24 otherwise.
+Unequal transverse entries. Rank 25 at the second derivative without gauge rows.

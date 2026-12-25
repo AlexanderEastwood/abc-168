@@ -4,6 +4,10 @@
 
 Here “eventually” means adding derivative rows at **one event**. It does not mean waiting for the universe to evolve. There are 36 columns for the doubled Fourier mode. Start with 14 canonical equations, then add six reality rows at each order, beginning with order zero. The theorem asks how many independent tests this generates.
 
+**The second derivative is now classified in every direction.** For the same anisotropic events and nonzero waves, [off the principal axes](sharp.md) the rank through order two is 26 whenever the wave is not an eigenvector. On an eigenvector it is [25 if the transverse entries differ](axialcondition.md#exact-rank-at-the-second-derivative) and [24 if they agree](principal.md). Compare directions in the normalized frame. With repeated entries, every vector in the repeated eigenspace is an eigenvector.
+
+The [full sequence on an eigenvector](axisprofile.md) also identifies a possible exceptional first-derivative frequency. For one background with three distinct entries, frequencies 7, 8 and 9 on the same axis give ranks 24, 23 and 24 respectively at that step. All three give 25 at the next step.
+
 ## What follows for fields and families?
 
 * On $\mathbb R^3$, a square-integrable disturbance cannot concentrate on isolated frequency directions or planes. The [sharp field test](fields.md) takes one derivative for three distinct diagonal entries, two for exactly two distinct entries. A torus can need all three. [Small residuals](residual.md) require a separate estimate and can be misleading.
@@ -14,7 +18,7 @@ Here “eventually” means adding derivative rows at **one event**. It does not
 
 **A different axis requires five.** On the [reciprocal family](blockloss.md) the exact loss in the spatial estimate is five for waves on the middle axis. Even requiring the canonical and gauge equations exactly leaves the same loss. Imposing the successive reality rows in advance reduces it to three, three and one. The third time derivative still suffices for rank 26.
 
-**All eigenvector waves.** The [uniform axial estimate](axialcondition.md) gives a sharp loss of five when the normalized entry along the wave is one, two when the transverse entries coincide, and three otherwise. It also resolves the crossover between these powers on compact anisotropic sets. For [bounded offsets from one exceptional axis](oblique.md), the exact transition is now known. A uniform sharp estimate over all oblique directions is still open.
+**All eigenvector waves.** The [uniform axial estimate](axialcondition.md) gives a sharp loss of five when the normalized entry along the wave is one, two when the transverse entries coincide, and three otherwise. It also resolves the crossover between these powers on compact anisotropic sets. For [bounded offsets from one exceptional axis](oblique.md), the exact transition is now known. The [fixed cone proof](cone.md) shows that the loss stays at two from one transverse step up to a small fixed fraction of the axial frequency for this background. A uniform sharp estimate over all directions is still open.
 
 ## How soon is 26 reached?
 
@@ -59,6 +63,6 @@ python -m pip install -r requirements.txt
 python -B check.py
 ```
 
-Tested with Python 3.12, SymPy 1.14 and python-flint 0.9. [The runner](check.py) replays 32 scripts and compares their recorded outputs. [One implementation](ranks.py) uses cofactor Jacobians. [The other](independent.py) uses cross products and Taylor convolution. [The symbolic comparison](symbolic.py) matches all 1,152 entries through order two for symbolic diagonal entries and frequency. [The rational comparison](crosscheck.py) checks every entry through order one at 25 rational inputs, including a point where the original pivot fails. [Results](crosscheck_results.txt)
+Tested with Python 3.12, SymPy 1.14 and python-flint 0.9. [The runner](check.py) replays 35 scripts and compares their recorded outputs. [One implementation](ranks.py) uses cofactor Jacobians. [The other](independent.py) uses cross products and Taylor convolution. [The symbolic comparison](symbolic.py) matches all 1,152 entries through order two for symbolic diagonal entries and frequency. [The rational comparison](crosscheck.py) checks every entry through order one at 25 rational inputs, including a point where the original pivot fails. [Results](crosscheck_results.txt)
 
 The universal claim rests on the symbolic identities and the arguments in these notes. Sampling is a check for implementation errors. Both implementations share the interpretation of the equations. This AI-assisted work has had a separate AI critique. It awaits specialist review. It establishes no nonlinear degree count, stability result, physical selection principle or derivation of gravity from the A/B/C matrices.

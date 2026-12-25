@@ -87,9 +87,33 @@ for key,ids in spec.items():
         assert cancel(restrict(coeff(d,5))/restrict(C) +
             16384*(a-1)**2*(a+1)*(a*a-a+1)*(a*a+a+1)**2*(a**3+1)**2/(3*a**5))==0
         assert max(degrees)==9
+        assert degrees[6:9]==[7,7,5]
+        assert all(not coeff(q,7)%(delta**2) for q in cc[7])
         for row in cc:
             for q in row:
                 assert not coeff(q,9)%(delta**2) and not coeff(q,8)%delta
+        # Resolve the exact second-derivative rank when the transverse entries differ.
+        from sympy import Rational, rem
+        def minor_2(i):
+            ids2 = ids[:6] + [20,23,i,45]
+            mat = [[fl(v) for v in row] for row in B[ids2,:].tolist()]
+            f = sum(a**(r-80)*b**(s-80)*n**(t-3)*Rational(int(v.numerator), int(v.denominator))
+                    for (r,s,t),v in det(mat).terms())
+            return cancel(f/(16384*(a*a*b+1)*(a*a*b-1)))
+        u=b**3
+        P=3*a*a*b*b-(u+5)*a+3*b
+        assert cancel(minor_2(25)*a**4*b**2 - (a*a*b-1)*(4*a*a*b*b+a*u*(n*n+4)-12*a+4*b))==0
+        assert cancel(minor_2(29)*a**3*b - 2*(a*a*b-1)*P)==0
+        def reduce_2(i,w):
+            y = cancel(w*minor_2(i).subs(n**2,16*(1-u)/(3*u)))
+            assert y.is_polynomial(a)
+            return cancel(rem(y,P,a))
+        A=a*(u*u-12*u+20)-3*b*(u+4)
+        J=a*(4*u**3-36*u*u-192*u+575)-b*(12*u*u-60*u+345)
+        assert cancel(reduce_2(31,9*a**4*b**6/4)-(u-1)*A)==0
+        assert cancel(reduce_2(26,81*a**3*b**7/4)-(u-1)*J)==0
+        assert cancel((u*u-12*u+20)*J-(4*u**3-36*u*u-192*u+575)*A-9*b*u*(16*u*u-257*u+529))==0
+        print('Rank 25 at order two for unequal transverse entries checked.')
         print('Transition determinant signs and cofactor divisibilities checked.')
     elif key==(1,1):
         F=x**4*y**4-x**3*y**2-x**2*y**3+x**2-x*y+y**2
@@ -113,6 +137,58 @@ for key,ids in spec.items():
         assert all(B[r,:].is_zero_matrix or r in ids or
                    any(B[r,:]==u*B[ids[j],:] for j in (0,1,2,9) for u in (1,-1))
                    for r in range(50))
+        beta=y-1
+        def at_one(v):
+            return sum(a**r*int(c.numerator)/int(c.denominator)
+                       for (r,s,t),c in v.terms())
+        for j in range(10):
+            for r in [9,10]:
+                assert not coeff(cc[4][j],r)%(delta*beta)
+            for r in [7,8]:
+                assert not coeff(cc[6][j],r)%(delta*beta)
+            if j!=2:
+                assert not coeff(cc[6][j],6)%beta
+                assert not coeff(cc[6][j],8)
+        assert not coeff(cc[4][2],9)
+        assert cc[4][5].degrees()[2]==8
+        assert cc[5][6].degrees()[2]==7
+        assert cc[6][5].degrees()[2]==6
+        assert 3*x**2*y*coeff(cc[5][2],8)==-1024*H*delta*(x*x*y**4-2*x*x*y+2*x*y*y+y**3-2)
+        assert not coeff(cc[5][2],7)
+        assert not coeff(cc[6][2],7)
+        assert cancel(at_one(coeff(cc[6][2],6))/at_one(H)+
+                      256*(a-1)**3*(a+1)*(a*a-a+1)/a**3)==0
+        assert x*x*y*y*coeff(cc[6][6],7)==-128*H*(y**3-1)*delta**2
+        assert not coeff(cc[6][6],6)
+        assert cancel(at_one(coeff(cc[6][6],5))/at_one(H)-
+                      256*(a-1)**4/a**2)==0
+        # Exact profile when b=1+s/n, and the narrower cancellation at b=1-c/n^2+lambda/n^3.
+        # Work with the unscaled rational minors. The derivative below is of
+        # the numerator only, used when the corresponding coefficient is zero at b=1.
+        def at(v,den=H):
+            return at_one(v)/at_one(den)
+        def slope(v,den=H):
+            assert not at_one(v)
+            return at(v.derivative(1),den)
+        h=2*(a-1)**2/(3*a)
+        Q=128*(a*a-1)/a
+        c=(a-1)**2*(a*a-a+1)/(3*a*a)
+        D0=2048*(a-1)**6*(a*a+1)*(a*a+a+1)/(3*a**5)
+        assert cancel(at(coeff(d,5),C)-D0)==0
+        s7=coeff(d,7)
+        assert not at_one(s7) and not at_one(s7.derivative(1))
+        assert cancel(at(s7.derivative(1).derivative(1),C)/2-D0/h**2)==0
+        for j in range(10):
+            assert cancel(slope(coeff(cc[4][j],10))-(-Q if j==2 else 0))==0
+            assert not at_one(coeff(cc[4][j],9))
+            assert cancel(at(coeff(cc[5][j],8))-(4*h*Q if j==2 else 0))==0
+            q=cc[6][j]
+            assert cancel(slope(coeff(q,8))-(-6*Q if j==2 else 0))==0
+            assert cancel(at(coeff(q,6))-c*slope(coeff(q,8)))==0
+            L=3*a*D0/(16*(a-1)**2) if j in (6,8) else 0
+            assert cancel(at(coeff(q,5))-c*slope(coeff(q,7))-L)==0
+        print('Sharp constants at both reciprocal transition scales checked.')
+        print("Uniform restricted estimates and cancellation certificates checked.")
         print('Three leading minor witnesses and omitted rows checked.')
     else:
         assert d*x==-key[1]*8*C*y*z**3*(x+y)*(x*y*y+1)

@@ -47,6 +47,8 @@ Allow $(x,z)$ to vary arbitrarily in the disk along the sequence. Every subseque
 
 By compactness the normalized matrices have smallest singular value uniformly bounded below for sufficiently small $t$. Every entry of the diagonal of $D$ is at least a positive constant times $d_C$ on this disk. Since $T^{-1}$ is bounded below and $WA=(WATD^{-1})DT^{-1}$, we get $\|Au\|\ge\|WAu\|\ge c d_C\|u\|$. Conversely, the uncontracted column $C$ is already $O(d_C)$ and its corresponding input $Te_{22}$ has norm bounded below, now using the input coordinate vector. Dividing by $t^4$ yields the claimed comparison. The remaining bounded range follows by continuity and full injectivity at every such frequency.
 
+The [weighted estimate](offset.md) and [fixed cone theorem](cone.md) show what replaces this formula as the transverse radius grows.
+
 ## Why the transverse bound matters
 
 The comparison cannot hold with constants independent of $R$, even on an arbitrarily narrow fixed cone about the middle axis. Write $P_i$ for column $i$ of $AT$ after the polynomial reduction above. Take

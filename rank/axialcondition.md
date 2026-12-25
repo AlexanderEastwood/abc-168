@@ -80,3 +80,130 @@ At $\delta=0$ the surviving rows of $(+,-)$ have numerator degrees at most 6, 5,
 They supply the isolated unit residuals as before. In particular the last entry means a gain of one power on this restricted subspace. Every allowed input satisfies $\|M(n)u\|\ge c n\|u\|$ there, and the row 34 inverse column realizes the order. The table is for fixed backgrounds. We do not claim the table entries have uniform constants across the transitions.
 
 The [smooth argument](smooth.md) needs all directions at once. These bounds by themselves cannot give its optimal regularity threshold.
+
+## Uniform transition laws with additional reality constraints
+
+Use the same compact parameter sets. Write $\kappa_j$ for the inverse norm when the canonical and gauge constraints and reality through order $j$ are imposed exactly. Put
+```math
+ \beta=b-1,\qquad D=1+n^2\beta^2,\qquad
+ T=n^2[n^8]m_{6,2}+[n^6]m_{6,2}.
+```
+Here $[n^r]$ extracts a polynomial coefficient with $a,b$ held fixed. One has the uniform comparisons
+```math
+ \kappa_0\asymp\frac{n^3(1+n^2|\beta\delta|)}{D},
+ \qquad
+ \kappa_1\asymp\frac{n^2(1+n|\delta|)}{D},
+ \qquad
+ \kappa_2\asymp\frac{1+n|\beta|+n|T|}{D}.
+```
+In particular, on compact sets containing a neighborhood of $(a_0,1)$ with $a_0\ne1$, the uniform sharp exponents are **four, three and two**, respectively. Two of these exceed every corresponding fixed-background exponent. The bounds follow from $n|\beta|/D\le1/2$ and bounded coefficients. Use $\beta=1/n$ at fixed $a_0$ for the first and last lower bounds, and $\beta=0$ for the middle one.
+
+The eight-column blocks disappear. For $(+,-)$, take the remaining inverse columns after the specified exact constraints. The inverse columns corresponding to rows 20, 26 and 32 have respective numerator degrees at most seven, seven and five. The leading coefficients are divisible by $\delta,\delta^2,\delta$ respectively. In the middle column the degree-six coefficients are divisible by $\delta$ too. Their lengths are therefore bounded by
+```math
+ C\frac{n^{6-j}(1+n|\delta|+n^2\delta^2)}{n^5(1+n^2\delta^2)}
+ \le C' n^{1-j}.
+```
+These bounds are dominated by the displayed comparisons, using $D\le C n^2$ and $(1+n|\beta|)/D\ge c/n$. In $(+,+)$ the largest absolute remaining minor divided by the determinant gives a two-sided estimate up to constants. Indeed the isolated row inputs used above all satisfy the exact constraints when their row is still allowed. This also handles bounded frequencies by compactness and injectivity. For unbounded frequencies it suffices to estimate the largest minor among deleted rows $4+j,\ldots,6$.
+
+**Order zero.** The target minor size is $n^8(1+n^2|\beta\delta|)$. All coefficients of powers nine and ten are divisible by $\beta\delta$, proving the upper bound. When $n^2|\beta\delta|$ exceeds a sufficiently large constant, $m_{4,2}$ supplies the lower bound by its degree-ten term and absence of a degree-nine term. Otherwise parameters approach one of the two disjoint loci $\delta=0$ and $\beta=0$. On the first, $m_{4,5}$ has degree eight with nonvanishing leading coefficient, and on the second $m_{5,2}$ does. Neither has higher terms anywhere. These assertions follow from the previously given coefficients and
+```math
+ [n^8]m_{5,2}=-\frac{1024\delta}{3a^2 b}
+  (a^2b^4-2a^2b+2ab^2+b^3-2).
+```
+
+**Order one.** The target size is $n^7(1+n|\delta|)$. Every degree-eight coefficient is divisible by $\delta$. The coefficients of $m_{5,2},m_{6,2}$ after division by $\delta$ cannot vanish simultaneously, since that would require $b=1$ and then $a=1$. Neither has a degree-seven term. This gives the lower bound for $n|\delta|\ge1$ at large $n$. For $n|\delta|\le1$ use $m_{5,6}$, which has degree exactly seven over the full parameter ring (its degree-eight coefficient vanishes identically), with nonzero leading coefficient on $\delta=0$.
+
+**Order two.** The target size is $n^5(1+n|\beta|+n|T|)$. The exceptional minor satisfies
+```math
+ m_{6,2}=n^6T+O(n^5),\qquad
+ [n^8]m_{6,2}=-\frac{256(b^3-1)\delta}{ab},\qquad
+ [n^6]m_{6,2}\big|_{b=1}
+ =-\frac{256(a-1)^3(a+1)(a^2-a+1)}{a^3}.
+```
+All the other minors in this row have degree at most seven, with the degree-seven coefficient divisible by $\beta\delta$ and degree-six coefficient divisible by $\beta$. Since $n^2|\beta\delta|\le C(1+|T|)$, the upper bound follows.
+
+If the lower bound failed, take a sequence with largest minor divided by the target size tending to zero. Pass to limits of the parameters with $n\to\infty$. The expansion of $m_{6,2}$ forces $n|T|=o(1+n|\beta|)+O(1)$. Thus $T$ stays bounded and $\beta\delta\to0$. If $\delta$ tends to zero, $\beta$ stays away from zero and $m_{6,5}$ supplies size comparable to $n^6$, a contradiction. Otherwise $b\to1$, $n^2\beta$ stays bounded and $T\to0$. Writing $a_*$ for the limit of $a$, we have $a_*\ne1$ since $b\to1$ and the compact set avoids isotropy. Then $\delta\to a_*^2-1$, which gives
+```math
+ n^2\beta\ \longrightarrow\
+ -\frac{(a_*-1)^2(a_*^2-a_*+1)}{3a_*^2}<0 .
+```
+Now $1+n|\beta|$ stays bounded, so $n|T|$ also stays bounded. But
+```math
+ \frac{m_{6,6}}{n^5}
+ =-\frac{128n^2(b^3-1)\delta^2}{a^2b^2}
+ +[n^5]m_{6,6}+O(1/n),\qquad
+ [n^5]m_{6,6}\big|_{b=1}=\frac{256(a-1)^4}{a^2}.
+```
+Both leading terms have positive limits, contradicting failure of the lower bound.
+
+For example, at fixed $a_*\ne1$ take $b=1-(a_*-1)^2(a_*^2-a_*+1)/(3a_*^2 n^2)$. Then $T=O(n^{-2})$ by smoothness and cancellation, so $\kappa_2\asymp1$, whereas the exactly reciprocal background has $\kappa_2\asymp n$. All these transitions concern sequences of different normalized backgrounds.
+
+## Exact rank at the second derivative
+
+For all $n>0$ the rank before adding gauge rows is exactly **25** through order two if the transverse entries differ ($`\delta\ne0`$). Equal transverse entries give 24 by [the symmetry-axis calculation](principal.md), still excluding isotropy. This resolves the [order-two upper bound](axial.md) on each axis.
+
+In the $(+,-)$ block form the determinant with rows $1,4,6,14,17,19,20,23,i,45$ and divide it by $16384 n^3(a^2b+1)\delta$. Call this $R_i$. Suppose all four choices $i=25,29,31,26$ vanish. Set $u=b^3$ and $P=3a^2b^2-(u+5)a+3b$. The first two identities are
+```math
+ a^4b^2R_{25}=\delta(4a^2b^2+au(n^2+4)-12a+4b),\qquad
+ a^3bR_{29}=2\delta P.
+```
+Thus $P=0$ and $n^2=16(1-u)/(3u)$, forcing $0\lt u<1$. Substitute this frequency and take remainders modulo $P$ as a polynomial in $a$. The expressions $9a^4b^6R_{31}/4$ and $81a^3b^7R_{26}/4$ reduce respectively to $(u-1)A$ and $(u-1)J$ where
+```math
+ A=a(u^2-12u+20)-3b(u+4),\quad
+ J=a(4u^3-36u^2-192u+575)-b(12u^2-60u+345).
+```
+They cannot both vanish, since eliminating $a$ gives
+```math
+ (u^2-12u+20)J-(4u^3-36u^2-192u+575)A
+ =9bu(16u^2-257u+529)>0.
+```
+Therefore the block has rank ten through order two. The other blocks contribute at least eight, eight and nine by the invertible restrictions above, dropping just the order-three row from $(+,+)$. Orthogonality holds within each retained row class, so the gauge-augmented rank is at least 35. Of the twelve gauge rows, two clock gradient components vanish identically on this axis. This gives original rank at least 25. The [previous upper bound](axial.md) gives equality and forces the augmented rank to be exactly 35, with exactly nine from $(+,+)$.
+
+In particular for $\delta\ne0$ the exact restricted inverse norm is $\kappa_2=\sqrt{2}\,\|m_6\|_2/|\det L|$, with $m_6=(m_{6,j})_{j=0}^9$ the row of unsigned complementary minors. Here $\kappa_2$ includes every remaining residual. The other blocks have zero kernel at order two after the gauge constraints. Within $(+,+)$ the omitted rows are zero or copies up to sign of rows imposed exactly, as certified above. Only the $(+,+)$ inverse column for reality row 34 survives, and the input embedding multiplies lengths by $\sqrt2$.
+
+## The two scales near a reciprocal background
+
+The third comparison has a version containing no minors. Put
+```math
+ c=\frac{(a-1)^2(a^2-a+1)}{3a^2}.
+```
+Then
+```math
+ \boxed{\displaystyle
+ \kappa_2\asymp\frac{1+n|\beta|+n|\delta|\,|n^2\beta+c|}{1+n^2\beta^2}.}
+```
+Indeed $T=-256(b^2+b+1)\delta(n^2\beta+c)/(ab)+O(|\beta|)$. The coefficients of $n^2$ agree identically, the constant terms agree at $b=1$, and the error is absorbed by the $n|\beta|$ term in both directions.
+
+For more precision, use exactly the unscaled Euclidean row and input conventions above, including Taylor coefficients. Fix $a\ne1$ and let $b$ range over any compact interval in $(0,\infty)$ containing one in its interior. Write
+```math
+ h=\frac{2(a-1)^2}{3a},\quad Q=\frac{128(a^2-1)}a,\quad
+ D_0=\frac{2048(a-1)^6(a^2+1)(a^2+a+1)}{3a^5},\quad
+ K=\frac{\sqrt2\,|Q|}{D_0}.
+```
+At the scale $s=n(b-1)$ the following error tends uniformly to zero over the interval,
+```math
+ \left(\frac{\kappa_0}{n^4},\,\frac{\kappa_1}{n^3},\,\frac{\kappa_2}{n^2}\right)
+ =\frac{K}{1+(s/h)^2}\left(|s|,4h,6|s|\right)+o(1).
+```
+Consequently the suprema of the three normalized quantities approach $(Kh/2)(1,8,6)$, with the first and last leading profiles peaking at $s=\pm h$ and the middle one at $s=0$.
+
+To check this, write $m_i=(m_{ij})_{j=0}^9$ and let $e_j$ be the corresponding coordinate vector. On any bounded $s$ interval the certificate gives
+```math
+ \frac{\det L}{n^5}=D_0(1+(s/h)^2)+O(1/n),
+ \qquad
+ \begin{pmatrix}m_4/n^9\\m_5/n^8\\m_6/n^7\end{pmatrix}
+ =Q\begin{pmatrix}-s\\4h\\-6s\end{pmatrix}e_2^{\mathsf T}+O(1/n).
+```
+Here the vectors in the matrix on the left are written as rows. In the $(+,+)$ block only rows of $L$ numbered $4+j,\ldots,6$ remain free after the constraints through order $j$. All omitted rows vanish under these constraints. Thus the inverse norm on that block is exactly $\sqrt2$ times the operator norm of the corresponding inverse columns, since the input embedding multiplies lengths by $\sqrt2$. After normalization only the first of these columns contributes in the limit. The other blocks are negligible by their previous bounds and orthogonality. The uniform comparisons imply that the three normalized quantities tend to zero along every sequence with $|s|\to\infty$. This proves uniformity over the interval.
+
+A finer scale resolves the cancellation in the third comparison. Set $b=1-c/n^2+\lambda/n^3$. Uniformly for bounded real $\lambda$,
+```math
+ \lim_{n\to\infty}\kappa_2
+ =\sqrt{\left(\frac{3a}{8(a-1)^2}\right)^2+36K^2\lambda^2}.
+```
+Indeed $\det L/n^5\to D_0$, and direct coefficient extraction gives
+```math
+ m_6/n^5\longrightarrow
+ -6Q\lambda e_2+\frac{3aD_0}{16(a-1)^2}(e_6+e_8).
+```
+The $(+,-)$ contribution is $O(1/n)$. For instance at $a=1/2$, $b=1-1/(4n^2)$ the limit is $3/4$. Both scales describe paths through different backgrounds.

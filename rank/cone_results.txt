@@ -1,0 +1,3 @@
+Row degree bound 78. Both transverse reflections checked.
+861 directions checked. Maximum six-term rank = 111.
+Degree bounds for 36- and 35-minors: 39 41
