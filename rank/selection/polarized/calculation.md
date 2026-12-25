@@ -124,7 +124,7 @@ For explicit computation write $D_m T$ for the frame derivative on both internal
  \sum_{j,m}\Sigma_{j,\ell m}\epsilon_m(D_m T)_{ij}+O(t^{r+2}).
 ```
 
-This follows by substitution into $[A-\Gamma]_\times\wedge\Sigma=-(D T)\wedge\Sigma+O(t^{r+2})$ on the symmetric traceless terms. The omitted product of the correction with $T$ starts at $2r$, and the trace of $T$ starts at $r+2$. The map has twelve inputs and twelve rows, so its zero kernel in [Lemma 2](README.md#3-fixing-the-first-metric-up-to-a-constant-spatial-tensor) proves invertibility. Take $\Delta F=d_\Gamma(A-\Gamma)+O(t^{r+2})$.
+This follows by substitution into $`[A-\Gamma]_\times\wedge\Sigma=-(D T)\wedge\Sigma+O(t^{r+2})`$ on the symmetric traceless terms. The omitted product of the correction with $T$ starts at $2r$, and the trace of $T$ starts at $r+2$. The map has twelve inputs and twelve rows, so its zero kernel in [Lemma 2](README.md#3-fixing-the-first-metric-up-to-a-constant-spatial-tensor) proves invertibility. Take $`\Delta F=d_\Gamma(A-\Gamma)+O(t^{r+2})`$.
 
 For clarity the degree-$`r`$ correction for a general complex $b$ in coordinate rows is
 
