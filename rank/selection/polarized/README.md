@@ -238,6 +238,10 @@ At amplitude degree seven the chiral curvature relation fails for these trial fi
 
 The wedge and block projections share the same computed curvature, and both data sets use the same routines. Agreement checks the projection and the value of the coefficient. Existence on an interval and the exclusion of all higher corrections rely on the proof in Sections 2–6.
 
+### Can other spatial corrections cancel the cubic signal?
+
+A [separate cubic calculation](cubic/README.md) works directly from curvature and closure for the two weight-two parameters. It allows the free fourth spatial harmonic to couple to the negative fundamental. Even after treating 40 extra coefficients and products as independent, the retained equations force both changes to vanish. The Einstein correction gives zero residual on substitution. The [code](cubic/cubic.py) and [transcript](cubic/transcript.txt) cover a finite set of modes and time derivatives at one phase.
+
 ## 8. What the earlier results cover
 
 The [prior-work comparison](prior-work.md) distinguishes the proposed threshold from earlier algebra, linearized dynamics and scattering results. Bengtsson already gives the curvature reality condition and treats the conformal factor separately in [Eqs. (14)–(16)](https://arxiv.org/pdf/gr-qc/9506007#page=5). Herfray, Krasnov and Shtanov separate reality of the conformal class from the choice of volume in their [pure-connection construction, Eqs. (35)–(37)](https://arxiv.org/pdf/1510.05820#page=15). Krasnov and Mitsou also impose a scalar reality condition in [Eq. (5.19)](https://arxiv.org/pdf/2012.05706#page=21). Following [Eq. (5.66)](https://arxiv.org/pdf/2012.05706#page=29), they conclude that only the maximally symmetric solution remains for nonzero discriminant in their polynomial family. They leave the [general Hamiltonian case](https://arxiv.org/pdf/2012.05706#page=27) open. A generic count alone cannot decide whether a given first variation has an exceptional continuation.

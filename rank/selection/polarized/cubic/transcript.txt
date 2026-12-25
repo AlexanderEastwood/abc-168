@@ -1,0 +1,53 @@
+Off-shell curvature Bianchi identity passed in both sectors.
+Euler identity and 36 exact symmetric directional derivatives passed.
+linear (-1, 0, -3) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (-1, 0, -2) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (-1, 0, -1) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (-1, 0, 0) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (-1, 0, 1) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (-1, 0, 2) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (-1, 0, 3) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (0, 0, -3) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (0, 0, -2) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (0, 0, -1) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (0, 0, 1) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (0, 0, 2) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (0, 0, 3) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (1, 0, -3) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (1, 0, -2) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (1, 0, -1) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (1, 0, 0) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (1, 0, 1) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (1, 0, 2) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear (1, 0, 3) rows 574 cols 369 rank 363 free jets affecting retained orders 0 tests []
+linear zero mode rows 570 cols 369 rank 356 free jets affecting retained orders 7 tests []
+linear uniform initial values [[('L', ['1', '0', '0', '0', '0', '0', '0', '0', '0'])], [('L', ['0', '1', '0', '1', '0', '0', '0', '0', '0'])], [('L', ['0', '0', '0', '0', '1', '0', '0', '0', '0'])], [('L', ['0', '0', '1', '0', '0', '0', '1', '0', '0'])], [('L', ['0', '0', '0', '0', '0', '1', '0', '1', '0'])], [('L', ['0', '0', '0', '0', '0', '0', '0', '0', '1'])], [('L', ['-1', '0', '0', '0', '-1', '0', '0', '0', '-1']), ('psi', ['-2', '0', '0', '0', '-2', '0', '0', '0', '-2'])]]
+degree 2, z=1 (uniform modes) rows 364 cols 287 rank 267 free jets affecting retained orders 4 tests [[0, 0, 0, 0, 0, 0, 1]]
+degree 2, z=2 (Einstein,lambda) rows 364 cols 287 rank 267 free jets affecting retained orders 4 tests []
+degree 2, z=3 rows 364 cols 287 rank 267 free jets affecting retained orders 4 tests []
+degree 2, z=4 rows 364 cols 287 rank 267 free jets affecting retained orders 4 tests []
+Including free second-order mode 4: False
+Combined source injection passed. Nuisance products 32 nonzero columns 32
+Cubic system rows 244 cols 205 rank 185
+Independent constraints before relaxing products 4
+After eliminating products, columns [Einstein,mu,lambda,lambda^2] [[0, 1, 0, -1/4], [0, 0, 1, 0]]
+Pre-elimination constraints with zero-based nonzero columns:
+[(1, '1'), (5, '1')]
+[(3, '1'), (7, '-1')]
+[(33, '1'), (35, '-1/4')]
+[(34, '1')]
+Einstein source column 32 solvable with zero nuisance: True
+Einstein cubic solution substituted into original rows: zero residual.
+Including free second-order mode 4: True
+Combined source injection passed. Nuisance products 40 nonzero columns 40
+Cubic system rows 244 cols 205 rank 185
+Independent constraints before relaxing products 5
+After eliminating products, columns [Einstein,mu,lambda,lambda^2] [[0, 1, 0, -1/4], [0, 0, 1, 0]]
+Pre-elimination constraints with zero-based nonzero columns:
+[(1, '1'), (5, '1'), (11, '257565/752032'), (15, '-257565/752032')]
+[(3, '1'), (7, '-1'), (11, '230075/376016'), (15, '-230075/376016')]
+[(9, '1'), (11, '-618/23501'), (13, '1'), (15, '618/23501')]
+[(41, '1'), (43, '-1/4')]
+[(42, '1')]
+Einstein source column 40 solvable with zero nuisance: True
+Einstein cubic solution substituted into original rows: zero residual.
