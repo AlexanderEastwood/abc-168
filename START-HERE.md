@@ -10,6 +10,14 @@ A, B and C are three moves that turn one right triangle into another. We used th
 
 Arithmetic tensor geometry, or [ATG](metric/cost.md), lets us put a price on sharing a record among stations on a map. The price depends on how far apart the stations are and what they need to remember.
 
+## Can two detectors give the same answers and still behave differently?
+
+[Try the two paths](https://abc-168.awake-rose-7336.chatgpt.site/#signs). Leave **Same row** selected and the phase at zero. For each detector, send equal waves through the two paths in phase. Pick any answer. Both detectors give it the same probability. Keep only the trials where the detector reported the top left square. About 39 in 100 trials qualify.
+
+Now recombine the two paths. For every 100 kept trials, about 57 particles reach one exit with the first detector and 43 with the other. Move the slider to 180 degrees. The predictions switch places. One detector reversed the sign of the smaller wave. The bottom row of the display shows what happens when you keep every trial.
+
+Both detectors minimize the same motion cost. They differ in how their internal states follow the triangle moves. [Fix that response too](metric/caprule.md#what-if-we-fix-how-the-apparatus-transforms) and the model gives one rule for what happens to the signal at the minimum. We still have to explain why nature would prefer this cost.
+
 ## What difference can one little light make?
 
 Imagine a quantum signal that can travel along a blend of three paths. A tiny light flashes or stays dark. Can we put the signal back exactly as it was?
@@ -53,6 +61,14 @@ Imagine drawing a line across the road halfway through a trip. Does passing that
 Imagine a machine that changes a quantum signal. Sometimes it says it failed. You check the signals it accepts. A friend keeps a private notebook with just one bit per trial, saying which of two signals went in. Your friend can also check **which trials made it through**. A machine can get the output signals close while getting those proportions wrong.
 
 In our [model of a moving detector](metric/boostcost.md), that one bit can raise the smallest possible error. We also found a way to [compare two freely falling labs](metric/spinclock.md) using four test signals. The catch is that we had to specify what the apparatus was trying to copy. Let the detector move with the signal in a different way and the test can lose its power to tell clocks apart.
+
+## Which ripples can survive the equations?
+
+In a separate calculation we start with a model of space that can stretch differently along different axes. A change that looks like a ripple might just mean we changed our coordinates or our measuring frame.
+
+[Try the rank test](https://abc-168.awake-rose-7336.chatgpt.site/#ranktest). Each new square is one independent restriction. In this model a wave with spatial variation starts with 36 complex entries. At the same instant, test the equations and up to three time derivatives of the condition that the metric be real. For every nonzero spatial frequency in our positive anisotropic family, [26 checks give independent restrictions](rank/README.md). The ten directions left over are changes of coordinates and internal frame.
+
+A uniform change across all of space has zero spatial frequency. That is why the equations can still allow a whole family of uniform solutions. These results concern a particular linearized system. How it fits the full gravity theory still needs specialist review.
 
 ## Back to the marbles
 

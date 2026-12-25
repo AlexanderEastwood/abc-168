@@ -6,7 +6,7 @@ Here “eventually” means adding derivative rows at **one event**. It does not
 
 **The second derivative is now classified in every direction.** For the same anisotropic events and nonzero waves, [off the principal axes](sharp.md) the rank through order two is 26 whenever the wave is not an eigenvector. On an eigenvector it is [25 if the transverse entries differ](axialcondition.md#exact-rank-at-the-second-derivative) and [24 if they agree](principal.md). Compare directions in the normalized frame. With repeated entries, every vector in the repeated eigenspace is an eigenvector.
 
-The [full sequence on an eigenvector](axisprofile.md) also identifies a possible exceptional first-derivative frequency. For one background with three distinct entries, frequencies 7, 8 and 9 on the same axis give ranks 24, 23 and 24 respectively at that step. All three give 25 at the next step.
+The [full sequence on an eigenvector](axisprofile.md) also identifies a possible exceptional first-derivative frequency. In the normalized example with $X=I$ and three distinct entries of the electric diagonal, the waves $k=(0,n,0)$ with $n=7,8,9$ give ranks 24, 23 and 24 respectively at that step. All three give 25 at the next step.
 
 ## What follows for fields and families?
 

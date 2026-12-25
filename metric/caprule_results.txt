@@ -11,3 +11,6 @@ At z=1/4 and h=57, identical probabilities but opposite conditional coherences
 Recombined, selected and unselected 64/113 11/18
 Recombined, selected and unselected 49/113 5/9
 Two detector characters on the same translation: 1 and 8
+With coordinate exchange, saturating ranks above one: [15, 50, 64]
+Selected fraction without exchange: 113/288
+Selected and unconditional interference verified on both designs and 4032 ordered distinct path pairs

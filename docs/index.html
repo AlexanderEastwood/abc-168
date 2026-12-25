@@ -864,8 +864,14 @@ footer .muted{font-weight:400}
 .sg-board i.pick{box-shadow:0 0 0 2px #172d31}
 .sg-pair span{font:600 .84rem var(--mono)}
 #sg-phase{display:block;width:100%;margin:0;height:26px;accent-color:var(--teal);cursor:pointer}
-.sg-stats{border-top:1px solid #bed4cd;padding-top:.72rem}
-.sg-stats b{display:block;margin-top:.25rem;font:600 clamp(1.2rem,3vw,1.56rem) var(--mono)}
+.sg-stats{border-collapse:collapse;table-layout:fixed;width:100%;margin:.85rem 0 .72rem;color:var(--deep);font-size:clamp(.72rem,1.4vw,.85rem)}
+.sg-stats th,.sg-stats td{border-top:1px solid #bed4cd;padding:.45rem .12rem;line-height:1.3;text-align:right}
+.sg-stats th:first-child{text-align:left}
+.sg-stats thead th{font-size:.93em;font-weight:500}
+.sg-stats td{font:600 clamp(.85rem,2.5vw,1.2rem) var(--mono)}
+.sg-stats tbody tr:first-child{color:#085f54;background:#e1f0e9}
+.sg-stats tbody th{padding-left:.35rem}
+.sg-stats tbody td:last-child{padding-right:.35rem}
 #sg-note{min-height:3em}
 #tradeoff{border-top:0;margin-top:0}
 #tradeoff .comm-demo{padding:clamp(.55rem,2vw,1.3rem);border:1px solid #bed4cd;border-radius:.8rem;background:#f7fbf8;min-width:0}
@@ -1402,9 +1408,9 @@ footer .muted{font-weight:400}
       <div class="comm-content">
         <div class="comm-copy">
           <p>Each square represents one of 64 possible paths. Both detectors report the correct path <strong>78.125% of the time</strong> on a definite input. Their answer probabilities agree even when paths are combined.</p>
-          <p>Send equal waves through the top left square and the outlined square. Keep the trials where the detector reports the top left square. Both detectors now leave the same 15 to 1 ratio of wave amplitudes. A minus sign flips the smaller wave.</p>
-          <p><strong>Recombine the waves.</strong> Change the phase or move the second path. The numbers below the grids predict how often a particle reaches the same exit after this selection.</p>
-          <p class="comm-note">Both minimize motion at the same accuracy with 57 states per energy. The two detectors implement the triangle moves differently. Fix how the apparatus transforms and this model gives just one optimal state rule. The reader has no independent energy coherence.</p>
+          <p>Send equal waves through the top left square and the outlined square. Select the trials where the detector reports the top left square. That keeps <strong>39.24% of all trials</strong>. The grids show the remaining amplitudes. A minus sign flips the smaller wave.</p>
+          <p><strong>Recombine the waves.</strong> Slide the phase from 0° to 180°. In the same row, the two detectors exchange places in the selected trials. Compare the percentages at that exit when you keep every trial.</p>
+          <p class="comm-note">Both minimize motion at the same accuracy with 57 states per energy. They implement the triangle moves differently. Fix how the apparatus transforms and the optimal state rule is unique here. The reader has no independent energy coherence. Requiring the apparatus to swap rows and columns as well rules out these two designs.</p>
           <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/caprule.md">Why the signs differ ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/downstream.md">Reading a detector ↗</a></div>
         </div>
         <div class="comm-demo">
@@ -1420,10 +1426,13 @@ footer .muted{font-weight:400}
           <div class="lv-row"><label for="sg-phase">Phase at recombination</label><output for="sg-phase" id="sg-deg">0°</output></div>
           <input type="range" id="sg-phase" min="0" max="360" step="1" value="0">
           <div class="sa-axis"><span>0°</span><span>180°</span><span>360°</span></div>
-          <div class="sg-pair sg-stats" aria-live="polite">
-            <div><small>Detector 1</small><b id="sg-lp"></b></div>
-            <div><small>Detector 2</small><b id="sg-rp"></b></div>
-          </div>
+          <table class="sg-stats" aria-label="Probability at the same exit after recombination" aria-live="polite">
+            <thead><tr><th scope="col">At one exit</th><th scope="col">Detector 1</th><th scope="col">Detector 2</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Selected</th><td id="sg-lp"></td><td id="sg-rp"></td></tr>
+              <tr><th scope="row">All trials</th><td id="sg-lall"></td><td id="sg-rall"></td></tr>
+            </tbody>
+          </table>
           <p id="sg-note" class="comm-note"></p>
         </div>
       </div>
@@ -1818,7 +1827,7 @@ footer .muted{font-weight:400}
           <p>Imagine a ripple in a universe stretching at different rates along different axes. We use 36 complex numbers to describe a possible disturbance. Each filled square counts one independent restriction.</p>
           <p>Move the slider. Stripes show what each new test adds at the same instant. Compare the symmetry axis with the isotropic case, where all directions stretch equally. Both reach 22 after one derivative. Only the first reaches 26.</p>
           <p>Choose <strong>One missing restriction at 8</strong>. At the first derivative, slide from frequency 7 to 9. The count dips from 24 to 23 and rises again. At the second derivative all three give 25.</p>
-          <p><strong>36 − 26 = 10.</strong> For every nonzero wave in our anisotropic family, the ten directions left by the third derivative describe changes of coordinates and internal frame.</p>
+          <p><strong>36 − 26 = 10.</strong> In this linearized model, for every nonzero wave in our positive anisotropic diagonal family, the ten directions left by the third derivative describe changes of coordinates and internal frame. Only waves along an eigendirection need the third test.</p>
           <p><strong>Can a real ripple hide in the nonlinear equations?</strong> Our argument excludes one for smooth solutions that stay close to the anisotropic background in sufficiently many derivatives on a fixed three-torus, a space that wraps around in all three directions. On a shorter time interval, a choice of clock, coordinates and frame makes the fields uniform across space.</p>
           <p class="comm-note"><strong>12 − 1 − 1 = 10.</strong> A different ten describes the uniform solutions. Two symmetric matrices give twelve real numbers. A determinant condition removes one and fixing the clock removes another. This count assumes marked periods. Both arguments concern one gravity model and await specialist review.</p>
           <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/tree/main/rank">Linear tests</a>
@@ -3230,9 +3239,12 @@ footer .muted{font-weight:400}
     for(const [j,k] of [[0,'l'],[1,'r']]){
       const v=sign(j,pos);
       get(k+'a').textContent='15 and '+(v>0?'+1':'−1');
-      get(k+'p').textContent=(50+v*750/113*Math.cos(angle*Math.PI/180)).toFixed(2)+'%';
+      const c=Math.cos(angle*Math.PI/180);
+      get(k+'p').textContent=(50+v*750/113*c).toFixed(2)+'%';
+      // On all trials, the two-path coherence is 2/9 or 1/9, always positive.
+      get(k+'all').textContent=(50+50*(v>0?2:1)*c/9).toFixed(2)+'%';
     }
-    get('note').textContent=pos===36?'Both small waves have the same sign. The exit probabilities match at every phase.':'The small waves have opposite signs. Turn the phase by 180° to swap the two probabilities.';
+    get('note').textContent=pos===36?'Both small waves have the same sign. The detectors agree at every phase in both rows of the table.':'Only the selected trials have opposite signs. At 90° and 270° all four probabilities are 50%.';
   }
   function setChoice(choice){
     pos=[4,32,36][choice];

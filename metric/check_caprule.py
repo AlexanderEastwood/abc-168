@@ -140,3 +140,44 @@ def control_trace(mask):
 
 assert [control_trace(mask) for mask in (11, 13)] == [1, 8]
 print("Two detector characters on the same translation: 1 and 8")
+
+
+# Coordinate exchange interchanges the row and column sectors.
+swap = [8 * y + x for x, y in cells]
+invariant = []
+for mask in range(3, 16, 2):
+    g = gram(
+        [
+            [sign(a, x) * sign(b, y) for x, y in cells]
+            for a, b in cells
+            if mask & (1 << sector(a, b))
+        ]
+    )
+    if all(g[swap[i]][swap[j]] == g[i][j] for i, j in product(indices, repeat=2)):
+        invariant.append(g[0][0])
+assert sorted(invariant) == [15, 50, 64]
+assert F(15**2 + 1, 2 * 288) == F(113, 288)
+print("With coordinate exchange, saturating ranks above one:", sorted(invariant))
+print("Selected fraction without exchange: 113/288")
+
+
+# Directly compare the two reading protocols for every ordered path pair.
+# Coefficients are integers in units of 1/sqrt(288).
+for axis in (0, 1):
+    amplitudes = [
+        [15 if i == j else -1 if i[axis] == j[axis] else 1 for j in cells]
+        for i in cells
+    ]
+    overlaps = gram(amplitudes)
+    for i, j in product(indices, repeat=2):
+        if i == j:
+            assert overlaps[i][j] == 288
+            continue
+        a, b = amplitudes[i][i], amplitudes[j][i]
+        shared = cells[i][axis] == cells[j][axis]
+        assert F(a * a + b * b, 576) == F(113, 288)
+        assert F(2 * a * b, a * a + b * b) == F(-15 if shared else 15, 113)
+        assert F(overlaps[i][j], 288) == F(1 if shared else 2, 9)
+print(
+    "Selected and unconditional interference verified on both designs and 4032 ordered distinct path pairs"
+)
