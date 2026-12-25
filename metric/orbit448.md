@@ -4,6 +4,8 @@
 
 At the free minimum a detector for **one direction modulo seven** needs [14 occupied energy levels](levels.md) without a control constraint. If the entire measurement must respect the A, B and C moves on both data and apparatus, the minimum rises to **28 occupied levels**. For two independently controlled directions the corresponding number is **448**. The proof permits additional unoccupied levels. These numbers concern one energy model and a freely mixing readout.
 
+**Counting all levels.** With projective readout the smallest full detector has [64 dimensions for one direction](fullpointer.md). For two directions, [the exact tradeoff](tradeoff.md) runs from 448 occupied in 5,120 dimensions to 938 occupied in 4,224 dimensions. If the controls must preserve detector energy too, [allowing degeneracy](energyblocks.md) changes both the bounds and the constructions.
+
 ## From symmetries to sign orbits
 
 Use the [many-answer experiment](multiread.md) with $m$ labels, $0\le\epsilon<1-1/m$, equal priors, a pure blank $b$, simple detector energies and conservation throughout. Impose covariance of the **whole joint motion**. Each data control $R_g$ carries branch $i$ to branch $g i$. It has a companion pointer unitary $V_g$ fixing the blank and permuting the answer spaces accordingly. Require $U(t)$ to commute with $R_g\otimes V_g$. The pointer transformations need not preserve the detector energy, and the readout may mix energies. Assume the data energy commutes with all the data labels.

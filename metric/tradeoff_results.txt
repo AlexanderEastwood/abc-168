@@ -1,0 +1,14 @@
+Partition orbits 47
+Balanced table orbits 113
+Orbit size, count [(28, 2), (42, 2), (224, 2), (336, 2), (392, 1), (588, 2), (784, 2), (882, 1), (896, 4), (1176, 2), (1344, 14), (1568, 10), (2352, 18), (2688, 20), (3136, 22), (3528, 9)]
+Seven orthogonal characters and all affine restrictions checked
+Small row and column moment sum: 9 orbits. Witness sets: 5163
+global min 66
+Lower frontier, occupied and total [(448, 5120), (462, 5056), (476, 4992), (644, 4608), (658, 4544), (938, 4224)]
+All lower bounds and sign product checks passed
+Occupied, rank and total dimension 448 80 5120
+Occupied, rank and total dimension 462 79 5056
+Occupied, rank and total dimension 476 78 4992
+Occupied, rank and total dimension 644 72 4608
+Occupied, rank and total dimension 658 71 4544
+Occupied, rank and total dimension 938 66 4224

@@ -851,6 +851,21 @@ footer .muted{font-weight:400}
 .sa-axis{display:flex;justify-content:space-between;gap:.12rem .5rem;flex-wrap:wrap;font-size:.71rem;color:var(--muted)}
 #sa-plot{display:block;width:100%;height:140px}
 #sa-note{margin-top:1rem;min-height:4.5em}
+#tradeoff{border-top:0;margin-top:0}
+#tradeoff .comm-demo{padding:clamp(.55rem,2vw,1.3rem);border:1px solid #bed4cd;border-radius:.8rem;background:#f7fbf8;min-width:0}
+#tradeoff .comm-copy p+p{margin-top:.82rem}
+.td-head,.td-key{display:flex;flex-wrap:wrap;gap:.35rem .65rem;justify-content:space-between;font-size:.78rem;color:var(--muted);padding:.4rem .5rem}
+#td-buttons{display:grid;gap:.22rem}
+#td-buttons button{border-radius:.42rem;background:transparent;color:var(--deep);border:1.5px solid transparent;padding:.67rem .45rem;display:grid;align-items:center;gap:.5rem;grid-template-columns:3ch 1fr 5ch;text-align:right;font:600 .88rem var(--mono);cursor:pointer}
+#td-buttons button:hover{background:#e2eeea}
+#td-buttons button[aria-pressed="true"]{border-color:#1e6763;background:white}
+#td-buttons i,#td-buttons b{display:block;height:1.08rem;border-radius:2px}
+#td-buttons i,.td-key span+span:before{background:repeating-linear-gradient(125deg,#96bcb7,#96bcb7 3px,#c2ddd7 3px,#c2ddd7 6px)}
+#td-buttons b,.td-key span:first-child:before{background:#ae411e}
+.td-key span:before{content:"";display:inline-block;width:12px;height:12px;vertical-align:middle;margin-right:.3rem;border-radius:2px}
+#td-detail{border-top:1px solid #bed4cd;margin-top:.85rem;padding:.85rem .35rem .15rem}
+#td-math{font:600 1rem var(--mono);color:var(--deep)}
+#td-copy{font-size:.88rem;line-height:1.55;margin:.5rem 0 0;min-height:4.7em}
 #levels{border-top:0;margin-top:0}
 #levels .comm-demo{padding:1.12rem;border:1px solid #bed4cd;border-radius:.8rem;background:#f7fbf8;min-width:0}
 #levels .comm-copy p+p{margin-top:.82rem}
@@ -1334,6 +1349,31 @@ footer .muted{font-weight:400}
           <div class="lv-flags"><span>Start</span><div id="lv-from"></div></div>
           <div class="lv-flags"><span id="lv-name">After A</span><div id="lv-to"></div></div>
           <p class="comm-note" id="lv-result" aria-live="polite"></p>
+        </div>
+      </div>
+    </details>
+    <details id="tradeoff" class="comm">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 4H35V11H3ZM3 15H30V22H3ZM3 26H24V33H3Z"/><path d="M4 7.5H9M4 18.5H12M4 29.5H16" stroke="#b3401c" stroke-width="4"/></svg>
+        <span>Can a busier detector be smaller?</span>
+        <small>Compare six designs</small>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Try measuring two directions together. Each has eight possibilities, so the detector needs 64 answers. The symmetry gives every answer the same amount of space.</p>
+          <p>Only some energy levels are occupied at the start. The detector needs extra space so the readout can follow every move. A different starting pattern can leave less space unused, even when more levels are occupied.</p>
+          <p><strong>Pick a row to see the tradeoff.</strong> The shortest bar uses 938 initially occupied levels. It saves 896 dimensions compared with the design starting on 448 levels.</p>
+          <p class="comm-note">These are sharp limits in the minimum-motion model with distinct energies. The detector follows the triangle moves. The readout can mix energies. If the moves must preserve energy too, the model needs states that share an energy.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/tradeoff.md">Six exact bounds ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/energyblocks.md">Shared energies ↗</a></div>
+        </div>
+        <div class="comm-demo">
+          <div class="td-head"><span>Occupied</span><span>Total size</span></div>
+          <div id="td-buttons" role="group" aria-label="Select a detector design"></div>
+          <div class="td-key"><span>Occupied at start</span><span>Initially empty</span></div>
+          <div id="td-detail" aria-live="polite" aria-atomic="true">
+            <strong id="td-math"></strong>
+            <p id="td-copy"></p>
+          </div>
         </div>
       </div>
     </details>
@@ -2839,7 +2879,7 @@ footer .muted{font-weight:400}
   })();
 
   function reveal() {
-    if(!['#messages','#deadline','#fringes','#readout','#sameanswer','#levels','#tides','#scanner','#feedback','#gauge','#flags','#marbles','#contrast','#wavepair','#notebook','#ranktest','#routing','#digitclock'].includes(location.hash))return;
+    if(!['#messages','#deadline','#fringes','#readout','#sameanswer','#levels','#tradeoff','#tides','#scanner','#feedback','#gauge','#flags','#marbles','#contrast','#wavepair','#notebook','#ranktest','#routing','#digitclock'].includes(location.hash))return;
     const panel=byId(location.hash.slice(1));
     if(!panel.open){
       panel.open=true;
@@ -3125,6 +3165,26 @@ footer .muted{font-weight:400}
   }
   buttons.forEach(b=>b.addEventListener('click',()=>draw(b.dataset.keepRd)));
   draw('all');
+})();
+</script>
+<script>
+(()=>{
+  const choices=[[448,80],[462,79],[476,78],[644,72],[658,71],[938,66]];
+  const box=document.getElementById('td-buttons');
+  const fmt=n=>n.toLocaleString('en-US');
+  for(const [n,rank] of choices){
+    const total=64*rank, btn=document.createElement('button');
+    btn.type='button';
+    btn.setAttribute('aria-label',fmt(n)+' occupied, '+fmt(total)+' total dimensions');
+    btn.innerHTML='<span>'+n+'</span><i style="width:'+total*100/5120+'%"><b style="width:'+n*100/total+'%"></b></i><span>'+fmt(total)+'</span>';
+    btn.addEventListener('click',()=>{
+      for(const child of box.children)child.setAttribute('aria-pressed',String(child===btn));
+      document.getElementById('td-math').textContent='64 × '+rank+' = '+fmt(total);
+      document.getElementById('td-copy').textContent=fmt(n)+' occupied plus '+fmt(total-n)+' initially empty. '+(rank===80?'This uses the fewest occupied levels. Each answer needs 80 dimensions.':'Compared with the first design, '+(n-448)+' more occupied levels save '+fmt(5120-total)+' dimensions overall.');
+    });
+    box.appendChild(btn);
+  }
+  box.lastElementChild.click();
 })();
 </script>
 <script>

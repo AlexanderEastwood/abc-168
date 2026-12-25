@@ -1,0 +1,4 @@
+size, N-fixed, H-fixed, endomorphisms, rank bound if N trivial, needed
+28 4 2 6 16 20
+42 6 2 9 32 34
+Minimum total dimension 64

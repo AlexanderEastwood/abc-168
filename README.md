@@ -46,6 +46,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 **What changes when the apparatus must move with the labels?** [Try the three moves](https://abc-168.awake-rose-7336.chatgpt.site/#levels). In a model with distinct energy levels, [eight answers need 14 occupied levels](metric/levels.md) to reach the lowest cost. Requiring the whole motion to respect A, B and C raises this to [28 for one direction and 448 for two](metric/orbit448.md). The final readout may mix energies. A separate [local detector experiment](metric/localread.md) shows why the strength and duration of interactions matter. Neither argument derives physical space from the arithmetic.
 
+**Can using more energy levels make the detector smaller?** Yes, within this model. Counting the whole detector gives [64 dimensions for one direction](metric/fullpointer.md). With two directions, [the smallest initial support](metric/tradeoff.md) uses 448 energy levels in a space of 5,120 dimensions. Starting on 938 levels reduces the minimum total to 4,224. If the controls must preserve energy too, [states must share energies](metric/energyblocks.md). These constraints come from the chosen measurement model.
+
 [Read the evidence guide](RESULTS.md#how-to-read-the-evidence) · [Run the checks](#reproduce)
 
 <details>

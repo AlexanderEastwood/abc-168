@@ -1,0 +1,10 @@
+Sector ranks and mutually orthogonal projections: 1, 7, 7, 49
+All integer partitions of denominators 1 through 18: 1596
+Peak multiplicity counts: {50: 353, 57: 1216, 64: 27}
+Blank weights (2, 7) divided by 9 require 50
+Blank weights (1, 1) divided by 2 require 57
+Blank weights (1, 9) divided by 10 require 64
+Equal weights, 1 through 50 occupied energies: threshold formula verified
+Total variation penalty, integer allocations tested: 657800
+Perfect data-preserving endpoint tested for all 63 two-energy splits of 64 units
+Perfect cost times duration: 2.29109321 constrained, 2.08937917 free
