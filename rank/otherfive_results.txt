@@ -1,0 +1,1 @@
+Independent polarization at wave (0,n,0) gives the same eight absolute residuals, all decaying as n^-5.

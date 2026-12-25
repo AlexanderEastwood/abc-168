@@ -1,0 +1,6 @@
+Eight requests localize A^4 to any type with a single set bit among the first three.
+The localized permutation has 21 fixed records and three cycles of length 49.
+All 2401 lifts have the required seventh power.
+Source mass at least 1/28 target mass at most 5/224
+Source mass at least 1/7 target mass at most 445/3584
+The generator lower bound exceeds 1/125 with exact sectors.

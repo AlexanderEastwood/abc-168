@@ -1,0 +1,5 @@
+Weight triples before intersections: [(7, 7, 8), (7, 7, 10), (7, 7, 12), (7, 8, 11), (8, 8, 8), (8, 8, 10)]
+Feasible count 4 optimal choices [(4, 9, 10, 11), (5, 6, 7, 8)]
+Feasible count 8 optimal choices [(1, 4, 5, 6, 7), (1, 8, 9, 10, 11), (1, 12, 13, 14, 15)]
+Feasible count 4 optimal choices [(4, 5, 6, 7, 12), (8, 9, 10, 11, 12), (12, 16, 17, 18, 19)]
+Feasible count 2 optimal choices [(1, 8, 9, 10, 11), (1, 12, 13, 14, 15)]

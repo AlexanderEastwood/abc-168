@@ -1,0 +1,3 @@
+Single relation: 70 ordered splits, with and without one extra point, verified.
+Fourteen slots: 24 versus 6 permutations, longest cycles 4 versus 3.
+Two relations: 18 placements or multiplicities, all three plane actions verified.

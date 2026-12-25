@@ -8,6 +8,8 @@
 
 [Independent enumeration](check_liftcounts.py) · [Outputs](liftcounts_results.txt). One check enumerates code permutations using the dual supports. The other extends candidate linear maps one basis vector at a time, checking all sums in their span.
 
+**How small can the device be?** Fourteen slots are [minimal with global control](minimal.md). The [same threshold holds without it](unrestricted.md). For this device the [approximate test](robust.md) gives a positive error bound for moving the exceptional address, even if each individual request can be matched to a different word.
+
 ## What a lift must preserve
 
 Use the root rotations of [the Hopf construction](densehopf.md) and the explicit minimum-summary construction in [the sign proof](overlap.md#1-the-full-multiplication-defect-and-an-upper-bound). Combine each 168-record basis space with its four-component spinor. Each selected incidence type contributes its direction at one designated physical slot and its prescribed sign there. Write $R$ for this exact unitary representation of the request group $\Lambda$ on the tensor product of all slots. For each summary label $q$ the sector $V_q$ is the span of the corresponding record tuples tensored with all spinors.
