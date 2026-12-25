@@ -1,0 +1,57 @@
+=== gauge.py ===
+First-variation Codazzi and Gauss rows agree directly.
+Zero mode leaves a constant spatial tensor.
+All 96 mixed-index constant-curvature entries vanish on the full residual orbit.
+The symmetric spatial Bianchi row has no algebraic connection term.
+=== polar.py ===
+Exact coframe closure and longitudinal curvature OK. Closure rank 12
+Longitudinal U through order two OK, free homogeneous H included
+Determinant and transverse spin projection of the weighted response OK
+Full closure through next order and symmetric 12 curvature residual OK
+Leading-order real repair OK. Change of longitudinal U equals -4 b
+Top positive Fourier coefficient divided by i OK
+weight 2 phase-polynomial rank 2 of 2
+weight 3 phase-polynomial rank 2 of 2
+weight 4 phase-polynomial rank 3 of 3
+weight 5 phase-polynomial rank 3 of 3
+weight 6 phase-polynomial rank 4 of 4
+weight 7 phase-polynomial rank 4 of 4
+weight 8 phase-polynomial rank 5 of 5
+Cubic calibration polynomial matches the aligned wave
+D^2 at sin(theta)=1 -64*p**15*(12*p**6 - 66*p**4 - 404*p**2 - 357)
+D^2 at p=1 and sin(theta)=1 52160
+=== phase.py ===
+Closure determinant -16/eta**24
+Verified four transverse Schouten projections.
+Verified phase-detection shear and vanishing xy variation of all Christoffels.
+Verified first Levi-Civita variation and first curvature-shape coefficient.
+Averaged second-order Bianchi projection gives -2*eta**3*(-eta - sin(delta - eta)*cos(delta - eta))*cos(2*z)
+Longitudinal second harmonic including W=2 correction checked.
+Averaged xy factor checked with all five arbitrary complex next-order coefficients.
+All-weight projected scalar identity and D² value 52160 verified.
+=== xy.py ===
+Lorentz projection bracket and Schouten off-diagonals agree for all pair-symmetric tensors.
+The explicit inverse solves all 12 closure rows for 20 arbitrary STF derivatives. Determinant -16
+All complex source terms and the frame factors reproduce 2 sym Delta-beta in xy = i O at relative order one.
+Axial, both spin-one sources and an extra time-only first phase contribute zero to this row.
+The 02, 11-22, 13 Fourier rows independently confirm both transverse constraints.
+=== audit.py ===
+24 mixed-polynomial checks at general phases passed with complex first harmonics.
+Symbolic diagonal multiplier and nonlinear averaging control passed.
+58 exact full-mode checks passed with complex free means for W=2,...,12.
+At s=0,c=1 and p=1, G=D+(4/21)J^2 fools a single sample.
+D^2 at s=1,c=0 and p=1 gives 52160.
+=== forms.py ===
+All Schouten contractions on the 20-dimensional curvature space pass.
+Closure rank 12. de Sitter chiral connection recovered.
+All three coordinate Schouten rows pass for arbitrary complex b(eta,x,z).
+xy response from 12-row inversion passes for arbitrary u,b and all five complex T_{r+1} components.
+With general H, difference in the third spatial row from 2(i u' B-u_z A) is 0
+The source is 4 p^3(p-sc) sin 2z exactly. No metric repair is used.
+Christoffel calculation passes all ten Einstein residuals and momentum propagation.
+Prescribed V recovered directly from linearized Levi-Civita curvature in all 18 components.
+Metric repair passes all 18 curvature rows for arbitrary b(eta,z) and h initial profile.
+Weight two from differentiating the determinant on all six symmetric directions passes with general Y.
+Weight-two nonlinear correction d0 = mu + lambda/24 - lambda^2/4 passes.
+Synchronous mixed Riemann symbol (96 by 18) rank 14 with witness minor I*k**11/(16384*eta)
+Synchronous mixed Riemann symbol (96 by 18) rank 12 with witness minor -1/(2048*eta**6)

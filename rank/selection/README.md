@@ -2,13 +2,15 @@
 
 **Yes, under a specific continuation requirement.** In the holomorphic chiral pure-connection theories defined below, one prescribed pattern of two perpendicular standing waves selects the Einstein action if the pattern can be continued to every order with a real Lorentzian light cone. The same conclusion follows from a suitably converging sequence of exact solutions. The [Einstein construction](onepattern.md#4-an-actual-einstein-family-on-the-torus) shows that the requirement can actually be met.
 
+**What if we prescribe just one linearly polarized standing wave?** The [one-wave theorem](polarized/README.md) gives a different finite-order rule on the full periodic box. The first changed term of weight $W$ permits a real cone through order $2W-2$ and prevents it at $2W-1$. The two-direction result below has its own hypotheses and also addresses a sequence of exact solutions.
+
 **Some real waves are insufficient.** The [single travelling wave](../../metric/commonwave.md) is shared by the candidates. Also, a theory can agree with Einstein up to any preassigned finite order and depart later. We give [explicit examples](limits.md).
 
 This is a conditional mathematical result in an AI-assisted research note. The argument has not been independently peer reviewed. It neither derives the assumptions from nature nor establishes historical priority.
 
 ## What changes when the waves cross?
 
-Start with de Sitter space in a periodic box. For the first wave, moving along the first axis changes the transverse stretching pattern. Set up the second wave the same way along the second axis. Both share one amplitude and one time profile. Two components suffice. Whether a single component could do the same is open. Only the starting variation is prescribed. Every nonlinear correction may adjust freely.
+Start with de Sitter space in a periodic box. For the first wave, moving along the first axis changes the transverse stretching pattern. Set up the second wave the same way along the second axis. Both share one amplitude and one time profile. Two components suffice. The single linearly polarized wave in the linked theorem has a different polarization pattern from either component here. Only the starting variation is prescribed. Every nonlinear correction may adjust freely.
 
 The pattern tests two things at once. Its curvature explores an open range of the two numbers that characterize a traceless symmetric matrix up to rotation. And although the metric perturbation is real, one chiral part of its curvature carries a single sign of temporal frequency. A change to the action introduces a higher frequency. Even an unknown complex factor in the volume cannot absorb it.
 

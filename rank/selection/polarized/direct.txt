@@ -1,0 +1,29 @@
+Base data
+Einstein check through t^7 h^4 passed
+Gradient check for all 6 symmetric directions through t^7 h^4 passed
+Y_33[+2], det U_4[+4], W_6,xx[+6] = -8/3 32/3 -128/3
+12-component closure solve through t^7 h^3 passed
+alpha at +6 [['0', '0', '512'], ['-608', '256', '0'], ['-256', '-608', '0'], ['0', '0', '1216']]
+alpha at +7 [['0', '0', '0'], ['-1760', '3680', '0'], ['3680', '1760', '0'], ['0', '0', '0']]
+v6, v6', l6' at +6 = -1952/3 11168 -3488
+Repaired curvature, direct stationarity, and corrected closure passed
+Symmetric xy [+7], [-7] = -52160 52160
+Imaginary part, [+7] divided by i = 52160
+Direct symmetric mixed wedge / (2i nu_0) at +7 = 52160
+Lower harmonic control, +5 = -384064
+Post-solve determinant-gradient identity passed for both curvatures
+Alternate data
+Einstein check through t^7 h^4 passed
+Gradient check for all 6 symmetric directions through t^7 h^4 passed
+Y_33[+2], det U_4[+4], W_6,xx[+6] = -8/3 32/3 -128/3
+12-component closure solve through t^7 h^3 passed
+alpha at +6 [['0', '0', '512'], ['-608', '256', '0'], ['-256', '-608', '0'], ['0', '0', '1216']]
+alpha at +7 [['0', '0', '-3584/9'], ['-2272/3', '31328/9', '0'], ['34912/9', '8288/3', '0'], ['0', '0', '-6016/3']]
+v6, v6', l6' at +6 = -1952/3 11168 -3488
+Repaired curvature, direct stationarity, and corrected closure passed
+Symmetric xy [+7], [-7] = -52160 52160
+Imaginary part, [+7] divided by i = 52160
+Direct symmetric mixed wedge / (2i nu_0) at +7 = 52160
+Lower harmonic control, +5 = 182336
+Post-solve determinant-gradient identity passed for both curvatures
+Both projections agree. The lower harmonic changes and the top survives.

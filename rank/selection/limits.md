@@ -43,6 +43,8 @@ For a smooth amplitude expansion $U=\epsilon V+O(\epsilon^2)$, the adjugate star
 
 Indeed the difference is $d_A((P_m-P_E)F)$ on the **same** connection. Spacetime differentiation preserves formal amplitude order. The metric prescription is unchanged. For $m=2$ this transfers every Einstein solution through fourth order and the polarized wave through fifth order. The polarized construction below supplies the needed coefficients. For any chosen finite order there is one non-Einstein action passing the test at that order for every available Einstein family. Varying $m$ with the order does not produce one alternative action that passes all orders.
 
+For the polarized wave, the [one-wave theorem](polarized/README.md) sharpens this lower bound under its stated assumptions. With $m=2$ a [change to the metric and connection](polarized/calculation.md#2-repair-at-order-r) reaches order six, and every real-cone continuation fails at order seven. For $D^m$ with $m\ge 1$ the corresponding orders are $4m-2$ and $4m-1$.
+
 ## 2. A holomorphic scale ambiguity for exact polarized waves
 
 Keep the Einstein **action** and allow the metric prescription to vary. Write $J=\mathrm{tr}(U^2)$. We show that on this set of polarized waves the holomorphic choice

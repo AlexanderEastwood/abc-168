@@ -10,6 +10,8 @@
 
 **Status.** AI-assisted research note with exact symbolic checks. It has not been peer reviewed. This result is separate from the [archived rank-26 preprint](https://doi.org/10.5281/zenodo.25620692). That paper counts *time derivatives* in a linearized problem about anisotropic backgrounds. Here the background is isotropic and we count *powers of the wave amplitude*.
 
+**Beyond the determinant model.** The [one-wave continuation theorem](../selection/polarized/README.md) prescribes the first curvature variation and allows the higher corrections to depend on all three spatial coordinates. It recovers the cubic cutoff in that setting and gives [an order-seven example](../selection/polarized/direct.md) for the determinant squared.
+
 ## Precise statement
 
 Take the flat slicing of unit-radius de Sitter spacetime with periodic spatial coordinates. On a compact interval of conformal time $\eta<0$ with nonempty interior, put $a=-1/\eta$. Give $z$ period $2\pi/k$ with $k>0$. Write $p=-k\eta$ and choose any constant real phase $\delta$. The prescribed relative coframe variation in spatial order $(x,y,z)$ is
