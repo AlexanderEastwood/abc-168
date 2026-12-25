@@ -1,6 +1,6 @@
-# Eventual rank 26 for every nonzero spatial frequency
+# Three derivatives are necessary and sufficient for a uniform rank bound
 
-**Computer-assisted theorem for the [specified linearized system](ranks-review.md).** At any positive diagonal Bianchi I event let $m=\det X$, $\det E=m^2$ and $d_i=E_iX_i/m$. Suppose the three $d_i$ are not all equal. For every real spatial wave vector $k\ne0$, the cumulative complex rank reaches 26 by the 73rd time derivative of metric reality and stays there. The remaining kernel is exactly the ten-dimensional span of [the transported generators](transport.md).
+**Computer-assisted theorem for the [specified linearized system](ranks-review.md).** At any positive diagonal Bianchi I event let $m=\det X$, $\det E=m^2$ and $d_i=E_iX_i/m$. Suppose the three $d_i$ are not all equal. For every real spatial wave vector $k\ne0$, the cumulative complex rank reaches 26 by the third time derivative of metric reality and stays there. The remaining kernel is exactly the ten-dimensional span of [the transported generators](transport.md).
 
 Here “eventually” means adding derivative rows at **one event**. It does not mean waiting for the universe to evolve. There are 36 columns for the doubled Fourier mode. Start with 14 canonical equations, then add six reality rows at each order, beginning with order zero. The theorem asks how many independent tests this generates.
 
@@ -13,9 +13,11 @@ In the normalized frame, count the distinct eigenspaces of $\operatorname{diag}(
 | One | Exactly 3 | [Unequal transverse entries](axial.md) and [symmetry axis](principal.md) |
 | Two | Exactly 2 | [Plane calculation](plane.md) and the vanishing first-order factor in [Lemma 1](full.md) |
 | Three, scalar $P\ne0$ | Exactly 1 | [Complementary minors](full.md) |
-| Three, scalar $P=0$ | Between 2 and $1+\operatorname{ord}P\le73$ | [Finite vanishing order and transport](full.md) |
+| Three, scalar $P=0$ | Exactly 2 | [Thirteen determinant identities](sharp.md) |
 
-Order one is generic for three distinct entries. No derivative beyond three was needed in the examples below. **73 is a sufficient bound.** The optimal uniform bound for three active eigenspaces is open here.
+Order one is generic for three distinct entries. **Three is the sharp uniform bound.** The third derivative is needed exactly when the frequency belongs to one eigenspace. A wave inside a plane with equal entries counts as a single eigenvector. The earlier [bound of 73](full.md) remains an independent argument for eventual rank. The [order-two certificate](sharp.md) bypasses the multiplicity of the determinant zero.
+
+The allowed [multiplier perturbations](multipliers.md) give exactly the same conditions on initial field data. The conjugate electric equation forces the reality multiplier perturbation to vanish. The other sources lie in the transported generator span. A [uniform estimate](spatial.md) reconstructs generator parameters for a whole spatial field, with a low-frequency qualification on noncompact space.
 
 The [frame identities](rechart.md) justify normalization. The [gauge bound](transport.md) caps every rank at 26. The first-order determinant identity holds also when entries coincide or components vanish. Thus the plane and axis cases cannot already be complete at order one. The [axisymmetric calculation](transverse.md) independently splits the repeated-eigenvalue cases.
 
@@ -45,6 +47,6 @@ python -m pip install -r requirements.txt
 python -B check.py
 ```
 
-Tested with Python 3.12, SymPy 1.14 and python-flint 0.9. [The runner](check.py) replays 13 scripts and compares their recorded outputs. [One implementation](ranks.py) uses cofactor Jacobians. [The other](independent.py) uses cross products and Taylor convolution. [The comparison](crosscheck.py) checks every entry through order one at 25 rational inputs, including a point where the original pivot fails. [Results](crosscheck_results.txt)
+Tested with Python 3.12, SymPy 1.14 and python-flint 0.9. [The runner](check.py) replays 17 scripts and compares their recorded outputs. [One implementation](ranks.py) uses cofactor Jacobians. [The other](independent.py) uses cross products and Taylor convolution. [The symbolic comparison](symbolic.py) matches all 1,152 entries through order two for symbolic diagonal entries and frequency. [The rational comparison](crosscheck.py) checks every entry through order one at 25 rational inputs, including a point where the original pivot fails. [Results](crosscheck_results.txt)
 
 The universal claim rests on the symbolic identities and the arguments in these notes. Sampling is a check for implementation errors. Both implementations share the interpretation of the equations. This AI-assisted work has had a separate AI critique. It awaits specialist review. It establishes no nonlinear degree count, stability result, physical selection principle or derivation of gravity from the A/B/C matrices.

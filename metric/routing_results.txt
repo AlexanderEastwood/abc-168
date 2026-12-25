@@ -1,0 +1,6 @@
+336 single-slot controls, 140 maximizing elements in one generating component.
+All 40320 local permutations tested. 336 normalizers, 4 preserving the raw tensor, 1 also fixing A.
+All 32 predicted two-slot actions are distinct and preserve all 64 terms.
+Four slots, 4096 terms, unit triangle cost 18. Signal sites [0, 0, 0, 0, 0]
+Four slots, 4096 terms, unit triangle cost 18. Signal sites [0, 1, 2, 3, 0]
+All 336 simultaneous controls preserved. A three-slot involution spreads one difference to three.

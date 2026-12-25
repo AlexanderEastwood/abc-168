@@ -32,7 +32,9 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 **The gravity question for review.** [Herfray, Krasnov and Shtanov](https://arxiv.org/pdf/1510.05820#page=12) already discuss exceptional real solutions. The specific issue is how the example fits the inference after [Krasnov and Mitsou, Eq. (5.66)](https://arxiv.org/pdf/2012.05706#page=29). A special solution need not admit arbitrary perturbations. The [real Lorentz group analysis](https://arxiv.org/abs/2106.05803) studies a different field content.
 
-**What does a spatial perturbation leave free?** In the [fixed-multiplier Bianchi I calculation](rank/README.md), every nonzero real spatial frequency on a positive anisotropic diagonal background eventually reaches rank 26 on 36 complexified columns. The ten remaining directions are precisely the transported generators. The proof gives a sufficient bound of 73 derivatives, with much smaller bounds on axes and planes. The physical interpretation still needs independent review.
+**What does a spatial perturbation leave free?** In the [fixed-multiplier Bianchi I calculation](rank/README.md), every nonzero real spatial frequency on a positive anisotropic diagonal background eventually reaches rank 26 on 36 complexified columns. The ten remaining directions are precisely the transported generators. The [sharp bound](rank/sharp.md) is three derivatives. Only waves in a single eigenspace need the third. [Permitted multiplier variations](rank/multipliers.md) leave the result unchanged. The physical interpretation still needs independent review.
+
+**Does the minimum record cost tell a signal how to move?** The [same four-slot tensor](metric/routing.md) admits both a stationary signal and a moving signal at cost 18. Keeping every independently addressed control available up to relabeling rules out spreading. Keeping only simultaneous control symmetry allows one difference to affect three outputs.
 
 [Read the evidence guide](RESULTS.md#how-to-read-the-evidence) · [Run the checks](#reproduce)
 

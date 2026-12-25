@@ -7,7 +7,7 @@ if not __debug__:
     raise RuntimeError("Run without -O so assertions are checked.")
 here = Path(__file__).resolve().parent
 scripts = sorted(p.name[:-12] for p in here.glob("*_results.txt"))
-assert set(scripts) == set("generic principal transport isotropy rechart phases plane propagation axial transverse contact countertests crosscheck".split())
+assert set(scripts) == set("generic principal transport isotropy rechart phases plane propagation axial transverse contact countertests crosscheck sharp multipliers spatial symbolic".split())
 for name in scripts:
     result = subprocess.run([sys.executable, "-B", name+".py"], cwd=here,
                             text=True, stdout=subprocess.PIPE, check=True)

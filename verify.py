@@ -170,6 +170,7 @@ CASES = (
     ('metric/check_spinlift.py', 'spinlift_results.txt'),
     ('metric/check_cost.py', 'cost_results.txt'),
     ('metric/check_overlap.py', 'overlap_results.txt'),
+    ('metric/check_routing.py', 'routing_results.txt'),
     ('metric/check_qray.py', 'qray_results.txt'),
     ('metric/check_qproj.py', 'qproj_results.txt'),
     ('metric/check_decode.py', 'decode_results.txt'),

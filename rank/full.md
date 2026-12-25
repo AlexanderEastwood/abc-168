@@ -1,5 +1,7 @@
 # Three active eigenspaces
 
+**Sharper result.** [Order two suffices](sharp.md) in this case. Lemma 1 below is used in that proof. Lemmas 2 and 3 give an independent, less precise bound.
+
 [Theorem and cases](README.md) · [Equations](ranks-review.md) · [Exact determinant](generic.py) · [Output](generic_results.txt)
 
 Suppose the normalized diagonal entries $a,b,c$ are positive, pairwise distinct and satisfy $abc=1$. Write the real spatial frequency as $(x,y,z)$ with $xyz\ne0$. We show that the rank through derivative $1+\operatorname{ord}P$ is 26, with the order of vanishing measured **along the background** at the chosen event. We also prove that the order is at most 72. The first lemma extends to coincident entries and to zero frequency components.

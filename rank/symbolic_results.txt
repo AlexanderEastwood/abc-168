@@ -1,0 +1,2 @@
+All 1152 entries agree symbolically through order two.
+The ten generator columns agree. All 320 annihilation identities hold.
