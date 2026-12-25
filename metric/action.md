@@ -8,7 +8,7 @@ Calibration specifies which question to answer. Can a separate principle determi
 
 ## Experiment and cost
 
-Take complementary nonzero orthogonal projectors $P_0,P_1$ on a data space of dimension $d$. Write $p=\operatorname{rank}(P_1)/d$ and $q=1-p$. For antisymmetric exchange of two four-component spins this gives $p=6/16=3/8$. Prepare a qubit in a fixed unit vector $b$, so $Jx=x\otimes b$. Let $U(0)=I$, $\dot U=-iHU$ with a self-adjoint generator, and fix $T>0$. Allow piecewise smooth unitary paths. Choose any orthonormal readout basis $a_0,a_1$. Every unit vector $x$ in the range of $P_i$ must give outcome $i$ with probability at least $1-\epsilon$, where $0\le\epsilon<1/2$. We impose no prior condition on the returned data.
+Take complementary nonzero orthogonal projectors $P_0,P_1$ on a data space of dimension $d$. Write $`p=\mathrm{rank}(P_1)/d`$ and $q=1-p$. For antisymmetric exchange of two four-component spins this gives $p=6/16=3/8$. Prepare a qubit in a fixed unit vector $b$, so $Jx=x\otimes b$. Let $U(0)=I$, $\dot U=-iHU$ with a self-adjoint generator, and fix $T>0$. Allow piecewise smooth unitary paths. Choose any orthonormal readout basis $a_0,a_1$. Every unit vector $x$ in the range of $P_i$ must give outcome $i$ with probability at least $1-\epsilon$, where $0\le\epsilon<1/2$. We impose no prior condition on the returned data.
 
 Define
 ```math
@@ -37,7 +37,7 @@ These positive operators are the square roots of the effects $K_i^* K_i$. At zer
 
 Put $\theta_i=\arccos |\langle a_i,b\rangle|$, so $\theta_0+\theta_1=\pi/2$. For a unit input $x$ from branch $i$, let $\psi(t)=U(t)Jx$. The norms of its final two pointer components in order $i,1-i$ are $\cos v,\sin v$ for $0\le v\le\delta$. By Cauchy–Schwarz,
 ```math
- \operatorname{Re}\langle\psi(0),\psi(T)\rangle
+ \mathrm{Re}\,\langle\psi(0),\psi(T)\rangle
  \le\cos(\theta_i-v)\le \cos h_i,\qquad h_i=(\theta_i-\delta)_+ .
 ```
 View the complex unit sphere as a real unit sphere. The curve length is at least the angle between its endpoints, as in the [sphere argument](fast.md#a-clock-dependent-interaction-cannot-beat-this-time). Thus $T\int\|\dot\psi\|^2\,dt\ge h_i^2$. Averaging in an orthonormal basis adapted to the two branches gives
@@ -59,7 +59,7 @@ Conversely choose a basis at these angles from $b$ and use opposite real plane r
 ```
 Indeed for a basis input in branch $i$, write $Jx=c_iFx+s_i x\otimes a_{1-i}$ with $c_i=\cos\theta_i/\cos\delta>0$ and $s_i=\sin h_i/\cos\delta>0$. The wrong component has norm at most $\sin\delta$. Hence
 ```math
- c_i\|\psi(T)-Fx\|^2\le 2\big(\cos h_i-\operatorname{Re}\langle Jx,\psi(T)\rangle\big)
+ c_i\|\psi(T)-Fx\|^2\le 2\big(\cos h_i-\mathrm{Re}\,\langle Jx,\psi(T)\rangle\big)
  \le T\int_0^T\|\dot\psi\|^2\,dt-h_i^2 ,
 ```
 where $2(\cos h_i-\cos w)\le w^2-h_i^2$ for endpoint angle $w\ge h_i$. Average and use $\cos\theta_i=\sin\theta_{1-i}$. This is a mean-square statement only.
@@ -68,9 +68,9 @@ where $2(\cos h_i-\cos w)\le w^2-h_i^2$ for endpoint angle $w\ge h_i$. Average a
 
 The phase convention for the energy origin can be removed. Write $\rho_t=U(t)JJ^*U(t)^*/d$ and replace the integrand in $A$ by
 ```math
- \operatorname{tr}(\rho_t H^2)-\operatorname{tr}(\rho_t H)^2.
+ \mathrm{tr}(\rho_t H^2)-\mathrm{tr}(\rho_t H)^2.
 ```
-Multiplying $U(t)$ by $\exp(i\int_0^t\operatorname{tr}(\rho_s H(s))\,ds)$ subtracts the mean energy from its generator, reducing this cost to the previous one for the rephased motion. The minimizing rotations already have zero mean generator. The instrument therefore stays the same, with one common phase now free along the path. Subtracting the mean **separately for each input** would be a different criterion and could leave relative phases free.
+Multiplying $U(t)$ by $`\exp(i\int_0^t\,\mathrm{tr}(\rho_s H(s))\,ds)`$ subtracts the mean energy from its generator, reducing this cost to the previous one for the rephased motion. The minimizing rotations already have zero mean generator. The instrument therefore stays the same, with one common phase now free along the path. Subtracting the mean **separately for each input** would be a different criterion and could leave relative phases free.
 
 For the two four-component spin factors in the [jointly controlled device](fast.md), an exact readout moves the two branches by $3\pi/16$ and $5\pi/16$ under the mean cost. A worst-case bound $\|H\|\le g$ allows exact readout in $\pi/(4g)$ with a freely chosen basis, since $TA_{\rm op}\le g^2T^2$ and equal rotations attain equality. The [fixed blank as one outcome](fast.md) instead requires $\pi/(2g)$ and permits different returned data even at optimum. The arithmetic cycle projector in the independent example has $p=1/3$ and gives the same conditional rule with different angles.
 

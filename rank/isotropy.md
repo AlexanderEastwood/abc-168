@@ -20,7 +20,7 @@ Write $J$ for the derivative of the cofactor map at the identity, and $L(z)=-[(0
  \end{pmatrix}.
 ```
 
-In fact the unnormalized first equation has right side $x^4JV$. In the second, the cofactor derivatives at $\operatorname{cof} B$ and $B$ are $x^4J$ and $-x^2J$, and the curl and cofactor combination is $xL(z)$. This yields the bottom row after differentiating $x^2 V$. The other sector uses $-z$. Let $W=\operatorname{diag}(W_+(z),W_+(-z))$.
+In fact the unnormalized first equation has right side $x^4JV$. In the second, the cofactor derivatives at $`\mathrm{cof}\, B`$ and $B$ are $x^4J$ and $-x^2J$, and the curl and cofactor combination is $xL(z)$. This yields the bottom row after differentiating $x^2 V$. The other sector uses $-z$. Let $`W=\mathrm{diag}(W_+(z),W_+(-z))`$.
 
 ## Propagate the constraints
 
@@ -36,7 +36,7 @@ Multiplication by nonzero weight factors and replacing $t$ with $s$ leave cumula
 Exact elimination over $\mathbb Q(z)$ gives
 
 ```math
- \operatorname{rank}B_*=\operatorname{rank}
+ \mathrm{rank}\,B_*=\mathrm{rank}\,
  \begin{pmatrix}B_*\\\mathcal D B_*\end{pmatrix}=22.
 ```
 

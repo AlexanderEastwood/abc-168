@@ -2,7 +2,7 @@
 
 [Exact calculation](extremes.py) · [Output](extremes_results.txt) · [Degree method](cone.md)
 
-Use the same Euclidean conventions for the $50\times36$ slice matrix $M$ at $X=I$, $E=\operatorname{diag}(1/2,1,2)$. Write $\kappa=1/\sigma_{\min}(M)$ for its inverse norm. Near the two nonaxial directions at which the leading Gram coefficients vanish, the exponent stays two. The leading constant depends on the approach. With $n\to+\infty$ and $U,V\to0$, the set of all limits of $\kappa^2/n^4$ is exactly the indicated interval.
+Use the same Euclidean conventions for the $50\times36$ slice matrix $M$ at $X=I$, $`E=\mathrm{diag}(1/2,1,2)`$. Write $\kappa=1/\sigma_{\min}(M)$ for its inverse norm. Near the two nonaxial directions at which the leading Gram coefficients vanish, the exponent stays two. The leading constant depends on the approach. With $n\to+\infty$ and $U,V\to0$, the set of all limits of $\kappa^2/n^4$ is exactly the indicated interval.
 
 | Wave vector | Lower endpoint | Upper endpoint |
 |---|---:|---:|

@@ -10,15 +10,15 @@ Start with the [three-component chiral equations](../../metric/waverigidity.md#1
 
 ```math
 X_{ij}=\frac{F_i\wedge F_j}{-2i\nu},\quad
-U=\frac{3X}{\operatorname{tr}X}-I,\quad
-P=f_X,\quad df=\operatorname{tr}(P\,dX),\qquad d_A(PF)=0.
+U=\frac{3X}{\mathrm{tr}\,X}-I,\quad
+P=f_X,\quad df=\mathrm{tr}(P\,dX),\qquad d_A(PF)=0.
 ```
 
 Take $f$ holomorphic near $I$, homogeneous of degree one, invariant under complex orthogonal conjugation and real on real inputs. Assume a nonzero quadratic response. After removing a trace term and fixing the overall factor, $P(I)=0$ and $dP_I$ is the traceless projection on symmetric matrices. Require a real Lorentzian metric $g$ in a matched frame with
 
 ```math
  F=-s(U)R(U)\Sigma(g),\qquad
- R(U)=\frac{3\sqrt{I+U}}{\operatorname{tr}\sqrt{I+U}},\qquad
+ R(U)=\frac{3\sqrt{I+U}}{\mathrm{tr}\,\sqrt{I+U}},\qquad
  \Sigma_j=-i e^0\wedge e^j+e^b\wedge e^c .
 ```
 
@@ -28,7 +28,7 @@ For the pattern $V$ below require a real solution family through the background 
 
 ```math
  s(U)=1,\qquad
- f(X)=f_E(X)=2\operatorname{tr}X-\frac23(\operatorname{tr}\sqrt X)^2 .
+ f(X)=f_E(X)=2\,\mathrm{tr}\,X-\frac23(\mathrm{tr}\,\sqrt X)^2 .
 ```
 
 The Einstein member has a jointly analytic family even on a short time interval times the whole three-torus. The obstruction for other members is local. The necessity argument also works for a formal series to all amplitude orders by taking coefficients instead of limits. It does not follow from the mere existence of some nonzero real gravitational wave.
@@ -42,7 +42,7 @@ Use conformal time $\eta<0$, $p=-\eta$, $a=1/p$ and the background $a^2(-d\eta^2
  S(x)=\sum_{j=1}^2(P_j\cos x_j+Q_j\sin x_j).
 ```
 
-The tensor $S$ is real, symmetric, transverse and traceless. With curl acting on spatial rows, $\operatorname{curl}S=\sum K_j\partial_j S=-S$ and $\Delta S=-S$. Put
+The tensor $S$ is real, symmetric, transverse and traceless. With curl acting on spatial rows, $`\mathrm{curl}\,S=\sum K_j\partial_j S=-S`$ and $\Delta S=-S$. Put
 
 ```math
  u=(1+p)\sin(p-1)+(1-p)\cos(p-1),\qquad
@@ -61,7 +61,7 @@ The spatial coframe variation is $a u S$ in the coordinates above, with zero lap
 \end{aligned}
 ```
 
-Indeed the spatial dual and temporal part of $\Sigma$ are $a^2(I-tuS)$ and $-ia^2(I+tuS)$ to first order. Substitution gives $d_A\Sigma=0$ at those orders, and $C=\partial_\eta A$, $B=\operatorname{curl}A+\operatorname{cof}A$ give the displayed formulas using $a^2h=iu'-au'-u$. Thus $F=-(I+t h S)\Sigma+O(t^2)$, so the variation of $U$ is precisely $V$. Every candidate obeys the same linearized equations for this disturbance since $s=1+O(U^2)$ and $(I-P/2)R=I+O(U^2)$.
+Indeed the spatial dual and temporal part of $\Sigma$ are $a^2(I-tuS)$ and $-ia^2(I+tuS)$ to first order. Substitution gives $d_A\Sigma=0$ at those orders, and $C=\partial_\eta A$, $`B=\mathrm{curl}\,A+\mathrm{cof}\,A`$ give the displayed formulas using $a^2h=iu'-au'-u$. Thus $F=-(I+t h S)\Sigma+O(t^2)$, so the variation of $U$ is precisely $V$. Every candidate obeys the same linearized equations for this disturbance since $s=1+O(U^2)$ and $(I-P/2)R=I+O(U^2)$.
 
 ## 2. One complex frequency tests the first departure
 
@@ -76,7 +76,7 @@ Suppose $T_n$ is the first nonzero homogeneous Taylor term, of degree $n\ge2$. P
 
 Here $D$ is the background derivative and the subscript denotes the coefficient on the opposite chiral basis. Only the known variation enters because $T(U_t)/t^n\to T_n(V)$ through two derivatives and the closure map is invertible at the background. Chiral curvature $F(A)$ has zero opposite block, while the opposite block of the Levi-Civita curvature of any real metric is Hermitian by pair symmetry of Riemann. Taking the difference in each solution's own frame gives the necessary condition that $\mathcal L Z$ be Hermitian.
 
-The second-order complex-linear operator $\mathcal L$ has [injective symbol at every real timelike covector](../../metric/waverigidity.md#3-a-time-derivative-detects-every-symmetric-matrix). In a rest frame, for a symmetric second derivative input $(e^0)^2Y$, the temporal connection coefficient vanishes and the spatial matrix $L$ solves $i(I\operatorname{tr}L-L)=-Y$. The opposite block $-iL/2$ vanishes only for $Y=0$. This includes the trace. A Lorentz change of frame preserves injectivity.
+The second-order complex-linear operator $\mathcal L$ has [injective symbol at every real timelike covector](../../metric/waverigidity.md#3-a-time-derivative-detects-every-symmetric-matrix). In a rest frame, for a symmetric second derivative input $(e^0)^2Y$, the temporal connection coefficient vanishes and the spatial matrix $L$ solves $`i(I\,\mathrm{tr}\,L-L)=-Y`$. The opposite block $-iL/2$ vanishes only for $Y=0$. This includes the trace. A Lorentz change of frame preserves injectivity.
 
 In the background orthonormal frame the four directional derivatives are $p\partial_\eta,p\partial_j$. The frame connection coefficients and all algebraic maps defining $\mathcal L$ are constant in that frame. Since $Z=[2(1-i)]^n p^{3n}e^{in(\eta+1)} T_n(S)$, the output has the form
 
@@ -110,12 +110,12 @@ Consequently $T_n(S(x))=0$ for all $x$. To see the strength of this restriction,
  0&c&\sin x_1\\
  \sin x_2&\sin x_1&d-c
  \end{pmatrix},\qquad
- \operatorname{tr}(S^2)=4-2cd,\qquad \det S=d-c .
+ \mathrm{tr}(S^2)=4-2cd,\qquad \det S=d-c .
 ```
 
 At $(x_1,x_2)=(\pi/2,\pi/3)$ the determinant of $S$ is $1/2$. The Jacobian determinant of the two invariants with respect to $(c,d)$ is $-2(c+d)$, equal to $-1$ there. The two cosines vary independently at this point. Thus the image contains an open set of real invariant pairs. These invariants fix the characteristic polynomial of a traceless matrix. Every real symmetric traceless matrix with an invariant pair in this open set is conjugate to a value of $S$ by a proper real rotation, by the real spectral theorem and a possible eigenvector sign change. Equivariance makes $T_n$ zero on this nonempty open subset of the real traceless symmetric matrices. A complex polynomial in five variables vanishing on such a real open set vanishes identically. This contradicts the choice of $T_n$.
 
-Now $T=0$ by holomorphicity. Writing $q_E=-2(\operatorname{tr}\sqrt X)^2/3$ gives $d(f-2\operatorname{tr}X)=s^{-1}dq_E$. Euler homogeneity gives $f-2\operatorname{tr}X=s^{-1}q_E$. Differentiation forces $q_E d(s^{-1})=0$, hence $s=1$ and $f=f_E$ locally. This conclusion is up to the trace subtraction and overall constant used in the normalization.
+Now $T=0$ by holomorphicity. Writing $`q_E=-2(\mathrm{tr}\,\sqrt X)^2/3`$ gives $`d(f-2\,\mathrm{tr}\,X)=s^{-1}dq_E`$. Euler homogeneity gives $`f-2\,\mathrm{tr}\,X=s^{-1}q_E`$. Differentiation forces $q_E d(s^{-1})=0$, hence $s=1$ and $f=f_E$ locally. This conclusion is up to the trace subtraction and overall constant used in the normalization.
 
 ## 4. An actual Einstein family on the torus
 
@@ -125,7 +125,7 @@ The converse needs the integrated constraints on the torus. At $\eta=-1$ the fir
  q=\phi^4 I,\qquad K=H q-t\phi^{-2}S,\qquad \langle\phi\rangle=1 ,
 ```
 
-with $H$ constant in space and brackets denoting the spatial average. The momentum constraint holds since $S$ is transverse and traceless and the conformal powers cancel in the divergence. The Hamiltonian constraint $R(q)+(\operatorname{tr}_qK)^2-|K|_q^2=6$ becomes
+with $H$ constant in space and brackets denoting the spatial average. The momentum constraint holds since $S$ is transverse and traceless and the conformal powers cancel in the divergence. The Hamiltonian constraint $`R(q)+(\mathrm{tr}_q\,K)^2-|K|_q^2=6`$ becomes
 
 ```math
  -8\Delta\phi+6(H^2-1)\phi^5-t^2|S|^2\phi^{-7}=0,
@@ -146,12 +146,12 @@ With these data use the [analytic Gaussian evolution and constraint propagation]
 
 ```math
  \partial_\tau q=2K,\qquad
- \partial_\tau K=3q-\operatorname{Ric}(q)-(\operatorname{tr}_qK)K+2Kq^{-1}K .
+ \partial_\tau K=3q-\mathrm{Ric}(q)-(\mathrm{tr}_q\,K)K+2Kq^{-1}K .
 ```
 
-This system is solved for the second proper-time derivatives of the spatial metric. Cauchy–Kowalevski gives a jointly analytic solution, treating the amplitude as a tangential variable. For $Z=\operatorname{Ein}(g)+3g$, with $\operatorname{Ein}$ denoting the Einstein tensor, the spatial equations imply $Z_{ij}=q_{ij}Z_{00}$. The constraints set $Z_{0\mu}=0$ initially. Contracted Bianchi then gives a homogeneous linear first-order system solved for their time derivatives, so the zero solution persists. Local analytic solutions agree by uniqueness on overlaps. Compactness of the torus gives a common short time interval and amplitude range. The linearized solution is exactly the given wave by uniqueness from the initial data. Equivalently its metric perturbation solves all the linearized Einstein equations by the chiral curvature calculation in Section 1.
+This system is solved for the second proper-time derivatives of the spatial metric. Cauchy–Kowalevski gives a jointly analytic solution, treating the amplitude as a tangential variable. For $`Z=\mathrm{Ein}(g)+3g`$, with $`\mathrm{Ein}`$ denoting the Einstein tensor, the spatial equations imply $Z_{ij}=q_{ij}Z_{00}$. The constraints set $Z_{0\mu}=0$ initially. Contracted Bianchi then gives a homogeneous linear first-order system solved for their time derivatives, so the zero solution persists. Local analytic solutions agree by uniqueness on overlaps. Compactness of the torus gives a common short time interval and amplitude range. The linearized solution is exactly the given wave by uniqueness from the initial data. Equivalently its metric perturbation solves all the linearized Einstein equations by the chiral curvature calculation in Section 1.
 
-Finally the [Einstein reconstruction](../../metric/tangents.md#5-transfer-to-the-chiral-fields) supplies the required exact chiral fields. Indeed the Einstein chiral curvature is $F=N\Sigma$ with $\operatorname{tr}N=-3$. The near-background branch has $\sqrt X=-N$ with the metric volume, and $P-2I=2N^{-1}$. Thus $d_A[(P-2I)F]=2d_A\Sigma=0$ and Bianchi gives stationarity. Conversely the normalized Einstein law with $s=1$ forces $A=\Gamma(g)$ and the chiral block and trace give $\operatorname{Ric}(g)=3g$.
+Finally the [Einstein reconstruction](../../metric/tangents.md#5-transfer-to-the-chiral-fields) supplies the required exact chiral fields. Indeed the Einstein chiral curvature is $F=N\Sigma$ with $`\mathrm{tr}\,N=-3`$. The near-background branch has $\sqrt X=-N$ with the metric volume, and $P-2I=2N^{-1}$. Thus $d_A[(P-2I)F]=2d_A\Sigma=0$ and Bianchi gives stationarity. Conversely the normalized Einstein law with $s=1$ forces $A=\Gamma(g)$ and the chiral block and trace give $`\mathrm{Ric}(g)=3g`$.
 
 ## Scope and checks
 

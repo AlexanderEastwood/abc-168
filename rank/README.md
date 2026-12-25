@@ -36,7 +36,7 @@ The [full sequence on an eigenvector](axisprofile.md) also identifies a possible
 
 ## How soon is 26 reached?
 
-In the normalized frame, count the distinct eigenspaces of $\operatorname{diag}(d)$ onto which the frequency has a nonzero projection. When two entries coincide, a rotation in their plane aligns that part of the frequency with a single coordinate. A proper signed permutation then puts each case in the indicated form.
+In the normalized frame, count the distinct eigenspaces of $`\mathrm{diag}(d)`$ onto which the frequency has a nonzero projection. When two entries coincide, a rotation in their plane aligns that part of the frequency with a single coordinate. A proper signed permutation then puts each case in the indicated form.
 
 | Eigenspaces hit | First order with rank 26 | Proof |
 |---|---|---|

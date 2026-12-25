@@ -17,7 +17,7 @@
 Take the flat slicing of unit-radius de Sitter spacetime with periodic spatial coordinates. On a compact interval of conformal time $\eta<0$ with nonempty interior, put $a=-1/\eta$. Give $z$ period $2\pi/k$ with $k>0$. Write $p=-k\eta$ and choose any constant real phase $\delta$. The prescribed relative coframe variation in spatial order $(x,y,z)$ is
 
 ```math
-T=tP,\quad P=\operatorname{diag}(1,-1,0),\qquad
+T=tP,\quad P=\mathrm{diag}(1,-1,0),\qquad
 t=\frac{2(\sin(p+\delta)-p\cos(p+\delta))}{k^3}\cos(kz).
 ```
 
@@ -26,7 +26,7 @@ The original test has $\delta=0$. Varying $\delta$ and rescaling the amplitude c
 The wave alternately stretches the two transverse axes. It is a superposition of two equal waves moving in opposite directions. We ask for smooth periodic coefficients in a real amplitude expansion $U=U_0+\epsilon U_1+\epsilon^2 U_2+\epsilon^3 U_3+\cdots$. Passing order $m$ means that all equations vanish through degree $m$, including constraints on the spatial average.
 
 * **Determinant model.** Use the nondegenerate Lorentzian branch of [Krasnov and Mitsou, Eq. (5.19)](https://arxiv.org/pdf/2012.05706v2#page=21) with $\det\psi=-1$, a real four-form, vanishing auxiliary multipliers $\chi,\chi_{ij}$, and the connection and auxiliary-field first variations in the [quadratic construction](quadratic.md). Fix this first variation exactly, with no added first-order modes. An extension through degree two exists on every such interval. There is no extension through degree three, even with arbitrary smooth periodic higher-order data.
-* **Einstein control.** With $\operatorname{Ric}(g)=3g$, the same first-order metric admits a real extension through degree three. The [component calculation](einstein.md) gives the integrals for the corrections. It also shows the false obstruction one would get by suppressing the spatial mean. A [second Einstein check](einstein.md#a-second-control-in-the-chiral-variables) passes in the same Fourier and time derivative calculation used to test the determinant theory.
+* **Einstein control.** With $`\mathrm{Ric}(g)=3g`$, the same first-order metric admits a real extension through degree three. The [component calculation](einstein.md) gives the integrals for the corrections. It also shows the false obstruction one would get by suppressing the spatial mean. A [second Einstein check](einstein.md#a-second-control-in-the-chiral-variables) passes in the same Fourier and time derivative calculation used to test the determinant theory.
 
 To compare the first variations, the determinant calculation gives $Y=I-2\epsilon tP+O(\epsilon^2)$ for the normalized densitized inverse spatial metric. Its trace variation is zero. Thus $a^2\sqrt{\det Y}\,Y^{-1}$ has variation $2a^2tP$, precisely the variation of the Einstein metric. The lapse and shift variations vanish in both descriptions. The determinant auxiliary variation $\psi_1=-2h$ is nonzero. A coordinate change has zero action on the constant background $\psi_0=-I$ and internal rotations commute with it.
 

@@ -4,7 +4,7 @@
 
 This argument applies to the fixed-multiplier, linearized Fourier equations in [the audit](ranks-review.md). It uses the same transcription. It avoids the need to infer closure from a smeared bracket. It establishes neither the completeness of the transcribed constraints nor a nonlinear mode count.
 
-Write the positive diagonal background entries as $x_i,e_i$ for $X,E$, with $\prod_i e_i=(\prod_i x_i)^2$. Put $q_i=e_i x_j x_l$ and $h_i=e_j e_l$, where $j,l$ are the two indices other than $i$. Let $Q=\operatorname{diag}(q_i)$. Fix a real wave vector $k$. In the doubled Fourier system of [the rank code](ranks.py) write $W$ for the evolution matrix and $G$ for [the ten generator columns](gauge.py), evaluated along the evolving background.
+Write the positive diagonal background entries as $x_i,e_i$ for $X,E$, with $\prod_i e_i=(\prod_i x_i)^2$. Put $q_i=e_i x_j x_l$ and $h_i=e_j e_l$, where $j,l$ are the two indices other than $i$. Let $`Q=\mathrm{diag}(q_i)`$. Fix a real wave vector $k$. In the doubled Fourier system of [the rank code](ranks.py) write $W$ for the evolution matrix and $G$ for [the ten generator columns](gauge.py), evaluated along the evolving background.
 
 Denote the columns by $R_i,\bar R_i$ for the Gauss generators, three vector columns and a lapse column $H$. Reorder the vector columns as $D_1=D_{23}, D_2=-D_{13}, D_3=D_{12}$. The symbolic check verifies, with no normalization of $X$ or $E$,
 
@@ -22,7 +22,7 @@ For $k\ne0$ the ten columns are independent. Use the variation of the symmetric 
 
 ```math
  v k^T Q + Q k v^T-2(k^Tv)Q,\qquad
- P=\operatorname{diag}\left(e_i^2\sum_{j\ne i} e_j x_j +2x_i(x_j x_l)^3\right).
+ P=\mathrm{diag}\left(e_i^2\sum_{j\ne i} e_j x_j +2x_i(x_j x_l)^3\right).
 ```
 
 Here in the final factor $j,l$ denote the two complementary indices. Both formulas are checked symbolically. Sandwiching the first variation between $k^T$ and $k$ gives zero. In contrast $k^T P k$ is positive, forcing the lapse coefficient in a dependence to vanish. Taking the trace against $Q^{-1}$ of the remaining variation gives $-4k^Tv=0$. Applying that variation to $k$ now gives $v(k^TQk)=0$, so $v=0$. This works for complex coefficients. The remaining two triples of Gauss columns act on different sectors, each freely since the electric matrix is invertible.

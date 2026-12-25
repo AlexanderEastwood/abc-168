@@ -25,24 +25,24 @@ For spatial rows the full vector constraint in [Eq. (5.45)](https://arxiv.org/pd
 Consequently the skew part of $EB^{\mathsf T}$ vanishes on the Gauss and vector constraints. At a constrained background its linearized skew part is a combination of their linearizations. This is true at every frequency. In particular for $U=\delta X$, $V=\delta E$ the variation of the product includes the spatial derivatives,
 
 ```math
- S=VB^{\mathsf T}+E\big(i\,\operatorname{curl}U-J(X)U\big)^{\mathsf T}.
+ S=VB^{\mathsf T}+E\big(i\,\mathrm{curl}\,U-J(X)U\big)^{\mathsf T}.
 ```
 
 The six symmetric reality rows in the doubled system are therefore the correct restriction of metric reality to canonical data. The factor $-1/2$ from symmetrization of $-S$ is immaterial. [Canonical propagation](propagation.py) justifies the same restriction at later orders.
 
 ## Why the reality multiplier gives no extra control
 
-Take a real symmetric multiplier $\Xi$ contracted with $\operatorname{Im}\widetilde q$. Stationarity of the complex action under both real and imaginary variations of $E$ implies its equation from varying $\overline E$ separately. The kinetic and holomorphic constraint terms have no $\overline E$ dependence. The multiplier term is algebraic in $\overline E$ because $\overline B$ depends on $\overline A$ alone. Its derivative is a nonzero constant times
+Take a real symmetric multiplier $\Xi$ contracted with $`\mathrm{Im}\,\widetilde q`$. Stationarity of the complex action under both real and imaginary variations of $E$ implies its equation from varying $\overline E$ separately. The kinetic and holomorphic constraint terms have no $\overline E$ dependence. The multiplier term is algebraic in $\overline E$ because $\overline B$ depends on $\overline A$ alone. Its derivative is a nonzero constant times
 
 ```math
  \Xi\,\overline B=0 .
 ```
 
-Here $B=-\operatorname{cof}X$ on the diagonal background and $\det B=-(\det X)^2\ne0$. Thus $\Xi=0$ there and the linearized conjugate electric equation is $(\delta\Xi)\overline B=0$, forcing $\delta\Xi=0$ pointwise. This uses no spatial boundary inversion. It implements the decoupling discussed after [Eq. (5.47)](https://arxiv.org/pdf/2012.05706v2#page=24) and in [Section 5.7, Eq. (5.52)](https://arxiv.org/pdf/2012.05706v2#page=25). Introducing an unrestricted Hamiltonian forcing from metric reality would omit an equation of this action.
+Here $`B=-\mathrm{cof}\,X`$ on the diagonal background and $\det B=-(\det X)^2\ne0$. Thus $\Xi=0$ there and the linearized conjugate electric equation is $(\delta\Xi)\overline B=0$, forcing $\delta\Xi=0$ pointwise. This uses no spatial boundary inversion. It implements the decoupling discussed after [Eq. (5.47)](https://arxiv.org/pdf/2012.05706v2#page=24) and in [Section 5.7, Eq. (5.52)](https://arxiv.org/pdf/2012.05706v2#page=25). Introducing an unrestricted Hamiltonian forcing from metric reality would omit an equation of this action.
 
 ## The other multiplier perturbations act in the transported span
 
-Let $z$ denote the paired Fourier variation, $W$ its fixed-multiplier evolution matrix and $G$ the [ten generator columns](gauge.py). First variations of the other multipliers add their background Hamiltonian vector fields as sources. We assume the local Fourier calculation, or periodic spatial conditions with no boundary terms. With $h,g$ the single-sector canonical rows at $k,-k$ and $J_0$ the standard symplectic matrix, these sources are combinations of the columns of $\operatorname{diag}(J_0g^{\mathsf T},J_0h^{\mathsf T})$. The transposed rows take the opposite frequency by spatial integration. More explicitly,
+Let $z$ denote the paired Fourier variation, $W$ its fixed-multiplier evolution matrix and $G$ the [ten generator columns](gauge.py). First variations of the other multipliers add their background Hamiltonian vector fields as sources. We assume the local Fourier calculation, or periodic spatial conditions with no boundary terms. With $h,g$ the single-sector canonical rows at $k,-k$ and $J_0$ the standard symplectic matrix, these sources are combinations of the columns of $`\mathrm{diag}(J_0g^{\mathsf T},J_0h^{\mathsf T})`$. The transposed rows take the opposite frequency by spatial integration. More explicitly,
 
 * The Gauss rows use $\mathcal G/i$. The two complexified temporal gauge amplitudes give the first six columns of $G$.
 * The shift term uses $\mathcal D/i$. For a cyclic triple $(\alpha,\beta,\gamma)$ its vector contribution after removing Gauss is $-i$ times the difference of the corresponding sector columns for $S_{\beta\gamma}-S_{\gamma\beta}$. Conjugation reverses $-i$. The $-A_\alpha^i\mathcal G_i$ term adds only Gauss columns.

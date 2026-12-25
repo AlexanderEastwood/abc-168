@@ -25,27 +25,27 @@ They are preserved by real spacetime pullback and local $\mathrm{SO}(3,\mathbb C
 
 ```math
  B^T(M^T+\overline M)\overline B=0,\qquad
- i B^T(\operatorname{sym} M)B=-f\psi,\qquad
- \operatorname{sym} M=-if Q^{-1}.
+ i B^T(\mathrm{sym}\, M)B=-f\psi,\qquad
+ \mathrm{sym}\, M=-if Q^{-1}.
 ```
 
-Hence $Q$ is real symmetric and the skew part of $M$ is real. Also $\det Q=(\det E)^2$ so $\det E$ is real on the positive branch. Put $\operatorname{skew} M=-[s]_\times$ and $\widehat N=f/\det E$. Then
+Hence $Q$ is real symmetric and the skew part of $M$ is real. Also $\det Q=(\det E)^2$ so $\det E$ is real on the positive branch. Put $`\mathrm{skew}\, M=-[s]_\times`$ and $\widehat N=f/\det E$. Then
 
 ```math
- F_0=i\widehat N\operatorname{cof}E-[s]_\times B,\qquad
- \Sigma_0=-i\widehat N\operatorname{cof}B-[s]_\times E .
+ F_0=i\widehat N\,\mathrm{cof}\,E-[s]_\times B,\qquad
+ \Sigma_0=-i\widehat N\,\mathrm{cof}\,B-[s]_\times E .
 ```
 
-Indeed $Q^{-1}B=-E^{-T}$ by symmetry and $\det B=-\det E$. Thus the shift and densitized lapse are real. The spatial closure equation is Gauss. Symmetry of $Q$ and $\det E+\det B=0$ give the remaining canonical constraints. The evolution follows from $\dot A_a=(F_0)_a+D_a A_0$ and $\dot E=D_A\times\Sigma_0-A_0\times E$, where the last cross product acts internally on each row. The shift terms are spatial Lie derivatives plus the internal rotation with parameter $s^a A_a-A_0$ after including the temporal potential, using Gauss. For $A_a=iX_a$, the identity $iD_A\times=i\operatorname{curl}-J(X)$ gives the [stated evolution](ranks-review.md) when the multipliers take their background values. All these identities apply in the new coordinates as well. In particular, setting $\theta=s^a A_a-A_0$ gives the following equations on Gauss data, with the full covariant derivative of the rotation parameter as derived [directly from curvature](covariant.md).
+Indeed $Q^{-1}B=-E^{-T}$ by symmetry and $\det B=-\det E$. Thus the shift and densitized lapse are real. The spatial closure equation is Gauss. Symmetry of $Q$ and $\det E+\det B=0$ give the remaining canonical constraints. The evolution follows from $\dot A_a=(F_0)_a+D_a A_0$ and $\dot E=D_A\times\Sigma_0-A_0\times E$, where the last cross product acts internally on each row. The shift terms are spatial Lie derivatives plus the internal rotation with parameter $s^a A_a-A_0$ after including the temporal potential, using Gauss. For $A_a=iX_a$, the identity $`iD_A\times=i\,\mathrm{curl}-J(X)`$ gives the [stated evolution](ranks-review.md) when the multipliers take their background values. All these identities apply in the new coordinates as well. In particular, setting $\theta=s^a A_a-A_0$ gives the following equations on Gauss data, with the full covariant derivative of the rotation parameter as derived [directly from curvature](covariant.md).
 
 ```math
- \dot A=i\widehat N\operatorname{cof}E+\mathcal L_s A-D_A\theta,\qquad
- \dot E=-iD_A\times(\widehat N\operatorname{cof}B)+\mathcal L_s E+\theta\times E .
+ \dot A=i\widehat N\,\mathrm{cof}\,E+\mathcal L_s A-D_A\theta,\qquad
+ \dot E=-iD_A\times(\widehat N\,\mathrm{cof}\,B)+\mathcal L_s E+\theta\times E .
 ```
 
 ## Fix three freedoms, in order
 
-**Time.** Use the spacetime scalar $\tau=\operatorname{Re}\operatorname{tr}\psi$. On the background let $m=\det X$ and denote the diagonal entries of $\psi$ by $p_i$. In background canonical time the [diagonal evolution](ranks-review.md) gives
+**Time.** Use the spacetime scalar $`\tau=\mathrm{Re}\,\mathrm{tr}\,\psi`$. On the background let $m=\det X$ and denote the diagonal entries of $\psi$ by $p_i$. In background canonical time the [diagonal evolution](ranks-review.md) gives
 
 ```math
  \dot\tau_0=m\sum_{i\lt j}(p_i-p_j)^2>0 .
@@ -64,7 +64,7 @@ Use $y^b+u^b$ as the new torus coordinates. The increments have the original per
 For the analytic assertion, shrink the interval and parameter range and take a common positive spatial strip width $\delta$ small enough that the Fourier norm $\sum_k e^{\delta|k|}|\widehat h(k)|$ is finite for the coefficients, also for nearby complex times and parameters. This follows by analytic extension on the compact spatial torus and shifting the Fourier contours in a slightly wider strip. The norm is submultiplicative. With $K_0(t)$ the background, the operator
 
 ```math
- \mathcal P_t=\nabla(\partial_a K_0^{ac}(t)\partial_c)^{-1}\operatorname{div}
+ \mathcal P_t=\nabla(\partial_a K_0^{ac}(t)\partial_c)^{-1}\,\mathrm{div}
 ```
 
 uses the mean-zero inverse and has uniformly bounded multiplier $kk^T/(k^TK_0 k)$ for $k\ne0$, zero at the origin. Positivity at real times gives the same bound up to a constant in a smaller complex neighborhood. Solve for $\nabla u^b$ by the Neumann series in
@@ -86,7 +86,7 @@ Here these columns have an actual spacetime interpretation. For a real vector fi
 ```math
  \delta_n X=n\dot X,\qquad
  \delta_n E=n\dot E+[\nabla n]_\times\Sigma_0
-            =n\dot E-i[\nabla n]_\times\operatorname{cof}B.
+            =n\dot E-i[\nabla n]_\times\mathrm{cof}\,B.
 ```
 
 Indeed $A_0=0$ there and the spatial pullback of the two-form contains the gradient term. Fourier transformation gives exactly the lapse column, including its opposite sign in the conjugate sector. The spatial and internal parts are the Lie derivative and rotation columns. Reality of the spacetime vector follows by pairing opposite frequencies as in [spatial reconstruction](spatial.md). The normal parameter $n$ and the three components of $v$ are shared by the two sectors. There are two independent rotation triples in the complexified calculation. This accounts for exactly ten columns. We need this identification only at the background. The rank statement applies at each time here and to every nonzero transformed lattice frequency, including eigenvectors and the repeated-entry case.
@@ -96,7 +96,7 @@ Now impose the linearized coordinate and frame conditions on this span.
 1. The scalar varies by $n\dot\tau_0$ since the background is homogeneous and trace is invariant under internal rotations. It is computed from the spatial fields alone via $\psi=E^{-1}B$. Thus $n=0$.
 2. Only a spatial Lie derivative contributes to $\delta K$. In the background chart this gives
 ```math
- \delta K=(\operatorname{div}v)K_0-(Dv)K_0-K_0(Dv)^T,\qquad
+ \delta K=(\mathrm{div}\,v)K_0-(Dv)K_0-K_0(Dv)^T,\qquad
  \partial_a\delta K^{ab}=-K_0^{ac}\partial_a\partial_c v^b .
 ```
 The harmonic condition therefore gives $(k^TK_0k)v=0$ and $v=0$.

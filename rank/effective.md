@@ -8,19 +8,19 @@ See also the [improved upper estimate](four.md) and the [lower example](loss.md)
 
 ## Orders of the equations
 
-Use the fixed evolution on unconstrained spatial fields and augment it by $B=i\operatorname{curl} X-\operatorname{cof} X$. With $L=i\operatorname{curl}-J(X)$ it reads
+Use the fixed evolution on unconstrained spatial fields and augment it by $`B=i\,\mathrm{curl}\, X-\mathrm{cof}\, X`$. With $`L=i\,\mathrm{curl}-J(X)`$ it reads
 
 ```math
- X'=\operatorname{cof} E,\qquad
- E'=-L\operatorname{cof} B,\qquad
- B'=L\operatorname{cof} E.
+ X'=\mathrm{cof}\, E,\qquad
+ E'=-L\,\mathrm{cof}\, B,\qquad
+ B'=L\,\mathrm{cof}\, E.
 ```
 
 This is first order in space in the augmented variables. Eliminating $B$ costs one spatial derivative. Thus the reality tests through derivative three have order at most four in $(X,E)$. All gauge rows have order at most two. Set $r=4$.
 
 The rows can also be made polynomial in the real and imaginary parts of spatial jets. Give each jet degree one regardless of its differential order. After eliminating $B$, the equations for $X',E'$ have degree at most five. Each time differentiation raises the degree of a polynomial by at most four. The reality expression has degree at most three, hence degree at most fifteen after three derivatives. The canonical constraints have degree at most six.
 
-For the harmonic condition put $S=\operatorname{Re}\operatorname{sym}(-EB^T)$ and $d=\det S$. For the clock let $a=\operatorname{Re}(\operatorname{tr}((\operatorname{adj} E)B)\overline{\det E})$ and $e=|\det E|^2$. Use rows
+For the harmonic condition put $`S=\mathrm{Re}\,\mathrm{sym}(-EB^T)`$ and $d=\det S$. For the clock let $`a=\mathrm{Re}(\mathrm{tr}((\mathrm{adj}\, E)B)\overline{\det E})`$ and $e=|\det E|^2$. Use rows
 
 ```math
  4d\partial_i S^{ij}-S^{ij}\partial_i d,\qquad
@@ -35,7 +35,7 @@ Use a closed rectangular box of 18 real entries of $h=(X,E)$ sufficiently close 
 
 ```math
  E-E^T=0,\qquad Q-Q^T=0,\qquad
- \det E-(\det X)^2=0,\qquad Q=E(\operatorname{cof}X)^T .
+ \det E-(\det X)^2=0,\qquad Q=E(\mathrm{cof}\,X)^T .
 ```
 
 Here $Q$ abbreviates the stated product, with no extra variables. The constrained points are homogeneous centers by the positive square root formula, after shrinking the box to ensure positivity of symmetric $E$ and anisotropy of the normalized event.
@@ -79,4 +79,4 @@ Compactness covers the remaining radii down to the first nonzero lattice length.
 
 ## A finite margin for the change of coordinates
 
-Let $s=2$, $M=s+2(b+4)$. Smooth fields $(A,\psi,\varphi)$ sufficiently close in $C^{M+6}$ on the larger cylinder give normalized spatial data close in $H^M$ uniformly on the inner cylinder. The hypothesis includes $\psi$ itself in $C^{M+6}$. Thus the scalar $\tau=\operatorname{Re}\operatorname{tr}\psi$ has all $M+6$ derivatives directly. Estimating it only from the curvature of the connection would cost a derivative at this step. Curvature and $\Sigma$ are close in $C^{M+5}$. The inverse clock is close in $C^{M+6}$ by implicit differentiation, so their two-form pullbacks stay close in $C^{M+5}$. This controls the harmonic density in $C_x^{M+5}$ uniformly. The absolute Fourier norm with weight $(1+|k|)^{M+1}$ needs four additional derivatives in three dimensions. The harmonic Neumann series gives small gradients in $C_x^{M+1}$, hence an inverse spatial chart close in $C_x^{M+2}$. The spatial electric field and its polar frame remain close in $C_x^{M+1}$. One spatial derivative of that frame enters the transformed connection. This gives $C_x^M$ control and hence $H_x^M$ control. All time dependence is smooth, and high time derivatives of the final chart are unnecessary for the slice estimate.
+Let $s=2$, $M=s+2(b+4)$. Smooth fields $(A,\psi,\varphi)$ sufficiently close in $C^{M+6}$ on the larger cylinder give normalized spatial data close in $H^M$ uniformly on the inner cylinder. The hypothesis includes $\psi$ itself in $C^{M+6}$. Thus the scalar $`\tau=\mathrm{Re}\,\mathrm{tr}\,\psi`$ has all $M+6$ derivatives directly. Estimating it only from the curvature of the connection would cost a derivative at this step. Curvature and $\Sigma$ are close in $C^{M+5}$. The inverse clock is close in $C^{M+6}$ by implicit differentiation, so their two-form pullbacks stay close in $C^{M+5}$. This controls the harmonic density in $C_x^{M+5}$ uniformly. The absolute Fourier norm with weight $(1+|k|)^{M+1}$ needs four additional derivatives in three dimensions. The harmonic Neumann series gives small gradients in $C_x^{M+1}$, hence an inverse spatial chart close in $C_x^{M+2}$. The spatial electric field and its polar frame remain close in $C_x^{M+1}$. One spatial derivative of that frame enters the transformed connection. This gives $C_x^M$ control and hence $H_x^M$ control. All time dependence is smooth, and high time derivatives of the final chart are unnecessary for the slice estimate.

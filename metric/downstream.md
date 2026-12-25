@@ -32,9 +32,9 @@ This obstruction also applies to the [simple-energy examples](tradeoff.md) at pe
 
 Suppose the labels are equally likely and each $B_e$ is invariant under a transitive permutation group of labels, common to all energies. For a specified pure reference the optimal mean success is
 ```math
- P_{\rm succ}=\sum_t \left(\frac{\operatorname{tr}\sqrt{C_t}}m\right)^2.
+ P_{\rm succ}=\sum_t \left(\frac{\mathrm{tr}\,\sqrt{C_t}}m\right)^2.
 ```
-Every label attains the same success, so this also optimizes worst-label success. Within a block write $V$ for the matrix of projected columns $v_i$ and $R=\sqrt{VV^*}$. Inverses are on its support. Then $V^*R^{-1}V=\sqrt{C_t}$ by singular value decomposition. Each diagonal entry is the common value $a=\operatorname{tr}\sqrt{C_t}/m$ by transitivity. Measure the effects $R^{-1}v_i v_i^*R^{-1}$, which sum to identity on the support, distributing the orthogonal complement uniformly. They contribute $a^2$ per label. For any competing effects, $v_i v_i^*\le aR$ by Cauchy–Schwarz, giving mean contribution at most $a\operatorname{tr}R/m=a^2$. This proves the formula. For mixed references it gives an upper bound by purification.
+Every label attains the same success, so this also optimizes worst-label success. Within a block write $V$ for the matrix of projected columns $v_i$ and $R=\sqrt{VV^*}$. Inverses are on its support. Then $V^*R^{-1}V=\sqrt{C_t}$ by singular value decomposition. Each diagonal entry is the common value $`a=\mathrm{tr}\,\sqrt{C_t}/m`$ by transitivity. Measure the effects $R^{-1}v_i v_i^*R^{-1}$, which sum to identity on the support, distributing the orthogonal complement uniformly. They contribute $a^2$ per label. For any competing effects, $v_i v_i^*\le aR$ by Cauchy–Schwarz, giving mean contribution at most $`a\,\mathrm{tr}\,R/m=a^2`$. This proves the formula. For mixed references it gives an upper bound by purification.
 
 Take the [minimum-motion model with energy-preserving companions](energyblocks.md#arithmetic-directions-split-into-sectors), with $m=8^k$ and $0\le\epsilon\lt1-1/m$. On a definite input the free optimum has pointer columns $y_i$ of $AK$, where $A$ has orthonormal columns $a_i$ and $K$ has diagonal $\sqrt{1-\epsilon}$ and other entries $\sqrt{\epsilon/(m-1)}$. Thus $K$ acts by
 ```math

@@ -6,7 +6,7 @@ A detector can conserve total energy and still attain the unconstrained cost for
 
 ## Conditions
 
-Keep the [mean cost, binary question and calibration](action.md) with $0\le\epsilon<1/2$. Write $P_0,P_1$ for the two data projectors, $p=\operatorname{rank}(P_1)/d$, $q=1-p$, $\delta=\arcsin\sqrt\epsilon$ and $D=\pi/2-2\delta$. The detector now has any finite dimension at least two, pure blank $b$ and freely chosen complementary orthogonal readout projectors $Q_0,Q_1$. Any auxiliary memory is counted in that detector, including its motion. Take a given additive conserved quantity
+Keep the [mean cost, binary question and calibration](action.md) with $0\le\epsilon<1/2$. Write $P_0,P_1$ for the two data projectors, $`p=\mathrm{rank}(P_1)/d`$, $q=1-p$, $\delta=\arcsin\sqrt\epsilon$ and $D=\pi/2-2\delta$. The detector now has any finite dimension at least two, pure blank $b$ and freely chosen complementary orthogonal readout projectors $Q_0,Q_1$. Any auxiliary memory is counted in that detector, including its motion. Take a given additive conserved quantity
 ```math
  L=G\otimes I+I\otimes F,\qquad F=\sum_e e\Pi_e,
  \qquad w_e=\|\Pi_e b\|^2 ,
@@ -15,7 +15,7 @@ with $G,F$ self-adjoint and $\Pi_e$ the distinct spectral projections. In energy
 
 **Theorem.** The unconstrained value $TA=pqD^2$ can be attained precisely when $[G,P_1]=0$ and the relevant condition below holds.
 
-* **Readout commutes with detector energy**, $[Q_i,F]=0$. Each $e$ with $w_e>0$ has $\operatorname{rank}\Pi_e\ge2$.
+* **Readout commutes with detector energy**, $[Q_i,F]=0$. Each $e$ with $w_e>0$ has $`\mathrm{rank}\Pi_e\ge2`$.
 * **Readout unrestricted.** Let $S$ be the set of energies whose eigenspace is one dimensional. Signs $s_e\in\{-1,1\}$ must exist with
 ```math
  \left|\sum_{e\in S}s_e w_e\right|\le\sum_{e\notin S}w_e .
@@ -25,7 +25,7 @@ The conservation law here applies to the coupling. A readout mixing detector ene
 
 ## Why the conditions are necessary
 
-Use $\theta_i=\arccos\|Q_i b\|$. The same angle bound as for a qubit applies by Cauchy–Schwarz on the **two ranges** of $I\otimes Q_i$. At equality put $a_i=Q_i b/\|Q_i b\|$. Both projections of the blank are nonzero since $\theta_0=\delta+pD$ and $\theta_1=\delta+qD$. Saturating the bound forces each nonzero final component for every branch basis vector $x$ to be a positive multiple of $x\otimes a_j$ in range $j$. Thus for unit inputs $x\in\operatorname{ran}P_i$,
+Use $\theta_i=\arccos\|Q_i b\|$. The same angle bound as for a qubit applies by Cauchy–Schwarz on the **two ranges** of $I\otimes Q_i$. At equality put $a_i=Q_i b/\|Q_i b\|$. Both projections of the blank are nonzero since $\theta_0=\delta+pD$ and $\theta_1=\delta+qD$. Saturating the bound forces each nonzero final component for every branch basis vector $x$ to be a positive multiple of $x\otimes a_j$ in range $j$. Thus for unit inputs $`x\in\mathrm{ran}\,P_i`$,
 ```math
  U(T)(x\otimes b)=x\otimes y_i,\qquad
  y_0=b\cos(pD)-c\sin(pD),\qquad y_1=b\cos(qD)+c\sin(qD),
@@ -40,11 +40,11 @@ Taking the matrix element of $L$ between prepared inputs $x_0,x_1$ from the two 
 ```
 Thus $[G,P_1]=0$ since $D>0$. In each branch take $x$ to be a $G$ eigenvector. Its data energy is unchanged, so conservation of the full distribution of $L$ gives $\|\Pi_e y_i\|^2=w_e$ in each branch. Put $b_e=\Pi_e b$ and $c_e=\Pi_e c$. For $s=-pD,qD$ this says
 ```math
- (\|c_e\|^2-w_e)\sin^2 s+2\operatorname{Re}\langle b_e,c_e\rangle\sin s\cos s=0.
+ (\|c_e\|^2-w_e)\sin^2 s+2\,\mathrm{Re}\,\langle b_e,c_e\rangle\sin s\cos s=0.
 ```
 Dividing by $\sin^2 s$ gives two distinct cotangents of opposite signs. Consequently
 ```math
- \boxed{\|c_e\|^2=w_e,\qquad \operatorname{Re}\langle b_e,c_e\rangle=0.}
+ \boxed{\|c_e\|^2=w_e,\qquad \mathrm{Re}\,\langle b_e,c_e\rangle=0.}
 ```
 
 When $Q_i$ commute with $F$, the two vectors $\Pi_e a_0,\Pi_e a_1$ are orthogonal. Since the transformation between $b,c$ and $a_0,a_1$ is real, $\langle b_e,c_e\rangle$ is real as well and must vanish. This requires dimension at least two in each occupied block.
@@ -63,7 +63,7 @@ Omit the second term when its coefficient vanishes and set unoccupied components
 ```
 For unrestricted readout take the projection onto $a_0$ and its complement. For commuting readout project onto the span of all $\Pi_e a_0$ and its complement. The construction with $t_e=0$ makes these components orthogonal to $\Pi_e a_1$ in every block.
 
-On $\operatorname{span}(b_e,c_e)$ set $K b_e=c_e$, $K c_e=-b_e$. This is consistent even when $c_e=\pm i b_e$. It is skew-adjoint since the norms agree and the inner product is imaginary. Set $K=0$ on the remaining directions. Then $[K,F]=0$ and the unitary path
+On $`\mathrm{span}(b_e,c_e)`$ set $K b_e=c_e$, $K c_e=-b_e$. This is consistent even when $c_e=\pm i b_e$. It is skew-adjoint since the norms agree and the inner product is imaginary. Set $K=0$ on the remaining directions. Then $[K,F]=0$ and the unitary path
 ```math
  U(t)=P_0\otimes\exp(-pDtK/T)+P_1\otimes\exp(qDtK/T)
 ```

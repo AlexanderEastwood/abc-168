@@ -6,13 +6,13 @@
 
 We take the determinant Hamiltonian in [Krasnov and Mitsou, Eq. (6.1)](https://arxiv.org/pdf/2012.05706v2#page=29) with unit densitized lapse and zero shift, temporal gauge potential and reality multipliers. The diagonal integration has a precedent in [Herfray, Krasnov and Shtanov, Eq. (69)](https://arxiv.org/pdf/1510.05820v2#page=21). The Fourier rank result here concerns the following transcription. Its interpretation in the full theory requires a separate review.
 
-Spatial indices label rows. Put $X=A/i$ for the connection, unrelated to any curvature wedge matrix denoted by $X$ elsewhere. Let $J(F)$ be the derivative of the cofactor map at $F$. Write $B=i\,\operatorname{curl}X-\operatorname{cof}X$ and $L=i\,\operatorname{curl}-J(X)$. The Hamiltonian density $\det E+\det B$ gives
+Spatial indices label rows. Put $X=A/i$ for the connection, unrelated to any curvature wedge matrix denoted by $X$ elsewhere. Let $J(F)$ be the derivative of the cofactor map at $F$. Write $`B=i\,\mathrm{curl}\,X-\mathrm{cof}\,X`$ and $`L=i\,\mathrm{curl}-J(X)`$. The Hamiltonian density $\det E+\det B$ gives
 
 ```math
- X'=\operatorname{cof}E,\qquad E'=-L\operatorname{cof}B .
+ X'=\mathrm{cof}\,E,\qquad E'=-L\,\mathrm{cof}\,B .
 ```
 
-Here curl acts on each spatial column and is formally symmetric for the integrated bilinear pairing. Take a positive diagonal background with $\det E=(\det X)^2$. At the event normalize $X=I$ and $E=\operatorname{diag}(d_i)$ by [a fixed change of coordinates](rechart.md). This preserves time derivative ranks since the constant transformation intertwines the evolution and scales time by a nonzero constant. Use the evolving background when differentiating.
+Here curl acts on each spatial column and is formally symmetric for the integrated bilinear pairing. Take a positive diagonal background with $\det E=(\det X)^2$. At the event normalize $X=I$ and $`E=\mathrm{diag}(d_i)`$ by [a fixed change of coordinates](rechart.md). This preserves time derivative ranks since the constant transformation intertwines the evolution and scales time by a nonzero constant. Use the evolving background when differentiating.
 
 ## The doubled mode
 
@@ -20,7 +20,7 @@ For $U=\delta X$ and $V=\delta E$ write $L_k=-[k]_\times\otimes I_3-J(X)$ in row
 
 ```math
  \delta B=L_kU,\qquad U'=J(E)V,\qquad
- V'=J(\operatorname{cof}B)U-L_k J(B)L_kU .
+ V'=J(\mathrm{cof}\,B)U-L_k J(B)L_kU .
 ```
 
 Set $S=VB^T+E(\delta B)^T$. The seven canonical rows in one sector are the following expressions, where the cross products use the row vectors and the colon denotes the entrywise bilinear pairing.
@@ -29,7 +29,7 @@ Set $S=VB^T+E(\delta B)^T$. The seven canonical rows in one sector are the follo
 \begin{aligned}
  G&=\sum_{i=1}^3\left(X_{i,:}\times V_{i,:}+U_{i,:}\times E_{i,:}+k_i V_{i,:}\right),\\
  D_{ij}&=S_{ij}-S_{ji}\quad(i\lt j),\\
- H&=\operatorname{cof}E:V+\operatorname{cof}B:\delta B .
+ H&=\mathrm{cof}\,E:V+\mathrm{cof}\,B:\delta B .
 \end{aligned}
 ```
 
@@ -43,13 +43,13 @@ On these data the equations give
 
 ```math
  P'=2u^3q^{-1},\qquad
- q'=u^3\left(P^{-1}+\operatorname{tr}(q^{-1}P^{-1})q\right).
+ q'=u^3\left(P^{-1}+\mathrm{tr}(q^{-1}P^{-1})q\right).
 ```
 
 Reality fixes six imaginary entries of $q$. Thus $u$ is real on the local positive branch and $\det P$ is fixed by $q$. The first derivative fixes the other five imaginary components of $P$ since
 
 ```math
- P^{-1}=u^{-3}\left(q'-\tfrac14\operatorname{tr}(q^{-1}q')q\right).
+ P^{-1}=u^{-3}\left(q'-\tfrac14\,\mathrm{tr}(q^{-1}q')q\right).
 ```
 
 These coordinates are regular near the positive background. The evolution preserves real $P,q$. Hence the homogeneous cumulative ranks are 8, 14 and then 19 at every higher order.

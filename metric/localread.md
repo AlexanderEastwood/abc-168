@@ -23,7 +23,7 @@ For one conditional product input, purify each cell separately if necessary. Den
 ```math
  \langle (Q_j-s_j)y,(Q_k-s_k)y\rangle=0.
 ```
-Within each residue class of positions modulo $2L+1$, the nonzero fluctuation vectors are therefore orthogonal. Their norms are $\sqrt{s_j(1-s_j)}$. Projecting the velocity onto their normalized directions and using $\operatorname{Re}\langle y,\dot y\rangle=0$ gives
+Within each residue class of positions modulo $2L+1$, the nonzero fluctuation vectors are therefore orthogonal. Their norms are $\sqrt{s_j(1-s_j)}$. Projecting the velocity onto their normalized directions and using $`\mathrm{Re}\,\langle y,\dot y\rangle=0`$ gives
 ```math
  \sum_{j=1}^n \left|\frac{d}{dt}\arccos\sqrt{s_j(t)}\right|^2
  \le (2L+1)\|\dot y(t)\|^2.
@@ -129,7 +129,7 @@ Let $N$ count cells orthogonal to the initial pointer blank. The operator $D=\mi
  (k-3)(1-\tau)\le12M\int_0^1\|P y(t)\|^2dt .
 ```
 
-Put $\theta=\arccos\operatorname{Re}\langle y(0),y(1)\rangle$. Because the endpoint lies in the correct pointer range, $\gamma\le\theta\le\pi-\gamma$. The constant-speed shortest arc $z(t)$ joining the actual endpoints has $Pz(t)=\sin(\theta t)Py(1)/\sin\theta$, of squared norm at most $\tau/\sin^2\gamma$. Since $u=y-z$ has both endpoints zero and $z''=-\theta^2z$, integration by parts and the interval Poincaré inequality give
+Put $`\theta=\arccos\mathrm{Re}\,\langle y(0),y(1)\rangle`$. Because the endpoint lies in the correct pointer range, $\gamma\le\theta\le\pi-\gamma$. The constant-speed shortest arc $z(t)$ joining the actual endpoints has $Pz(t)=\sin(\theta t)Py(1)/\sin\theta$, of squared norm at most $\tau/\sin^2\gamma$. Since $u=y-z$ has both endpoints zero and $z''=-\theta^2z$, integration by parts and the interval Poincaré inequality give
 ```math
  \int_0^1\|\dot y\|^2dt-\theta^2
  =\int_0^1(\|\dot u\|^2-\theta^2\|u\|^2)dt
@@ -156,8 +156,8 @@ For the general propagation method see [Bachmann, Michalakis, Nachtergaele and S
 ```
 Each commutator enlarges the interval by at most two cells on each side and multiplies the norm by at most $2B$. Reapply the identity to the remaining full evolution with this larger interval. After $k$ commutators the integral remainder has norm at most $(2B(t-s))^k/k!$ by simplex volume. For a single-cell starting observable the retained terms are supported within radius $2k$. This estimate uses only the boundary strength and unitarity of every interior evolution.
 
-Apply this expansion to two different correct-answer projectors a distance $d$ apart with $k=\lfloor(d-1)/4\rfloor$. Write $a=(2BT)^k/k!$, with $a=1$ at $k=0$. The two approximants have disjoint supports, hence zero covariance on the initial product state. Their norms are at most $1+a$. By expanding the covariance bilinearly and using $|\operatorname{Cov}(X,Y)|\le\|X\|\|Y\|$ for self-adjoint operators in a state, the original covariance has modulus at most $\min(1,4a)$ (compare each original observable to its approximant in turn to get $2a+a^2$, and use the trivial bound once $a\ge1/4$ holds). The approximants are self-adjoint since commutation is multiplied by $\mathrm i$.
+Apply this expansion to two different correct-answer projectors a distance $d$ apart with $k=\lfloor(d-1)/4\rfloor$. Write $a=(2BT)^k/k!$, with $a=1$ at $k=0$. The two approximants have disjoint supports, hence zero covariance on the initial product state. Their norms are at most $1+a$. By expanding the covariance bilinearly and using $`|\mathrm{Cov}(X,Y)|\le\|X\|\|Y\|`$ for self-adjoint operators in a state, the original covariance has modulus at most $\min(1,4a)$ (compare each original observable to its approximant in turn to get $2a+a^2$, and use the trivial bound once $a\ge1/4$ holds). The approximants are self-adjoint since commutation is multiplied by $\mathrm i$.
 
-For a conditional product input define $S=\sum_j Q_j$ using its correct labels. Each $k$ accounts for at most eight neighbors per cell, so $\operatorname{Var}_{y(t)} S\le nC$. The series bound follows from $k!\ge(k/\mathrm e)^k$, since for $k\ge4\mathrm e BT$ and $k\ge1$ the factorial term is at most $2^{-k}$. As $|d\langle S\rangle/dt|\le2\sqrt{nC}\|\dot y\|$, integrated mean progress is at most $2\sqrt{nCTA}$ by Cauchy–Schwarz. The initial mean over labels is $n/8$ and the final mean at least $n(1-\epsilon)$, giving the claim.
+For a conditional product input define $S=\sum_j Q_j$ using its correct labels. Each $k$ accounts for at most eight neighbors per cell, so $`\mathrm{Var}_{y(t)}\, S\le nC`$. The series bound follows from $k!\ge(k/\mathrm e)^k$, since for $k\ge4\mathrm e BT$ and $k\ge1$ the factorial term is at most $2^{-k}$. As $|d\langle S\rangle/dt|\le2\sqrt{nC}\|\dot y\|$, integrated mean progress is at most $2\sqrt{nCTA}$ by Cauchy–Schwarz. The initial mean over labels is $n/8$ and the final mean at least $n(1-\epsilon)$, giving the claim.
 
 A bound on information propagation has entered through the interaction graph and the norm constraint. This argument supplies no Lorentzian signature, universal speed or dynamics for the graph. In particular the placement of the cells on a line was a choice. The geometry of a shared-index tensor at three stations and the geometry of detector interactions play different roles.

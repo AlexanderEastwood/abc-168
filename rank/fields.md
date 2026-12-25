@@ -9,7 +9,7 @@
 Fix a positive anisotropic diagonal event. Work in the [normalized frame](rechart.md), transforming the frequency lattice along with the background. Let $M_j(k)$ consist of canonical rows and reality rows through derivative $j$, with $j=0$ including undifferentiated reality. Let $A(k)$ be the [ten generator columns in physical coordinates](spatial.md). Write
 
 ```math
- \mathcal G_s=\left\{z\in H^s:\widehat z(k)\in\operatorname{ran}A(k)
+ \mathcal G_s=\left\{z\in H^s:\widehat z(k)\in\mathrm{ran}\,A(k)
        \text{ for almost every } k\ne0\right\}.
 ```
 
@@ -35,7 +35,7 @@ To prove sharpness on $\mathbb R^3$, take order zero for distinct entries and or
  \ker M_j(k)\cap\ker A(k)^* .
 ```
 
-Indeed the stacked matrix has constant rank $\operatorname{rank}M_j+10$ there because $M_jA=0$. Solve for pivot variables with one free component set to one. Multiply by a nonzero smooth bump compactly supported in the ball. Add its conjugate with exchanged sectors on the opposite ball, choosing disjoint balls. This enforces the doubled Fourier pairing and gives Schwartz data passing the lower tests but lying outside the generator span. On a torus the same pairing at one exceptional pair of frequencies proves necessity of the maximum. No limiting argument in lattice size is used.
+Indeed the stacked matrix has constant rank $`\mathrm{rank}\,M_j+10`$ there because $M_jA=0$. Solve for pivot variables with one free component set to one. Multiply by a nonzero smooth bump compactly supported in the ball. Add its conjugate with exchanged sectors on the opposite ball, choosing disjoint balls. This enforces the doubled Fourier pairing and gives Schwartz data passing the lower tests but lying outside the generator span. On a torus the same pairing at one exceptional pair of frequencies proves necessity of the maximum. No limiting argument in lattice size is used.
 
 ## Why placement of the lattice matters
 

@@ -22,7 +22,7 @@ The only irreducible complex representation of $H$ with nontrivial translation a
 
 Here are the small counts used below. For a permutation module, the dimension of the fixed space is the average number of fixed objects. The dimension of the commuting endomorphism space is the average square of the fixed count, by applying the same argument to ordered pairs.
 
-| $\dim W$ | $\dim W^N$ | $\dim W^H$ | $\dim\operatorname{End}_G(W)$ |
+| $\dim W$ | $\dim W^N$ | $\dim W^H$ | $`\dim\mathrm{End}_G(W)`$ |
 |---|---|---|---|
 | 28 | 4 | 2 | 6 |
 | 42 | 6 | 2 | 9 |
@@ -31,7 +31,7 @@ If $N$ acts trivially on $F$, projection of $W\ominus P$ to $F$ factors through 
 
 For 28 lists the determinant square-class character $\delta$ occurs in $W$, as checked below. Its restriction to $H$ is nontrivial and trivial on $N$. Its line projects nontrivially onto $F$, since the projection norms are equal at all eight answers. This gives $\dim F\ge 6+1+1=8$.
 
-For 42 lists suppose $\dim F\le7$. Then $F$ is a trivial line plus $D$. Projecting an endomorphism of $W$ to $F$ gives an injection of $\operatorname{End}_G(W)$ into $\operatorname{Hom}_H(W,F)$ since the other projections are determined by equivariance. But the latter dimension is
+For 42 lists suppose $\dim F\le7$. Then $F$ is a trivial line plus $D$. Projecting an endomorphism of $W$ to $F$ gives an injection of $`\mathrm{End}_G(W)`$ into $`\mathrm{Hom}_H(W,F)`$ since the other projections are determined by equivariance. But the latter dimension is
 ```math
  \dim W^H+\frac{\dim W-\dim W^N}{6}=2+6=8,
 ```
@@ -50,7 +50,7 @@ Since $P$ has one trivial line, its complement is irreducible by the first equal
 ```math
  W=P\oplus(\delta\otimes P)\oplus R,\qquad
  \dim R=12,\quad \dim R^N=0,\quad
- \dim\operatorname{End}_G(R)=2 .
+ \dim\mathrm{End}_G(R)=2 .
 ```
 Thus $R$ consists of two inequivalent irreducibles with multiplicity one each.
 

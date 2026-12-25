@@ -24,7 +24,7 @@ The minimum is attained at a unique interior point near $0.74006735$. Indeed $f'
 
 Let $E_e$ be a detector energy projection, zero if the energy is absent, and $W_d$ the sum of the detector spaces at $d,d+1$. Fix a unit input of definite label $i$ and data energy $g$. On projecting its final state onto data energy $g'$, every detector component lies in
 ```math
- \operatorname{ran} Q_i\cap W_{g-g'}.
+ \mathrm{ran}\, Q_i\cap W_{g-g'}.
 ```
 This follows from perfect calibration and conservation, since the only initial total energies are $g,g+1$. For each shift $d$ the 64 intersections have a common dimension by transitivity of the companions, which preserve every $W_d$. They are mutually orthogonal and $\dim W_d\le100$. Thus whenever a shift is used, each intersection is a line.
 

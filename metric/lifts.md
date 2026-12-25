@@ -34,7 +34,7 @@ Let $I$ be the set of active types, $n_t$ their multiplicities, $J$ the selected
 
 **Route theorem.** The possible permutations of the $J$ addresses are precisely
 ```math
- \boxed{\{\pi|_J:\pi\in\operatorname{Aut}(\mathcal C_I),\quad
+ \boxed{\{\pi|_J:\pi\in\mathrm{Aut}(\mathcal C_I),\quad
         \pi J=J,\quad n_{\pi t}=n_t\text{ for every }t\in I\}.}
 ```
 Each is achievable by a permutation of whole slots, with exact conjugation and no local relabeling. The formula concerns the address part of any lift. We do not classify all local relabelings or unitaries inside a sector.
@@ -64,7 +64,7 @@ Projection onto each active type is onto $\Gamma$. Write $N_t$ for its kernel an
 
 For any subset $B\subseteq I$, project the group to those types and take its image in the product of their abelianizations. The order is
 ```math
- 2^{3\operatorname{rank}_{\mathbb F_2}(v_t:t\in B)} .
+ 2^{3\,\mathrm{rank}_{\mathbb F_2}(v_t:t\in B)} .
 ```
 Indeed $\Gamma$ abelianizes to three independent binary letters, and each letter supplies the projected incidence code. This order is preserved since the automorphism induces isomorphisms on the individual quotients $\Lambda/N_t$. Thus the type permutation preserves all binary column ranks. In particular it preserves minimal dependent subsets. Each gives a binary relation with every coefficient one on its support, and these relations span the entire relation space by successively subtracting minimal dependencies. The incidence code is its orthogonal complement. Thus the permutation preserves $\mathcal C_I$.
 

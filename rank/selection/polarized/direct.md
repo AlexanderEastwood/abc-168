@@ -1,7 +1,7 @@
 # Direct degree-seven check for the determinant squared
 
 **Both curvature projections give 52160** for the unit coefficient of
-$(\operatorname{tr}X)(\det U)^2$ at $p=1$ and $\delta=\pi/2-1$.
+$`(\mathrm{tr}\,X)(\det U)^2`$ at $p=1$ and $\delta=\pi/2-1$.
 [The script](direct.py) uses only Python's standard library, with integer
 arithmetic and exact rational coefficients. Run it from this directory.
 
@@ -31,18 +31,18 @@ l'=\frac{A+(q^2+B w_z^2)/a}{2},\quad v'=l'-A,
 
 Start at $h=0$ with $w=2t\cos z$, $q=-w$, $l=0$, $v=-w^2/2$.
 The alternate run adds $t^2\cos 2z$ times $(1,1/3,2)$ to $(w,q,l)$
-and solves $v_z=q w_z$ with mean $4t^2$. The script checks the momentum
+and solves $`v_z=q w_z`$ with mean $4t^2$. The script checks the momentum
 condition, the prescribed linear mode, and the full Einstein curvature
 conditions through $t^7h^4$ from metric jets through $h^6$.
 
 Compute $X$ from the wedge products of the reference curvature, with
-$\nu_0=a^4\,d\eta\wedge dx\wedge dy\wedge dz$. Differentiate the trace
+$`\nu_0=a^4\,d\eta\wedge dx\wedge dy\wedge dz`$. Differentiate the trace
 square root by its binomial series through power eight and differentiate
 the determinant by cofactors. Check the gradient in all six symmetric
 directions by separately propagating first variations through matrix
 products and the determinant permutation sum.
 
-Form $\mathcal B=(I-f_X/2)3\sqrt X/\operatorname{tr}\sqrt X$. Assemble the
+Form $`\mathcal B=(I-f_X/2)3\sqrt X/\mathrm{tr}\,\sqrt X`$. Assemble the
 $12\times12$ closure matrix on basis one-forms at $t=h=0$ and solve
 $d_{\Gamma+\alpha}(\mathcal B\Sigma)=0$ coefficient by coefficient through $t^7h^3$.
 For the metric correction at order six use the magnetic curvature trace,
@@ -53,25 +53,25 @@ and $\mathcal B$ using these repaired fields.
 
 | Verified identity after repair | Amplitude through | Time through |
 | --- | ---: | ---: |
-| $F=-R\Sigma$ and $F_i\wedge\overline{F_j}=0$ | 6 | 2 |
-| $d_A(f_XF)=0$ | 6 | 1 |
-| $\mathcal B_{\rm repaired}=\mathcal B_{\rm reference}$ | 7 | 2 |
-| $d_A(\mathcal B_{\rm repaired}\Sigma)=0$ | 7 | 1 |
+| $F=-R\Sigma$ and $`F_i\wedge\overline{F_j}=0`$ | 6 | 2 |
+| $`d_A(f_XF)=0`$ | 6 | 1 |
+| $`\mathcal B_{\rm repaired}=\mathcal B_{\rm reference}`$ | 7 | 2 |
+| $`d_A(\mathcal B_{\rm repaired}\Sigma)=0`$ | 7 | 1 |
 
 As an independent check after both curvature readouts, the program verifies
 
 ```math
- \mathcal B=I-3D\left(U^2-\tfrac13\operatorname{tr}(U^2)I\right)R+O(t^8).
+ \mathcal B=I-3D\left(U^2-\tfrac13\,\mathrm{tr}(U^2)I\right)R+O(t^8).
 ```
 
-Indeed the derivative of $(\operatorname{tr}X)D^2$ is $6D(U^2-JI/3)-5D^2I$ by the traceless cofactor identity, and the last term begins at order eight. This check detects errors shared by both gradient paths and supplies no data to the solver. We also check that twice the derivative of $\operatorname{tr}\sqrt X$ times $\sqrt X$ gives the identity.
+Indeed the derivative of $`(\mathrm{tr}\,X)D^2`$ is $6D(U^2-JI/3)-5D^2I$ by the traceless cofactor identity, and the last term begins at order eight. This check detects errors shared by both gradient paths and supplies no data to the solver. We also check that twice the derivative of $`\mathrm{tr}\,\sqrt X`$ times $\sqrt X$ gives the identity.
 
 ## Two readouts
 
 Let $\beta$ denote the opposite-chirality block of the repaired curvature.
 The corresponding symmetric $xy$ entry for the Levi-Civita connection
 vanishes, as checked explicitly. At degree seven and $h=0$ the coefficients
-of $2a^2(\operatorname{sym}\beta)_{12}$ at $+7,-7$ are $-52160,+52160$.
+of $`2a^2(\mathrm{sym}\,\beta)_{12}`$ at $+7,-7$ are $-52160,+52160$.
 Taking the imaginary part in position space, extracting $+7$, and dividing
 by $i$ gives $52160$. As a second readout the script computes directly
 
@@ -80,7 +80,7 @@ by $i$ gives $52160$. As a second readout the script computes directly
 =52160 \qquad (h=0).
 ```
 
-The agreement follows by expanding about $F_0=-\Sigma_0$ since the opposite
+The agreement follows by expanding about $`F_0=-\Sigma_0`$ since the opposite
 block starts at degree seven. Both data sets give this value even though
 the seventh-order connection correction changes and the mixed wedge's
 $+5$ harmonic changes from $-384064$ to $182336$.

@@ -6,24 +6,24 @@
 
 For the prescribed first variation $V$, the longitudinal row and column vanish, so $\det V=0$. This cancellation has a helicity counterpart. The transverse tensor contraction in [Soda, Kodama and Nozawa, Eq. (3.17)](https://arxiv.org/pdf/1106.3228#page=9) vanishes on a degenerate momentum triangle with all three lengths nonzero. A vanishing transverse contraction can coexist with a nonzero longitudinal response of the derivative of the action.
 
-There is a closer overlap with [Pavlo Hinkulov, *Quantitative rigidity from near-simplicity in chiral pure-connection gravity*, version 8, Proposition 14](https://doi.org/10.5281/zenodo.25395065). Take the representative $f-2\operatorname{tr}X$, so its derivative is $M=f_X-2I$ and its value at $I$ is $-6=3g_2$. In the [notation of this note](README.md#2-which-part-of-the-field-equation-changes-first), the normalized response is
+There is a closer overlap with [Pavlo Hinkulov, *Quantitative rigidity from near-simplicity in chiral pure-connection gravity*, version 8, Proposition 14](https://doi.org/10.5281/zenodo.25395065). Take the representative $`f-2\,\mathrm{tr}\,X`$, so its derivative is $M=f_X-2I$ and its value at $I$ is $-6=3g_2$. In the [notation of this note](README.md#2-which-part-of-the-field-equation-changes-first), the normalized response is
 
 ```math
- \widehat W=\frac{MXM^T}{(\operatorname{tr}\sqrt X)^2}
+ \widehat W=\frac{MXM^T}{(\mathrm{tr}\,\sqrt X)^2}
  =\frac49(I+T)^2 .
 ```
 
-Write $\operatorname{dev}$ for the traceless part. The quadratic Taylor identity in Proposition 14 extends from real symmetric traceless directions to complex ones by polynomial continuation. Along $I+tV$, its degree-two coefficient is
+Write $`\mathrm{dev}`$ for the traceless part. The quadratic Taylor identity in Proposition 14 extends from real symmetric traceless directions to complex ones by polynomial continuation. Along $I+tV$, its degree-two coefficient is
 
 ```math
- [\operatorname{dev}\widehat W]_{t^2}
- =\frac{g_2(4g_3-3g_2)}{36}\operatorname{dev}(V^2)
+ [\mathrm{dev}\,\widehat W]_{t^2}
+ =\frac{g_2(4g_3-3g_2)}{36}\,\mathrm{dev}(V^2)
  =-\frac{2}{9}\lambda j Z .
 ```
 
-Here $g_2=-2$, $g_3=-3/2+6\lambda$ and $\operatorname{dev}(V^2)=jZ/6$. Since $T$ starts at second order, this already yields $\operatorname{dev}T_2=-\lambda jZ/4$. The comparison is algebraic. Proposition 14 does not address solving the closure equation, repairing the metric or obstructing a subsequent order.
+Here $g_2=-2$, $g_3=-3/2+6\lambda$ and $`\mathrm{dev}(V^2)=jZ/6`$. Since $T$ starts at second order, this already yields $`\mathrm{dev}\,T_2=-\lambda jZ/4`$. The comparison is algebraic. Proposition 14 does not address solving the closure equation, repairing the metric or obstructing a subsequent order.
 
-The [scattering comparison](README.md#8-what-the-earlier-results-cover) identifies both weight-two parameters in earlier work. In the [effective coordinates](sampling.md#1-a-polynomial-for-the-highest-harmonic), the normalized four-point contact combination is $72\mu+3\lambda=72d_0+18d_1^2$. Its vanishing differs from the condition $d_0=0$ in general. A contact term alone cannot give the single-wave test.
+The [scattering comparison](README.md#8-what-the-earlier-results-cover) identifies both weight-two parameters in earlier work. In the [effective coordinates](sampling.md#1-a-polynomial-for-the-highest-harmonic), the normalized four-point contact combination is $`72\mu+3\lambda=72d_0+18d_1^2`$. Its vanishing differs from the condition $d_0=0$ in general. A contact term alone cannot give the single-wave test.
 
 ## Which reality problem?
 

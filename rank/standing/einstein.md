@@ -2,7 +2,7 @@
 
 **Both the quadratic and cubic tests pass in Einstein gravity.** The wave carries zero net spatial momentum. In the gauge below, the quadratic source still forces a spatially homogeneous change in the metric. Suppressing this change would give a false obstruction. At third order, two forced harmonics suffice.
 
-This construction gives a real, periodic metric with every component of $\operatorname{Ric}(g)-3g$ of order $O(\varepsilon^4)$ on any fixed compact interval of negative conformal time. The order counts powers of amplitude. This tests one seed in the Einstein theory with cosmological constant 3. The determinant theory requires its own test.
+This construction gives a real, periodic metric with every component of $`\mathrm{Ric}(g)-3g`$ of order $O(\varepsilon^4)$ on any fixed compact interval of negative conformal time. The order counts powers of amplitude. This tests one seed in the Einstein theory with cosmological constant 3. The determinant theory requires its own test.
 
 ## A metric realizing the first variation
 
@@ -23,7 +23,7 @@ q=\frac{2(\sin(p+\delta)-p\cos(p+\delta))}{k^3},
 \qquad q''+2a q'+k^2q=0 .
 ```
 
-At first order set $w=\varepsilon u$ and set $n,d$ to zero. In spatial order $(x,y,z)$ the relative coframe variation is $u\,\operatorname{diag}(1,-1,0)$. The relative metric variation is twice this. This factor matters for the quadratic source.
+At first order set $w=\varepsilon u$ and set $n,d$ to zero. In spatial order $(x,y,z)$ the relative coframe variation is $`u\,\mathrm{diag}(1,-1,0)`$. The relative metric variation is twice this. This factor matters for the quadratic source.
 
 ## Exact component reduction
 
@@ -134,19 +134,19 @@ The Ricci calculation proves existence on the interval. A separate [chiral check
 
 ### Einstein evolution
 
-Use the Einstein specialization of [Krasnov and Mitsou, Eqs. (4.24) and (5.19)](https://arxiv.org/pdf/2012.05706v2#page=21). With the sign of the background chosen here take $H=3+\operatorname{tr}\psi$. Its derivative is $I$. In sector $s=\pm1$ use $A_s=si X_s$, $b_s=-B_s$, $E_s=B_s\psi_s^{-1}$. There is an important difference in the meaning of the electric field. The densitized inverse spatial metric is $E_s E_s^T$ in Einstein gravity. In determinant gravity it is $E_s b_s^T$.
+Use the Einstein specialization of [Krasnov and Mitsou, Eqs. (4.24) and (5.19)](https://arxiv.org/pdf/2012.05706v2#page=21). With the sign of the background chosen here take $`H=3+\mathrm{tr}\,\psi`$. Its derivative is $I$. In sector $s=\pm1$ use $A_s=si X_s$, $b_s=-B_s$, $E_s=B_s\psi_s^{-1}$. There is an important difference in the meaning of the electric field. The densitized inverse spatial metric is $E_s E_s^T$ in Einstein gravity. In determinant gravity it is $E_s b_s^T$.
 
-Suppress $s$ on the fields. With $f=\det E$ and zero shift and temporal connection, write $\Sigma=F\psi^{-1}$ in row notation. Its temporal matrix is $-si\operatorname{cof}E$. This solves the same-sector wedge condition since $si\operatorname{sym}(\Sigma_0^T E)=f I$. The mixed equation follows from equality of the two metric matrices on the positive branch. In particular this equality fixes the common volume by $\det(E E^T)=(\det E)^2$.
+Suppress $s$ on the fields. With $f=\det E$ and zero shift and temporal connection, write $\Sigma=F\psi^{-1}$ in row notation. Its temporal matrix is $`-si\,\mathrm{cof}\,E`$. This solves the same-sector wedge condition since $`si\,\mathrm{sym}(\Sigma_0^T E)=f I`$. The mixed equation follows from equality of the two metric matrices on the positive branch. In particular this equality fixes the common volume by $\det(E E^T)=(\det E)^2$.
 
 Put $U=-\psi=E^{-1}b$ and let $(L_s X)_h=shp K X_h$ at harmonic $h$, with $p=k/a_0$ as in the full determinant calculation. Let $J$ denote the bilinear cofactor there. The temporal curvature equals $\Sigma_0\psi$ and the spatial closure evolves by the covariant curl of $\Sigma_0$. Thus
 
 ```math
- b=\operatorname{cof}X+L_sX,\qquad
- \dot X=(\operatorname{cof}E)\,U,\qquad
- \dot E=L_s(\operatorname{cof}E)+J(X,\operatorname{cof}E).
+ b=\mathrm{cof}\,X+L_sX,\qquad
+ \dot X=(\mathrm{cof}\,E)\,U,\qquad
+ \dot E=L_s(\mathrm{cof}\,E)+J(X,\mathrm{cof}\,E).
 ```
 
-This requires Gauss, symmetry of $U$, $\operatorname{tr}U=3$ and metric reality. Copying the determinant scalar equation or its electric first variation would test a different theory.
+This requires Gauss, symmetry of $U$, $`\mathrm{tr}\,U=3`$ and metric reality. Copying the determinant scalar equation or its electric first variation would test a different theory.
 
 ### Initial slice and outcome
 
@@ -158,7 +158,7 @@ Choose each test slice in turn as the reference slice of the Ricci construction.
  n'+d'=\frac{(w')^2+w_z^2}{2}+3n .
 ```
 
-Here primes and spatial subscripts in the initial data use the scaled coordinates and the formulas hold through amplitude three. The diagonal spatial coframe has entries $l=(e^w,e^{-w},e^n)$ on the slice. Use $E=\operatorname{cof}(\operatorname{diag}l)$ and the following initial $X_s$,
+Here primes and spatial subscripts in the initial data use the scaled coordinates and the formulas hold through amplitude three. The diagonal spatial coframe has entries $l=(e^w,e^{-w},e^n)$ on the slice. Use $`E=\mathrm{cof}(\mathrm{diag}\,l)`$ and the following initial $X_s$,
 
 ```math
 \begin{pmatrix}

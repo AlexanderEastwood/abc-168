@@ -29,7 +29,7 @@ For $p\equiv3\bmod4$, **reachability in the box is exactly positive semidefinite
  \qquad 2|e|\le d\le f,\qquad |\det U|=1.
 ```
 
-Choose a shortest nonzero integer vector for this form, necessarily primitive, complete it to a basis by Bézout, then add an integer multiple of the first vector to the second to achieve the bound on $e$. The reduced form is the sum of $d-|e|$ copies of $e_1e_1^T$, $f-|e|$ copies of $e_2e_2^T$ and $|e|$ copies of the outer square of $e_1+\operatorname{sgn}(e)e_2$. Transform back. All vectors remain primitive. The rank-one case follows by dividing out the gcd first. Each partial sum and each term is bounded above by $S$ in positive semidefinite order, so both diagonal entries are at most $H$ and the off-diagonal absolute value is at most $H$ by the determinant inequality. Thus all steps and intermediate displacements fit.
+Choose a shortest nonzero integer vector for this form, necessarily primitive, complete it to a basis by Bézout, then add an integer multiple of the first vector to the second to achieve the bound on $e$. The reduced form is the sum of $d-|e|$ copies of $e_1e_1^T$, $f-|e|$ copies of $e_2e_2^T$ and $|e|$ copies of the outer square of $`e_1+\mathrm{sgn}(e)e_2`$. Transform back. All vectors remain primitive. The rank-one case follows by dividing out the gcd first. Each partial sum and each term is bounded above by $S$ in positive semidefinite order, so both diagonal entries are at most $H$ and the off-diagonal absolute value is at most $H$ by the determinant inequality. Thus all steps and intermediate displacements fit.
 
 ## 3. A quantitative real limit
 

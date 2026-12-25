@@ -4,7 +4,7 @@
 
 Use the unscaled slice operator of [smooth rigidity](smooth.md), including the gradient of the clock, the harmonic divergence and the skew frame conditions. The test below concerns arbitrary input to its linearization. It does not require an exact solution, or even that the input already solve the canonical equations.
 
-Let $X=I$, $E=\operatorname{diag}(1/2,1,2)$ on the torus of period $2\pi$ in each direction. At frequency $k=(n,0,0)$ for positive integers $n$, take the doubled data $(U(1/n),V(1/n),U(-1/n),V(-1/n))$ where
+Let $X=I$, $`E=\mathrm{diag}(1/2,1,2)`$ on the torus of period $2\pi$ in each direction. At frequency $k=(n,0,0)$ for positive integers $n$, take the doubled data $(U(1/n),V(1/n),U(-1/n),V(-1/n))$ where
 
 ```math
  U(a)=\begin{pmatrix}
@@ -19,14 +19,14 @@ Let $X=I$, $E=\operatorname{diag}(1/2,1,2)$ on the torus of period $2\pi$ in eac
  \end{pmatrix}.
 ```
 
-Use the two sectors with signed spatial covectors $k,-k$ as in [the linear equations](ranks-review.md). For each sector $Y=-[\pm k]_\times U+U^T-\operatorname{tr}(U)I$ is the variation of $B$. The clock and harmonic rows use the real projection, so add the sector contributions before taking the common spatial derivative. Explicitly put
+Use the two sectors with signed spatial covectors $k,-k$ as in [the linear equations](ranks-review.md). For each sector $`Y=-[\pm k]_\times U+U^T-\mathrm{tr}(U)I`$ is the variation of $B$. The clock and harmonic rows use the real projection, so add the sector contributions before taking the common spatial derivative. Explicitly put
 
 ```math
- W=\operatorname{sym}(V-EY^T),\qquad
- T=\operatorname{tr}\big(E^{-1}(Y+VE^{-1})\big).
+ W=\mathrm{sym}(V-EY^T),\qquad
+ T=\mathrm{tr}\big(E^{-1}(Y+VE^{-1})\big).
 ```
 
-The sums across sectors of $k T$ and $(W-E\operatorname{tr}(E^{-1}W)/4)k$ both vanish. The skew electric rows vanish sector by sector.
+The sums across sectors of $k T$ and $`(W-E\,\mathrm{tr}(E^{-1}W)/4)k`$ both vanish. The skew electric rows vanish sector by sector.
 
 For the canonical and reality rows, use the normalization of [the cofactor recurrence](ranks.py), including division of each time derivative by its factorial. In zero-based order the [exact calculation](loss.py) gives the following nonzero entries after multiplying by $n^3$.
 

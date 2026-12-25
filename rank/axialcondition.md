@@ -6,7 +6,7 @@
 
 Use the [unscaled slice symbol](smooth.md) and the fixed row conventions of the [reciprocal calculation](blockloss.md#four-independent-blocks). The matrix $M$ has 50 rows on 36 doubled input components. These include the six clock and harmonic rows and six frame rows that fix the gauge. Use Euclidean norms. No row or column gets a frequency-dependent weight. In the normalized frame write
 ```math
- X=I,\quad E=\operatorname{diag}(a,b,1/(ab)),\qquad k=(0,n,0),\qquad \delta=a^2 b-1 .
+ X=I,\quad E=\mathrm{diag}(a,b,1/(ab)),\qquad k=(0,n,0),\qquad \delta=a^2 b-1 .
 ```
 Here $b$ denotes the entry along the wave, not a derivative count. Let $\kappa$ be the supremum of $\|u\|/\|M(n)u\|$ over nonzero doubled input vectors. On any compact set of positive $(a,b)$ avoiding $(1,1)$, uniformly for $n\ge1$,
 ```math
@@ -44,7 +44,7 @@ Let $L$ be the ten-row restriction. With $F=((a^2b^2-a)^2+(a^2b^2-b)^2+(a-b)^2)/
  \det L=\frac{512n^5(a^2 b+1)F}{3a^5 b^6}
  \left[4(a-b)^2(ab^2-1)^2+a^2(b^3-1)^2 n^2\right].
 ```
-The function $F$ is positive away from isotropy. The bracket is comparable to $1+n^2(b-1)^2$ since its constant term is positive at $b=1$ on this set. Every complementary minor has degree at most ten and every degree-ten coefficient is divisible by $\delta$. Thus $\|\operatorname{adj}L\|\le C n^9(1+n|\delta|)$. Division gives the stated upper bound, which also dominates $O(n^2)$ uniformly.
+The function $F$ is positive away from isotropy. The bracket is comparable to $1+n^2(b-1)^2$ since its constant term is positive at $b=1$ on this set. Every complementary minor has degree at most ten and every degree-ten coefficient is divisible by $\delta$. Thus $`\|\mathrm{adj}\,L\|\le C n^9(1+n|\delta|)`$. Division gives the stated upper bound, which also dominates $O(n^2)$ uniformly.
 
 For the reverse estimate let $m_{ij}$ denote the minor deleting row $i$ of $L$ and column $j$, both numbered from zero within $L$. Two leading coefficients are
 ```math

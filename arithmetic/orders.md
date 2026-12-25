@@ -2,7 +2,7 @@
 
 [Exact checks](check_orders.py) · [Results](orders_results.txt)
 
-Use the [original triple action](README.md), with a triple $(h,j,k)$ represented by a symmetric matrix with entries $(k-j,h,k+j)$ in upper triangular order. This action differs from [conjugation on motions](arrow.md) by a sign on B. Take the congruence action $S\mapsto gSg^T$ on the additive lattice $L=\operatorname{Sym}_2(\mathbb Z)$, where
+Use the [original triple action](README.md), with a triple $(h,j,k)$ represented by a symmetric matrix with entries $(k-j,h,k+j)$ in upper triangular order. This action differs from [conjugation on motions](arrow.md) by a sign on B. Take the congruence action $S\mapsto gSg^T$ on the additive lattice $`L=\mathrm{Sym}_2(\mathbb Z)`$, where
 
 ```math
 A=\begin{pmatrix}1&0\\2&1\end{pmatrix},\qquad
@@ -16,7 +16,7 @@ Assume a nonempty translation-invariant strict partial order, equivalently a non
 
 Suppose any single nonempty branch word $W$ also reflects the order. Writing $W=UgV$ with $g$ a single letter gives $g^{-1}=VW^{-1}U$. All ratios $g^{-1}h$ for single letters are signed permutations. Their inverses are positive powers, so $h^{-1}=(g^{-1}h)^{-1}g^{-1}$ preserves the order too. We thus have the full group $G$, including the swap $A^{-1}B$, sign change $B^{-1}C$, and both even shears.
 
-Summing a positive matrix $S$ with its transforms by swap, sign change and their product gives $2\operatorname{tr}(S)I$ in $P$. Zero trace is impossible. Opposite signs lead to integer multiples summing to zero. Reverse the order if necessary so every trace is positive.
+Summing a positive matrix $S$ with its transforms by swap, sign change and their product gives $`2\,\mathrm{tr}(S)I`$ in $P$. Zero trace is impossible. Opposite signs lead to integer multiples summing to zero. Reverse the order if necessary so every trace is positive.
 
 For any $g\in G$, the trace of $A^ngSg^T(A^n)^T$ is positive for all positive integers $n$. Its quadratic coefficient is four times the value of $S$ on the first row of $g$. Those rows give dense directions. Indeed even shears, swaps and signs reduce any primitive vector of opposite parities to a coordinate vector by subtracting the nearest even multiple of the smaller coordinate from the larger. Equality of absolute values is excluded by parity. The same reduction works on rows. Vectors with first coordinate $2^k$ and nearest odd second coordinate approximate every finite slope. Thus $S$ is positive semidefinite.
 
@@ -53,7 +53,7 @@ Even with only forward preservation, let $d$ be the gcd of all entries of all el
 For any real scales $H\to\infty$, the possible joint limits of $(S/H,(S)_p)$ for $S\in P$ are exactly
 
 ```math
-\overline{D}\ \times\ d\prod_{p\text{ odd}}\operatorname{Sym}_2(\mathbb Z_p).
+\overline{D}\ \times\ d\prod_{p\text{ odd}}\,\mathrm{Sym}_2(\mathbb Z_p).
 ```
 
 For a fixed rational target $qT\in D$, take $\lfloor Hq\rfloor T$ and add a representative in $P$ from a fixed finite list, one per residue in the image, correcting the residue modulo a fixed odd $N$. For target zero use the correction alone. Then approximate a general real target by such rational targets and diagonalize with odd moduli exhausting all odd prime powers. The reverse inclusion follows from closedness. Consequently the closed limiting relation contains both signs of every allowed purely digital displacement. Antisymmetry fails if these digits distinguish events.

@@ -24,14 +24,14 @@ The preprint treats the determinant specialization of [Krasnov and Mitsou, Eq. (
 
 This calculation was added to the repository after version 1. It specializes the perturbation in §4.1 and uses the same normalized time derivative. The archived paper and checks remain unchanged.
 
-For $b>0$ with $b\ne1$, set $D=\operatorname{diag}(1/b,b,1)$ and $p=(0,0,z)$ with $z\ne0$. Let $E_{ij}$ denote the elementary matrix with a single one at position $(i,j)$. Take the initial data in the two Fourier sectors $s=\pm1$ to be
+For $b>0$ with $b\ne1$, set $`D=\mathrm{diag}(1/b,b,1)`$ and $p=(0,0,z)$ with $z\ne0$. Let $E_{ij}$ denote the elementary matrix with a single one at position $(i,j)$. Take the initial data in the two Fourier sectors $s=\pm1$ to be
 
 ```math
 U_s=E_{22},\qquad
-V_s=\operatorname{diag}(0,b(2-b),b)+s b z E_{21}.
+V_s=\mathrm{diag}(0,b(2-b),b)+s b z E_{21}.
 ```
 
-The spatial constraints hold and the two normalized metric variations agree at $q=\operatorname{diag}(1/b,b(2-b),b+1)$. Write $F=q_+-q_-$. The first nonzero derivative is
+The spatial constraints hold and the two normalized metric variations agree at $`q=\mathrm{diag}(1/b,b(2-b),b+1)`$. Write $F=q_+-q_-$. The first nonzero derivative is
 
 ```math
 F=F'=F''=0,\qquad

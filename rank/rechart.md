@@ -4,22 +4,22 @@
 
 The order-of-vanishing argument uses a different constant chart at each event. A time-dependent coordinate change inserted into the field equations would add derivatives of the chart and could affect the test.
 
-Fix a positive diagonal matrix $D=\operatorname{diag}(h_i)$ and $m=\det D$. Use spatial coordinates $y'=Dy$ and canonical time $t'=m t$, allowing arbitrary shifts of the origin. The spatial connection, electric field and wave covector change to
+Fix a positive diagonal matrix $`D=\mathrm{diag}(h_i)`$ and $m=\det D$. Use spatial coordinates $y'=Dy$ and canonical time $t'=m t$, allowing arbitrary shifts of the origin. The spatial connection, electric field and wave covector change to
 
 ```math
  X'=D^{-1}X,\qquad E'=DE/m,\qquad k'=D^{-1}k.
 ```
 
-Primes in this note denote changed frames. The field $E$ is a vector density. On each 18-column sector write $T$ for the corresponding change of perturbations, multiplying each spatial row by $1/h_i$ or $h_i/m$ respectively. The cross product identity $(D^{-1}p)\times(D^{-1}q)=D(p\times q)/m$ gives $B'=DB/m$ and the cofactor rule gives $\operatorname{cof}(E')=D^{-1}\operatorname{cof}(E)/m$. Thus $t'=mt$ restores unit densitized lapse.
+Primes in this note denote changed frames. The field $E$ is a vector density. On each 18-column sector write $T$ for the corresponding change of perturbations, multiplying each spatial row by $1/h_i$ or $h_i/m$ respectively. The cross product identity $(D^{-1}p)\times(D^{-1}q)=D(p\times q)/m$ gives $B'=DB/m$ and the cofactor rule gives $`\mathrm{cof}(E')=D^{-1}\,\mathrm{cof}(E)/m`$. Thus $t'=mt$ restores unit densitized lapse.
 
 Let $C$ consist of the canonical rows, $R$ of the six metric rows and $W$ the evolution operator, using the ordering in [the transport calculation](transport.py). Define
 
 ```math
- L_C=\operatorname{diag}\left(
+ L_C=\mathrm{diag}\left(
  \frac1m,\frac1m,\frac1m,
  \frac{h_1h_2}{m^2},\frac{h_1h_3}{m^2},\frac{h_2h_3}{m^2},\frac1{m^2}\right),
  \qquad
- L_R=\operatorname{diag}_{i\le j}(h_i h_j/m^2).
+ L_R=\mathrm{diag}_{i\le j}(h_i h_j/m^2).
 ```
 
 The script verifies the following identities symbolically on arbitrary diagonal backgrounds, without a determinant restriction. Write $R_1=\partial_tR+RW$ for the first derivative of the measured residual.

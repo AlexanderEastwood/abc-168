@@ -32,7 +32,7 @@ Since $U$ has odd order, the equation $a^{-2}=t$ has exactly one solution in $U$
 
 Is the arithmetic lift recognizable even without the full labels? An edge has $2|U|$ incident faces. Require an invariant pairing of these faces at every edge. Glue each paired side matching the endpoint labels. Identify nothing else except what these gluings imply.
 
-The stabilizer fixing both endpoints consists, modulo the common sign, of the matrices $\operatorname{diag}(b,\eta b^{-1})$ in this basis with $b\in U$ and $\eta=\pm1$. It sends
+The stabilizer fixing both endpoints consists, modulo the common sign, of the matrices $`\mathrm{diag}(b,\eta b^{-1})`$ in this basis with $b\in U$ and $\eta=\pm1$. It sends
 
 ```math
  (\varepsilon,t)\longmapsto(\eta\varepsilon,b^{-2}t).
@@ -46,7 +46,7 @@ Using A and C alone gives all determinant-one matrices since $A^{-1}C$ is a sign
 
 There is a second, distinct recovery statement. Start three known probes in different directions modulo $p$ and move them by the same unknown word. Their final mixed readings determine the **action** on all full readings modulo $q$. The word itself need not be unique.
 
-Indeed if two transformations have the same mixed outputs, their ratio fixes three lifted lines. The first two form a basis and the third has two unit coefficients in that basis. The ratio is therefore scalar. Its scalar is $\pm1$ modulo $m$, so the determinant is $+1$ modulo $p$ and must equal $+1$ modulo $q$. Its scalar is then $\pm1$ modulo $q$. Conversely, two distinct base directions alone leave $2|U|$ transformations. They have diagonal form $\operatorname{diag}(a,\eta a^{-1})$ in that basis for $a\in U$ and $\eta=\pm1$, modulo the common sign. Fixing the determinant removes the factor two. At seven the previous face count of seven choices concerns edges, which already forget independent signs.
+Indeed if two transformations have the same mixed outputs, their ratio fixes three lifted lines. The first two form a basis and the third has two unit coefficients in that basis. The ratio is therefore scalar. Its scalar is $\pm1$ modulo $m$, so the determinant is $+1$ modulo $p$ and must equal $+1$ modulo $q$. Its scalar is then $\pm1$ modulo $q$. Conversely, two distinct base directions alone leave $2|U|$ transformations. They have diagonal form $`\mathrm{diag}(a,\eta a^{-1})`$ in that basis for $a\in U$ and $\eta=\pm1$, modulo the common sign. Fixing the determinant removes the factor two. At seven the previous face count of seven choices concerns edges, which already forget independent signs.
 
 Use a probe from each of the $p+1$ distinct base directions. Any two different actions disagree in at least $p-1$ of those positions. This bound is attained by scaling the two chosen basis directions by $a,a^{-1}$ for $a=1+p^{r-1}$. It fixes exactly those two probes. At 7 this means any three of eight observations suffice, or two arbitrary wrong observations can be corrected by unique nearest agreement if all eight are received. The latter follows because two radius-two balls cannot meet when the minimum distance is six.
 

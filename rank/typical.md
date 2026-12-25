@@ -1,6 +1,6 @@
 # Typical loss by measure and by category
 
-Use the [lattice criterion](lattices.md) for the fixed background $X=I$, $E=\operatorname{diag}(1/2,1,2)$ and the Euclidean norms there. Keep the symbol fixed and vary the lattice $B^{-1}\mathbb Z^3$, either over invertible real matrices with Lebesgue measure or over proper rotations with normalized Haar measure. In both cases almost every $B$ has loss infimum $5/2$ with **failure at the endpoint**. On a dense countable intersection of open sets the optimal loss is **five**, even with no axis containing any nonzero frequency.
+Use the [lattice criterion](lattices.md) for the fixed background $X=I$, $`E=\mathrm{diag}(1/2,1,2)`$ and the Euclidean norms there. Keep the symbol fixed and vary the lattice $B^{-1}\mathbb Z^3$, either over invertible real matrices with Lebesgue measure or over proper rotations with normalized Haar measure. In both cases almost every $B$ has loss infimum $5/2$ with **failure at the endpoint**. On a dense countable intersection of open sets the optimal loss is **five**, even with no axis containing any nonzero frequency.
 
 ## A convergence test
 

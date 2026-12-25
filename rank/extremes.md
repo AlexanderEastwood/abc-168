@@ -2,7 +2,7 @@
 
 [Exact check](extremes.py) · [Results](extremes_results.txt) · [Narrow frequency windows](windows.md) · [Two exceptional rays](rayjets.md)
 
-Use the Euclidean conventions of the [global theorem](directions.md) for the unscaled slice at $X=I$, $E=\operatorname{diag}(1/2,1,2)$, $N=\|k\|$, $\kappa=1/\sigma_{\min}(M(k))$. Over real waves, and also over the aligned integer lattice,
+Use the Euclidean conventions of the [global theorem](directions.md) for the unscaled slice at $X=I$, $`E=\mathrm{diag}(1/2,1,2)`$, $N=\|k\|$, $\kappa=1/\sigma_{\min}(M(k))$. Over real waves, and also over the aligned integer lattice,
 ```math
  \liminf_{N\to\infty}\frac{\kappa(k)^4}{N^6}=\frac{1117316}{2139291},\qquad
  \limsup_{N\to\infty}\frac{\kappa(k)^2}{N^{10}}=\frac{72}{1225}.

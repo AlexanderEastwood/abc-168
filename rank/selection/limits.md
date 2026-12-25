@@ -24,9 +24,9 @@ Keep $s=1$. For any integer $m\ge 2$ and nonzero real $\lambda$, set
 
 This is holomorphic, homogeneous of degree one, rotation invariant and real on the real slice. The perturbation leaves the normalization and nonzero traceless Hessian at $I$ unchanged. If a nonnegative perturbation on the positive slice is preferred, take even $m$ and positive $\lambda$.
 
-The new term changes the field equation. On $X=I+t\,\operatorname{diag}(1,1,-2)$ its value is $3\lambda(-2t^3)^m$ with nonzero second derivative for small $t\ne0$. This Hessian can be probed by a temporal principal symbol. With diagonal $X$ and $F_i=-\sqrt{x_i}\,\Sigma_i$, take $\delta F_i=b_i e^0\wedge e^i$. Then $\delta X_{ii}=-i\sqrt{x_i}b_i$ with zero off-diagonal variation. Any diagonal direction can be reached by complex $b_i$, and the second wedge variations vanish. Thus the principal symbol changes. A rescaling of $f_E$ is excluded by the unchanged Hessian at $I$ and a trace term has zero Hessian.
+The new term changes the field equation. On $`X=I+t\,\mathrm{diag}(1,1,-2)`$ its value is $3\lambda(-2t^3)^m$ with nonzero second derivative for small $t\ne0$. This Hessian can be probed by a temporal principal symbol. With diagonal $X$ and $F_i=-\sqrt{x_i}\,\Sigma_i$, take $\delta F_i=b_i e^0\wedge e^i$. Then $\delta X_{ii}=-i\sqrt{x_i}b_i$ with zero off-diagonal variation. Any diagonal direction can be reached by complex $b_i$, and the second wedge variations vanish. Thus the principal symbol changes. A rescaling of $f_E$ is excluded by the unchanged Hessian at $I$ and a trace term has zero Hessian.
 
-With $C=\operatorname{adj}U$, the chain rule gives the exact identity
+With $`C=\mathrm{adj}\,U`$, the chain rule gives the exact identity
 
 ```math
  \lambda^{-1}(P_m-P_E)
@@ -79,7 +79,7 @@ After substitution of $d'$ these first-order equations are in Cauchy–Kowalevsk
 
 ### Reality and the changed scalar curvature
 
-Use the Einstein chiral Levi-Civita connection of $g$. In a real diagonal coframe its spatial matrix has imaginary diagonal entries and real entries only in the two transverse off-diagonal positions. This follows from the spatial spin connection and diagonal extrinsic curvature as in the [chiral control](../standing/einstein.md#a-second-control-in-the-chiral-variables). With $S=\operatorname{diag}(-1,1,1)$ this says $SAS=-\overline A$ for the spatial matrix. Hence $SBS=\overline B$ for $B=\operatorname{cof}A+K\partial_z A$, since $SKS=-K$. The real diagonal electric matrix $E$ commutes with $S$. For $N=E^{-1}B$ we obtain $SNS=\overline N$.
+Use the Einstein chiral Levi-Civita connection of $g$. In a real diagonal coframe its spatial matrix has imaginary diagonal entries and real entries only in the two transverse off-diagonal positions. This follows from the spatial spin connection and diagonal extrinsic curvature as in the [chiral control](../standing/einstein.md#a-second-control-in-the-chiral-variables). With $`S=\mathrm{diag}(-1,1,1)`$ this says $SAS=-\overline A$ for the spatial matrix. Hence $SBS=\overline B$ for $`B=\mathrm{cof}\,A+K\partial_z A`$, since $SKS=-K$. The real diagonal electric matrix $E$ commutes with $S$. For $N=E^{-1}B$ we obtain $SNS=\overline N$.
 
 Here $F=N\Sigma(g)$ in a matched frame, $N$ is symmetric and $\mathrm{tr}N=-3$. With $\nu$ equal to the metric volume, $X=N^2$ and $R(U)=-N$. Thus $SUS=\overline U$ and $J$ is real, even when entries of $U$ are complex. Near the background $s$ is positive and $\Sigma(g_*)=\Sigma(g)/s$. Consequently the same stationary connection satisfies the new metric prescription exactly. Because $s=1+O(\epsilon^2)$, the first-order metric is unchanged.
 
@@ -104,13 +104,13 @@ on these profiles. The coefficient of $\epsilon^2\cos(2kz)$ is $-16\lambda\eta^6
 For clarity, this example lies **outside the holomorphic class**. Use a single complex connection and its conjugate, keep $s=1$, and vary the real action with density
 
 ```math
- \operatorname{Re}f_E + \lambda\,\operatorname{Re}(\mathrm{tr}X)
-          \left(\operatorname{Im}J\right)^2 .
+ \mathrm{Re}\,f_E + \lambda\,\mathrm{Re}(\mathrm{tr}X)
+          \left(\mathrm{Im}\,J\right)^2 .
 ```
 
 This is real analytic and homogeneous under positive real rescaling. It mixes the two chiralities. The added term and its first derivative vanish on every polarized Einstein solution just constructed, so these exact real waves remain stationary under arbitrary connection variations. The new term starts at fourth degree in the shape and preserves the quadratic response at isotropy.
 
-For $X=I+(u+iv)\operatorname{diag}(1,-1,0)$ with $u,v$ real, the added density is $48\lambda u^2v^2$. Its second derivative along $v$ at $v=0$ is $96\lambda u^2$. The temporal variation from Section 1 realizes this direction using real $b_i$. Thus the unrestricted field equation really changes. This says nothing about ghost freedom, well-posedness or arbitrary polarizations for the modified theory.
+For $`X=I+(u+iv)\,\mathrm{diag}(1,-1,0)`$ with $u,v$ real, the added density is $48\lambda u^2v^2$. Its second derivative along $v$ at $v=0$ is $96\lambda u^2$. The temporal variation from Section 1 realizes this direction using real $b_i$. Thus the unrestricted field equation really changes. This says nothing about ghost freedom, well-posedness or arbitrary polarizations for the modified theory.
 
 **Boundary of the argument.** The finite-order construction varies the action but tests a finite number of coefficients. The exact holomorphic example varies the metric scale alone. The exact action example drops holomorphicity. None defeats the [two-direction theorem](cone.md). For that specific pattern, $f_m$ passes through amplitude order $3m-2$ and fails at $3m-1$, since its first density difference has degree $3m$. For example the determinant-squared deformation first fails at degree five for that pattern. Its first failure for the older fixed-polarization pattern is a separate question.
 

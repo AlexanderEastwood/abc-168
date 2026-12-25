@@ -8,7 +8,7 @@ A detector may begin with uncertainty about its internal state. If that state ha
 
 Use two complementary data projectors $P_i$ with ranks $d_i>0$ on a space of dimension $d$. Set $p_i=d_i/d$. The pointer has dimension $m$, initial density matrix $B$ independent of the data, support $S$ of dimension $r$, and complementary orthogonal outcome projectors $Q_i$ of prescribed ranks $m_i$. Their orientation is free. There is no auxiliary system accessible to the dynamics. Require the correct answer with probability at least $1-\epsilon$ on each pure input in the corresponding data subspace, with $0\le\epsilon<1/2$. This is averaged over the initial pointer state. For a joint unitary path $U$ starting at identity with generator $H$ use the same mean squared speed,
 ```math
- A=\int_0^T\operatorname{tr}\big[H(t)^2 U(t)(I/d\otimes B)U(t)^*\big]dt.
+ A=\int_0^T\,\mathrm{tr}\big[H(t)^2 U(t)(I/d\otimes B)U(t)^*\big]dt.
 ```
 The clock, question, calibration requirement and cost are imposed. No conservation law or additional control restriction is assumed.
 
@@ -20,7 +20,7 @@ Let $\delta=\arcsin\sqrt\epsilon$ and $D=\pi/2-2\delta$. Then
 ```
 Purify $B$ to a unit vector $b$ in the pointer times an inaccessible reference space. Replace $U,H,Q_i$ by their tensor products with the reference identity. The cost and calibration constraints are unchanged. The [unit sphere proof](action.md#proof) applies with $\cos\theta_i=\|Q_i b\|$ and $\theta_0+\theta_1=\pi/2$. Indeed the two orthogonal final components have norms $\cos v,\sin v$ for $0\le v\le\delta$. Cauchy–Schwarz against the corresponding initial components gives the same lower bound $(\theta_i-\delta)_+$ on each traveled angle, even when the pointer sectors are degenerate.
 
-Equality requires $\theta_i=\delta+p_{1-i}D$, strictly between $\delta$ and $\pi/2$. Each nonzero final component is a positive multiple of its initial projection. Thus for every $x\in\operatorname{ran}P_i$,
+Equality requires $\theta_i=\delta+p_{1-i}D$, strictly between $\delta$ and $\pi/2$. Each nonzero final component is a positive multiple of its initial projection. Thus for every $`x\in\mathrm{ran}\,P_i`$,
 ```math
  U(T)(x\otimes b)=x\otimes(\cos\delta\,a_i+\sin\delta\,a_{1-i}),
  \qquad a_j=Q_jb/\cos\theta_j .
@@ -56,7 +56,7 @@ with $L_i$ now formed from the actual angles. On $S\cap\ker Q_i$ the reverse tri
 
 ## Perfect answers with a smaller pointer
 
-Exact calibration alone is possible precisely when $d_i r\le d m_i$ for each $i$. Positivity of the eigenweights requires the unitary to send $\operatorname{ran}P_i\otimes S$ into the full data space times $\operatorname{ran}Q_i$. The dimensions suffice since the two targets are orthogonal, so these isometries extend to a unitary and a finite-dimensional unitary admits a smooth path from identity. If calibration must also be repeatable with a fresh pointer, the target must instead lie in $\operatorname{ran}P_i\otimes\operatorname{ran}Q_i$, forcing $r\le m_i$. The rotation construction suffices.
+Exact calibration alone is possible precisely when $d_i r\le d m_i$ for each $i$. Positivity of the eigenweights requires the unitary to send $`\mathrm{ran}\,P_i\otimes S`$ into the full data space times $`\mathrm{ran}\,Q_i`$. The dimensions suffice since the two targets are orthogonal, so these isometries extend to a unitary and a finite-dimensional unitary admits a smooth path from identity. If calibration must also be repeatable with a fresh pointer, the target must instead lie in $`\mathrm{ran}\,P_i\otimes\mathrm{ran}\,Q_i`$, forcing $r\le m_i$. The rotation construction suffices.
 
 There is a sharp cost when $B=I/m$. Exact feasibility forces $m_i/m=p_i$ by summing the dimension constraints. In this case
 ```math

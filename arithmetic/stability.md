@@ -38,7 +38,7 @@ Consequently in dimension at most $d$, all upper shears of parameter zero modulo
 For the uniform group variable $g$, the exit estimate implies
 
 ```math
- \mathbb E_{s,g}|u(sg)-u(g)|^2 \ge (h^2/4)\operatorname{Var}(u).
+ \mathbb E_{s,g}|u(sg)-u(g)|^2 \ge (h^2/4)\,\mathrm{Var}(u).
 ```
 
 For nonnegative $v$ supported on at most half the group, apply the exit estimate to every superlevel set of $v^2$. A set of density $a$ has total crossing probability at least $2ha(1-a)\ge ha$ for $a\le1/2$. Integration gives $\mathbb E|v(sg)^2-v(g)^2|\ge h\mathbb E v^2$. Factor the difference and use Cauchy–Schwarz, bounding the mean square of the sum by $4\mathbb E v^2$. For general $u$ split about a median into positive and negative parts. Their squared differences sum to at most the original squared difference, and squared deviations about the median dominate variance on average. The inequality extends coordinate by coordinate to a Euclidean target.

@@ -35,7 +35,7 @@ Write $L=UR(w)U^*$ and $M=zR(h)$. If the error is at least one the claimed resul
 ```
 Indeed all except at most $1/512$ of the tuples have period divisible by 49. This count permits every spin phase and any action of $h$ on the other slots.
 
-Take a unit vector $x$ in the indicated source spectral subspace, transported to $Q$ by $U$, orthogonal to the indicated target spectral subspace. Let $\lambda$ be the central phase. Use angular distance on the real unit sphere of the complex Hilbert space, with inner product $\operatorname{Re}\langle\cdot,\cdot\rangle$. By the spectral theorem $Lx$ is at angular distance at most $\Delta$ from $\lambda x$ while $Mx$ is at least $4\Delta$ away. The triangle inequality for angular distance gives separation at least $3\Delta$. Converting to chordal distance proves the claim.
+Take a unit vector $x$ in the indicated source spectral subspace, transported to $Q$ by $U$, orthogonal to the indicated target spectral subspace. Let $\lambda$ be the central phase. Use angular distance on the real unit sphere of the complex Hilbert space, with inner product $`\mathrm{Re}\,\langle\cdot,\cdot\rangle`$. By the spectral theorem $Lx$ is at angular distance at most $\Delta$ from $\lambda x$ while $Mx$ is at least $4\Delta$ away. The triangle inequality for angular distance gives separation at least $3\Delta$. Converting to chordal distance proves the claim.
 
 ## Rounding an approximate sector assignment
 
@@ -132,7 +132,7 @@ Use units of $\Delta=2\pi/49$ and put $x=|u|/\Delta$, $y=|v|/\Delta$, ordered so
 ```
 Its weight is the preceding record multiplicity times $256/4^n$. Reduce to $[-24.5,24.5)$, sort each list, and pair by rank with repetitions. The [exact computation](check_arctest.py) verifies every paired difference has absolute value at most three. Exactly 3294 units of 917504 give equality. Mapping the corresponding orthonormal eigenbases into one another thus costs at most $2\sin(3\pi/49)$.
 
-For reproducibility the comparison uses only rational inequalities. From $R=\rho(p)^4$, the sum and sum of squares of the two cosines are $(\operatorname{tr}R-1)/2$ and $(\operatorname{tr}(R^2)+3)/4$. Bracketing the two roots of this quadratic gives
+For reproducibility the comparison uses only rational inequalities. From $R=\rho(p)^4$, the sum and sum of squares of the two cosines are $`(\mathrm{tr}\,R-1)/2`$ and $`(\mathrm{tr}(R^2)+3)/4`$. Bracketing the two roots of this quadratic gives
 ```math
  6191<10000x<6192,\qquad 1736<10000y<1737.
 ```

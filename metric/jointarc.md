@@ -46,12 +46,12 @@ Choose a source sector fixed by $p$, with the designated direction at the active
 ```
 For each of the 20 signed indices $k$ the trace of $T_k$ on $Q$ has modulus at most $d_0/512$. Indeed all three hidden directions must lie at the unique fixed point in order to contribute to the trace. Otherwise a hidden line moves since $49$ does not divide $k$. The same trace bound holds for $T_j^* T_k$ at distinct signed indices since $0<|j-k|<49$. Thus
 ```math
- \frac{|\operatorname{tr}B|}{d_0}\le\frac1{512},\qquad
+ \frac{|\mathrm{tr}\,B|}{d_0}\le\frac1{512},\qquad
  \frac{\|B\|_{\mathrm{HS}}^2}{d_0}\le\frac{1+19/512}{20}.
 ```
 Let $E$ project onto any subspace of dimension $D=d_0/7$ inside $Q$. Subtracting $I/7$ from this projection and applying Hilbert–Schmidt Cauchy–Schwarz gives
 ```math
- \frac{\operatorname{tr}(E B)}D\le\frac1{512}+\frac{\|E-I/7\|_{\mathrm{HS}}\|B\|_{\mathrm{HS}}}D
+ \frac{\mathrm{tr}(E B)}D\le\frac1{512}+\frac{\|E-I/7\|_{\mathrm{HS}}\|B\|_{\mathrm{HS}}}D
  \le \frac1{512}+\sqrt{\frac{6(1+19/512)}{20}}<0.560.
 ```
 
@@ -77,12 +77,12 @@ with four independent uniform signs when counting the eigenvectors with multipli
 
 The estimates $\cos(2\pi/7)>31/50$ and $|e^{it}-1|\le|t|$ give
 ```math
- \operatorname{Re}\langle x_a,T_k x_a\rangle
+ \mathrm{Re}\,\langle x_a,T_k x_a\rangle
  \ge \cos(2\pi/7)-|k s_a|.
 ```
 The first estimate follows by the degree-six alternating Taylor bound for cosine at $9/10>2\pi/7$. Averaging over the basis and signed indices gives
 ```math
- \frac{\operatorname{tr}(E B)}D
+ \frac{\mathrm{tr}(E B)}D
  > 0.62-5.9\cdot0.009=0.5669.
 ```
 This contradicts the target bound.

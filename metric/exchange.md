@@ -6,20 +6,20 @@ Use the finite [many-answer experiment](multiread.md) with detector state $B$ of
 
 ## When can a mixed detector reach the free minimum?
 
-For a [pure free detector](multiread.md) let $s_i$ be the unique optimizing blank probabilities. Keep $m\ge2$ answers and $0\le\epsilon<1-1/m$. Use the [mixed cost](mixed.md), replacing $I/d$ by the prescribed data state $\rho=\sum_i p_i\rho_i$. All prior weights are positive and $\rho_i$ has support exactly $P_i$. Write $S=\operatorname{ran}B$ for the **initial** detector support. Define
+For a [pure free detector](multiread.md) let $s_i$ be the unique optimizing blank probabilities. Keep $m\ge2$ answers and $0\le\epsilon<1-1/m$. Use the [mixed cost](mixed.md), replacing $I/d$ by the prescribed data state $\rho=\sum_i p_i\rho_i$. All prior weights are positive and $\rho_i$ has support exactly $P_i$. Write $`S=\mathrm{ran}\,B`$ for the **initial** detector support. Define
 ```math
- r(e)=\dim(\Pi_e S),\qquad q_i(e)=\operatorname{rank}(\Pi_e Q_i)
+ r(e)=\dim(\Pi_e S),\qquad q_i(e)=\mathrm{rank}(\Pi_e Q_i)
 ```
 using the spectral projectors of $F$. The first is a projected dimension. A single pure blank spread over several energies contributes one at every occupied energy.
 
 **Attainment criterion.** With a freely oriented readout commuting with $F$, and energy conservation at readout time, the free pure value is attainable if and only if
 ```math
  [G,P_i]=0\quad\text{for every }i,\qquad
- \operatorname{rank}\Pi_e\ge m\,r(e)\quad\text{for every }e.
+ \mathrm{rank}\Pi_e\ge m\,r(e)\quad\text{for every }e.
 ```
 If the ranks per answer and energy are prescribed, replace the last condition by $q_i(e)\ge r(e)$ for all $i,e$, with ranks adding to the available dimension in each block. The result is the same if conservation must hold at every time. The selected conditional operations at this value are still the positive square roots in the many-answer theorem.
 
-**Proof.** Purify $B$ with an inaccessible reference as in the [binary case](mixed.md). The lower bound and equality conditions for the pure apparatus apply. Equating coefficients of the untouched reference in the minimizing endpoint gives, for every $x\in\operatorname{ran} P_i$ and $w\in S$,
+**Proof.** Purify $B$ with an inaccessible reference as in the [binary case](mixed.md). The lower bound and equality conditions for the pure apparatus apply. Equating coefficients of the untouched reference in the minimizing endpoint gives, for every $`x\in\mathrm{ran}\, P_i`$ and $w\in S$,
 ```math
  U(T)(x\otimes w)=x\otimes L_i w,\qquad
  L_i=\frac{\cos\delta}{\sqrt{s_i}}Q_i+
@@ -34,13 +34,13 @@ Thus the data labels commute with $G$. In each branch take a data energy eigenve
 
 Conversely, inside each energy choose orthonormal vectors $a_{ij}$ for all answers $i$ and $1\le j\le r(e)$ so that the vectors $\sum_i\sqrt{s_i}a_{ij}$ are a chosen orthonormal basis of $\Pi_e S$. This is possible by extending an isometry between orthonormal families. Include $a_{ij}$ in answer $i$ and fill any unused dimensions. In each of the orthogonal $m$-planes use the same branch-controlled rotations as in the pure theorem. They commute with the detector energy and with $G$ on the data, and implement the required path on each support vector by linearity. This includes coherent superpositions across energies. No assumption $[B,F]=0$ was needed.
 
-For example, when a detector starts in a full-rank thermal state in a finite space, $r(e)=\operatorname{rank}\Pi_e$ in every block. The free minimum then fails for every nontrivial question. Exact calibration with changed data can still be possible under different resource assumptions, as in the [maximally mixed example](mixed.md).
+For example, when a detector starts in a full-rank thermal state in a finite space, $`r(e)=\mathrm{rank}\Pi_e`$ in every block. The free minimum then fails for every nontrivial question. Exact calibration with changed data can still be possible under different resource assumptions, as in the [maximally mixed example](mixed.md).
 
 ## A different threshold for perfect answers
 
 Consider zero error and require **repeatability**. A second use with a fresh blank must give the same answer. Equivalently, for input in branch $i$ the data stay in that branch at readout. This allows the data to change within a branch.
 
-Write $\Pi_e$ for the spectral projections of $F$, $r(e)=\dim(\Pi_e S)$ and $q_i(e)=\operatorname{rank}(\Pi_e Q_i)$. Once $[G,P_i]=0$, let $d_i(g)$ be the multiplicity of eigenvalue $g$ of $G$ in data branch $i$. Extend all three functions by zero elsewhere.
+Write $\Pi_e$ for the spectral projections of $F$, $r(e)=\dim(\Pi_e S)$ and $`q_i(e)=\mathrm{rank}(\Pi_e Q_i)`$. Once $[G,P_i]=0$, let $d_i(g)$ be the multiplicity of eigenvalue $g$ of $G$ in data branch $i$. Extend all three functions by zero elsewhere.
 
 **Criterion.** Such a measurement exists exactly when $[G,P_i]=0$ for every $i$ and
 ```math
@@ -48,9 +48,9 @@ Write $\Pi_e$ for the spectral projections of $F$, $r(e)=\dim(\Pi_e S)$ and $q_i
  \sum_g d_i(g)q_i(\lambda-g)
  \qquad\text{for every }i,\lambda.
 ```
-For a free readout seek nonnegative integer ranks $q_i(e)$ adding to $\operatorname{rank}\Pi_e$ at each $e$.
+For a free readout seek nonnegative integer ranks $q_i(e)$ adding to $`\mathrm{rank}\Pi_e`$ at each $e$.
 
-Indeed exact calibration forces the full space $P_i\mathcal H\otimes S$ into the pointer sector $Q_i$ by positivity of the eigenweights of $B$. Taking matrix elements of $L$ between two different branches with the same unit detector input from $S$ gives $P_i G P_j=0$, since the final pointer sectors are orthogonal and reduce $F$. This step uses only exact calibration. For repeatability the target space is $P_i\mathcal H\otimes\operatorname{ran} Q_i$, since the effects of a fresh exact detector are $P_i$.
+Indeed exact calibration forces the full space $P_i\mathcal H\otimes S$ into the pointer sector $Q_i$ by positivity of the eigenweights of $B$. Taking matrix elements of $L$ between two different branches with the same unit detector input from $S$ gives $P_i G P_j=0$, since the final pointer sectors are orthogonal and reduce $F$. This step uses only exact calibration. For repeatability the target space is $`P_i\mathcal H\otimes\mathrm{ran}\, Q_i`$, since the effects of a fresh exact detector are $P_i$.
 
 Project the input space to each total energy $\lambda$. Its image is the orthogonal sum over $g$ of the branch eigenspace tensored with $\Pi_{\lambda-g}S$. Each summand can be obtained separately by choosing a data eigenvector. Thus the left side is the dimension of the projected input, and the right side is the dimension of the allowed output at that energy. Conservation makes the inequalities necessary. They suffice by embedding these spaces isometrically within each total energy, with mutually orthogonal sources and targets for distinct labels. Complete to a unitary in each energy block. Taking a self-adjoint logarithm of the unitary phase in each block supplies a constant generator commuting with $L$ throughout.
 

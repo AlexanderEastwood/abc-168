@@ -5,14 +5,14 @@
 Write $V$ for real symmetric two by two matrices, $V_+$ for the positive semidefinite cone and
 
 ```math
- K=\prod_{p\text{ odd}}\operatorname{Sym}_2(\mathbb Z_p).
+ K=\prod_{p\text{ odd}}\,\mathrm{Sym}_2(\mathbb Z_p).
 ```
 
 Consider events in $V\times K$ with the product topology. A displacement $(S,k)$ records a real movement and a change of labels. Assume the allowed displacements $C\subset V_+\times K$ contain zero, are closed under addition, are topologically closed and satisfy $C\cap(-C)=\{0\}$. These give a closed translation-invariant partial order projecting to the real future. We have assumed that future for this test.
 
 ## A jump is necessary
 
-**Claim.** For each fixed odd modulus $N$ there is some $\epsilon_N>0$ such that any allowed displacement with $\operatorname{tr}(S)\lt\epsilon_N$ leaves the label unchanged modulo $N$. If every allowed displacement splits into finitely many allowed steps of arbitrarily small individual trace, then all allowed displacements preserve every label.
+**Claim.** For each fixed odd modulus $N$ there is some $\epsilon_N>0$ such that any allowed displacement with $`\mathrm{tr}(S)\lt\epsilon_N`$ leaves the label unchanged modulo $N$. If every allowed displacement splits into finitely many allowed steps of arbitrarily small individual trace, then all allowed displacements preserve every label.
 
 If $(0,k)$ is allowed, all its positive integer multiples are allowed. Along $m=j!$ we have $mk\to0$ since each finite modulus eventually divides $m$. Hence $(m-1)k\to-k$, so $(0,-k)$ is allowed by closedness. Antisymmetry forces $k=0$.
 

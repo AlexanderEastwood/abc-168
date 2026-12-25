@@ -4,7 +4,7 @@
 
 For the [unscaled slice matrix](smooth.md) on the full doubled input, fix
 ```math
- X=I,\quad E=\operatorname{diag}(1/2,1,2),\quad k=(x,n,z),\quad r=\sqrt{x^2+z^2}.
+ X=I,\quad E=\mathrm{diag}(1/2,1,2),\quad k=(x,n,z),\quad r=\sqrt{x^2+z^2}.
 ```
 Use Euclidean norms on all 36 inputs and 50 outputs, including gauge residuals. Denote the inverse norm on the left below by $\kappa(x,n,z)$. For each finite $R$, uniformly over $0\le r\le R$ and real $n\ge1$,
 ```math

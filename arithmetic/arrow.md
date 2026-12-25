@@ -11,7 +11,7 @@ Let $p$ be an odd prime. A $p$-adic integer is a compatible sequence of residues
 For a nonidentity determinant-one matrix $g\equiv I\bmod p$ write
 
 ```math
- g=tI+p^sX,\qquad t=\tfrac12\operatorname{tr}g,\qquad
+ g=tI+p^sX,\qquad t=\tfrac12\,\mathrm{tr}\,g,\qquad
  X=\begin{pmatrix}a&b\\c&-a\end{pmatrix},\qquad q=-\det X=a^2+bc .
 ```
 
@@ -57,7 +57,7 @@ Thus only comparisons $x\prec ux$ for units $u$ remain. Such a comparison propag
 
 ## 3. Ordering the motions and displacements
 
-For motions congruent to the identity modulo $p$, require left translations and completed branch conjugations to preserve the order. Every nonidentity $g$ above is conjugate to its inverse. In the basis $v,Xv$ the reflection $\operatorname{diag}(1,-1)$ negates $X$. Its determinant is $-1$ and the resulting conjugate $2tI-g$ equals $g^{-1}$. Thus $I\prec g$ implies $I\prec g^{-1}$ and hence $g\prec I$. This rules out any nonempty strict order under those assumptions. Left translations alone allow a thin order $x\prec xg^n$ for positive integers $n$ and a chosen infinite-order unipotent $g$.
+For motions congruent to the identity modulo $p$, require left translations and completed branch conjugations to preserve the order. Every nonidentity $g$ above is conjugate to its inverse. In the basis $v,Xv$ the reflection $`\mathrm{diag}(1,-1)`$ negates $X$. Its determinant is $-1$ and the resulting conjugate $2tI-g$ equals $g^{-1}$. Thus $I\prec g$ implies $I\prec g^{-1}$ and hence $g\prec I$. This rules out any nonempty strict order under those assumptions. Left translations alone allow a thin order $x\prec xg^n$ for positive integers $n$ and a chosen infinite-order unipotent $g$.
 
 For the additive displacements, even **positive words A and B suffice**. Suppose translations and the branch action by conjugation preserve a strict order. In [the coordinates of the quadratic form](../dynamics/README.md#the-quadratic-constraint), the action is $\rho(A)=A_3$ and $\rho(B)=-B_3$ for the original three-by-three matrices. Consequently
 

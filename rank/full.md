@@ -4,7 +4,7 @@
 
 [Theorem and cases](README.md) · [Equations](ranks-review.md) · [Exact determinant](generic.py) · [Output](generic_results.txt)
 
-Suppose the normalized diagonal entries $a,b,c$ are positive, pairwise distinct and satisfy $abc=1$. Write the real spatial frequency as $(x,y,z)$ with $xyz\ne0$. We show that the rank through derivative $1+\operatorname{ord}P$ is 26, with the order of vanishing measured **along the background** at the chosen event. We also prove that the order is at most 72. The first lemma extends to coincident entries and to zero frequency components.
+Suppose the normalized diagonal entries $a,b,c$ are positive, pairwise distinct and satisfy $abc=1$. Write the real spatial frequency as $(x,y,z)$ with $xyz\ne0$. We show that the rank through derivative $`1+\mathrm{ord}\,P`$ is 26, with the order of vanishing measured **along the background** at the chosen event. We also prove that the order is at most 72. The first lemma extends to coincident entries and to zero frequency components.
 
 ## Lemma 1. A common scalar for all maximal minors
 
@@ -39,7 +39,7 @@ The [independence argument](transport.md) gives rank ten for $V$ at **every** po
 
 ## Lemma 2. Finite order of vanishing
 
-Normalize the starting event to $X=I$, $E=\operatorname{diag}(d_i)$, $\prod_i d_i=1$ and take $u=0$ there. The positive diagonal trajectory through it solves [the background equations](ranks-review.md) by substitution.
+Normalize the starting event to $X=I$, $`E=\mathrm{diag}(d_i)`$, $\prod_i d_i=1$ and take $u=0$ there. The positive diagonal trajectory through it solves [the background equations](ranks-review.md) by substitution.
 
 ```math
  Z_i=u+d_i,\qquad X_i=(Z_i/d_i)^{1/3},\qquad E_i=d_i X_i^2,\qquad
@@ -72,7 +72,7 @@ The product of all 27 expressions is invariant under each independent phase chan
 
 ## Lemma 3. From order to cumulative rank
 
-Set $p=\operatorname{ord}P$ and let $\tau$ be canonical time from the event. By Lemma 1 a 26-column minor of the pointwise normalized first-order matrix has order exactly $p$. Choose the complementary generator minor nonzero at the event.
+Set $`p=\mathrm{ord}\,P`$ and let $\tau$ be canonical time from the event. By Lemma 1 a 26-column minor of the pointwise normalized first-order matrix has order exactly $p$. Choose the complementary generator minor nonzero at the event.
 
 Suppose the cumulative rank through derivative $p+1$ were less than 26. There would be eleven independent initial columns in the kernel. Evolve them by the linearized ordinary differential equation. They stay independent locally. Their 14 canonical residuals vanish identically by [the propagation equations](plane.md) verified in [both sectors](propagation.py) by using $k$ and $-k$. Their reality residuals are $O(\tau^{p+2})$ and their first derivatives are $O(\tau^{p+1})$ by Taylor expansion.
 

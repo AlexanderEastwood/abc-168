@@ -2,7 +2,7 @@
 
 [Algebra checks](lattices.py) · [Output](lattices_results.txt)
 
-Use the [global estimate](directions.md) at $E=\operatorname{diag}(1/2,1,2)$ and $X=I$ for the whole unscaled symbol. For a fixed full-rank real lattice $\Lambda$ of wave vectors write $N=\|k\|$ and $r_i=\operatorname{dist}(k,\mathbb R e_i)$. Use Euclidean norms and allow real Sobolev orders. Let $p_1=p_3=1$, $p_2=3$. For $N\ge1$,
+Use the [global estimate](directions.md) at $`E=\mathrm{diag}(1/2,1,2)`$ and $X=I$ for the whole unscaled symbol. For a fixed full-rank real lattice $\Lambda$ of wave vectors write $N=\|k\|$ and $`r_i=\mathrm{dist}(k,\mathbb R e_i)`$. Use Euclidean norms and allow real Sobolev orders. Let $p_1=p_3=1$, $p_2=3$. For $N\ge1$,
 ```math
  \kappa(k)\le C N^2\max_{i=1,2,3}\frac{1}{\min(1,r_i)+N^{-p_i}}.
 ```

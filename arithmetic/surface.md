@@ -13,7 +13,7 @@ The record $X_{p,s,r}$ keeps the triple $F(x)=(uv,(v^2-u^2)/2,(u^2+v^2)/2)$ modu
 The moves generate every matrix of determinant $\pm1$ modulo $q$. Powers of $A$ give all lower shears, $A^{-1}B$ swaps coordinates, and upper and lower shears generate the determinant-one group by row reduction. Since the sets are finite, positive words suffice. Every primitive pair occurs from $(1,3)$, by extending any primitive column to a determinant-one matrix. On any of the records the permutation group is
 
 ```math
- G=\{g\in\operatorname{GL}_2(\mathbb Z/q):\det g=\pm1\}/\{\pm I\}.
+ G=\{g\in\mathrm{GL}_2(\mathbb Z/q):\det g=\pm1\}/\{\pm I\}.
 ```
 
 A matrix in the kernel fixes the lines of $(1,0),(0,1),(1,1)$, so is scalar. Its scalar is $\pm1$ modulo $p^s$, and its determinant is $+1$ modulo $p$. Thus its square is $1$ modulo $q$ and the kernel before quotienting is exactly $\{\pm I\}$.
@@ -53,11 +53,11 @@ Requiring every transition to be an edge is a different proposal. Already at 7, 
 
 **Proof.** The stabilizer of a vertex acts faithfully on its link. An element fixing all neighbors fixes an incident triangle pointwise, hence the adjacent triangle across each edge since exactly two triangles meet there. Propagation through the connected dual graph fixes the entire surface.
 
-At $[e_1]$, let $T$ be the upper shear of step one and $J=\operatorname{diag}(1,-1)$. On the link cycle, $T$ has odd order $q$ and hence is a rotation, with every orbit of length $q$. For full records a neighbor $[(a,b)]$ must therefore have $b$ a unit. Otherwise $T^{q/p}$ fixes it. Each orbit consists of exactly one sign class of $b$, with $a$ arbitrary. Since $JTJ=T^{-1}$, $J$ acts as a reflection on the cycle. It fixes $[(0,b)]$ in every orbit, and a reflection fixes at most two vertices. There are at most two orbits.
+At $[e_1]$, let $T$ be the upper shear of step one and $`J=\mathrm{diag}(1,-1)`$. On the link cycle, $T$ has odd order $q$ and hence is a rotation, with every orbit of length $q$. For full records a neighbor $[(a,b)]$ must therefore have $b$ a unit. Otherwise $T^{q/p}$ fixes it. Each orbit consists of exactly one sign class of $b$, with $a$ arbitrary. Since $JTJ=T^{-1}$, $J$ acts as a reflection on the cycle. It fixes $[(0,b)]$ in every orbit, and a reflection fixes at most two vertices. There are at most two orbits.
 
 Two orbits would alternate on a cycle of length $2q$, since the rotation has order $q$. Label edges by their determinant up to sign. The group preserves this labeling, and transitivity gives the same two alternating classes at every vertex. A triangular face would have to alternate two colors around three edges, which is impossible. There is one orbit, so every edge has the same determinant up to sign. The only two possible third vertices on each edge were computed above, and both must occur.
 
-For mixed records also take $D=\operatorname{diag}(1+p^s,(1+p^s)^{-1})$. It fixes $[e_1]$ and has odd order $p^{r-s}$, and $DTD^{-1}=T^{(1+p^s)^2}\ne T$. Both $D$ and $T$ would act as rotations of a single cycle, which commute. This contradicts faithfulness. $\square$
+For mixed records also take $`D=\mathrm{diag}(1+p^s,(1+p^s)^{-1})`$. It fixes $[e_1]$ and has odd order $p^{r-s}$, and $DTD^{-1}=T^{(1+p^s)^2}\ne T$. Both $D$ and $T$ would act as rotations of a single cycle, which commute. This contradicts faithfulness. $\square$
 
 ## 3. How many dimensions for a smooth realization?
 

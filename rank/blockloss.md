@@ -2,7 +2,7 @@
 
 [Symbolic proof](blockloss.py) · [Output](blockloss_results.txt) · [Slice operator](smooth.md)
 
-For every $a>0$ with $a\ne1$ take $X=I$, $E=\operatorname{diag}(a,1,1/a)$ and $k=(0,n,0)$ on the torus of period $2\pi$. Use the doubled linearized slice matrix $M(n)$ of [the ray test](rayloss.md). All components of its input have the same Sobolev index $s$, all rows have index $s+b$, and the rows have fixed normalizations independent of $n$. We use the whole mean-zero input, without any gauge quotient.
+For every $a>0$ with $a\ne1$ take $X=I$, $`E=\mathrm{diag}(a,1,1/a)`$ and $k=(0,n,0)$ on the torus of period $2\pi$. Use the doubled linearized slice matrix $M(n)$ of [the ray test](rayloss.md). All components of its input have the same Sobolev index $s$, all rows have index $s+b$, and the rows have fixed normalizations independent of $n$. We use the whole mean-zero input, without any gauge quotient.
 
 In symbols the question is the least $b\ge0$ for which
 ```math
@@ -23,7 +23,7 @@ For instance, with no prior conditions a unit-size field variation can leave a r
 
 ## Four independent blocks
 
-Set $P=\operatorname{diag}(1,-1,-1)$, $D=\operatorname{diag}(-1,1,-1)$. For $s_0,p\in\{1,-1\}$ retain the entries of $U,V$ with $DUD=s_0U$ and $DVD=s_0V$. Use $(pPUP,pPVP)$ in the opposite sector. These four fixed embeddings are orthogonal, span the input, and multiply lengths by $\sqrt2$. Within each block order the variables in row order, first $U$ then $V$. Write $B_{s_0,p}$ for the resulting restriction of $M$.
+Set $`P=\mathrm{diag}(1,-1,-1)`$, $`D=\mathrm{diag}(-1,1,-1)`$. For $s_0,p\in\{1,-1\}$ retain the entries of $U,V$ with $DUD=s_0U$ and $DVD=s_0V$. Use $(pPUP,pPVP)$ in the opposite sector. These four fixed embeddings are orthogonal, span the input, and multiply lengths by $\sqrt2$. Within each block order the variables in row order, first $U$ then $V$. Write $B_{s_0,p}$ for the resulting restriction of $M$.
 
 Number the rows from zero with seven canonical per sector, four blocks of six reality rows, three clock gradient components, three harmonic rows, and three skew frame rows per sector. The clock and harmonic variations add the sectors before taking the common outer derivative. The [script](blockloss.py) checks symbolically that distinct block ranges are orthogonal even within each of the seven row classes (canonical, each reality order, clock plus harmonic, skew). This uses the same real row convention as the ray test. The row ordering within each six-row reality block is $11,12,13,22,23,33$ in one-based matrix indices. The tests use a fixed normalization within each class, including Taylor factorials. Any fixed invertible change within a class preserves the estimates up to constants.
 

@@ -45,12 +45,12 @@ The target is the usual flat proper time in the chosen real coordinates. Squarin
 
 ```math
  |\widehat\tau_R^2-\tau^2|
- \le \frac{2D\operatorname{tr}S+4D^2}{L^2}.
+ \le \frac{2D\,\mathrm{tr}\,S+4D^2}{L^2}.
 ```
 
-When the lower interval is empty, use $\det S\le 2D\operatorname{tr} S$ since the smaller eigenvalue is below $2D$. On bounded rescaled regions the absolute error is $O(\sqrt{D/L})$ for $D=o(L)$ and improves to $O(D/L)$ away from the null boundary.
+When the lower interval is empty, use $`\det S\le 2D\,\mathrm{tr}\, S`$ since the smaller eigenvalue is below $2D$. On bounded rescaled regions the absolute error is $O(\sqrt{D/L})$ for $D=o(L)$ and improves to $O(D/L)$ away from the null boundary.
 
-The square-root rate is sharp. Take $S=\operatorname{diag}(L,D)$ with $L/D$ a diverging integer and take the zero residue. The second diagonal entry of an intermediate event is zero or $D$, forcing the off-diagonal entry to vanish. Thus $N_0=2(L/D+1)$, so $\widehat\tau_0$ is of order $(D/L)^{2/3}$ while $\tau=\sqrt{D/L}$. Even counting the longest chain behaves differently. From zero to $\operatorname{diag}(L,0)$ one has $L$ successive unit steps although the target time is zero.
+The square-root rate is sharp. Take $`S=\mathrm{diag}(L,D)`$ with $L/D$ a diverging integer and take the zero residue. The second diagonal entry of an intermediate event is zero or $D$, forcing the off-diagonal entry to vanish. Thus $N_0=2(L/D+1)$, so $\widehat\tau_0$ is of order $(D/L)^{2/3}$ while $\tau=\sqrt{D/L}$. Even counting the longest chain behaves differently. From zero to $`\mathrm{diag}(L,0)`$ one has $L$ successive unit steps although the target time is zero.
 
 ## Necessity for every timelike limiting endpoint
 
@@ -65,7 +65,7 @@ Conversely, pass to a subsequence with $D/L\to c\in(0,\infty]$. If $c=\infty$, t
 is periodic and takes different constant values on two open sets. To see this, take a small bounded patch of the lower boundary $X=vv^T$ with $v\ne0$ and $T-X$ positive definite. Only finitely many translated intervals meet its neighborhood. Avoid all other translated boundaries. This is possible because for nonzero symmetric $U$,
 
 ```math
- \det(U\pm vv^T)=\det U\pm v^T\operatorname{adj}(U)v
+ \det(U\pm vv^T)=\det U\pm v^T\,\mathrm{adj}(U)v
 ```
 
 is a nonzero polynomial in $v$. Thus each other lower boundary or translated upper boundary cuts a set of empty interior in the patch, except possibly an upper boundary with its apex at zero. That boundary requires $-X$ positive semidefinite, impossible here. Crossing the remaining patch changes just one membership.

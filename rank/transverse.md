@@ -14,7 +14,7 @@ The third row is the [prior axis calculation](principal.md). The [transport boun
 
 ## Splitting the sectors
 
-The proper half-turn $S=\operatorname{diag}(-1,1,-1)$ preserves the background and takes $k$ to $-k$. On each pair of perturbations it acts by $J(U,V)=(SUS,SVS)$. Use this change of variables on the second sector. Its canonical rows now agree with those of the first up to row signs, while each reality row agrees up to the product of its two index signs. The script checks these identities through derivative three. Passing to differences and sums of the two sectors splits the system into independent eighteen-column blocks, each starting with the first sector's seven canonical rows.
+The proper half-turn $`S=\mathrm{diag}(-1,1,-1)`$ preserves the background and takes $k$ to $-k$. On each pair of perturbations it acts by $J(U,V)=(SUS,SVS)$. Use this change of variables on the second sector. Its canonical rows now agree with those of the first up to row signs, while each reality row agrees up to the product of its two index signs. The script checks these identities through derivative three. Passing to differences and sums of the two sectors splits the system into independent eighteen-column blocks, each starting with the first sector's seven canonical rows.
 
 The difference block $P$ appends the four symmetric components $11,13,22,33$ at each order, beginning with metric reality itself. The sum block $N$ appends $12,23$ each time. Use the same Taylor coefficients as [the code](ranks.py). Write $r=a^3$.
 

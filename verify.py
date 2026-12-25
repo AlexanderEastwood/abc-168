@@ -356,7 +356,9 @@ def check_markdown_math():
         if re.search(r'\[[^\[\]\n]*\$[^\[\]\n]*\]\(', source):
             raise SystemExit(f'{path.relative_to(ROOT)}: Keep math outside link labels.')
         for match in pattern.finditer(source):
-            if re.search(r'<[a-zA-Z]', match[0]):
+            if re.search(r'\\operatorname\b', match[0]):
+                issue = r'GitHub rejects \operatorname. Use \mathrm with explicit spacing.'
+            elif re.search(r'<[a-zA-Z]', match[0]):
                 issue = r'Use \lt before letters in math, e.g. i\lt j.'
             elif match[3] is not None and (
                     source[match.start()-1:match.start()] in ('-', '(')

@@ -48,7 +48,7 @@ The last equality follows from the uniform unit vector mapping to $b$. The diago
 ```math
  \sum_{S\ne\varnothing}w_{eS}=p_e,\qquad
  \sum_e w_{eS}=\frac{d_S}{m-1},\qquad
- \dim E_e\mathcal H\ \ge\ \operatorname{rank} B_e
+ \dim E_e\mathcal H\ \ge\ \mathrm{rank}\, B_e
  =1+\sum_{S:\ w_{eS}>0} d_S
 ```
 on occupied energies, where $\mathcal H$ is the detector space. Any positive allocation of a sector to an energy requires a full copy of that sector.
@@ -84,7 +84,7 @@ For one direction take $\Delta=1$ if $h\lt 8$. Write $\delta=\arcsin\sqrt\epsilo
  T_{\rm run} A \ge \gamma^2+
  \frac{\mu\,\gamma\sin^3\gamma}{\sqrt m\cos\delta}\,\Delta^2.
 ```
-Here $\mu=1$ if the conditional input states $\rho_i$ commute with the data energy. Otherwise one can take $\mu=m^{-1}\sum_i\operatorname{rank}(P_i)\,\lambda_{\min}(\rho_i)$, using the dimension and smallest eigenvalue on each branch $P_i$. Full support there gives $\mu>0$.
+Here $\mu=1$ if the conditional input states $\rho_i$ commute with the data energy. Otherwise one can take $`\mu=m^{-1}\sum_i\,\mathrm{rank}(P_i)\,\lambda_{\min}(\rho_i)`$, using the dimension and smallest eigenvalue on each branch $P_i$. Full support there gives $\mu>0$.
 
 Indeed the blank projections still have equal norms by transitivity. The ideal tangents $c_i$ defined from the actual readout still satisfy $\langle b_e,E_e c_i\rangle=0$, and $q_e=\|E_e c_i\|^2$ is independent of $i$. Allow unused energies in the sector allocation. The trace of $B_e$ is now $p_e+(m-1)q_e$, so the row totals are $q_e$, with the same sector totals. Occupied energies still need their uniform line. Consequently the total variation distance between $p$ and $q$ is at least $\Delta$.
 
@@ -98,7 +98,7 @@ If $x$ is an energy eigenvector then the total energy laws of $y,z$ are respecti
 
 For any unit $x$ in this branch, $v-z/(\sqrt m\cos\delta)$ is a nonnegative multiple of the normalized wrong-answer component of $v$. The wrong-answer component of $y$ has norm at most $\sin\delta$, attained by $z$ in this direction. Therefore
 ```math
- \operatorname{Re}\langle v,y\rangle
+ \mathrm{Re}\,\langle v,y\rangle
  \le \cos\gamma-\frac{\|y-z\|^2}{2\sqrt m\cos\delta}.
 ```
 Squared spherical distance bounds the duration times the integrated squared speed from below. The tangent bound for the convex function $s\mapsto\arccos^2 s$ at $s=\cos\gamma$ gives an excess above $\gamma^2$ of at least $\gamma\|y-z\|^2/(\sqrt m\cos\delta\sin\gamma)$. This excess in the motion cost is a nonnegative quadratic form on the branch, since the path depends linearly on $x$. Average in a common energy and input eigenbasis if possible. Otherwise bound the expectation of this positive form below by its trace times the smallest input eigenvalue and evaluate the trace in an energy eigenbasis. This proves the estimate.

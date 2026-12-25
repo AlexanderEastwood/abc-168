@@ -33,7 +33,7 @@ We may project the higher coefficients using symmetries. With the first variatio
 
 1. Average over the two transverse coordinates. The first variation is unchanged. The resulting equations use only $z$ derivatives.
 2. Average over the cyclic action of a quarter-turn about $e_3$ on both matrix indices accompanied by $\epsilon\mapsto-\epsilon$. This is an algebraic symmetry of the reduced system, independent of the transverse periods. The half-turn kills the transverse-longitudinal entries. The quarter-turn retains the span of $U,Z,K$ at even orders and $P,Q$ at odd orders.
-3. Average with the involution $X\mapsto S\overline X S$, $V\mapsto S\overline V S$, where $S=\operatorname{diag}(-1,1,1)$. It preserves the previous invariant subspace and fixes the wave. In the curvature and evolution, $SKS=-K$ compensates conjugation of $i$. The cross product in the spatial closure similarly picks up $\det S=-1$.
+3. Average with the involution $X\mapsto S\overline X S$, $V\mapsto S\overline V S$, where $`S=\mathrm{diag}(-1,1,1)`$. It preserves the previous invariant subspace and fixes the wave. In the curvature and evolution, $SKS=-K$ compensates conjugation of $i$. The cross product in the spatial closure similarly picks up $\det S=-1$.
 
 Consequently, existence would imply a solution in the real coefficient space of the quadratic calculation with cubic coefficients
 
@@ -45,7 +45,7 @@ where all four functions are real. We have imposed no restriction on the longitu
 
 ## 2. Pointwise compatibility
 
-Let $H_j$ denote the coefficient of $\epsilon^j$ in $\operatorname{Im}Y_{12}$. Define
+Let $H_j$ denote the coefficient of $\epsilon^j$ in $`\mathrm{Im}\,Y_{12}`$. Define
 
 ```math
 Z_2=[\epsilon^2](V_{33}-M_{33})=g-2u+x^2-y^2,\qquad

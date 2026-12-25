@@ -21,14 +21,14 @@ The previous [single-axis calculation](../standing/README.md) uses a different p
 Let $F$ be the curvature of one complex three-component chiral connection. Use the normalized, rotation-invariant holomorphic densities $f(X)$, homogeneous of degree one and real on real input, with nonzero quadratic response at isotropy. Write
 
 ```math
- X_{ij}=\frac{F_i\wedge F_j}{-2i\nu},\qquad U=\frac{3X}{\operatorname{tr}X}-I,\qquad
+ X_{ij}=\frac{F_i\wedge F_j}{-2i\nu},\qquad U=\frac{3X}{\mathrm{tr}\,X}-I,\qquad
  d_A(f_X F)=0 .
 ```
 
 The [precise hypotheses](cone.md#1-statement) fix the real de Sitter background, orientation, chirality and branch. The light cone is required to be real on an open spacetime region. The result fixes a density near the isotropic point up to a nonzero overall factor and the addition of a trace term. With our normalization it is
 
 ```math
- \boxed{f_E(X)=2\operatorname{tr}X-\frac23(\operatorname{tr}\sqrt X)^2.}
+ \boxed{f_E(X)=2\,\mathrm{tr}\,X-\frac23(\mathrm{tr}\,\sqrt X)^2.}
 ```
 
 | Required continuation of the two-axis pattern | Consequence |

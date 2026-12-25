@@ -75,7 +75,7 @@ Partition rows by identical strings and do likewise for columns. There are 4140 
 
 The stabilizer order is
 ```math
- k_s k_t\,\big|\operatorname{Stab}_{H_s\times H_t}(B)\big|
+ k_s k_t\,\big|\mathrm{Stab}_{H_s\times H_t}(B)\big|
  \quad\text{and divides}\quad
  k_s k_t\gcd(|H_s|,|H_t|).
 ```

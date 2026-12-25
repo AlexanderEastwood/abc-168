@@ -38,16 +38,16 @@ Choose $a,b$ to cancel the lapse and shift derivatives at this order. For the te
 
 Metric reality holds in the temporary chart throughout a short interval by covariance and branch continuity. The evolution uses the multipliers and their spatial derivatives. Differentiating it twice uses their time derivatives only through order two. Thus the first three time derivatives of the fields, and hence the reality tests, on this slice are exactly those obtained from fixed background multipliers. The normalization conditions are needed only on the slice in this temporary chart.
 
-**The slice operator.** To specify the extension away from the constraints use $B=i\operatorname{curl}X-\operatorname{cof}X$, $J(X)=D\operatorname{cof}(X)$ and the formal time derivation commuting with spatial derivatives
+**The slice operator.** To specify the extension away from the constraints use $`B=i\,\mathrm{curl}\,X-\mathrm{cof}\,X`$, $`J(X)=D\,\mathrm{cof}(X)`$ and the formal time derivation commuting with spatial derivatives
 
 ```math
- X'=\operatorname{cof} E,\qquad
- E'=-(i\operatorname{curl}-J(X))\operatorname{cof} B.
+ X'=\mathrm{cof}\, E,\qquad
+ E'=-(i\,\mathrm{curl}-J(X))\,\mathrm{cof}\, B.
 ```
 
-Take the [canonical rows](ranks-review.md) and orders zero through three of $\operatorname{Im}\operatorname{sym}(-EB^T)$ under this derivation. These are precisely the fixed-multiplier tests. No field equation for off-constraint data is asserted.
+Take the [canonical rows](ranks-review.md) and orders zero through three of $`\mathrm{Im}\,\mathrm{sym}(-EB^T)`$ under this derivation. These are precisely the fixed-multiplier tests. No field equation for off-constraint data is asserted.
 
-Define $F(z)$ to consist of these fixed-multiplier tests, the antisymmetric entries of $E$, the harmonic divergence and the spatial gradient of $\operatorname{Re}\operatorname{tr}(E^{-1}B)$. Use real and imaginary parts where appropriate. For the harmonic function use the real symmetric part of $-EB^T$ off the reality constraint to define the real positive matrix density smoothly. The extra gradient imposes spatial constancy, leaving the homogeneous value free. All normalized slices therefore satisfy $F(z)=0$. This is a translation-invariant smooth differential expression of order at most $r=4$ by the [augmented evolution](effective.md) near the background with algebraic dependence on its arguments.
+Define $F(z)$ to consist of these fixed-multiplier tests, the antisymmetric entries of $E$, the harmonic divergence and the spatial gradient of $`\mathrm{Re}\,\mathrm{tr}(E^{-1}B)`$. Use real and imaginary parts where appropriate. For the harmonic function use the real symmetric part of $-EB^T$ off the reality constraint to define the real positive matrix density smoothly. The extra gradient imposes spatial constancy, leaving the homogeneous value free. All normalized slices therefore satisfy $F(z)=0$. This is a translation-invariant smooth differential expression of order at most $r=4$ by the [augmented evolution](effective.md) near the background with algebraic dependence on its arguments.
 
 ## 2. A nearby homogeneous center
 
@@ -100,7 +100,7 @@ Sufficient smallness in $H^{s+2d}$ forces $w=0$. This holds uniformly throughout
 The spatial fields and their time derivatives are now homogeneous. The preceding description of constant zeros shows that $X$ is real and $E$ real symmetric positive definite. In the formula $\dot\psi=E^{-1}(\dot B-\dot E\psi)$ the lapse gradient term vanishes identically, since
 
 ```math
- i E^{-1}[\nabla N]_\times(\operatorname{cof}E+\operatorname{cof}B\,\psi)=0
+ i E^{-1}[\nabla N]_\times(\mathrm{cof}\,E+\mathrm{cof}\,B\,\psi)=0
 ```
 
 by $B=E\psi$, symmetry and $\det\psi=-1$. Spatial transport and internal commutators do not affect the homogeneous trace. Thus $\dot\tau=Nc$ pointwise, with $c$ the positive homogeneous [unit densitized lapse rate](normal.md). This forces $N$ to be spatially constant. The only nonconstant source for $\dot K$ is now the Lie derivative along the shift. The divergence of this source is $-K^{ac}\partial_a\partial_c s^b$ by the [harmonic calculation](formal.md). Positivity and periodicity force the shift to be spatially constant. The skew part of $\dot E$ then fixes the internal generator uniquely by the positive sums of eigenvalues of $E$. This makes $A_0$ homogeneous too. The remaining fields follow algebraically.

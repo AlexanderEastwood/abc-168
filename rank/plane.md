@@ -6,7 +6,7 @@
 
 ## Splitting the problem
 
-The half turn $J=\operatorname{diag}(-1,-1,1)$ sends the wave vector to its negative while fixing the background. Let $T$ act on the two variation matrices by $U\mapsto JUJ^T$ in each. This intertwines the sector evolutions since the determinant, curl and cofactor equations respect simultaneous proper rotations. Thus the doubled system splits into inputs $(v,-Tv)$ and $(v,Tv)$ with 18 columns each. In each block the canonical equations reduce to one copy of seven rows. Subtracting the two metric variations retains, respectively, the even metric entries $(11,12,22,33)$ or the odd entries $(13,23)$, in each case up to a factor two.
+The half turn $`J=\mathrm{diag}(-1,-1,1)`$ sends the wave vector to its negative while fixing the background. Let $T$ act on the two variation matrices by $U\mapsto JUJ^T$ in each. This intertwines the sector evolutions since the determinant, curl and cofactor equations respect simultaneous proper rotations. Thus the doubled system splits into inputs $(v,-Tv)$ and $(v,Tv)$ with 18 columns each. In each block the canonical equations reduce to one copy of seven rows. Subtracting the two metric variations retains, respectively, the even metric entries $(11,12,22,33)$ or the odd entries $(13,23)$, in each case up to a factor two.
 
 Here are exact minors in the single-sector normalization of [the code](ranks.py), using Taylor coefficients. Permute the first two axes if necessary so $b\ne c$, realizable by a proper signed permutation.
 
@@ -56,8 +56,8 @@ Thus $F$ and $F'$ cannot vanish simultaneously.
 
 If the selected 14-row test has a simple minor zero at the initial event, consider initial kernel columns transported by the linearized evolution. The canonical conditions propagate. In fact for the canonical residuals $G_i,D_i,H$ with $D=(D_{23},-D_{13},D_{12})$, [direct differentiation](propagation.py) on diagonal backgrounds gives
 ```math
- G_i'=0,\qquad D_i'=-(\operatorname{cof} E)_iG_i-k_i H,\qquad
- H'=\sum_i k_i E_i(\operatorname{cof} X)_iD_i .
+ G_i'=0,\qquad D_i'=-(\mathrm{cof}\, E)_iG_i-k_i H,\qquad
+ H'=\sum_i k_i E_i(\mathrm{cof}\, X)_iD_i .
 ```
 Here the primes use the original unit densitized lapse, and the cofactor entries are diagonal.
 

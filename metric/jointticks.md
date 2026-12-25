@@ -31,7 +31,7 @@ Hats apply the same permutation at every address. We use these as station maps i
 
 The full set of ticks is
 ```math
- \boxed{(A K A^{-1})^J\rtimes\operatorname{Aut}(\mathcal C)} .
+ \boxed{(A K A^{-1})^J\rtimes\mathrm{Aut}(\mathcal C)} .
 ```
 In words, permute the addresses by a code symmetry and then choose any of four local relabelings at each one. Thus every tick preserves Hamming distance. A change in one retained direction always affects exactly one output address. This applies also to singleton incidence types. If $F$ must commute with $\widehat A$ as well, only the code permutations remain. If it must commute with each individual request, it is the identity. When $k=0$ the entire label set has one point.
 

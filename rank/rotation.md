@@ -13,7 +13,7 @@ Let $a=\sqrt[3]{2}$ and $d=1+2a+a^2$. Take
   -2a^2&2a&1-2a-a^2
  \end{pmatrix}.
 ```
-The [check](rotation.py) verifies $B^T B=I$, $\det B=1$, and that each column of $d B$ is $C_i(1,a,a^2)^T$ for a nonsingular integer matrix $C_i$. For a nonzero integer point $m$, the vector $\operatorname{adj}(C_i)m$ is also a nonzero integer point and has norm comparable to $\|m\|$. The [cubic norm argument](lattices.md) gives distance at least $c\|m\|^{-1/2}$ from this transformed point to the line through $(1,a,a^2)$. The adjugate maps the original column line onto that line and changes distances by at most a fixed factor. Therefore the distance from $m$ to each column line is at least $c'\|m\|^{-1/2}$. This proves attainment of loss $5/2$.
+The [check](rotation.py) verifies $B^T B=I$, $\det B=1$, and that each column of $d B$ is $C_i(1,a,a^2)^T$ for a nonsingular integer matrix $C_i$. For a nonzero integer point $m$, the vector $`\mathrm{adj}(C_i)m`$ is also a nonzero integer point and has norm comparable to $\|m\|$. The [cubic norm argument](lattices.md) gives distance at least $c\|m\|^{-1/2}$ from this transformed point to the line through $(1,a,a^2)$. The adjugate maps the original column line onto that line and changes distances by at most a fixed factor. Therefore the distance from $m$ to each column line is at least $c'\|m\|^{-1/2}$. This proves attainment of loss $5/2$.
 
 For any rational rotation $Q$, the columns of $QB$ have the same property by clearing denominators of $QC_i$. Rational rotations are dense. Indeed any rotation is a rotation about a real axis by an angle $\theta$. For $|\theta|<\pi$ it has the form
 ```math

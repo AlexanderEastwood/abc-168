@@ -18,7 +18,7 @@ Use the [short primitive pulse rule](window.md) for the three symmetric entries 
 Let $E$ be the set of compatible digit histories of three entries whose centered representatives $S_j$ have a finite real limit after division by $L_j$. This condition automatically places them inside the boxes eventually since $H_j/L_j\to\infty$. For any two such histories addition eventually has no wrap. The same holds for each fixed branch and inverse, since these are fixed integral linear maps. Thus $E$ is an additive group and
 
 ```math
- \pi:E\longrightarrow\operatorname{Sym}_2(\mathbb R),\qquad
+ \pi:E\longrightarrow\mathrm{Sym}_2(\mathbb R),\qquad
  \pi(S)=\lim_j S_j/L_j
 ```
 

@@ -12,7 +12,7 @@ Here $\alpha=\sqrt{m(1-\epsilon)}$ and $E$ is excess over the minimum in the abs
 ```math
  \boxed{\sqrt{\alpha E}+2h\ \ge\ \frac{1-\cos\gamma}{28m}.}
 ```
-The constants do not depend on either Hilbert space dimension, the range of the energies, or the gaps in $G$. For general full-support branch states replace $E$ inside the square root by $E/\tau$, with $\tau=\min_i d_i\lambda_{\min}(\rho_i|_{P_i})$ and $d_i=\operatorname{rank} P_i$. If $\|[H(t),L]\|_{\rm op}\le\eta$ throughout, then $h\le T\eta/\Delta$ by integrating the derivative of $U(t)^* L U(t)$.
+The constants do not depend on either Hilbert space dimension, the range of the energies, or the gaps in $G$. For general full-support branch states replace $E$ inside the square root by $E/\tau$, with $\tau=\min_i d_i\lambda_{\min}(\rho_i|_{P_i})$ and $`d_i=\mathrm{rank}\, P_i`$. If $\|[H(t),L]\|_{\rm op}\le\eta$ throughout, then $h\le T\eta/\Delta$ by integrating the derivative of $U(t)^* L U(t)$.
 
 Thus even checking the coupling at just two times forces a strictly positive cost penalty under sufficiently accurate conservation. [Checking only the endpoint](arcparity.md) can miss it. The estimate is conservative. There is also a [stronger endpoint test](#a-readout-that-commutes-with-detector-energy) for energy-compatible readouts. The estimates before the final parity step work for even $m$ as well, giving a [robust version of the fourteen-level threshold](#stability-of-the-fourteen-level-threshold) when $m=8$.
 
@@ -33,7 +33,7 @@ Recall $\alpha=\sqrt{m(1-\epsilon)}$, $\beta=\sqrt{m\epsilon/(m-1)}$, so $\alpha
 ```
 The endpoint calibration implies
 ```math
- 2\big(\cos\gamma-\mathbb E\operatorname{Re}\langle y(0),y(1)\rangle\big)
+ 2\big(\cos\gamma-\mathbb E\,\mathrm{Re}\,\langle y(0),y(1)\rangle\big)
  \ \ge\ \mathbb E\|d(1)\|^2/\alpha.
 ```
 Indeed expand the squared difference of the correct components divided by $\alpha$ and the wrong components divided by $\beta$. The terms from $y(1)$ sum to at most $(1-\epsilon)/\alpha+\epsilon/\beta=\cos\gamma$ because its wrong probability is at most $\epsilon$. The terms from $z_i(1)$ average to $\alpha/m+\beta(1-1/m)=\cos\gamma$, and the cross terms give the displayed inner product. For $\beta=0$ omit both zero wrong components. A path of unit vectors has energy at least the squared real spherical angle between endpoints. The tangent bound for $\arccos^2 u$ at $u=\cos\gamma$ now gives $\mathbb E\|d(1)\|^2\le\alpha E$. This function is convex since $\sin v-v\cos v\ge0$ for $v\in[0,\pi]$.
@@ -41,9 +41,9 @@ Indeed expand the squared difference of the correct components divided by $\alph
 Expansion of the speed and integration by parts give
 ```math
  E=\mathbb E\int_0^1(\|d'\|^2-\gamma^2\|d\|^2)dt+
- 2\mathbb E\operatorname{Re}\langle d(1),x\otimes z_i'(1)\rangle.
+ 2\mathbb E\,\mathrm{Re}\,\langle d(1),x\otimes z_i'(1)\rangle.
 ```
-Here $z_i''=-\gamma^2 z_i$ and the equal mean squared norms of $y$ and $z_i$ give $2\mathbb E\operatorname{Re}\langle d,x\otimes z_i\rangle=-\mathbb E\|d\|^2$. Set
+Here $z_i''=-\gamma^2 z_i$ and the equal mean squared norms of $y$ and $z_i$ give $`2\mathbb E\,\mathrm{Re}\,\langle d,x\otimes z_i\rangle=-\mathbb E\|d\|^2`$. Set
 ```math
  w(t)=d(t)-\frac{\sin(\gamma t)}{\sin\gamma}\,d(1).
 ```
@@ -75,12 +75,12 @@ In detector energy coordinates $|B_0 b|^2\le|b|^2$ entrywise and $\|z_i(t)-B_0 b
 
 ## Rounding to signs
 
-In each energy coordinate put $A_i=|c_i|^2-|b|^2$ and $B_i=\operatorname{Re}(\overline b c_i)$. Write $D_1,D_2$ for $|z_i(t)|^2-|b|^2$ at times $1/2,1$. The two equations give
+In each energy coordinate put $A_i=|c_i|^2-|b|^2$ and $`B_i=\mathrm{Re}(\overline b c_i)`$. Write $D_1,D_2$ for $|z_i(t)|^2-|b|^2$ at times $1/2,1$. The two equations give
 ```math
  (1-\cos\gamma)A_i=D_2-2\cos\gamma\,D_1,\qquad
  \sin\gamma\, B_i=D_1-(1-\cos\gamma)A_i/2 .
 ```
-Thus the mean $\ell^1$ norms of $A_i,B_i$ are at most $3D/(1-\cos\gamma)$ and $5D/(2\sin\gamma)$ respectively. In each coordinate choose $\sigma_i=\pm1$ so that $\sigma_i\operatorname{Im}(\overline b c_i)\ge0$. Then
+Thus the mean $\ell^1$ norms of $A_i,B_i$ are at most $3D/(1-\cos\gamma)$ and $5D/(2\sin\gamma)$ respectively. In each coordinate choose $\sigma_i=\pm1$ so that $`\sigma_i\,\mathrm{Im}(\overline b c_i)\ge0`$. Then
 ```math
  |b|\,|c_i-\mathrm{i}\sigma_i b|\le |A_i|+\sqrt2\,|B_i|.
 ```

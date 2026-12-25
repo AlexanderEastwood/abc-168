@@ -12,13 +12,13 @@ Use the determinant branch of [Krasnov and Mitsou, Eq. (5.19)](https://arxiv.org
 a=-1/\eta,\qquad L=a^{-1}\partial_\eta,\qquad D=a^{-1}\partial_z,\qquad [L,D]=-D.
 ```
 
-Let $K$ act by $e_3\times$, let $P=\operatorname{diag}(1,-1,0)$, and put $Q=KP$, $U=P^2$, $Z=I-U$. Here $Q$ denotes a polarization. Denote the normalized densitized inverse spatial metric by $Y$. With $A_\eta=0$, zero shift and $f=a^{-2}\det E$, set
+Let $K$ act by $e_3\times$, let $`P=\mathrm{diag}(1,-1,0)`$, and put $Q=KP$, $U=P^2$, $Z=I-U$. Here $Q$ denotes a polarization. Denote the normalized densitized inverse spatial metric by $Y$. With $A_\eta=0$, zero shift and $f=a^{-2}\det E$, set
 
 ```math
-A=iaX,\quad E=a^2V,\quad B=-a^2 M,\quad M=\operatorname{cof}X-iKDX,\quad Y=VM^T.
+A=iaX,\quad E=a^2V,\quad B=-a^2 M,\quad M=\mathrm{cof}\,X-iKDX,\quad Y=VM^T.
 ```
 
-Write $J=\operatorname{cof}V$, $R=\operatorname{cof}M$ and $[X,R]_c=\operatorname{cof}(X+R)-\operatorname{cof}X-\operatorname{cof}R$. Solve
+Write $`J=\mathrm{cof}\,V`$, $`R=\mathrm{cof}\,M`$ and $`[X,R]_c=\mathrm{cof}(X+R)-\mathrm{cof}\,X-\mathrm{cof}\,R`$. Solve
 
 ```math
 LX=J-X,\qquad LV=[X,R]_c-iKDR-2V. \tag{1}
@@ -32,7 +32,7 @@ D V_{3\cdot} + i\sum_{j=1}^3 X_{j\cdot}\times V_{j\cdot}=0,
 \det M=\det V\in\mathbb R. \tag{2}
 ```
 
-For existence it suffices to verify that these choices give a solution of the original equations. Indeed, the curvature of $A$ gives the stated $B$ and $C=ia^2J$. Reconstruct $\psi=-V^{-1}M$. Then $Y=Y^T$ gives $\psi=\psi^T$ and the determinant equation gives $\det\psi=-1$. Since $J^TM=-\det(V)\psi$, the same-sector wedge equation is $i\operatorname{sym}(C^TB)=-f\psi$. The mixed wedge equation reduces to $J^T\overline M=M^T\overline J$. Multiplying on the left by $V$ and on the right by $\overline V^T$ gives precisely $\overline Y=Y$, using $\det V$ real. Also
+For existence it suffices to verify that these choices give a solution of the original equations. Indeed, the curvature of $A$ gives the stated $B$ and $C=ia^2J$. Reconstruct $\psi=-V^{-1}M$. Then $Y=Y^T$ gives $\psi=\psi^T$ and the determinant equation gives $\det\psi=-1$. Since $J^TM=-\det(V)\psi$, the same-sector wedge equation is $`i\,\mathrm{sym}(C^TB)=-f\psi`$. The mixed wedge equation reduces to $J^T\overline M=M^T\overline J$. Multiplying on the left by $V$ and on the right by $\overline V^T$ gives precisely $\overline Y=Y$, using $\det V$ real. Also
 
 ```math
 C\psi^{-1}=-ia^2JM^{-1}V=-ia^2 R.

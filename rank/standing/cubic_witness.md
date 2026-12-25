@@ -31,7 +31,7 @@ These gauge conditions through time degree two determine the spatial evolution t
 
 ## Frequency and first variation
 
-Fix a slice $\eta_0<0$, $a_0=-1/\eta_0$, and use spatial coordinates scaled by $a_0$ and background time $dt/d\eta=a_0^3/a(\eta)^2$. At the slice $X_s=E_s=I$ at order zero. Set $p=k/a_0=-k\eta_0>0$, $c=\cos(p+\delta)$, $r=\sin(p+\delta)$ with any fixed real phase $\delta$, $P=\operatorname{diag}(1,-1,0)$, $Kv=e_3\times v$ and $Q=KP$. Multiply the seed amplitude by $k^3$ to suppress a common factor. This is an invertible reparametrization for $k>0$. The coframe perturbation before multiplication is
+Fix a slice $\eta_0<0$, $a_0=-1/\eta_0$, and use spatial coordinates scaled by $a_0$ and background time $dt/d\eta=a_0^3/a(\eta)^2$. At the slice $X_s=E_s=I$ at order zero. Set $p=k/a_0=-k\eta_0>0$, $c=\cos(p+\delta)$, $r=\sin(p+\delta)$ with any fixed real phase $\delta$, $`P=\mathrm{diag}(1,-1,0)`$, $Kv=e_3\times v$ and $Q=KP$. Multiply the seed amplitude by $k^3$ to suppress a common factor. This is an invertible reparametrization for $k>0$. The coframe perturbation before multiplication is
 
 ```math
 T=\frac{2(r-pc)}{k^3}\cos(kz)P.
@@ -49,15 +49,15 @@ There are no other first-order harmonics. In the identities below $c$ denotes a 
 
 ## How the identities are built
 
-For a matrix field $Y$, put $(L_sY)_n=snp K Y_n$ on modes parallel to the third axis. Let $J(U,V)=\operatorname{cof}(U+V)-\operatorname{cof}U-\operatorname{cof}V$. Dropping sector indices, the spatial curvature and temporal equations read
+For a matrix field $Y$, put $(L_sY)_n=snp K Y_n$ on modes parallel to the third axis. Let $`J(U,V)=\mathrm{cof}(U+V)-\mathrm{cof}\,U-\mathrm{cof}\,V`$. Dropping sector indices, the spatial curvature and temporal equations read
 
 ```math
-b=\operatorname{cof}X+L_s X,\qquad
-\dot X=\operatorname{cof} E,\qquad
-\dot E=L_s(\operatorname{cof} b)+J(X,\operatorname{cof} b).
+b=\mathrm{cof}\,X+L_s X,\qquad
+\dot X=\mathrm{cof}\, E,\qquad
+\dot E=L_s(\mathrm{cof}\, b)+J(X,\mathrm{cof}\, b).
 ```
 
-These follow from $\dot A_s=si\operatorname{cof} E_s$ and $\dot E_s=-si\operatorname{curl}_{A_s}(\operatorname{cof} B_s)$. Products are convolutions in amplitude, Fourier mode and ordinary time Taylor coefficient. For time degree $j+1$, divide the degree $j$ right side by $j+1$. Spatial frequency stays fixed during this recursion. The scale factor evolves through the background coefficients.
+These follow from $`\dot A_s=si\,\mathrm{cof}\, E_s`$ and $`\dot E_s=-si\,\mathrm{curl}_{A_s}(\mathrm{cof}\, B_s)`$. Products are convolutions in amplitude, Fourier mode and ordinary time Taylor coefficient. For time degree $j+1$, divide the degree $j$ right side by $j+1$. Spatial frequency stays fixed during this recursion. The scale factor evolves through the background coefficients.
 
 The calculation uses just three initial spatial equations in each sector at amplitude two. With brackets denoting the specified amplitude and Fourier coefficient, these are
 

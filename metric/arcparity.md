@@ -17,7 +17,7 @@ For the uniform optimum put $a_i=\sqrt m Q_i b$ and
 These unit vectors $c_i$ are orthogonal to $b$ and sum to zero. The optimal branch motion takes the blank along $b\cos u+c_i\sin u$, with $u$ increasing linearly from zero to $\arccos(1/\sqrt m)-\arcsin\sqrt\epsilon>0$. In branch $i$ choose a data energy eigenvector. The data remain unchanged, so conservation of the total energy distribution requires the modulus of each detector energy component to be constant throughout that arc. In an energy basis this forces
 ```math
  |c_i(e)|=|b(e)|,\qquad
- \operatorname{Re}(\overline{b(e)}c_i(e))=0 .
+ \mathrm{Re}(\overline{b(e)}c_i(e))=0 .
 ```
 Indeed differentiate the squared modulus once and twice at zero. Thus on every occupied energy $c_i(e)=\mathrm{i}\sigma_i(e)b(e)$, where $\mathrm{i}=\sqrt{-1}$ and $\sigma_i(e)=\pm1$. Their sum must vanish, requiring equally many signs of each kind.
 

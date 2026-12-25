@@ -2,7 +2,7 @@
 
 [Polynomial certificate](directions.py) · [Output](directions_results.txt) · [Slice convention](oblique.md) · [Degree bounds](cone.md)
 
-Fix $X=I$, $E=\operatorname{diag}(1/2,1,2)$ and the [unscaled gauge-fixed slice matrix](smooth.md) $M(k)$ with 50 rows on 36 doubled components. All input components are free. Put $N=\|k\|_2\ge1$, and use Euclidean norms. There are constants $c,C>0$ such that for all real wave vectors in this range,
+Fix $X=I$, $`E=\mathrm{diag}(1/2,1,2)`$ and the [unscaled gauge-fixed slice matrix](smooth.md) $M(k)$ with 50 rows on 36 doubled components. All input components are free. Put $N=\|k\|_2\ge1$, and use Euclidean norms. There are constants $c,C>0$ such that for all real wave vectors in this range,
 ```math
  c N^{3/2}\le\kappa(k)=\sup_{u\ne0}\frac{\|u\|}{\|M(k)u\|}\le C N^5.
 ```

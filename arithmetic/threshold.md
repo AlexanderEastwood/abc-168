@@ -4,7 +4,7 @@ Use the [short primitive pulse rule](window.md), a centered box of radius $H$ an
 
 ## Exact finite test
 
-A nonempty loop from zero inside this box exists **if and only if** some admissible pulse $S$ has trace at most zero. A zero sum must contain such a pulse. Conversely, rotation by a quarter turn gives another pulse $S'=\operatorname{tr}(S)I-S$. Apply $S$, then $-\operatorname{tr}(S)$ unit pulses on each diagonal, arriving at $-S'$. During these corrections each entry remains between its two endpoint values, hence inside the box. Finish with $S'$. The unit pulses are available whenever a nonzero pulse is, since $H\ge1$ in that case.
+A nonempty loop from zero inside this box exists **if and only if** some admissible pulse $S$ has trace at most zero. A zero sum must contain such a pulse. Conversely, rotation by a quarter turn gives another pulse $`S'=\mathrm{tr}(S)I-S`$. Apply $S$, then $`-\mathrm{tr}(S)`$ unit pulses on each diagonal, arriving at $-S'$. During these corrections each entry remains between its two endpoint values, hence inside the box. Finish with $S'$. The unit pulses are available whenever a nonzero pulse is, since $H\ge1$ in that case.
 
 At $P=49$ the first loop occurs at $H=6$ via the three entries $(-6,-5,4)$. At $P=343$ the first pulse outside the real positive semidefinite cone occurs at $H=17$ via $(-6,-17,9)$, while the first loop occurs at $H=19$ via $(-19,-18,1)$. Thus loss of the intended cone can precede loss of acyclicity. These minima follow by exhaustive enumeration in [the check](check_threshold.py).
 
@@ -25,7 +25,7 @@ The lower bound follows from $2H^2\lt P$ and oddness of $P$. For the upper bound
  D(\alpha,\beta)=\begin{pmatrix}1+\alpha\beta&\alpha\\\beta&1\end{pmatrix}.
 ```
 
-Set $T=\operatorname{diag}(1,-p^b)$. Direct multiplication gives
+Set $`T=\mathrm{diag}(1,-p^b)`$. Direct multiplication gives
 
 ```math
  R^{-1}D(\alpha,\beta)T D(\alpha,\beta)^T

@@ -8,7 +8,7 @@ Use the original spatial coordinates at one event, so a normalization of the wav
 
 ## A uniform two-sided estimate
 
-Put $C_B=\operatorname{cof}B$, $H_E=\operatorname{cof}E$ and $[u]_\times w=u\times w$. The physical source matrix $A(k)$ has ten inputs, the two internal rotation triples $\theta_\pm$, shift $v$ and lapse $n$. For $\sigma=\pm1$ its output $(U_\sigma,V_\sigma)$ is
+Put $`C_B=\mathrm{cof}\,B`$, $`H_E=\mathrm{cof}\,E`$ and $[u]_\times w=u\times w$. The physical source matrix $A(k)$ has ten inputs, the two internal rotation triples $\theta_\pm$, shift $v$ and lapse $n$. For $\sigma=\pm1$ its output $(U_\sigma,V_\sigma)$ is
 
 ```math
 \begin{aligned}

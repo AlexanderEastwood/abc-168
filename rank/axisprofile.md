@@ -2,7 +2,7 @@
 
 [Independent symbolic certificate](axisprofile.py) · [Expected output](axisprofile_results.txt) · [Third derivative](axial.md)
 
-In the normalized frame let $E=\operatorname{diag}(a,b,c)$ with $a,b,c>0$, $abc=1$ and $k=(0,n,0)$ with $n>0$. Exclude isotropy. Define
+In the normalized frame let $`E=\mathrm{diag}(a,b,c)`$ with $a,b,c>0$, $abc=1$ and $k=(0,n,0)$ with $n>0$. Exclude isotropy. Define
 ```math
  N=\frac{12}{b^3}-4-\frac{4(a+c)}b .
 ```

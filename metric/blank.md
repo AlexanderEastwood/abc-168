@@ -108,8 +108,8 @@ Here $w$ is the explicit palindrome in the [ten tests](jointarc.md), and $\rho$ 
 
 For the source rotation $R=\rho(w)^4$, this span $V$ is two-dimensional and irreducible under the Galois action. To check this, put $x=\alpha+\alpha^{-1}$ and $y=\beta+\beta^{-1}$. The [integer calculation](check_exactspace.py) gives
 ```math
- x+y=\operatorname{tr}R-1=s/D,\qquad
- x^2+y^2=\operatorname{tr}(R^2)+3,\qquad xy=p/D^2 .
+ x+y=\mathrm{tr}\,R-1=s/D,\qquad
+ x^2+y^2=\mathrm{tr}(R^2)+3,\qquad xy=p/D^2 .
 ```
 It checks $s/D$ is nonintegral and that the following three positive integers are nonsquares,
 ```math

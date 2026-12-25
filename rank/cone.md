@@ -2,7 +2,7 @@
 
 [Exact rank computation](cone.py) · [Output](cone_results.txt) · [Weighted reduction](offset.md)
 
-Take the same matrix $M=M(x,n,z)$ at $X=I$, $E=\operatorname{diag}(1/2,1,2)$ as in the [bounded-offset calculation](oblique.md). Put $r=\sqrt{x^2+z^2}$. For some constant $\eta>0$ and uniformly for $n\ge1$ and $0\le r\le\eta n$,
+Take the same matrix $M=M(x,n,z)$ at $X=I$, $`E=\mathrm{diag}(1/2,1,2)`$ as in the [bounded-offset calculation](oblique.md). Put $r=\sqrt{x^2+z^2}$. For some constant $\eta>0$ and uniformly for $n\ge1$ and $0\le r\le\eta n$,
 ```math
  \boxed{\displaystyle \sup_{u\ne0}\frac{\|u\|}{\|Mu\|}
  \asymp \frac{n^5}{1+n^3\min(r,1)}.}

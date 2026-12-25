@@ -5,7 +5,7 @@
 Fix a positive anisotropic diagonal background at one event. Set $j_*=1$ for three distinct normalized entries and $j_*=2$ for two equal ones. The [exact field kernel](fields.md) on $\mathbb R^3$ already equals the generator space at order $j_*$. A quantitative estimate from imperfect data is a different question. We test whether, for some finite $b\ge0$ and $C$, all smooth data with compact Fourier support off zero satisfy
 
 ```math
- \operatorname{dist}_{H^s}(z,\mathcal G_s)
+ \mathrm{dist}_{H^s}(z,\mathcal G_s)
  \le C\|M_j z\|_{H^{s+b}}. \tag{1}
 ```
 
@@ -62,7 +62,7 @@ Write $k=Lm$ for a nonzero integer vector $m$ and an invertible real matrix $L$.
 On any bounded box of matrices $L$, fix a unit direction $e$ on which the leading form $F_D$ is nonzero. For each $m$, choose an index $i$ maximizing $|m_i|$. Vary column $i$ of $L$ along $e$ by a parameter $t$. The univariate polynomial $F(Lm)$ on this line has leading coefficient $m_i^D F_D(e)$. Where its absolute value is less than $\delta$, $t$ must be within $(\delta/|m_i^D F_D(e)|)^{1/D}$ of at least one complex root. This follows by factoring the polynomial. Integrating over parallel lines in the bounded box shows
 
 ```math
- \operatorname{vol}\{L: |F(Lm)|\lt\delta\}
+ \mathrm{vol}\{L: |F(Lm)|\lt\delta\}
  \le C_{\rm box}\,\delta^{1/D}/|m|
 ```
 
@@ -75,7 +75,7 @@ The absolute value of a 26-minor is at most the product of the largest 26 singul
 Fix an eigenline $\ell$. For positive integers $q,N$, the set of invertible $L$ for which some integer $m$ satisfies
 
 ```math
- |m|>q,\qquad \operatorname{dist}(Lm,\ell)\lt |m|^{-N}
+ |m|>q,\qquad \mathrm{dist}(Lm,\ell)\lt |m|^{-N}
 ```
 
 is open and dense. To see density choose a unit $e\in\ell$ and round $tL^{-1}e$ to an integer vector $m$ for large $t$. Then $Lm-te$ stays bounded. Add the matrix $(te-Lm)m^{\mathsf T}/|m|^2$ to $L$. This changes $L$ by $O(1/|m|)$, preserves invertibility for large $t$ and sends $m$ to the line exactly. Intersect the open dense sets for all $q,N$ and with the open dense conditions $F(Lm)\ne0$ for each fixed $m\ne0$. The Baire category theorem gives a dense intersection. Every such lattice has exact field order $j_*$.

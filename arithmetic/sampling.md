@@ -26,7 +26,7 @@ Define
 **Criterion.** A real symmetric matrix $Y$ is the limit of $S_j/L_j$ for some compatible history of reachable displacements if and only if $Y$ is positive semidefinite and
 
 ```math
- \operatorname{dist}_\infty(Y,r_j\mathbb Z^3)\longrightarrow0.
+ \mathrm{dist}_\infty(Y,r_j\mathbb Z^3)\longrightarrow0.
 ```
 
 Here the distance is the maximum entry distance on the three distinct entries. The existence statement allows any prescribed finite prefix of digits. It does not allow specifying an arbitrary infinite history in advance.
