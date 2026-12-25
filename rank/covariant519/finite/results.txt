@@ -1,0 +1,6 @@
+Ten gauge columns verified through order three, gauge pivot -bc z^6.
+Axis: five third-order certificates including tuned and repeated cases. All 924 second-order completions vanish.
+Plane: three single and four double replacements checked.
+Three active: signed positive-form identity verified, 10 multipliers.
+Residual has 71 terms. Resultant gcd up to a nonzero constant: b^49 (b-1)^36.
+All cases passed.

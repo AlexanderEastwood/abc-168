@@ -1,0 +1,26 @@
+d=(32769, 1, 2) k=(1, 2, 3) R=0 rows=54 kept=48 rank=42 aux=28 free=6 difference=14
+d=(32769, 1, 2) k=(1, 2, 3) R=1 rows=108 kept=76 rank=76 aux=56 free=0 difference=20
+d=(32769, 1, 2) k=(0, 8, 0) R=0 rows=54 kept=48 rank=42 aux=28 free=6 difference=14
+d=(32769, 1, 2) k=(0, 8, 0) R=1 rows=108 kept=76 rank=74 aux=56 free=2 difference=18
+d=(32769, 1, 2) k=(0, 8, 0) R=2 rows=162 kept=104 rank=103 aux=84 free=1 difference=19
+d=(32769, 1, 2) k=(0, 8, 0) R=3 rows=216 kept=132 rank=132 aux=112 free=0 difference=20
+d=(32769, 1, 2) k=(1, 0, 2) R=0 rows=54 kept=48 rank=42 aux=28 free=6 difference=14
+d=(32769, 1, 2) k=(1, 0, 2) R=1 rows=108 kept=76 rank=75 aux=56 free=1 difference=19
+d=(32769, 1, 2) k=(1, 0, 2) R=2 rows=162 kept=104 rank=104 aux=84 free=0 difference=20
+d=(2, 2, 49153) k=(0, 0, 1) R=0 rows=54 kept=48 rank=42 aux=28 free=6 difference=14
+d=(2, 2, 49153) k=(0, 0, 1) R=1 rows=108 kept=76 rank=72 aux=56 free=4 difference=16
+d=(2, 2, 49153) k=(0, 0, 1) R=2 rows=162 kept=104 rank=102 aux=84 free=2 difference=18
+d=(2, 2, 49153) k=(0, 0, 1) R=3 rows=216 kept=132 rank=132 aux=112 free=0 difference=20
+d=(1, 1, 1) k=(0, 8, 0) R=0 rows=54 kept=48 rank=42 aux=28 free=6 difference=14
+d=(1, 1, 1) k=(0, 8, 0) R=1 rows=108 kept=76 rank=72 aux=56 free=4 difference=16
+d=(1, 1, 1) k=(0, 8, 0) R=2 rows=162 kept=104 rank=100 aux=84 free=4 difference=16
+d=(1, 1, 1) k=(0, 8, 0) R=3 rows=216 kept=132 rank=128 aux=112 free=4 difference=16
+Finite-order diagnostic only, real_phi=False, mixed=True
+d=(32769, 1, 2) k=(1, 2, 3) R=1 rows=106 kept=76 rank=74 aux=56 free=2 difference=18
+d=(32769, 1, 2) k=(0, 8, 0) R=3 rows=212 kept=132 rank=132 aux=112 free=0 difference=20
+Finite-order diagnostic only, real_phi=True, mixed=False
+d=(32769, 1, 2) k=(1, 2, 3) R=1 rows=90 kept=76 rank=58 aux=50 free=18 difference=8
+d=(32769, 1, 2) k=(0, 8, 0) R=3 rows=180 kept=132 rank=108 aux=100 free=24 difference=8
+Finite-order diagnostic only, real_phi=False, mixed=False
+d=(32769, 1, 2) k=(1, 2, 3) R=1 rows=88 kept=76 rank=56 aux=48 free=20 difference=8
+d=(32769, 1, 2) k=(0, 8, 0) R=3 rows=176 kept=132 rank=104 aux=96 free=28 difference=8

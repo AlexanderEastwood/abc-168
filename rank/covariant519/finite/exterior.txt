@@ -1,0 +1,4 @@
+Exterior products computed for 24 minors, with 78 rational evaluations.
+All 924 axial completions vanish by exterior multiplication.
+Ten gauge columns verified through order three, gauge pivot -bc z^6.
+All 24 normalized polynomials match the row-recursion minors.

@@ -1,0 +1,1 @@
+All 364 symbolic entries agree before specialization and row scaling.

@@ -1,0 +1,3 @@
+Ten gauge columns verified through order three, gauge pivot -bc z^6.
+Expanded multiplier identity passed without the elimination search.
+SymPy confirms the normalized resultant gcd.

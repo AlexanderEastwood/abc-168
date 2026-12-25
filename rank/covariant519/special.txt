@@ -1,0 +1,5 @@
+d=(2-sqrt(14)/2,2,2+sqrt(14)/2), k=(0,1,0)
+order 0 rank 59 auxiliary 39 codimension 20 gauge 10
+order 1 rank 90 auxiliary 66 codimension 24 gauge 10
+order 2 rank 118 auxiliary 93 codimension 25 gauge 10
+order 3 rank 146 auxiliary 120 codimension 26 gauge 10
