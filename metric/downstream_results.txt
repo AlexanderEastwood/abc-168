@@ -1,0 +1,11 @@
+Complementary Gram projections, ranks 49 and 15, all 4096 entries checked
+Smallest nonzero coefficient checked on 58564 convolutions
+Reference levels  1, optimal error 0.35888672
+Reference levels  2, optimal error 0.17944336
+Reference levels  4, optimal error 0.06854126
+Reference levels  8, optimal error 0.02164352
+Reference levels 16, optimal error 0.00611073
+Reference levels 32, optimal error 0.00162507
+Reference levels 64, optimal error 0.00041910
+Sine ladders and noisy success comparisons passed for N=1 through 100
+First occupied reference count with error below one percent: 13

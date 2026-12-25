@@ -1,0 +1,4 @@
+Central nonconstant sector supports: [(1, 1, 2), (2, 2, 1)]
+Exact block masses and squared overlap numerators: 1001 splits
+Numerical minimizing x: 0.74006735
+Free, exchange, unchanged: 2.08937917 2.09327623 2.29109321

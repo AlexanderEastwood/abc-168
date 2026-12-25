@@ -16,6 +16,8 @@ Prescribe the $L$ distinct energies occupied by the blank and their positive pro
 
 For instance $7/9,2/9$ needs 50, equal halves need 57, and $9/10,1/10$ needs 64. Equal probabilities on $L>1$ energies give 50 when nine divides $L$ and 57 otherwise. These are exact thresholds in a model that imposes both the controls and the motion cost.
 
+**What changes with the readout?** Requiring an [energy-respecting second apparatus](downstream.md) changes which outputs it can distinguish. With a reader lacking energy coherence the [optimal conditional rule](caprule.md) can depend on the detector multiplicity. When free readout is retained, [exchanging energy](disturb.md) and [using coherent inputs](resonance.md) can lower the cost.
+
 ## Why every energy needs room
 
 Let $E_e$ denote the detector energy projections, $b_e=E_e b$ and $p_e=\|b_e\|^2$. Each $b_e$ is fixed by all companion moves. Thus $\langle b_e,Q_i b_f\rangle$ is independent of $i$. Summing over answers shows that it is $\delta_{ef}p_e/m$. Consequently each answer space contains $L$ orthogonal nonzero vectors $Q_i b_e$. This proves the total dimension bound even before optimizing the motion.
@@ -116,7 +118,7 @@ These allocations suffice. Use the same construction on $L$ copies, dividing eac
 
 Below 57, the energies taking mixed weight cannot take row or column weight. They take all 49 mixed units and between zero and one uniform unit. Conversely any subset meeting this condition can receive the 49 units and the requisite uniform amount, leaving row, column and remaining uniform weight to its complement. Split each group's allocations proportionally among its members. Below 64 each energy must omit at least one nonconstant sector, allowing at most 57 units. Conversely, if no energy exceeds 57 units, partition into two groups each of at least seven units as above. Assign seven row units to one group and seven column units to the other, distributing mixed and uniform amounts proportionally over the spare capacity. These allocations attain the stated bounds with total dimension $64L$.
 
-In fact when the conditional input states commute with the data energy, the least possible duration times motion cost for this perfect, data-preserving task equals the minimum over feasible allocations of
+In fact when the conditional input states commute with the data energy, the least possible duration times motion cost for this perfect, data-preserving task equals the minimum over the above allocations respecting the multiplicity cap, with $0\le\lambda_{e\varnothing}\le 64p_e$, of
 ```math
  \sum_e p_e\arccos^2\!\sqrt{\frac{\lambda_{e\varnothing}}{64p_e}}.
 ```

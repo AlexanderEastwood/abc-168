@@ -48,6 +48,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 **Can using more energy levels make the detector smaller?** Yes, within this model. Counting the whole detector gives [64 dimensions for one direction](metric/fullpointer.md). With two directions, [the smallest initial support](metric/tradeoff.md) uses 448 energy levels in a space of 5,120 dimensions. Starting on 938 levels reduces the minimum total to 4,224. If the controls must preserve energy too, [states must share energies](metric/energyblocks.md). These constraints come from the chosen measurement model.
 
+**Would identical readings mean the system was left in the same state?** [Recombine two paths](https://abc-168.awake-rose-7336.chatgpt.site/#signs). With an energy-respecting reader, [two optimal detectors](metric/caprule.md) can agree on the probabilities of every answer for every input. They implement the label symmetries differently. Fixing that action also fixes the state rule at the bound. After selecting the same answer in the two designs, the chance of returning to the starting superposition is 64/113 for one detector and 49/113 for the other. This is a prediction inside the model.
+
 [Read the evidence guide](RESULTS.md#how-to-read-the-evidence) · [Run the checks](#reproduce)
 
 <details>

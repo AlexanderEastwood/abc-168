@@ -1,0 +1,4 @@
+Guaranteed strict saving exceeds 1/30720
+Independent rotation cost 2.291093207
+Coherent path cost 2.290419649 (numerical quadrature)
+Two-doublet exchange cost change (numerical) -0.0000000639

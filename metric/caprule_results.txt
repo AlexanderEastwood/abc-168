@@ -1,0 +1,13 @@
+Peak success profiles in order: correct, same row, same column, neither
+8 row (64, 64, 0, 0) over 512
+8 column (64, 0, 64, 0) over 512
+15 row+column (225, 49, 49, 1) over 960
+50 mixed (2500, 36, 36, 4) over 3200
+57 row+mixed (3249, 1, 49, 1) over 3648
+57 column+mixed (3249, 49, 1, 1) over 3648
+64 row+column+mixed (4096, 0, 0, 0) over 4096
+All seven nonconstant sector choices and all 64 x 64 channel entries checked
+At z=1/4 and h=57, identical probabilities but opposite conditional coherences
+Recombined, selected and unselected 64/113 11/18
+Recombined, selected and unselected 49/113 5/9
+Two detector characters on the same translation: 1 and 8

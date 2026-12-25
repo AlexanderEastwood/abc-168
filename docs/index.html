@@ -851,6 +851,22 @@ footer .muted{font-weight:400}
 .sa-axis{display:flex;justify-content:space-between;gap:.12rem .5rem;flex-wrap:wrap;font-size:.71rem;color:var(--muted)}
 #sa-plot{display:block;width:100%;height:140px}
 #sa-note{margin-top:1rem;min-height:4.5em}
+#signs{border-top:0;margin-top:0}
+#signs .comm-demo{padding:clamp(.55rem,2vw,1.2rem);border:1px solid #bed4cd;border-radius:.8rem;background:#f7fbf8;min-width:0}
+#signs .comm-copy p+p{margin-top:.82rem}
+#signs .switch{grid-template-columns:repeat(3,minmax(0,1fr))}
+#signs .switch button{white-space:normal;padding:.54rem .2rem;font-size:clamp(.69rem,2vw,.82rem)}
+.sg-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(.5rem,2vw,1.3rem);font-size:.86rem;text-align:center;color:var(--deep);margin:.95rem auto .72rem}
+.sg-board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));max-width:186px;margin:.55rem auto;gap:2px}
+.sg-board i{display:grid;place-items:center;aspect-ratio:1;border-radius:2px;font:600 clamp(.53rem,1.45vw,.88rem)/1 var(--mono);background:#d9ece6;color:#17615c}
+.sg-board i.neg{background:#f6dcc7;color:#a13515}
+.sg-board i.origin{background:#165d57;color:white;font-size:clamp(.48rem,1.3vw,.73rem)}
+.sg-board i.pick{box-shadow:0 0 0 2px #172d31}
+.sg-pair span{font:600 .84rem var(--mono)}
+#sg-phase{display:block;width:100%;margin:0;height:26px;accent-color:var(--teal);cursor:pointer}
+.sg-stats{border-top:1px solid #bed4cd;padding-top:.72rem}
+.sg-stats b{display:block;margin-top:.25rem;font:600 clamp(1.2rem,3vw,1.56rem) var(--mono)}
+#sg-note{min-height:3em}
 #tradeoff{border-top:0;margin-top:0}
 #tradeoff .comm-demo{padding:clamp(.55rem,2vw,1.3rem);border:1px solid #bed4cd;border-radius:.8rem;background:#f7fbf8;min-width:0}
 #tradeoff .comm-copy p+p{margin-top:.82rem}
@@ -1374,6 +1390,41 @@ footer .muted{font-weight:400}
             <strong id="td-math"></strong>
             <p id="td-copy"></p>
           </div>
+        </div>
+      </div>
+    </details>
+    <details id="signs" class="comm">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="3" width="14" height="28" rx="2"/><rect x="22" y="3" width="14" height="28" rx="2"/><path d="M5 17H13M9 13V21" stroke="#08796e"/><path d="M25 17H33" stroke="#b3401c"/></svg>
+        <span>Can a detector reverse an interference pattern?</span>
+        <small>Test the signs</small>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Each square represents one of 64 possible paths. Both detectors report the correct path <strong>78.125% of the time</strong> on a definite input. Their answer probabilities agree even when paths are combined.</p>
+          <p>Send equal waves through the top left square and the outlined square. Keep the trials where the detector reports the top left square. Both detectors now leave the same 15 to 1 ratio of wave amplitudes. A minus sign flips the smaller wave.</p>
+          <p><strong>Recombine the waves.</strong> Change the phase or move the second path. The numbers below the grids predict how often a particle reaches the same exit after this selection.</p>
+          <p class="comm-note">Both minimize motion at the same accuracy with 57 states per energy. The two detectors implement the triangle moves differently. Fix how the apparatus transforms and this model gives just one optimal state rule. The reader has no independent energy coherence.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/caprule.md">Why the signs differ ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/downstream.md">Reading a detector ↗</a></div>
+        </div>
+        <div class="comm-demo">
+          <div class="switch" role="group" aria-label="Second path relative to the top left">
+            <button class="is-active" type="button" data-sg="0" aria-pressed="true">Same row</button>
+            <button type="button" data-sg="1" aria-pressed="false">Same column</button>
+            <button type="button" data-sg="2" aria-pressed="false">Neither</button>
+          </div>
+          <div class="sg-pair">
+            <div><strong>Detector 1</strong><div id="sg-left" class="sg-board" aria-hidden="true"></div><span id="sg-la"></span></div>
+            <div><strong>Detector 2</strong><div id="sg-right" class="sg-board" aria-hidden="true"></div><span id="sg-ra"></span></div>
+          </div>
+          <div class="lv-row"><label for="sg-phase">Phase at recombination</label><output for="sg-phase" id="sg-deg">0°</output></div>
+          <input type="range" id="sg-phase" min="0" max="360" step="1" value="0">
+          <div class="sa-axis"><span>0°</span><span>180°</span><span>360°</span></div>
+          <div class="sg-pair sg-stats" aria-live="polite">
+            <div><small>Detector 1</small><b id="sg-lp"></b></div>
+            <div><small>Detector 2</small><b id="sg-rp"></b></div>
+          </div>
+          <p id="sg-note" class="comm-note"></p>
         </div>
       </div>
     </details>
@@ -2879,7 +2930,7 @@ footer .muted{font-weight:400}
   })();
 
   function reveal() {
-    if(!['#messages','#deadline','#fringes','#readout','#sameanswer','#levels','#tradeoff','#tides','#scanner','#feedback','#gauge','#flags','#marbles','#contrast','#wavepair','#notebook','#ranktest','#routing','#digitclock'].includes(location.hash))return;
+    if(!['#messages','#deadline','#fringes','#readout','#sameanswer','#levels','#tradeoff','#signs','#tides','#scanner','#feedback','#gauge','#flags','#marbles','#contrast','#wavepair','#notebook','#ranktest','#routing','#digitclock'].includes(location.hash))return;
     const panel=byId(location.hash.slice(1));
     if(!panel.open){
       panel.open=true;
@@ -3165,6 +3216,42 @@ footer .muted{font-weight:400}
   }
   buttons.forEach(b=>b.addEventListener('click',()=>draw(b.dataset.keepRd)));
   draw('all');
+})();
+</script>
+<script>
+(()=>{
+  const get=id=>document.getElementById('sg-'+id);
+  const btns=[...document.querySelectorAll('[data-sg]')];
+  const sign=(side,i)=>(side===0?i%8===0:i<8)?-1:1;
+  let pos=4;
+  function draw(){
+    const angle=Number(get('phase').value);
+    get('deg').textContent=angle+'°';
+    for(const [j,k] of [[0,'l'],[1,'r']]){
+      const v=sign(j,pos);
+      get(k+'a').textContent='15 and '+(v>0?'+1':'−1');
+      get(k+'p').textContent=(50+v*750/113*Math.cos(angle*Math.PI/180)).toFixed(2)+'%';
+    }
+    get('note').textContent=pos===36?'Both small waves have the same sign. The exit probabilities match at every phase.':'The small waves have opposite signs. Turn the phase by 180° to swap the two probabilities.';
+  }
+  function setChoice(choice){
+    pos=[4,32,36][choice];
+    btns.forEach((b,j)=>{b.classList.toggle('is-active',choice===j);b.setAttribute('aria-pressed',String(choice===j))});
+    for(const [j,id] of [[0,'left'],[1,'right']]){
+      const g=get(id);
+      g.replaceChildren();
+      for(let i=0;i<64;i++){
+        const cell=document.createElement('i');
+        cell.className=(i===0?'origin':sign(j,i)<0?'neg':'')+(i===pos?' pick':'');
+        cell.textContent=i===0?'15':sign(j,i)<0?'−':'+';
+        g.appendChild(cell);
+      }
+    }
+    draw();
+  }
+  btns.forEach((b,j)=>b.addEventListener('click',()=>setChoice(j)));
+  get('phase').addEventListener('input',draw);
+  setChoice(0);
 })();
 </script>
 <script>
