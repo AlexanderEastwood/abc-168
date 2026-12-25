@@ -1,0 +1,9 @@
+Binary dimension cases: 5082
+Relative ranks (1, 1) minimum TA divided by pi squared 1/8
+Relative ranks (3, 5) minimum TA divided by pi squared 15/128
+Relative ranks (1, 2) minimum TA divided by pi squared 1/9
+Relative ranks (1, 2, 4) minimum TA divided by pi squared 1/7
+Relative ranks (1, 1, 1, 3) minimum TA divided by pi squared 1/6
+Three eigenlabels, all conditional matrix units, error 0
+Three eigenlabels, all conditional matrix units, error 9/25
+Three eigenlabels, all conditional matrix units, error 25/169

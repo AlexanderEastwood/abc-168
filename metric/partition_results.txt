@@ -1,0 +1,2 @@
+Integer detector partitions and tolerances checked 34768
+Squared outcome-zero coherence multipliers 1/16 3/16

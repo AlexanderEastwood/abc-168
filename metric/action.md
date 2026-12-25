@@ -4,6 +4,8 @@
 
 Calibration specifies which question to answer. Can a separate principle determine how much the detector changes the data? In a binary experiment a minimum mean squared speed gives a unique answer on the prepared inputs, even with a tolerance for readout errors.
 
+**Where the result stops.** This theorem gives the readout basis complete freedom and imposes no conservation law. If the detector must also conserve energy, even the cheapest perfectly repeatable measurement can have [different conditional outputs](exchange.md#perfect-answers-can-conceal-different-data-changes). If the detector starts in a [mixed state](mixed.md), reaching the minimum can require more room. The [many-answer theorem](multiread.md) treats additional outcomes. A [single mean error budget](bayes.md) changes how errors are allocated.
+
 ## Experiment and cost
 
 Take complementary nonzero orthogonal projectors $P_0,P_1$ on a data space of dimension $d$. Write $p=\operatorname{rank}(P_1)/d$ and $q=1-p$. For antisymmetric exchange of two four-component spins this gives $p=6/16=3/8$. Prepare a qubit in a fixed unit vector $b$, so $Jx=x\otimes b$. Let $U(0)=I$, $\dot U=-iHU$ with a self-adjoint generator, and fix $T>0$. Allow piecewise smooth unitary paths. Choose any orthonormal readout basis $a_0,a_1$. Every unit vector $x$ in the range of $P_i$ must give outcome $i$ with probability at least $1-\epsilon$, where $0\le\epsilon<1/2$. We impose no prior condition on the returned data.

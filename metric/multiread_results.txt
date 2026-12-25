@@ -1,0 +1,4 @@
+Three outcomes, squared marginal in pi units 4/9
+Wrong answers on branch two 1/6 1/12
+independent direction pairs 64 covariance checks 24576
+overlapping direction pairs 64 covariance checks 24576

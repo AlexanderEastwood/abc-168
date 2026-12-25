@@ -1,0 +1,5 @@
+Balanced qubit commuting readout available False errors 0 and 1/50
+Two degenerate energies commuting readout available True errors 0 and 1/50
+Three simple and one degenerate commuting readout available False errors 0 and 1/50
+One excitation in two qubits commuting readout available True errors 0 and 1/50
+Signed weight criterion checked on 21 cubed integer triples and two simple spectra

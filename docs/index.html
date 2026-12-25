@@ -839,6 +839,18 @@ footer .muted{font-weight:400}
 #rd-good{display:block;width:100%;height:32px;accent-color:var(--teal);margin:.24rem 0;cursor:pointer}
 #rd-plot{width:100%;height:136px;display:block;margin-top:.5rem;overflow:visible}
 #rd-bounds{min-height:3em}
+#sameanswer{border-top:0;margin-top:0}
+#sameanswer .comm-demo{padding:1.15rem;border:1px solid #bed4cd;border-radius:.8rem;background:#f7fbf8;min-width:0}
+#sameanswer .comm-copy p+p{margin-top:.85rem}
+#sameanswer .switch{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sa-values{display:grid;grid-template-columns:1fr 1fr;margin:1rem 0;gap:1rem}
+.sa-values div{font-size:.8rem;font-weight:600}
+.sa-values div:before{content:"";display:inline-block;width:1.3rem;border-top:3px solid var(--teal);margin:0 .4rem .2rem 0}
+.sa-values div+div:before{border-top:3px dashed #b3401c}
+.sa-values strong{font:400 clamp(1.6rem,3vw,2.4rem)/1.24 var(--serif);color:var(--deep);display:block}
+.sa-axis{display:flex;justify-content:space-between;gap:.12rem .5rem;flex-wrap:wrap;font-size:.71rem;color:var(--muted)}
+#sa-plot{display:block;width:100%;height:140px}
+#sa-note{margin-top:1rem;min-height:4.5em}
 </style>
 </head>
 <body>
@@ -1236,6 +1248,40 @@ footer .muted{font-weight:400}
           </svg>
           <div class="rd-row rd-axis"><span>0°</span><span>Phase · 180°</span><span>360°</span></div>
           <p class="comm-note" id="rd-bounds" aria-live="polite"></p>
+        </div>
+      </div>
+    </details>
+    <details id="sameanswer" class="comm">
+      <summary>
+        <svg aria-hidden="true" width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1 17Q10 -13 19 17T37 17"/><path d="M1 17Q10 3 19 17T37 17" stroke="#b3401c" stroke-dasharray="3 3"/></svg>
+        <span>Can identical readings hide different changes?</span>
+        <small>Sort the trials</small>
+      </summary>
+      <div class="comm-content">
+        <div class="comm-copy">
+          <p>Two detectors guess which path a particle took. Each is <strong>75% accurate</strong> on either path. They give identical answer probabilities for every input, even a superposition.</p>
+          <p>Send equal waves through both paths. Recombine them and count particles at one exit as the phase changes. First use all the trials. Then keep just those where the detector said path 0 or path 1.</p>
+          <p class="comm-note">Both detectors minimize joint motion under the same energy restriction. One energy has a single state and the other has two. The detectors assign the single state to opposite answers. Its starting probability is 25%. Neither the motion nor the readout mixes those energies.</p>
+          <div class="refs"><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/partition.md">Why two answers tie ↗</a><a href="https://github.com/AlexanderEastwood/abc-168/blob/main/metric/exchange.md">What if energy moves? ↗</a></div>
+        </div>
+        <div class="comm-demo">
+          <div class="switch" role="group" aria-label="Include trials by detector answer">
+            <button type="button" data-keep-rd="all" aria-pressed="true" class="is-active">All trials</button>
+            <button type="button" data-keep-rd="0" aria-pressed="false">Said 0</button>
+            <button type="button" data-keep-rd="1" aria-pressed="false">Said 1</button>
+          </div>
+          <div class="sa-values">
+            <div>Detector A <strong id="sa-a"></strong></div>
+            <div>Detector B <strong id="sa-b"></strong></div>
+          </div>
+          <div class="sa-axis"><span>Exit probability</span><span>Visibility shown above</span></div>
+          <svg id="sa-plot" role="img" viewBox="0 0 320 120" preserveAspectRatio="none" aria-label="Probability at one exit">
+            <path d="M0 10H320M0 60H320M0 110H320" stroke="#bcd2ca" fill="none"/>
+            <path id="sa-solid" stroke="#08796e" stroke-width="3.5" fill="none" vector-effect="non-scaling-stroke"/>
+            <path id="sa-dash" stroke="#b3401c" stroke-width="2.5" stroke-dasharray="7 5" fill="none" vector-effect="non-scaling-stroke"/>
+          </svg>
+          <div class="sa-axis"><span>0°</span><span>Phase · 180°</span><span>360°</span></div>
+          <p class="comm-note" id="sa-note" aria-live="polite"></p>
         </div>
       </div>
     </details>
@@ -2741,7 +2787,7 @@ footer .muted{font-weight:400}
   })();
 
   function reveal() {
-    if(!['#messages','#deadline','#fringes','#readout','#tides','#scanner','#feedback','#gauge','#flags','#marbles','#contrast','#wavepair','#notebook','#ranktest','#routing','#digitclock'].includes(location.hash))return;
+    if(!['#messages','#deadline','#fringes','#readout','#sameanswer','#tides','#scanner','#feedback','#gauge','#flags','#marbles','#contrast','#wavepair','#notebook','#ranktest','#routing','#digitclock'].includes(location.hash))return;
     const panel=byId(location.hash.slice(1));
     if(!panel.open){
       panel.open=true;
@@ -3006,6 +3052,27 @@ footer .muted{font-weight:400}
   }
   slider.addEventListener('input',draw);
   draw();
+})();
+</script>
+<script>
+(()=>{
+  const el=id=>document.getElementById('sa-'+id),buttons=[...document.querySelectorAll('[data-keep-rd]')];
+  function draw(mode){
+    for(const b of buttons){
+      const on=b.dataset.keepRd===mode;
+      b.classList.toggle('is-active',on);b.setAttribute('aria-pressed',String(on));
+    }
+    const lo=0.5, hi=Math.sqrt(3)/2, mean=(lo+hi)/2;
+    const [a,b]=mode==='all'?[mean,mean]:mode==='0'?[lo,hi]:[hi,lo];
+    const pct=x=>Number((100*x).toFixed(1))+'%';
+    const wave=v=>'M'+Array.from({length:321},(_,i)=>i+' '+(60-50*v*Math.cos(Math.PI*i/160)).toFixed(3)).join('L');
+    el('a').textContent=pct(a);el('b').textContent=pct(b);
+    el('solid').setAttribute('d',wave(a));el('dash').setAttribute('d',wave(b));
+    el('plot').setAttribute('aria-label','Exit probability versus phase. Visibility for A is '+pct(a)+' and for B is '+pct(b)+'.');
+    el('note').textContent=mode==='all'?'The curves coincide. Combining both answers hides the difference. Select either answer to reveal it.':'This selection keeps half the trials on average. At zero phase, '+pct((1+a)/2)+' reach this exit with A and '+pct((1+b)/2)+' with B.';
+  }
+  buttons.forEach(b=>b.addEventListener('click',()=>draw(b.dataset.keepRd)));
+  draw('all');
 })();
 </script>
 </body>

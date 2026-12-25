@@ -1,0 +1,11 @@
+Outcomes 2 balanced energy levels 2
+Outcomes 4 balanced energy levels 6
+Outcomes 6 balanced energy levels 20
+Outcomes 8 balanced energy levels 70
+Outcomes 10 balanced energy levels 252
+Outcomes 12 balanced energy levels 924
+Three cyclic shifts have equal component moduli and orthogonal rows
+8 arithmetic summaries with 14 simple levels
+64 arithmetic summaries with 126 simple levels
+Endpoint construction for 2 through 7 answers, cos(gamma)=4/5
+Simple energy lower bound for 8, 64 and 512 labels

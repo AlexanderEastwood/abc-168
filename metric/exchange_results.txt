@@ -1,0 +1,4 @@
+2 through 12 labels, convolution capacities and energy blocks verified
+Exact rotations, unitarity and branch effects at errors 0, 9/25, 25/169
+Four right-angle rotations, branch-one register from zero to 0
+Four right-angle rotations, branch-one register from zero to 1
