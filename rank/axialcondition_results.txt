@@ -1,0 +1,8 @@
+(1, -1) determinant degree 7 cofactor row degrees [8, 8, 7, 9, 9, 7, 7, 7, 5, 8]
+Transition determinant signs and cofactor divisibilities checked.
+(1, 1) determinant degree 7 cofactor row degrees [8, 10, 9, 10, 10, 8, 8, 8, 6, 8]
+Restricted-input lower witnesses checked.
+Three leading minor witnesses and omitted rows checked.
+(-1, 1) determinant degree 3 cofactor row degrees [3, 3, 4, 4, 4, 3, 4, 4]
+(-1, -1) determinant degree 3 cofactor row degrees [3, 3, 4, 4, 4, 3, 4, 4]
+Orthogonality checked in every row class.

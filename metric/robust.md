@@ -71,6 +71,8 @@ Choose a unit vector in the source eigenspace orthogonal to the target arc eigen
 
 ## Uniform matching of all words
 
+A [single finite test](finite.md) now gives the same lower bound. It also yields an attained minimum for the transposition in that test. The following independent argument uses powers approaching a limiting rotation.
+
 Consider the powers $g^{1+49\ell}$ for positive integers $\ell$. Their record permutations are exactly that of $g$ because the record cycles have lengths one and 49. Each power still acts only on the same two slots. By the [two-angle calculation](densehopf.md#2-a-rational-assignment-with-dense-image), the two angles of $U_A$ have no nontrivial integer relation modulo $2\pi$. Multiplying both angles by 196 preserves this property. Thus along a subsequence the rotations $U_A^{4+196\ell}$ approach the identity. Their spin implementations approach scalars up to phase by compactness and the scalar commutant of the Clifford matrices. The scalar can depend on the power. The record correction is constant on each fixed sector, since all signs use the retained directions only, and those directions evolve deterministically.
 
 On $P'$ take the image under $U$ of the unsigned record eigenspace of eigenvalue one tensored with the full spin space. This has dimension $d/7$. On this space the transformed operators converge to scalars up to the indicated phases in operator norm. The matching argument applies separately to every word. The matching words have the same action on the summary, since all these powers act there exactly as $g$ does. The target bound for $r=6$ is $445/3584<1/7$. Using this larger arc and subtracting the vanishing scalar approximation error proves the second claim.

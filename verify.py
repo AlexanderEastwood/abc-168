@@ -177,6 +177,7 @@ CASES = (
     ('metric/check_minimal.py', 'minimal_results.txt'),
     ('metric/check_unrestricted.py', 'unrestricted_results.txt'),
     ('metric/check_robust.py', 'robust_results.txt'),
+    ('metric/check_arctest.py', 'arctest_results.txt'),
     ('metric/check_qray.py', 'qray_results.txt'),
     ('metric/check_qproj.py', 'qproj_results.txt'),
     ('metric/check_decode.py', 'decode_results.txt'),

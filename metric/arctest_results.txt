@@ -1,0 +1,12 @@
+Both principal angles have sum of absolute values below 112/1000.
+Source closed arc mass at least 592/3584. Target open arc mass at most 591/3584.
+132 requests isolate a shear by 29 modulo 49.
+Squared Frobenius error below 14/1000. Sum of principal angles below 6/49.
+The same source word is available in 164 forward requests.
+Integer pair and rotation checks passed on all eight types.
+Target word isolates the same rotation and shear on the fourfold type.
+Angle magnitudes in units of 2 pi / 49 between 6191 and 6192, 1736 and 1737 ten-thousandths.
+Sorted fixed-sector spectra pair within three steps. Units at equality: 3294 of 917504
+Longer witness angles times 10000 in units of 2 pi / 49 between 7267 and 7268, 1392 and 1393.
+Sorted fixed-sector spectra pair within three steps. Units at equality: 4888 of 917504
+Four opposite spin pairs are guaranteed.

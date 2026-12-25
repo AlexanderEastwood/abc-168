@@ -14,6 +14,8 @@ Here “eventually” means adding derivative rows at **one event**. It does not
 
 **A different axis requires five.** On the [reciprocal family](blockloss.md) the exact loss in the spatial estimate is five for waves on the middle axis. Even requiring the canonical and gauge equations exactly leaves the same loss. Imposing the successive reality rows in advance reduces it to three, three and one. The third time derivative still suffices for rank 26.
 
+**All eigenvector waves.** The [uniform axial estimate](axialcondition.md) gives a sharp loss of five when the normalized entry along the wave is one, two when the transverse entries coincide, and three otherwise. It also resolves the crossover between these powers on compact anisotropic sets. For [bounded offsets from one exceptional axis](oblique.md), the exact transition is now known. A uniform sharp estimate over all oblique directions is still open.
+
 ## How soon is 26 reached?
 
 In the normalized frame, count the distinct eigenspaces of $\operatorname{diag}(d)$ onto which the frequency has a nonzero projection. When two entries coincide, a rotation in their plane aligns that part of the frequency with a single coordinate. A proper signed permutation then puts each case in the indicated form.
@@ -57,6 +59,6 @@ python -m pip install -r requirements.txt
 python -B check.py
 ```
 
-Tested with Python 3.12, SymPy 1.14 and python-flint 0.9. [The runner](check.py) replays 30 scripts and compares their recorded outputs. [One implementation](ranks.py) uses cofactor Jacobians. [The other](independent.py) uses cross products and Taylor convolution. [The symbolic comparison](symbolic.py) matches all 1,152 entries through order two for symbolic diagonal entries and frequency. [The rational comparison](crosscheck.py) checks every entry through order one at 25 rational inputs, including a point where the original pivot fails. [Results](crosscheck_results.txt)
+Tested with Python 3.12, SymPy 1.14 and python-flint 0.9. [The runner](check.py) replays 32 scripts and compares their recorded outputs. [One implementation](ranks.py) uses cofactor Jacobians. [The other](independent.py) uses cross products and Taylor convolution. [The symbolic comparison](symbolic.py) matches all 1,152 entries through order two for symbolic diagonal entries and frequency. [The rational comparison](crosscheck.py) checks every entry through order one at 25 rational inputs, including a point where the original pivot fails. [Results](crosscheck_results.txt)
 
 The universal claim rests on the symbolic identities and the arguments in these notes. Sampling is a check for implementation errors. Both implementations share the interpretation of the equations. This AI-assisted work has had a separate AI critique. It awaits specialist review. It establishes no nonlinear degree count, stability result, physical selection principle or derivation of gravity from the A/B/C matrices.

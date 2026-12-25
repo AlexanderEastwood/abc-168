@@ -1,0 +1,3 @@
+34 pivots confirmed. Orders and counts [3, 3, 4, 11, 8, 5]
+Residual columns 33 and 22 confirmed through order nine.
+A uniform comparison over unbounded transverse offsets fails.
