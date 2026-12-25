@@ -1,0 +1,3 @@
+Four-variable bound 573801499005806444544 with input order 573801499005806444554
+Passed noncommuting frame and gauge restoration [2, 3, 1/6]
+Passed noncommuting frame and gauge restoration [2, 1/4, 2]

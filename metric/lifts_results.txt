@@ -1,0 +1,8 @@
+Root rotation mod 17. Both signs and all four intervening products verified.
+First four types 4 124 134 234
+Permutations, orbit sizes, longest cycle (48, [6, 4, 1], 6) -> (4, [2, 2, 2, 2, 1, 1, 1], 2)
+First four types 14 24 34 1234
+Permutations, orbit sizes, longest cycle (32, [4, 4, 2, 1], 4) -> (4, [2, 2, 2, 1, 1, 1, 1, 1], 2)
+All four routings lift by permutations of 19 slots in both constructions.
+14 slots. Selection 4 124 134 234 (24, [4], 4) -> (24, [4], 4)
+14 slots. Selection 14 24 34 1234 (24, [4], 4) -> (6, [3, 1], 3)

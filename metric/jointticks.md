@@ -1,8 +1,10 @@
 # Which routes survive joint control?
 
-**Two devices can have the same memory cost, control group order, control sizes and every pairwise overlap, yet allow different routes.** With the seven directions in the example below, the first device only lets a localized difference visit up to three addresses. The second permits a six-cycle. This holds even when the entire three-station tensor must stay unchanged.
+**At the level of permutations of the summary**, two devices can have the same memory cost, control group order, control sizes and every pairwise overlap, yet allow different routes. With the seven directions in the example below, the first device only lets a localized difference visit up to three addresses. The second permits a six-cycle. This holds even when the entire three-station tensor must stay unchanged.
 
 [Exact checks](check_jointticks.py) · [Results](jointticks_results.txt) · [Minimum summary proof](overlap.md) · [Independent controls](routing.md)
+
+[Lifting to the full record and spinor action](lifts.md) imposes a further test. The fifteen-slot and nineteen-slot examples lose their difference in longest cycle. A fourteen-slot example has a difference even after this test.
 
 ## Classifying the ticks
 
