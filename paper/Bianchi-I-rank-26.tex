@@ -1,0 +1,484 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=1.02in,right=1.02in,top=.96in,bottom=1.03in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor}
+\usepackage{hyperref}
+\definecolor{link}{HTML}{005D68}
+\hypersetup{colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,
+pdftitle={A sharp third-order reality test for anisotropic Bianchi I perturbations in chiral determinant gravity},
+pdfauthor={Alexander Eastwood}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\sym}{\operatorname{sym}}
+\newcommand{\cof}{\operatorname{cof}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\curl}{\operatorname{curl}}
+\newcommand{\Reals}{\mathbb R}
+\newcommand{\Cx}{\mathbb C}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\eps}{\epsilon}
+\newcommand{\w}{\wedge}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\base}{\mathcal B}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{1.5pt}
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\numberwithin{equation}{section}
+\begin{document}
+\begin{center}
+{\small\sffamily\color{link} MATHEMATICAL PHYSICS \quad / \quad PREPRINT \quad / \quad VERSION 1}\\[14pt]
+{\LARGE\bfseries A sharp third-order reality test for anisotropic\\[4pt]
+Bianchi I perturbations in chiral determinant gravity\par}
+\vspace{10pt}
+{\large Alexander Eastwood\par}
+\vspace{3pt}
+{\small 24 December 2026}
+\end{center}
+\begin{abstract}
+We study the Lorentzian reality conditions of Krasnov and Mitsou for the determinant member of their polynomial family. At a positive diagonal anisotropic Bianchi I event, we compute the rank of the spatial constraints together with successive time derivatives of metric reality. For every nonzero real spatial covector, the complex rank in the paired Fourier formulation is 26 on 36 initial components. The kernel consists precisely of infinitesimal coordinate and internal frame changes. Three derivatives suffice and the third is necessary exactly when the normalized covector lies in one eigenspace of the background matrix. The proof reduces the covariant equations to a polynomial matrix and verifies exact identities for each wave direction, including repeated eigenvalues and exceptional frequencies. A separate calculation retains the temporal fields and checks the projected subspaces on rational examples. The conclusion concerns individual nonzero real Fourier modes. It allows homogeneous anisotropy.
+\end{abstract}
+\noindent\textit{Keywords.} Chiral gravity, reality conditions, Bianchi I, linearized constraints, computer-assisted proof.
+
+\section{The question and the result}
+An anisotropic homogeneous solution can vary in time even if it has no physical linearized perturbations at nonzero spatial frequency. The distinction matters in the determinant theory of \cite{KM}. There, preserving the reality of the spatial metric brings in additional constraints. In Sec.~5.9.2, following Eq.~(5.66), Krasnov and Mitsou infer the absence of degrees of freedom and discuss maximal symmetry. Their tertiary condition involves the \emph{second} time derivative of metric reality. How many independent conditions does this supply on an anisotropic solution, and when does the sequence close?
+
+We use \cite[Eq.~(5.19)]{KM} with determinant parameters $(\lambda_0,\lambda_1,\lambda_2,\lambda_3)=(1,0,0,1)$. Citations to its equations use arXiv v2. We restrict to the nondegenerate positive branch in Sec.~\ref{sec:background}. At the event of interest, the spatial connection is $\ii\diag(\ell_i)$, the magnetic matrix is $B=-\diag(b_i)$ with $b_i=\ell_j\ell_l$ for cyclic $(i,j,l)$, and the electric matrix is $E=\diag(b_i d_i)$. All $\ell_i,d_i$ are positive and $\prod_i d_i=1$. Set $D=\diag(d_i)$ and normalize a real spatial covector $k$ by $p_i=k_i/\ell_i$.
+
+We pair the Fourier perturbation at $k$ with the conjugate of that at $-k$. Let $\cR_m$ impose the linearized spatial equations, metric reality and its first $m$ time derivatives at this event, as in Sec.~\ref{sec:matrix}. Let $\cK_m=\ker\cR_m$. The rank is complex, on two copies of the 18 spatial components of $(\delta A,\delta E)$. We count the undifferentiated reality equation as order zero.
+
+For example, with $D=\diag(1/2,1,2)$, the direction $p=(1,2,3)$ gives rank 26 at the first derivative. At $p=(0,8,0)$ the ranks are $20,24,25,26$ through orders zero to three. Both calculations use the same background. This dependence on the direction of the disturbance motivates the following pointwise statement.
+
+\newpage
+\begin{theorem}[Finite reality test]\label{thm:main}
+Assume $D\ne I$ and $k\in\Reals^3\setminus\{0\}$. Then $\rk\cR_m=26$ for every $m\ge3$. The space $\cK_3$ is the ten-dimensional space of initial data induced by infinitesimal diffeomorphisms and internal frame transformations. Every element of $\cK_3$ extends to such a solution of the linearized covariant system. The least order with rank 26 is
+\begin{itemize}
+\setlength\itemsep{1pt}
+\item three if $p$ lies in a single eigenspace of $D$,
+\item two if $p$ has components in exactly two distinct eigenspaces,
+\item for three active eigenspaces, one when $P_0\ne0$ and two when $P_0=0$, where $P_0$ is given by \eqref{eq:criterion}.
+\end{itemize}
+\end{theorem}
+
+An eigenspace is active if the projection of $p$ onto it is nonzero. Here a vector inside a two-dimensional eigenspace is an eigenvector. No time limit or high-frequency approximation is part of the statement. In particular, at a fixed anisotropic event a surviving second-order direction on an axis need not extend to a linearized solution. We prove this with finite determinants. The theorem concerns individual Fourier modes and provides no estimate uniform in frequency for the inverse of a differential operator.
+
+\subsection{Relation to previous work}
+Herfray, Krasnov and Shtanov \cite[Sec.~4, Eqs.~(68)--(70)]{HKS} integrated the diagonal homogeneous equations for a class of chiral theories. Herfray, Krasnov, Scarinci and Shtanov \cite[Sec.~6.1, Eqs.~(56)--(62)]{HKSS} explicitly obtained the cube-root profile of the determinant model for definite real connections. Section~\ref{sec:background} displays the change of variables to this profile and checks the Lorentzian equations used here. Gielen and Nash \cite[Sec.~V]{GN} analyzed reality conditions in diagonal Bianchi I pure-connection general relativity. Their homogeneous truncation does not test inhomogeneous perturbations of the determinant theory.
+
+Two related counts merit distinction. The 26 real constraints in \cite[Sec.~5.9.1]{KM} precede four dependencies on the $\Delta=0$ branch. By \cite[Eqs.~(4.20), (4.27)]{KM}, our parameters give $\lambda_E=\lambda_B=0$ and $\lambda_S=-1$, hence $\Delta=\lambda_S^2-4\lambda_E\lambda_B=1$. Our case therefore belongs to Sec.~5.9.2. The real Lorentz-group determinant model of \cite[Eq.~(5.27)]{LM} uses a sixth root and a different internal group. A recent analysis of complex gravitational theories \cite{AH} studies perturbations on flat and de Sitter backgrounds.
+
+The problem of preserving reality and the qualitative obstruction to propagating modes were identified in \cite{KM}. Our contribution is a pointwise rank calculation for every nonzero real frequency and the exact detection order of the prolonged linearized conditions. A literature search completed on 24 December 2026 found no independent equivalent in the sources screened. This does not establish priority. The integer 26 depends on our choice of columns. The invariant content is equality with the gauge image and the order at which the stated test detects it. We make no priority claim for the background, the reality equations, or the general observation that additional reality conditions arise.
+
+
+\newpage
+\section{Covariant equations and the background}\label{sec:background}
+
+Let $A$ be a complex $\mathfrak{so}(3,\Cx)$ connection, with the Lie algebra identified with $\Cx^3$ by the cross product. Thus $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu+A_\mu\times A_\nu$. The auxiliary matrix $\psi=(\psi^{ij})$ is symmetric and invertible. Lower indices on $\psi$ in \cite{KM} denote its inverse. Write $\phi=f\,\dd t\w\dd^3x$ with real $f\ne0$. Set $w=\det\psi$. With our parameters the pre-Hamiltonian of \cite[Eqs.~(4.15)--(4.17), (4.29)]{KM} is $\widetilde H=1+w$. Its matrix of derivatives with respect to the upper-index symmetric matrix is $\widetilde H_\psi=w\psi^{-1}$. Thus
+\[
+ \det\widetilde H_\psi=w^2,\qquad H=\frac{\widetilde H}{\det\widetilde H_\psi}=\frac{1+w}{w^2}.
+\]
+Since $w\ne0$, $H=0$ gives $w=-1$, $H_\psi=-\psi^{-1}$ and $\psi H_\psi\psi=-\psi$. Substituting this value before linearization affects the differential only by a multiple of the scalar constraint. With $\Sigma^i=(\psi^{-1})_{ij}F^j$, the connection equation $(D_A\psi^{-1})\w F=0$ together with $D_AF=0$ puts \cite[Eq.~(5.19)]{KM} in the form
+\begin{equation}\label{eq:cov}
+ D_A\Sigma=0,\qquad
+ \frac{\ii}{2}F^i\w F^j=-\phi\psi^{ij},\qquad
+ \det\psi=-1,\qquad F^i\w\overline{F^j}=0 .
+\end{equation}
+We impose the complex conjugates as well. The multipliers $\chi,\chi_{ij}$ that vanish in the formulation preceding Eq.~(5.19) are set to zero throughout. No independent field from the distinct action in \cite[Eqs.~(5.20)--(5.21)]{KM} enters \eqref{eq:cov}.
+
+\subsection{Spatial decomposition}
+With spatial rows and internal columns put
+\[
+ B_{ai}=\tfrac12\eps^{abc}F^i_{bc},\qquad
+ C_{ai}=F^i_{0a},\qquad E=B\psi^{-1},\qquad Q=-EB^T .
+\]
+Spatial row positions suppress density weights. Transposes are bilinear and $\sym(Y)=(Y+Y^T)/2$. We work where $B,E$ are nonsingular. Symmetry of $\psi$ and the determinant equation are equivalent to $Q=Q^T$ and $\det B=-\det E$, with inverse construction $\psi=E^{-1}B$.
+
+Let $s=\pm1$ label a field and its conjugate, respectively. The same-sector wedge equation reads $s\ii\,\sym(C_s^TB_s)=-f\psi_s$. Its general solution is
+\begin{equation}\label{eq:time}
+ C_s=s\ii f E_s^{-T}+W_s B_s,\qquad W_s^T=-W_s.
+\end{equation}
+Indeed, the first term solves the equation and the second spans its skew freedom. The mixed wedge becomes $(C_+B_+^{-1})^T+C_-B_-^{-1}=0$. The symmetric and skew parts separately give $Q_+=Q_-$ and $W_+=W_-$. Here we used $E^{-T}B^{-1}=(BE^T)^{-1}$. In particular $\det Q=(\det E)^2$ makes $\det E$ real near a positive value. On our positive branch $Q$ is the densitized inverse spatial metric. The underlying metric is recovered as $(\det Q)^{1/2}Q^{-1}$, so its cumulative reality test is equivalent by an invertible pointwise change of variables.
+
+Choose $A_0=0$, $W_s=0$ and $f=\det E$. We justify the choices for first variations in Sec.~\ref{sec:gauge}. Write $\cof Z=(\det Z)Z^{-T}$ and $(\curl_A Y)_a=\eps^{abc}D_b Y_c$. Then $\Sigma_0=CB^{-1}E=-s\ii\,\cof B$ by symmetry. The temporal components of \eqref{eq:cov} give
+\begin{equation}\label{eq:evol}
+ \dot A_s=s\ii\,\cof E_s,\qquad \dot E_s=-s\ii\,\curl_{A_s}(\cof B_s).
+\end{equation}
+The purely spatial closure equation is $G=D_aE_a=0$.
+
+
+\subsection{A positive anisotropic family}
+In a volume coordinate $r$, take $\phi=\dd r\w\dd^3x$. Choose constants $\delta_i>0$ with $\prod_i\delta_i=1$, and set
+\begin{equation}\label{eq:family}
+ \ell_i=(1+3r/\delta_i)^{1/3},\qquad
+ u=\prod_i\ell_i,\qquad d_i=(\delta_i+3r)/u,\qquad
+ b_i=u/\ell_i
+\end{equation}
+on the common positive interval. Then $\prod_i d_i=1$, $b_i d_i=\delta_i\ell_i^2$. For $A^i=\ii\ell_i\,\dd x^i$, $\psi=-\diag(1/d_i)$, the matrices are those in Sec.~1 and $W_s=0$. In particular $\partial_r\ell_i=1/(\delta_i\ell_i^2)$. For cyclic $(i,j,l)$, a coframe is $e^0=\dd r/u$ and $e^i=\ell_i\dd x^i/\sqrt{d_i}$. Directly,
+\[
+ F^i=d_i^{-1/2}(\ii e^0\w e^i-e^j\w e^l).
+\]
+These forms satisfy both wedge equations with volume $\phi$ and Lorentzian signature $(-,+,+,+)$. The spatial closure holds diagonally. The temporal closure reduces to $\partial_r(\delta_i\ell_i^2)=2/\ell_i$, as follows also from $\Sigma_0=\ii B^{-T}$ in the volume coordinate. Thus \eqref{eq:family} solves the covariant system. The homogeneous integration of \cite[Eq.~(69)]{HKS} gives logarithmic rates $1/[3(r-r_i)]$ for the density $(\det X)^{1/3}$. The profile in \cite[Eq.~(61)]{HKSS} has $r_i=-\delta_i/3$ and $c_i=(3/\delta_i)^{1/3}$ in our normalization. The connection here carries the Lorentzian factor $\ii$.
+
+In the gauge of \eqref{eq:evol}, $\dd r=u^2\dd t$. With prime denoting $u^{-1}\partial_t$, put $R=D^{-1}$ and $S=\tr R$. One obtains
+\begin{equation}\label{eq:bg}
+ \ell_i'/\ell_i=1/d_i,\qquad d_i'=3-Sd_i,\qquad p'=-Rp .
+\end{equation}
+The product constraint is preserved because $\sum_i d_i^{\prime}/d_i=0$. At any event we can normalize $\ell_i=1$ by constant positive spatial rescalings, with the time coordinate adjusted to the lapse choice. Indeed, under $\widetilde x^i=\ell_i(t_0)x^i$, $\widetilde t=u(t_0)t$, both $f$ and $\det E$ acquire the factor $u(t_0)^{-2}$. Conversely \eqref{eq:family} realizes every allowed normalized $D$ at $r=0$. For anisotropic $D$ the ratios $E_{ii}/B_{ii}=-d_i$ are not all equal. After \cite[Eq.~(5.66)]{KM}, Krasnov and Mitsou state that theories with $\Delta\ne0$ “only admit the maximally symmetric solution” $E=cB$ for constant $c$. If read as a statement about all solutions of Eq.~(5.19) on this branch, it is contradicted by \eqref{eq:family}. This does not contradict the absence of physical perturbations at nonzero real frequency on those backgrounds.
+
+
+\subsection{Propagation of the spatial equations}\label{sec:prop}
+First leave $f$ free and extend the evolution off the spatial constraint surface by $\dot A=s\ii f E^{-T}$, $\dot E=s\ii\curl_A(fB^{-T})$. Suppress $s$ on the fields and put
+\[
+ v_a=\eps^{abc} E_b\cdot B_c,\quad h=\log(-\det E/\det B),\quad
+ j_a=\eps^{abc}(B^{-T})_b\cdot(E^{-T})_c ,
+\]
+using the branch of the logarithm at 1. The equations $G=v=h=0$ express the seven spatial constraints per sector. Direct differentiation yields
+\begin{align}
+ \dot G&=0,\qquad
+ \dot v_a=s\ii f\big((E^{-T})_a\cdot G-\partial_a h\big),\label{eq:prop}\\
+ \dot h&=s\ii\big(f\partial_a j_a+2j_a\partial_a f\big).\nonumber
+\end{align}
+For $G$, the commutators vanish on summation because the cross products of corresponding rows of a frame and its dual sum to zero. For the second formula use $D_a B_a=0$ and the identity
+\[
+ \eps^{abc}\big(\curl_A(fM^{-T})\big)_b\cdot M_c
+ =-2\partial_a f-f(M^{-T})_a\cdot D_b M_b+f\partial_a\log\det M .
+\]
+For $\dot h$, subtract the logarithmic determinant derivatives and use the divergence product rule for a cross product. The identity $P^{-1}-P^{-T}=P^{-1}(P^T-P)P^{-T}$ for $P=EB^T$ makes $\delta j$ linear in $\delta v$. Hence \eqref{eq:prop} closes homogeneously in the linearized constraints and their spatial derivatives. Setting $f=\det E$ and replacing $f B^{-T}$ by $-\cof B$ changes the extended evolution by a term proportional to $\det E+\det B$ and its spatial derivatives. The linearized propagation system remains homogeneous. Differentiating the seven spatial constraints adds no rows independent of their initial values.
+
+
+\section{The linearized spatial test}\label{sec:matrix}
+At fixed $k$ we use the pair $(\widehat{\delta A}(k),\overline{\widehat{\delta A}(-k)})$ and similarly for $E$. Thus both sectors differentiate in space by $\ii k_a$ and the chiral factor in \eqref{eq:evol} is $s\ii$. There is no conjugacy condition between the two amplitudes at the same nonzero $k$. Conjugacy determines the paired block at $-k$. In particular a real volume variation contributes one shared complex coefficient at $k$ per Taylor order. For a real sine and cosine pair one doubles the complex dimensions reported here.
+
+\subsection{The common gauge}\label{sec:gauge}
+The volume choice, zero shift and temporal frame can be imposed to first order by transformations vanishing on the initial slice. Indeed the Lie derivative of the four-form coefficient contains $f\partial_t\xi^0$, while the variation of $\det E$ uses no time derivative of the displacement $\xi$. The spatial velocities contribute to the skew part of $CB^{-1}$ by the isomorphism $\dot{\vec\xi}\mapsto -[\dot{\vec\xi}]_\times$, where $[p]_\times z=p\times z$. This follows from $\dot\xi^b F_{ba}$ in the variation of $C$. The time velocity multiplies the symmetric background value of $CB^{-1}$. Once the velocities are determined, the variation of the temporal connection fixes the time derivative of each internal parameter. These equations constitute an invertible first-order gauge system, with one common spacetime displacement and two internal parameters after Fourier complexification.
+
+Taking all parameters zero on the initial slice makes their spatial derivatives zero there. The pullbacks of the spatial connection and of $\Sigma$ are unchanged, even if the temporal derivatives of the parameters are nonzero. Arbitrary initial parameter values likewise produce residual transformations preserving the gauge. These statements apply both to smooth perturbations and to the order-by-order Taylor equations.
+
+\subsection{Evolution and rows}
+Let $L_\ell=\diag(\ell_i)$ and $L_b=\diag(b_i)$. Use $\delta A_s=s\ii L_\ell U_s$ and $\delta E_s=L_b V_s$. Define
+\begin{equation}\label{eq:M}
+ J(Y)=\tr(Y)I-Y^T,\qquad M_s(Y)=J(Y)+s[p]_\times Y .
+\end{equation}
+The spatial curvature gives $\delta B_s=-L_b M_s(U_s)$. Suppress $s$ on $U,V$ and write $M=M_s(U)$. Since $J$ is the derivative of the cofactor at the identity, \eqref{eq:evol} and \eqref{eq:bg} give
+\begin{align}
+ U'&=R\big(\tr(RV)I-V^T R-U\big),\label{eq:linear}\\
+ V'&=J(U)+M_s(J(M))+(R-SI)V.\nonumber
+\end{align}
+In the first line, differentiate $\cof(D+\epsilon V)$ at zero using $\det D=1$. In the second, the varying connection in the covariant curl gives $J(U)$, the cofactor variation gives $M_s(J(M))$, and differentiating $L_b$ gives the final term.
+
+Define $q_s=L_b^{-1}\delta Q_s L_b^{-1}=V_s+DM_s(U_s)^T$. The spatial equations require $q_s=q_s^T$.
+
+For cyclic $(l,i,j)$ the Gauss and determinant rows are
+\begin{align}
+ V_{ij}-d_i U_{ij}-V_{ji}+d_j U_{ji}+s\sum_a p_a V_{al}&=0,\label{eq:spat}\\
+ \tr(RV)-\tr M&=0.\nonumber
+\end{align}
+The mixed equation requires $q_+=q_-$. For $\cR_m$ add the six upper entries of the differences of derivatives of orders $1,\ldots,m$ of this equality along \eqref{eq:linear}. By Sec.~\ref{sec:prop} the skew parts propagate. Shared invertible scalings of time and of the metric variation act by invertible block triangular transformations on cumulative rows.
+
+
+There is one real volume coefficient. Using the two sectorwise cofactor flows to form the rows cannot introduce spurious freedom at lower orders. In fact, $\det Q_s=(\det E_s)^2$ persists by spatial propagation in each sector, so
+\[
+ \delta\det E_s=\tfrac12\det E_{\rm bg}\,\tr(Q_{\rm bg}^{-1}\delta Q_s).
+\]
+Agreement of the metric variations through order $m$ supplies common volume coefficients through the same order. These suffice for the evolution through order $m+1$. No additional lower-order condition is hidden in the volume choice.
+
+\subsection{Equivalence for finite Taylor data}\label{sec:jets}
+A jet of degree $m$ means the collection of Taylor coefficients through that degree at the event. All jet equations below are linearized at the background. A coefficient of a spatial derivative involves no additional time order.
+
+\begin{proposition}\label{prop:jets}
+Fix $m\ge0$. Retain spatial connection and symmetric $\psi^{-1}$ through degree $m+1$, the temporal connections and one real volume variation through $m$. Impose the spatial part of the connection equation and the scalar constraint through $m+1$, the remaining equations through $m$. The projection onto the initial spatial pair in both sectors, with $E=B\psi^{-1}$, is exactly $\cK_m$.
+\end{proposition}
+\begin{proof}
+Given covariant jets, the same-sector equations determine the skew shifts $W_s$ through $m$ by \eqref{eq:time}. The mixed equation identifies the shifts and the metric variations through that degree. The gauge equations of Sec.~\ref{sec:gauge} recursively determine parameters through $m+1$ with zero initial values. At step $j\le m$ the unknown derivatives of degree $j+1$ enter with the same invertible coefficient as at step zero. Any such parameter jet extends to a smooth transformation, for instance by Taylor polynomials. By covariance its infinitesimal action on the background solves the truncated equations. Spatial pullbacks through $m+1$ and temporal fields through $m$ use no higher parameters, so the unspecified extension has no effect. Hence we can impose zero temporal connections, zero common shift and the common volume choice through $m$ without changing the projection. The temporal equations then give \eqref{eq:linear} through $m$, determining spatial jets through $m+1$. The spatial and metric equations now give every row of $\cR_m$.
+
+Conversely, start in $\cK_m$ and compute both spatial jets through $m+1$ by \eqref{eq:linear}. By Sec.~\ref{sec:prop} the seven spatial constraints hold through $m+1$. Thus $\psi^{-1}=B^{-1}E$ is symmetric and obeys the scalar equation through that degree. By construction the upper metric entries agree through $m$, hence so do the full matrices by propagated symmetry. The determinant relation above gives a single volume jet through $m$. Choose both shifts and temporal connections zero. Equation~\eqref{eq:time} and its mixed counterpart give the wedge equations through $m$. The evolution of $E$ gives temporal closure through $m$ and Gauss gives spatial closure through $m+1$. Reversing the Bianchi identity recovers the connection equation at exactly these orders. No agreement of the metrics at degree $m+1$ was used.
+\end{proof}
+
+\subsection{Reduction by twelve rows and ten columns}
+For the initial data, set $U_s=L+sN$. The two symmetry conditions and common reality condition have rank twelve, since they allow the unrestricted replacement of the two $V_s$ by a single symmetric $q$ via
+\begin{equation}\label{eq:elim}
+ V_s=q-DM_s(L+sN)^T .
+\end{equation}
+In the differentiated rows make this substitution \emph{after} differentiating. For clarity, if $\mathcal A_s$ is the matrix of \eqref{eq:linear} and $R_{s,0}$ outputs the upper entries of $q_s$, the recursion is
+\[
+ R_{s,j+1}=\partial' R_{s,j}+R_{s,j}\mathcal A_s .
+\]
+The derivative on coefficients uses \eqref{eq:bg}. This leaves 24 columns $(L,N,q)$ in row-major order, with the upper triangle for $q$ ordered $11,12,13,22,23,33$.
+
+\begin{lemma}\label{lem:g}
+For $p\ne0$ the residual transformations give ten independent columns in the kernel at every order.
+\end{lemma}
+\begin{proof}
+Use $\delta A_s=\mathcal L_\xi A_s+D_{A_s}(\alpha+s\beta)$ with $\xi^0=\tau/u$, $\xi^i=-\ii w_i/\ell_i$ at the event. Write $v_*=w+\beta$. The resulting variations are
+\begin{align}
+ L&=[\alpha]_\times+p v_*^T+\tau R,\qquad
+ N=[\beta]_\times+p\alpha^T,\label{eq:g}\\
+ q&=2(p\cdot w)D-(Dp)w^T-w(Dp)^T+\tau(I+SD).\nonumber
+\end{align}
+Indeed, $U_s=[\alpha+s\beta]_\times+s p(\alpha+s\beta)^T+p w^T+\tau R$. The spatial gradient of the time displacement contributes $s\tau[p]_\times$ to $V_s$ and $s\tau[p]_\times R$ to $M_s(U_s)$, which cancel in $q_s$. The remaining terms follow from the two spatial vector densities in $Q$ and \eqref{eq:bg}. By covariance and the residual gauge equations these are solutions, so all rows annihilate them.
+
+By a proper signed permutation assume $p_3\ne0$. In the 24 coordinates numbered from zero, restrict the ten parameter columns in order $(\alpha,\beta,v_*,\tau)$ to positions
+\begin{equation}\label{eq:cut}
+ 0,6,7,8,10,11,14,15,16,17 .
+\end{equation}
+The determinant is $-d_2d_3p_3^6$, evaluated directly in the supplement. One can also see independence by solving for $\alpha,\beta$ in $N_{12},N_{13},N_{23},N_{31},N_{32},N_{33}$, then for $v_*,\tau$ in $L_{11},L_{31},L_{32},L_{33}$.
+\end{proof}
+
+It follows that $\rk\cR_m\le26$. Setting the ten coordinates \eqref{eq:cut} to zero gives a complement on which full column rank 14 is equivalent to $\rk\cR_m=12+14=26$. We now prove full column rank on this complement.
+
+\section{Polynomial certificates for the rank}\label{sec:certs}
+Work in coordinates normalized at the chosen event. Simultaneous proper spatial and internal rotations preserve the cross product, the equations and the gauge image. A rotation inside a repeated eigenspace aligns the projection of $p$ with a coordinate axis. Use a signed permutation of determinant one to arrange the nonzero entries last. The remaining nonzero components thus correspond one-to-one with active eigenspaces.
+
+Use the following zero-based row indices on the 14 remaining columns, kept in their original order. Rows 0--3 are the sector sums of \eqref{eq:spat}, Gauss first in order $l=1,2,3$, then determinant. Rows 4--7 are the differences (positive sector less negative sector). Rows 8--13, 14--19 and 20--25 are the upper entries of the first, second and third derivatives of $q_+-q_-$, respectively. The order-zero matrix has at most eight rows here, so at least one differentiation is necessary.
+
+Every determinant used below has rows 0--7 followed by a list $I$ of six more rows. The base list is $I_0=(8,9,10,11,12,13)$. A replacement deletes the specified rows from $I_0$ and appends the new ones in the indicated order. Write $h(I)$ for the normalized minor in the case under discussion. We use the scalar letters
+\begin{equation}\label{eq:ratios}
+ A=d_1/d_3,\qquad B=d_2/d_3,\qquad (X,Y,Z)=(p_1^2,p_2^2,p_3^2)
+\end{equation}
+locally in this section only.
+
+Here is a precise convention for $h$. Substitute $d_3=1/(d_1d_2)$ and divide each row by the lowest power of each of $d_1,d_2$ across that row. Set inactive components to zero and compute the determinant. In each nonzero determinant rewrite
+$d_1^i d_2^j=A^{(2i-j)/3}B^{(2j-i)/3}$. Subtract the componentwise minima from the exponents of $A,B,p_1,p_2,p_3$ across its terms. The remaining powers of $A,B$ are integral and those of the $p_i$ even, as verified per term. Express the latter in $X,Y,Z$. Only nonzero factors have been removed. Use $h=0$ for an identically vanishing minor. All identities below are exact polynomial calculations. The accompanying programs generate them from \eqref{eq:linear}--\eqref{eq:elim}.
+
+\subsection{One active eigenspace}\label{sec:one}
+Take $X=Y=0$, $Z>0$. Set
+\[
+ T=(AB-1)^2 Z+4(A-1)^2(B-1)^2,\qquad N_*=12AB-4A-4B-4 .
+\]
+The two summands of $T$ can vanish together only at isotropy. Direct expansion gives
+\[
+ h(8,9,11,13,15,21)=65536(N_*-Z)(A-B)^2 T .
+\]
+When $A=B\ne1$, a second minor $h(8,9,14,15,20,21)$ evaluates to
+\[
+ 131072(A+1)A^2(A-1)^4\big((A+1)^2 Z+4(A-1)^2\big)^2>0 .
+\]
+Suppose instead that $A\ne B$ and $Z=N_*$. For each of $14,17,19$ adjoin this row to $8,9,11,15,21$ and sort the list. After dividing by $1835008 T(A-B)$ the three values are
+\[
+ A g(A,B),\qquad B g(B,A),\qquad AB(A-B)(5AB-3A-3B+1),
+\]
+where $g(A,B)=A^2B^2-12A^2B+5A^2+11AB^2+A-6B^2$. But
+\[
+ \frac{g(A,B)-g(B,A)}{A-B}=-23AB+11(A+B)+1 .
+\]
+Simultaneous vanishing would force $AB=1$ and $A+B=2$, a contradiction.
+
+\paragraph{An explicit obstruction at order three.}
+For necessity let $p=(0,0,z)$, $z\ne0$, and put $\eta=2AB-A-B$ and $\theta=B(AB-1)$. Set all entries of $L,N$ to zero except $L_{22}=\eta$ and $N_{21}=-z\theta$. Take $q$ diagonal with
+\begin{align*}
+ q_{11}&=d_1\big(\eta+(1+z^2)\theta\big),\\
+ q_{22}&=d_2\big((2-B)\eta+(z^2-1)\theta\big),\\
+ q_{33}&=(d_2+d_3)\eta .
+\end{align*}
+Use \eqref{eq:elim} to recover the original data. Direct substitution in the row recursion, before scaling the rows, yields
+\begin{equation}\label{eq:witness}
+ \big((q_+-q_-)^{(j)}\big)_{j=1}^3
+ =\big(0,0,2d_2 z T(e_1e_2^T+e_2e_1^T)\big),
+\end{equation}
+where $e_i$ here are the coordinate column vectors and derivatives use the prime convention. The eight spatial rows vanish. Thus only row 21 of the 26 reduced rows is nonzero. Since $T>0$, these data pass through order two but cannot be gauge, and fail at order three. The calculation is provided in \texttt{finite/axis\_vector.py}. As a redundant check, all $\binom{12}{6}=924$ minors completing the eight spatial rows from rows 8--19 vanish identically on this axis.
+
+\subsection{Two active eigenspaces}\label{sec:two}
+Take $X=0$ and $Y,Z>0$. Order the two active axes so $B>1$. The base determinant is identically zero with $p_1=0$. For a replacement of $i$ by 15 write
+\[
+ H_i=\frac{h(I_0\setminus\{i\},15)}
+ {65536(B-1)^{2+\mathbf{1}_{i=8}}(BY+B-1)} .
+\]
+The notation in the numerator means to append 15. With
+\[
+ P_*=B(A-1)(2AB-4A+B^2+B),\qquad
+ R_*=(A-B)(4AB-2A-B-1),
+\]
+one has $H_8=R_*Z-P_*Y$. If $A=1$ or $A=B$, exactly one of $R_*,P_*$ vanishes, so $H_8\ne0$. Otherwise, $4AB-2A-B-1=0$ would give $A=(B+1)/(4B-2)$ and $2AB-4A+B^2+B=2(B+1)(B^2-1)/(2B-1)>0$. Thus $R_*,P_*$ never both vanish. Failure of full rank now requires both to be nonzero and $(Y,Z)=t(R_*,P_*)$ for some $t\ne0$.
+
+Set $m_*=3AB(B-1)$, $l_{11}=2AB-B-1$, $l_{13}=2A-B^2-B$. The two $l_i$ cannot vanish together, since that would give $B^2=1$. After substitution,
+\begin{align*}
+ (H_{11},H_{13})&=U_*\big((A-B)l_{11},-(A-1)l_{13}\big),\\
+ U_*&=8AB(B-1)(B+1)(A-1)(A-B)t(m_*t-1).
+\end{align*}
+Hence $t=1/m_*$. Finally replace $8,i$ by $15,j$ with $i\in\{11,13\}$ and $j\in\{17,19\}$. Divide by $BY+B-1$ and clear powers of $m_*$ after substitution. Up to a nonzero constant and powers of $A,B,B+1,B-1,A-1,A-B$, the four results are $l_i f_j$ where
+\[
+ f_{17}=2A^2+AB-11A+8B,\qquad f_{19}=2A^2-11AB+A+8B .
+\]
+Since $f_{17}-f_{19}=12A(B-1)>0$, these four products cannot all vanish. This proves that the second derivative is necessary and sufficient.
+
+
+\subsection{Three active eigenspaces}\label{sec:three}
+Assume $A,B,1$ pairwise distinct and $X,Y,Z>0$. Write $L_*=AX+BY+Z>0$. The first-order matrix is square, with normalized determinant
+\[
+ h(I_0)=65536(A-1)(B-1)(A-B)L_* P_0 .
+\]
+Here is an explicit criterion. Put $(a_1,a_2,a_3)=(A,B,1)$, $(x_1,x_2,x_3)=(X,Y,Z)$ and define
+\begin{align}
+ C(u,v,w)&=u^2v^2-uv(u+v)w+(9uv-4u^2-4v^2)w^2,\nonumber\\
+ P_0&=\sum_{(i,j,l)\ \mathrm{cyclic}}\Big[
+ a_i^4(a_j-a_l)^2 x_i^2+2a_i a_j C(a_i,a_j,a_l)x_i x_j \label{eq:criterion}\\
+ &\hspace{40mm} +4a_i^2(a_j-a_l)^2\big(a_i(a_i+a_j+a_l)-3a_j a_l\big)x_i\Big].\nonumber
+\end{align}
+Thus the least order is one if and only if $P_0\ne0$. For each such fixed background this is the generic case, since the coefficient of $X^2$ is nonzero. This classification is instantaneous. Indeed, $(d_i-d_j)'=-S(d_i-d_j)$ and a zero $p_i$ stays zero, so the active spaces are preserved. But in the second row of Table~\ref{tab:ranks}, $P_0=0$ and $P_0'=-47871/8$ by \eqref{eq:bg} and \eqref{eq:criterion}. Thus order one can fail at an isolated event even when the same mode needs only one derivative at nearby events.
+
+To handle it, let $h_{ij}$ be the normalized minor replacing $i$ by $j$. Take the ordered list
+\[
+ \mathcal W=\left(P_0,XP_0,YP_0,ZP_0,
+ \left(\frac{h_{ij}}{131072\,w_j}\right)_{i\in(9,10,12),\,j\in(14,17,19)}\right),
+\]
+with $j$ running fastest and $(w_{14},w_{17},w_{19})=(B-1,1-A,B-A)$. The divisors are nonzero. Failure at order two forces $\mathcal W=0$.
+
+\begin{lemma}[Polynomial certificate]\label{lem:cert}
+There exist polynomial multipliers $m_j$ and a polynomial $\cH\in\mathbb Z[A,B]$ of total degree 17 such that
+\begin{align}
+ V_*&=A^2B+A^2+AB^2+A+B^2+B-6AB,\nonumber\\
+ \sum_{j=0}^{12} m_j\mathcal W_j
+ &=-L_* A^3 B^4 (A+B+1)(A-1)^2(B-1)^2(A-B)^2 V_*^2\,\cH(A,B).\label{eq:ident}
+\end{align}
+Set $\cH_{23}=B^{17}\cH(A/B,1/B)$ and $\cH_{12}=\cH(B,A)$. In $\mathbb Q[B]$ the monic greatest common divisor satisfies
+\begin{equation}\label{eq:res}
+ \gcd\big(\operatorname{Res}_A(\cH,\cH_{23}),\operatorname{Res}_A(\cH,\cH_{12})\big)
+ =B^{49}(B-1)^{36}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}[Computer-assisted proof]
+Appendix~\ref{app:H} gives $\cH$. In \texttt{finite/identity.json} the ten nonzero multipliers are indexed from zero. A tuple $(c,i,j,l,m,n)$ represents $c A^iB^jX^lY^mZ^n$. Form $\mathcal W$ from the row recursion. The difference in \eqref{eq:ident} expands to zero over the integers. Homogenizing the stored $\cH$ to degree 17 gives the indicated permutations. Taking the two resultants and their polynomial gcd gives \eqref{eq:res}. The checker \texttt{finite/certificate.py} uses the same minor construction as \texttt{finite/bound.py} and a separate computer algebra library for the resultants.
+
+To find the multipliers, form the coefficient array of $\mathcal W$ in the 19 monomials in $X,Y,Z$ of degrees one to three, in descending graded lexicographic order. Eliminate by cross multiplication, removing common polynomial factors and tracking the row operations. Of ten nonzero rows retain the first six and multiply each of the final four, of degree at most two, by $1,X,Y,Z$. Eliminate again. Clearing the denominator in the last combination gives \eqref{eq:ident}. The expanded identity remains valid at every zero of a search pivot.
+\end{proof}
+
+The geometric mean of the six positive monomials in $V_*+6AB$ is $AB$. Equality in the arithmetic--geometric mean inequality would force $A=B=1$. Hence $V_*>0$. By \eqref{eq:ident} a rank defect would force $\cH=0$. The defect is invariant under proper signed permutations, even though the choice of complement changes. Swapping axes 2 and 3, then separately axes 1 and 2, therefore forces $\cH_{23}=\cH_{12}=0$ at the same point. Both resultants must vanish there. This is impossible by \eqref{eq:res} since $B>0$ and $B\ne1$.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:main}]
+The three cases exhaust nonzero covectors. Full rank on the complement gives 26 independent conditions. Lemma~\ref{lem:g} supplies ten gauge solutions spanning the kernel at every later order. The lower-order determinants and \eqref{eq:witness} prove minimality.
+\end{proof}
+
+\section{Checking the projection before gauge fixing}\label{sec:checks}
+The program \texttt{finite/jetmatrix.py} evolves initial columns as truncated series using the binomial product rule in \eqref{eq:bg} and \eqref{eq:linear}. It evaluates $q_s$ without differentiating output rows. The program \texttt{compare\_series.py} compares all $26\times14$ entries after imposing $d_1d_2d_3=1$. They agree before specialization or row scaling.
+
+The program \texttt{exterior.py} then sets $u^3=A$, $v^3=B$, so $(d_1,d_2,d_3)=(u^2/v,v^2/u,1/(uv))$. It clears Laurent powers before taking successive exterior products of rows. The top coefficient is the determinant. Stripping monomials in these variables gives the same 24 normalized polynomials as the pivoting calculation, including two zero controls. This method also reproduces the 924 axial zeros. These checks are independent of the row recursion but share its underlying equations.
+
+As a check on the reduction, a separate computation works directly with $(D_A\psi^{-1})\w F$, the scalar equation and the wedge products in \eqref{eq:cov}. It retains both temporal connections and a single four-form variation. It uses background time with $\phi=u\,\dd t_{\rm b}\w\dd^3x$, so $\partial_{t_{\rm b}}$ is the prime derivative in \eqref{eq:bg}. We set $\ell_i=1$ at the event. For a truncation at $m$, keep the spatial connection and symmetric inverse auxiliary matrix through Taylor degree $m+1$, and temporal connections and volume through $m$. Impose the spatial triple and scalar equations through $m+1$ and the other equations through $m$. Append 18 equations identifying the initial electric variations with $\delta(B\psi^{-1})$.
+
+The resulting matrix $\cM=[\cM_x\ \cM_y]$ has $73+47m$ rows and $85+37m$ columns. Here $x$ contains the 36 spatial data at degree zero and $y$ the remaining unknowns. The codimension of the projection onto $x$ is
+\[
+ \rk\cM-\rk\cM_y ,
+\]
+since admissibility means $\cM_x x\in\operatorname{im}\cM_y$. After matching the factors of $\ii$ in the two choices of variables, we also stack $[\cR_m\ 0]$ below $\cM$. The rank stays unchanged and the codimension agrees with $\rk\cR_m$. Together these tests establish equality of the projected spaces at each tested point. Eleven rational choices at four orders give 44 comparisons. Table~\ref{tab:ranks} shows a selection.
+
+\begin{table}[ht]
+\centering
+\caption{Complex codimensions at successive derivative orders. The last two rows are controls outside the theorem.}\label{tab:ranks}
+\small
+\begin{tabular}{@{}llrrrrl@{}}
+\toprule
+$(d_1,d_2,d_3)$ & $p$ & $0$ & $1$ & $2$ & $3$ & Geometry or test\\
+\midrule
+$(1/2,1,2)$ & $(1,2,3)$ &20&26&26&26& $P_0\ne0$\\
+$(1/2,1,2)$ & $(6,10,9)$ &20&25&26&26& $P_0=0$\\
+$(1/2,1,2)$ & $(1,0,-2)$ &20&25&26&26& Two active spaces\\
+$(1/2,1,2)$ & $(0,8,0)$ &20&24&25&26& One active axis\\
+$(1/3,5,3/5)$ & $(0,0,4)$ &20&23&25&26& Tuned axial wave\\
+$(2,2,1/4)$ & $(0,0,1)$ &20&22&24&26& Symmetry axis\\
+$(2,2,1/4)$ & $(3,4,0)$ &20&24&25&26& Repeated eigenspace\\
+\midrule
+$(1,1,1)$ & $(1,2,3)$ &20&22&22&22& Isotropy\\
+$(1/2,1,2)$ & $(0,0,0)$ &14&19&19&19& Homogeneity\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\par\noindent To test a possible cancellation when the three distinct entries are in arithmetic progression, take $d=(2-\sqrt{14}/2,2,2+\sqrt{14}/2)$ and $p=(0,1,0)$. Represent $a+b\sqrt{14}$ by the rational multiplication matrix with rows $(a,14b)$ and $(b,a)$, and divide the resulting ranks by two. The projected codimensions are $20,24,25,26$. These point checks probe the derivation. The universal quantifier comes from Sec.~\ref{sec:certs}.
+
+\clearpage
+\section{Interpretation and scope}
+For the axial example $p=(0,8,0)$ in Table~\ref{tab:ranks}, the second derivative leaves eleven initial directions. Ten change coordinates or frame. The eleventh fails the next reality equation. On the symmetry axis of the repeated background even two such directions persist until the third derivative. A count at the tertiary condition of \cite{KM} alone can therefore be inconclusive. The explicit obstruction \eqref{eq:witness} works for every anisotropic spectrum and every magnitude along the chosen eigenvector. The order is measured from the mixed equation expressed on spatial data. Starting at a different collection of constraints can change this count.
+
+The result is local in time and linear in perturbations. It neither classifies nonlinear solutions nor fixes a nonlinear number of degrees of freedom. It does not cover arbitrary anisotropic spacetimes, other Hamiltonians, complex wave covectors, or the two controls in the table. A question left open is whether a comparable gauge-only statement holds for spatially varying backgrounds, where spatial Fourier modes no longer decouple.
+
+\paragraph{What can be checked separately.}
+The reduction of the field equations and the finite-order correspondence in Proposition~\ref{prop:jets} are analytic steps. The identities used to prove full rank in Sec.~\ref{sec:certs} are computer assisted. The programs verify the resulting algebra. An independent derivation from the field equations would also need to check the reality prescription, normalization of the Hamiltonian and gauge choices.
+
+\paragraph{Code and prior disclosure.}
+The \href{https://github.com/AlexanderEastwood/abc-168/tree/19fea863734cf718ee23fa2437068afd0e426ac1/rank/covariant519}{verification supplement} contains the programs, saved certificate, reference outputs, file checksums and literature search record. Run \texttt{python replay.py} with Python 3.12 and the pinned requirements. Polynomial arithmetic uses python-flint 0.9.0 and the second resultant check uses SymPy 1.14.0. Earlier public notes from this project reported the \href{https://github.com/AlexanderEastwood/abc-168/commit/f2841e4235c6a16e3709aa06b149f97468af5c24}{uniform bound} and the \href{https://github.com/AlexanderEastwood/abc-168/commit/876828243cbf4711c13831a273e47cb743432a89}{directional criterion}. The present treatment starts from the covariant equations. These notes are prior disclosures of the same project.
+
+\paragraph{Use of AI.}
+OpenAI Codex assisted with the mathematical investigation, implementation, literature search and manuscript drafting. Anthropic Claude was used for critical reading and suggested tests. AI feedback is distinct from independent expert review. The stated polynomial checks are executable.
+
+\clearpage
+\appendix
+\section{The residual polynomial}\label{app:H}
+For a direct check of the last elimination in Lemma~\ref{lem:cert}, write
+\[
+ \cH(A,B)=10752\sum_{i,j=0}^9 c_{ij} A^i B^j .
+\]
+Rows are indexed by $i$ and columns by $j$, both increasing from zero.
+\begin{center}
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}r|rrrrrrrrrr@{}}
+\toprule
+$i\backslash j$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9\\
+\midrule
+0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & -8192 & -16384 & -8192\\
+1 & 0 & 0 & 0 & 0 & 0 & 0 & 17408 & 111616 & 101376 & 7168\\
+2 & 0 & 0 & 0 & 0 & 0 & -21376 & -160512 & -452608 & -146688 & 35712\\
+3 & 0 & 0 & 0 & 0 & 9692 & 21620 & 819240 & 565048 & -87556 & -9132\\
+4 & 0 & 0 & 0 & 13214 & 90764 & -554328 & -1111796 & 91058 & 50280 & -12792\\
+5 & 0 & 0 & 770 & -118080 & 155320 & 827948 & 240438 & -150596 & 16144 & 2904\\
+6 & 0 & 112 & 18477 & 647 & -80739 & -541055 & 231755 & -35299 & 3819 & 875\\
+7 & -48 & -686 & 6993 & 3307 & -14197 & 204891 & -137685 & 30541 & -2775 & -229\\
+8 & -27 & -271 & -4833 & 6909 & 2041 & -29729 & 21885 & -4057 & -122 & 12\\
+9 & 15 & 161 & 19 & -503 & 73 & 379 & -119 & -37 & 12 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+The SHA-256 digest of the accompanying \texttt{finite/identity.json}, including all multipliers, is
+\begin{center}
+\footnotesize\texttt{1ebe0f2aab13c55625a56763d4794ade2310a5c4d75f526c59b9b63bb07f0fa0}.
+\end{center}
+
+\begin{thebibliography}{9}
+\bibitem{KM}
+K. Krasnov and E. Mitsou,
+Deformations of GR, geometrodynamics and reality conditions,
+\href{https://doi.org/10.1088/1361-6382/abe756}{\emph{Class. Quantum Grav.} \textbf{38} (2021) 085009}.
+\href{https://arxiv.org/abs/2012.05706v2}{arXiv:2012.05706v2}.
+
+\bibitem{HKS}
+Y. Herfray, K. Krasnov and Y. Shtanov,
+Anisotropic singularities in chiral modified gravity,
+\href{https://doi.org/10.1088/0264-9381/33/23/235001}{\emph{Class. Quantum Grav.} \textbf{33} (2016) 235001}.
+\href{https://arxiv.org/abs/1510.05820v2}{arXiv:1510.05820v2}.
+
+\bibitem{HKSS}
+Y. Herfray, K. Krasnov, C. Scarinci and Y. Shtanov,
+A 4D gravity theory and $G_2$-holonomy manifolds,
+\href{https://doi.org/10.4310/ATMP.2018.v22.n8.a5}{\emph{Adv. Theor. Math. Phys.} \textbf{22} (2018) 2001--2034}.
+\href{https://arxiv.org/abs/1602.03428}{arXiv:1602.03428}.
+
+\bibitem{GN}
+S. Gielen and E. Nash,
+Quantum cosmology of pure connection general relativity,
+\href{https://doi.org/10.1088/1361-6382/acccca}{\emph{Class. Quantum Grav.} \textbf{40} (2023) 115009}.
+\href{https://arxiv.org/abs/2212.06198v2}{arXiv:2212.06198v2}.
+
+\bibitem{LM}
+K. Krasnov and E. Mitsou,
+Pure Lorentz spin connection theories and uniqueness of General Relativity,
+\href{https://doi.org/10.1088/1361-6382/ac25e3}{\emph{Class. Quantum Grav.} \textbf{38} (2021) 205009}.
+\href{https://arxiv.org/abs/2106.05803v2}{arXiv:2106.05803v2}.
+
+\bibitem{AH}
+S. Alexander and A. Hell,
+Embracing Complexity: A prescription to live with complex extensions of gravity,
+\href{https://arxiv.org/abs/2612.29765}{arXiv:2612.29765} (2026).
+\end{thebibliography}
+\end{document}

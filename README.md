@@ -1,5 +1,9 @@
 # ABC-168 · Symmetry, measurement and gravity
 
+**[Bianchi I rank-26 preprint](paper/Bianchi-I-rank-26.pdf)** by Alexander Eastwood · [LaTeX](paper/Bianchi-I-rank-26.tex) · [Reproduce the calculation](rank/covariant519/README.md) · [Prior work and search limits](rank/covariant519/PRIOR-WORK.md)
+
+In this specific model, the third derivative is necessary exactly along an eigendirection. The result concerns individual nonzero real Fourier modes. This AI-assisted preprint has not been peer reviewed.
+
 [Read the four-page summary (PDF)](paper/ABC-168.pdf) · [LaTeX source](paper/ABC-168.tex) · [Proofs and checks](RESULTS.md)
 
 **[Open the public explorer](https://abc-168.awake-rose-7336.chatgpt.site/)** · [Try the notebook](https://abc-168.awake-rose-7336.chatgpt.site/#notebook) · [Try two waves](https://abc-168.awake-rose-7336.chatgpt.site/#wavepair) · [Compare three lights](https://abc-168.awake-rose-7336.chatgpt.site/#contrast) · [Start with two marbles](https://abc-168.awake-rose-7336.chatgpt.site/#marbles) · [Read the short explanation](START-HERE.md)
