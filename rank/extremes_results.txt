@@ -1,0 +1,8 @@
+Sign changes checked. Rank at zero is 25.
+861 directions. Maximum five-term rank 76, total degree of 34-minors at most 42.
+Lower envelope fourth power 1117316/2139291
+Upper envelope squared 72/1225
+Normalized transverse coefficients in D,G,H 2079483/30087968 117279/15043984 0
+Normalized transverse coefficients in D,G,H 1257501/36320896 46065/18160448 0
+Squared axis ratio 5 positive quartics. Exact limits 160/147 to 610/147
+Squared axis ratio 10 positive quartics. Exact limits 25168/19845 to 163592/14175

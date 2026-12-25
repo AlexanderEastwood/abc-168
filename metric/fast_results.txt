@@ -1,0 +1,3 @@
+Spin exchange expectation after click 1/2
+Spin exchange expectation after click 0
+56 cycles of length three preserving lines and commuting with A, S, D

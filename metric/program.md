@@ -48,6 +48,8 @@ The same control words, signs and reversible information storage thus allow diff
 
 ## Preservation leaves the motion undecided
 
+See also [two perfectly calibrated detectors](fast.md) and [when a cost selects the measurement](action.md).
+
 For an explicit continuous example take any data space here and two apparatus levels. Choose two slots of the same active type. Let $S$ exchange just their two spin factors, leaving every record in place. Put $P=(I-S)/2$, the projector onto the antisymmetric spin subspace of the pair. This subspace and its complement both occur because a single spin factor has dimension four. Set
 ```math
  V_0(t)=I,\qquad

@@ -65,6 +65,8 @@ In a sufficiently narrow cone take $n$ as the absolute frequency along its axis 
 
 Each entry is comparable to $\kappa$. Use $s=r^2t$ and $\kappa^2\asymp n^4 F_{41}/F_{39}$. For $r\le1$ the [lattice argument](lattices.md) simplifies the first and third quotients and the [middle cone estimate](cone.md) gives the second. For $r\ge1$ one has $s\ge t$, so $F_{39}\asymp s^4$ throughout. On axis three the numerator divided by $s^4$ is comparable to $(225x-2y)^2/s^2+s+t/s$, which gives the last entry. In the other two cones the numerator is comparable to $s^4$.
 
+See also the [exact limiting constants](extremes.md) and the [two exceptional off-axis profiles](rayjets.md).
+
 ## Sharpness
 
 In each chart $\kappa^2\asymp n^4 F_{41}/F_{39}$. Comparing corresponding powers of $s$ gives $F_{41}\le C t^{-3}F_{39}$ on every axis and $F_{41}\ge c F_{39}$ near axes 1 and 2. Near axis 3 use

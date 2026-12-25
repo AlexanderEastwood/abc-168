@@ -1,0 +1,4 @@
+Angle samples including both exact optima: 5251
+All 256 spin matrix units. Error 0 coherence factor 0
+All 256 spin matrix units. Error 9/25 coherence factor 24/25
+All 256 spin matrix units. Error 25/169 coherence factor 120/169
