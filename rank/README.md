@@ -1,8 +1,10 @@
 # Three derivatives are necessary and sufficient for a uniform rank bound
 
-**[Bianchi I rank-26 preprint](../paper/Bianchi-I-rank-26.pdf)** by Alexander Eastwood · [LaTeX](../paper/Bianchi-I-rank-26.tex) · [Reproduce the calculation](covariant519/README.md) · [Prior work and search limits](covariant519/PRIOR-WORK.md)
+**[Bianchi I rank-26 preprint](../paper/Bianchi-I-rank-26.pdf)** by Alexander Eastwood · [Zenodo, version 1](https://zenodo.org/records/25620692) · [DOI 10.5281/zenodo.25620692](https://doi.org/10.5281/zenodo.25620692)
 
-The paper starts from the covariant equations. It gives an explicit perturbation that passes through the second derivative on every eigendirection and fails the third. The accompanying programs compare two symbolic derivations of all 364 entries of the reduced matrix.
+[Worked example](../paper/Bianchi-I-rank-26.md#a-worked-example) · [BibTeX](../paper/Bianchi-I-rank-26.bib) · [LaTeX](../paper/Bianchi-I-rank-26.tex) · [Reproduce the calculation](covariant519/README.md) · [Prior work and search limits](covariant519/PRIOR-WORK.md)
+
+The paper starts from the covariant equations. It gives an explicit perturbation that passes through the second derivative on every eigendirection and fails the third. The accompanying programs compare two symbolic derivations of all 364 entries of the reduced matrix. The [short calculation](axial_example.py) added after publication checks a reciprocal family directly and shows how the third derivative approaches zero near isotropy.
 
 **Computer-assisted theorem for the [specified linearized system](ranks-review.md).** At any positive diagonal Bianchi I event let $m=\det X$, $\det E=m^2$ and $d_i=E_iX_i/m$. Suppose the three $d_i$ are not all equal. For every real spatial wave vector $k\ne0$, the cumulative complex rank reaches 26 by the third time derivative of metric reality and stays there. The remaining kernel is exactly the ten-dimensional span of [the transported generators](transport.md).
 

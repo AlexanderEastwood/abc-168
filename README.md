@@ -1,8 +1,10 @@
 # ABC-168 · Symmetry, measurement and gravity
 
-**[Bianchi I rank-26 preprint](paper/Bianchi-I-rank-26.pdf)** by Alexander Eastwood · [LaTeX](paper/Bianchi-I-rank-26.tex) · [Reproduce the calculation](rank/covariant519/README.md) · [Prior work and search limits](rank/covariant519/PRIOR-WORK.md)
+**[Bianchi I rank-26 preprint](paper/Bianchi-I-rank-26.pdf)** by Alexander Eastwood · [Zenodo, version 1](https://zenodo.org/records/25620692) · [DOI 10.5281/zenodo.25620692](https://doi.org/10.5281/zenodo.25620692)
 
-In this specific model, the third derivative is necessary exactly along an eigendirection. The result concerns individual nonzero real Fourier modes. This AI-assisted preprint has not been peer reviewed.
+[Worked example](paper/Bianchi-I-rank-26.md#a-worked-example) · [BibTeX](paper/Bianchi-I-rank-26.bib) · [LaTeX](paper/Bianchi-I-rank-26.tex) · [Reproduce the calculation](rank/covariant519/README.md) · [Prior work and search limits](rank/covariant519/PRIOR-WORK.md)
+
+For each nonzero real Fourier mode on the positive anisotropic backgrounds studied here, 26 independent constraints leave ten directions. All ten are changes of coordinates or internal frame. The third time derivative of metric reality is necessary exactly along an eigendirection. This AI-assisted preprint has not been peer reviewed.
 
 [Read the four-page summary (PDF)](paper/ABC-168.pdf) · [LaTeX source](paper/ABC-168.tex) · [Proofs and checks](RESULTS.md)
 
@@ -383,7 +385,9 @@ The [full guide](RESULTS.md#does-gravity-emerge) covers these assumptions, [wave
 
 ## Reproduce
 
-Use Python 3.9 or later with the standard library. Run from the repository root without optimization.
+The [rank-26 preprint and worked example](paper/Bianchi-I-rank-26.md#reproduction-and-citation) have a separate Python 3.12 environment and verification commands.
+
+For the main collection, use Python 3.9 or later with the standard library. Run from the repository root without optimization.
 
 ```sh
 python3 verify.py
@@ -410,6 +414,7 @@ The PDF and its editable source are in [paper](paper/ABC-168.tex). To compile wi
 ```sh
 tectonic paper/ABC-168.tex
 tectonic paper/Bianchi-I.tex
+tectonic paper/Bianchi-I-rank-26.tex
 ```
 
 ## Background
