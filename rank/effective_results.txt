@@ -1,0 +1,7 @@
+Reality degree bounds: [3, 7, 11, 15]
+Harmonic and clock polynomial degrees: 12 13
+Square objective degree bound: 38
+Number of box variables: 93
+Digits in the sufficient input derivative count: 154
+Interior toy face limiting polynomial: -4*(-t**4 + y)/27
+Both toy vertex polynomials checked.

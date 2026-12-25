@@ -1,0 +1,3 @@
+Noncommuting center: regular clock slice and nonzero frame rotation checked.
+Double eigenvalue: regular clock slice and zero frame rotation checked.
+Both cases: determinant, clock speed, evolution, Gauss and wedge identities checked.

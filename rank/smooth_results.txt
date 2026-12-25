@@ -1,0 +1,3 @@
+Velocity jets and temporal curvature contraction checked.
+A nondiagonal center and the normalizing change of frame checked.
+Homogeneous real rank 19 and symmetric-frame rank 25 verified at this center.
