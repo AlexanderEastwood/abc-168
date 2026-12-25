@@ -1,0 +1,4 @@
+Temporal curvature and two-form signs verified.
+The trace sees exactly the normal displacement, with strictly positive speed at anisotropy.
+The harmonic-coordinate symbol fixes the nonzero spatial shift.
+The three antisymmetric entries of the electric field fix the internal rotation.

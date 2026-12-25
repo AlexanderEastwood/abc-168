@@ -1,0 +1,4 @@
+The quartic coefficient is nonzero for every triaxial diagonal.
+Sharp orders at the four sample frequencies verified.
+A nonzero homogeneous kernel vector survives the limiting complement.
+Ten exact rational residual examples passed, including frequencies tending to zero.

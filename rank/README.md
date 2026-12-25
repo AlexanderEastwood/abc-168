@@ -4,6 +4,11 @@
 
 Here “eventually” means adding derivative rows at **one event**. It does not mean waiting for the universe to evolve. There are 36 columns for the doubled Fourier mode. Start with 14 canonical equations, then add six reality rows at each order, beginning with order zero. The theorem asks how many independent tests this generates.
 
+## What follows for fields and families?
+
+* On $\mathbb R^3$, a square-integrable disturbance cannot concentrate on isolated frequency directions or planes. The [sharp field test](fields.md) takes one derivative for three distinct diagonal entries, two for exactly two distinct entries. A torus can need all three. [Small residuals](residual.md) require a separate estimate and can be misleading.
+* For [formal or jointly analytic families on a three-torus](formal.md) through a positive anisotropic background, a choice of time, spatial coordinates and internal frame makes the fields homogeneous to every parameter order. Joint analyticity gives actual homogeneity for small parameters on a shorter time interval. The [covariant calculation](covariant.md) states the equations and signs used in that argument. This result depends on the equations throughout an interval and gauge freedom. It leaves open general nearby smooth solutions.
+
 ## How soon is 26 reached?
 
 In the normalized frame, count the distinct eigenspaces of $\operatorname{diag}(d)$ onto which the frequency has a nonzero projection. When two entries coincide, a rotation in their plane aligns that part of the frequency with a single coordinate. A proper signed permutation then puts each case in the indicated form.
@@ -47,6 +52,6 @@ python -m pip install -r requirements.txt
 python -B check.py
 ```
 
-Tested with Python 3.12, SymPy 1.14 and python-flint 0.9. [The runner](check.py) replays 17 scripts and compares their recorded outputs. [One implementation](ranks.py) uses cofactor Jacobians. [The other](independent.py) uses cross products and Taylor convolution. [The symbolic comparison](symbolic.py) matches all 1,152 entries through order two for symbolic diagonal entries and frequency. [The rational comparison](crosscheck.py) checks every entry through order one at 25 rational inputs, including a point where the original pivot fails. [Results](crosscheck_results.txt)
+Tested with Python 3.12, SymPy 1.14 and python-flint 0.9. [The runner](check.py) replays 20 scripts and compares their recorded outputs. [One implementation](ranks.py) uses cofactor Jacobians. [The other](independent.py) uses cross products and Taylor convolution. [The symbolic comparison](symbolic.py) matches all 1,152 entries through order two for symbolic diagonal entries and frequency. [The rational comparison](crosscheck.py) checks every entry through order one at 25 rational inputs, including a point where the original pivot fails. [Results](crosscheck_results.txt)
 
 The universal claim rests on the symbolic identities and the arguments in these notes. Sampling is a check for implementation errors. Both implementations share the interpretation of the equations. This AI-assisted work has had a separate AI critique. It awaits specialist review. It establishes no nonlinear degree count, stability result, physical selection principle or derivation of gravity from the A/B/C matrices.

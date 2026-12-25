@@ -1,0 +1,9 @@
+Special projective group of order 168. Connected generating set of 56 two-fixed-point elements.
+40320 local permutations. 336 normalizers, 4 also preserving the array, 1 centralizer.
+4 124 134 234 5 45 code size, permutations, orbit sizes, longest cycle (16, 12, [1, 2, 3], 3)
+14 24 34 1234 5 45 code size, permutations, orbit sizes, longest cycle (32, 48, [2, 4], 4)
+4 124 134 234 5 45 1 code size, permutations, orbit sizes, longest cycle (32, 12, [1, 1, 2, 3], 3)
+14 24 34 1234 5 45 1 code size, permutations, orbit sizes, longest cycle (32, 72, [1, 6], 6)
+One device, 15 slots, 2048 subsets. Exactly the two seven-address optima.
+19 slots, 32768 subsets, one global control, two 11-address optima.
+Both codes have 64 words. Permutations, orbit sizes, longest cycle [(48, [1, 4, 6], 6), (32, [1, 2, 4, 4], 4)]

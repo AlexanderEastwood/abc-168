@@ -34,7 +34,11 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 **What does a spatial perturbation leave free?** In the [fixed-multiplier Bianchi I calculation](rank/README.md), every nonzero real spatial frequency on a positive anisotropic diagonal background eventually reaches rank 26 on 36 complexified columns. The ten remaining directions are precisely the transported generators. The [sharp bound](rank/sharp.md) is three derivatives. Only waves in a single eigenspace need the third. [Permitted multiplier variations](rank/multipliers.md) leave the result unchanged. The physical interpretation still needs independent review.
 
+**Can a ripple appear in a family of exact solutions?** Under the [formal and analytic family assumptions](rank/formal.md) on a three-torus, one can remove all spatial variation order by order. For a jointly real analytic family this works for the actual fields near the given solution. The result uses the specified determinant model and a free choice of coordinates and internal frame. [Six-page note](paper/Bianchi-I-analytic-families.pdf) · [LaTeX](paper/Bianchi-I-analytic-families.tex) · [Explore the rank tests](https://abc-168.awake-rose-7336.chatgpt.site/#ranktest).
+
 **Does the minimum record cost tell a signal how to move?** The [same four-slot tensor](metric/routing.md) admits both a stationary signal and a moving signal at cost 18. Keeping every independently addressed control available up to relabeling rules out spreading. Keeping only simultaneous control symmetry allows one difference to affect three outputs.
+
+**Even a fixed set of controls can leave routing undecided.** In [one 19-slot device](metric/jointticks.md#what-if-the-stations-must-use-available-controls), two optimal 33-bit choices have identical sharing cost. One allows a difference to visit six addresses, the other at most four. [Compare a stationary and a moving signal](https://abc-168.awake-rose-7336.chatgpt.site/#routing) or [try an event-counting clock](https://abc-168.awake-rose-7336.chatgpt.site/#digitclock).
 
 [Read the evidence guide](RESULTS.md#how-to-read-the-evidence) · [Run the checks](#reproduce)
 

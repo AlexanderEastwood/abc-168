@@ -1,0 +1,3 @@
+Shift and internal rotations checked on arbitrary connection and electric first jets.
+Covariant curl and cofactor derivative agree without a diagonal restriction.
+Hamiltonian derivative and both temporal cofactor identities checked for general symmetric psi.
