@@ -28,6 +28,7 @@ CASES = (
     ('arithmetic/check_stability.py', 'stability_results.txt'),
     ('arithmetic/check_framecost.py', 'framecost_results.txt'),
     ('arithmetic/check_bridge.py', 'bridge_results.txt'),
+    ('arithmetic/check_fibers.py', 'fibers_results.txt'),
     ('probes/probe.py', 'checks.txt'),
     ('dynamics/check_dynamics.py', 'results.txt'),
     ('response/check_response.py', 'results.txt'),

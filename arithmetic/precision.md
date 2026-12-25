@@ -32,6 +32,8 @@ For example, going from $k$ to $4k$ works. Going from $k$ to exactly $3k$ leaves
 
 **What the clock counts.** Take an endpoint with diagonal entries 49 and off-diagonal entry zero. There are 61,444 intermediate matrices including the endpoints. Sorting by three residues modulo seven gives 160 to 200 per class. Sorting by three residues modulo 49 leaves some classes empty. The [finite estimates](intervals.md#finite-bound) say exactly when these class differences wash out after normalization. Estimating time by counting intervals has [precedent in causal set theory](https://arxiv.org/pdf/0810.1768#page=5). The test here concerns uniform recovery across digit classes in a deterministic arithmetic model.
 
+**How much does the real answer hide?** For the sample depths $3,12,48,192,\ldots$ there are uncountably many [prime histories for the very same displacement](fibers.md). In the digit metric this set has dimension $1/3$, compared with $3$ for the whole three-entry record space. A different schedule can leave the clock unchanged while reducing that dimension to zero.
+
 ## What we can and cannot keep
 
 * **Exact digits and deterministic evolution.** On one jointly moved orbit [every continuous deterministic readout](limit.md) remains totally disconnected. A closed invariant partial order is equality. Even a sparse finite order loses a fixed positive fraction of its ordered pairs on average over the three branches. The constant in this last bound is not evaluated numerically.

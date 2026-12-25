@@ -1,0 +1,7 @@
+p 3 old 6 new 24 extensions per prefix 27 at zero, null, timelike targets
+p 7 old 2 new 12 extensions per prefix 343 at zero, null, timelike targets
+p 11 old 2 new 12 extensions per prefix 1331 at zero, null, timelike targets
+ratio 4 limiting dimension 1/3
+ratio 5 limiting dimension 1/2
+ratio 7 limiting dimension 2/3
+slow gaps checked, nonzero free positions through 40 stages

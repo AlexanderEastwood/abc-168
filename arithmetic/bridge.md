@@ -55,6 +55,8 @@ For an explicit chain start at $P_1=7^3$ and put $P_{j+1}=P_j^4(2j+1)^3$. Every 
 
 In the preceding construction use $b_j=j$. Also require $m_{j+1}\equiv1$ modulo the product $R_j$ of the primes newly appearing at this step. This extra coprime factor is at most $2j+1$. The progression step divided by $L_{j+1}$ is at most $2^j/P_j^{1/3}\to0$. Consequently one scalar history works **simultaneously for all odd primes**. Dyadic rationals are exactly the rational numbers with denominator invertible at every odd prime. The model has no claim about a two-adic record.
 
+The [digit count for a fixed target](fibers.md) measures the size of the set of compatible histories before choosing a calibration.
+
 ## Where continuity costs information
 
 When 1 holds, $\pi$ is onto the whole real space. The sampling proof supplies any positive semidefinite target with any finite digit prefix. To get an arbitrary symmetric target subtract two positive definite ones, prescribing the digit difference. This works also for the all-odd chain by the same rounding argument with $P_j/L_{j+1}\to0$.
