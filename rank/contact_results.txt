@@ -1,0 +1,7 @@
+Double order of vanishing verified at the unique positive root.
+Ranks modulo 89 for the double contact: [14, 20, 25, 26]
+QQ (1/2, 1, 2) (6, 10, 9) [14, 20, 25, 26, 26]
+QQ (1/2, 1, 2) (1, 0, 0) [14, 20, 24, 25, 26]
+QQ (1/2, 1/2, 4) (0, 0, 1) [14, 20, 22, 24, 26]
+QQ (2/3, 2/3, 9/4) (0, 0, 0) [8, 14, 19, 19, 19]
+QQ (1, 1, 1) (6, 10, 9) [14, 20, 22, 22, 22]

@@ -1,0 +1,50 @@
+# Eventual rank 26 for every nonzero spatial frequency
+
+**Computer-assisted theorem for the [specified linearized system](ranks-review.md).** At any positive diagonal Bianchi I event let $m=\det X$, $\det E=m^2$ and $d_i=E_iX_i/m$. Suppose the three $d_i$ are not all equal. For every real spatial wave vector $k\ne0$, the cumulative complex rank reaches 26 by the 73rd time derivative of metric reality and stays there. The remaining kernel is exactly the ten-dimensional span of [the transported generators](transport.md).
+
+Here “eventually” means adding derivative rows at **one event**. It does not mean waiting for the universe to evolve. There are 36 columns for the doubled Fourier mode. Start with 14 canonical equations, then add six reality rows at each order, beginning with order zero. The theorem asks how many independent tests this generates.
+
+## How soon is 26 reached?
+
+In the normalized frame, count the distinct eigenspaces of $\operatorname{diag}(d)$ onto which the frequency has a nonzero projection. When two entries coincide, a rotation in their plane aligns that part of the frequency with a single coordinate. A proper signed permutation then puts each case in the indicated form.
+
+| Eigenspaces hit | First order with rank 26 | Proof |
+|---|---|---|
+| One | Exactly 3 | [Unequal transverse entries](axial.md) and [symmetry axis](principal.md) |
+| Two | Exactly 2 | [Plane calculation](plane.md) and the vanishing first-order factor in [Lemma 1](full.md) |
+| Three, scalar $P\ne0$ | Exactly 1 | [Complementary minors](full.md) |
+| Three, scalar $P=0$ | Between 2 and $1+\operatorname{ord}P\le73$ | [Finite vanishing order and transport](full.md) |
+
+Order one is generic for three distinct entries. No derivative beyond three was needed in the examples below. **73 is a sufficient bound.** The optimal uniform bound for three active eigenspaces is open here.
+
+The [frame identities](rechart.md) justify normalization. The [gauge bound](transport.md) caps every rank at 26. The first-order determinant identity holds also when entries coincide or components vanish. Thus the plane and axis cases cannot already be complete at order one. The [axisymmetric calculation](transverse.md) independently splits the repeated-eigenvalue cases.
+
+## Attempts to break the result
+
+Each row reads from left to right as constraints accumulate. All numbers below are exact.
+
+| Normalized $d$ | $k$ | Canonical | Reality | First | Second | Third |
+|---|---|---:|---:|---:|---:|---:|
+| $(1/2,1,2)$ | $(6,10,9)$ | 14 | 20 | 25 | 26 | 26 |
+| $(1/2,1,2)$ | $(1,0,0)$ | 14 | 20 | 24 | 25 | 26 |
+| $(1/2,1/2,4)$ | $(0,0,1)$ | 14 | 20 | 22 | 24 | 26 |
+| $(2/3,2/3,9/4)$ | $(\sqrt{19},0,0)$ | 14 | 20 | 23 | 25 | 26 |
+| $(1,1,1)$ | $(6,10,9)$ | 14 | 20 | 22 | 22 | 22 |
+| $(2/3,2/3,9/4)$ | $(0,0,0)$ | 8 | 14 | 19 | 19 | 19 |
+
+- The first row disproves immediate saturation even when all three components are nonzero. A [different example](contact.md) disproves the claim that every zero of $P$ is simple. Its rank still reaches 26 at order two.
+- [Algebraic tests](countertests.py) make particular minors vanish, including two simultaneous zeros on an axis. The fourth row shows an exceptional first-derivative rank of 23. [Output](countertests_results.txt)
+- The last two rows show why the hypotheses matter. At [isotropy](isotropy.md) the nonzero-frequency rank stays 22. For a [homogeneous mode](ranks-review.md) it stays 19. [Example checks](contact_results.txt)
+
+## Reproduce the calculation
+
+From this directory in a Python environment with assertions enabled, run
+
+```sh
+python -m pip install -r requirements.txt
+python -B check.py
+```
+
+Tested with Python 3.12, SymPy 1.14 and python-flint 0.9. [The runner](check.py) replays 13 scripts and compares their recorded outputs. [One implementation](ranks.py) uses cofactor Jacobians. [The other](independent.py) uses cross products and Taylor convolution. [The comparison](crosscheck.py) checks every entry through order one at 25 rational inputs, including a point where the original pivot fails. [Results](crosscheck_results.txt)
+
+The universal claim rests on the symbolic identities and the arguments in these notes. Sampling is a check for implementation errors. Both implementations share the interpretation of the equations. This AI-assisted work has had a separate AI critique. It awaits specialist review. It establishes no nonlinear degree count, stability result, physical selection principle or derivation of gravity from the A/B/C matrices.

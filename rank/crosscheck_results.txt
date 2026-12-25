@@ -1,0 +1,3 @@
+Full support, zero factor, first derivative rank 25.
+Original pivot zero, alternate pivot nonzero, rank 26.
+All 25 rational comparisons passed, including all row entries and alternate minors.

@@ -1,0 +1,5 @@
+Half-turn splitting verified through second derivative.
+14 minor verified.
+12 minor verified.
+Alternate 12-minor verified.
+Simple-root identities verified.

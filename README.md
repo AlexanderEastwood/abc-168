@@ -32,6 +32,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 **The gravity question for review.** [Herfray, Krasnov and Shtanov](https://arxiv.org/pdf/1510.05820#page=12) already discuss exceptional real solutions. The specific issue is how the example fits the inference after [Krasnov and Mitsou, Eq. (5.66)](https://arxiv.org/pdf/2012.05706#page=29). A special solution need not admit arbitrary perturbations. The [real Lorentz group analysis](https://arxiv.org/abs/2106.05803) studies a different field content.
 
+**What does a spatial perturbation leave free?** In the [fixed-multiplier Bianchi I calculation](rank/README.md), every nonzero real spatial frequency on a positive anisotropic diagonal background eventually reaches rank 26 on 36 complexified columns. The ten remaining directions are precisely the transported generators. The proof gives a sufficient bound of 73 derivatives, with much smaller bounds on axes and planes. The physical interpretation still needs independent review.
+
 [Read the evidence guide](RESULTS.md#how-to-read-the-evidence) · [Run the checks](#reproduce)
 
 <details>

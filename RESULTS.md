@@ -21,6 +21,8 @@ The default for general claims in this index is a **written argument under the s
 
 **Priority for independent checking.** Compare the [five-page example](paper/Bianchi-I.pdf) with the real metric and canonical conventions of [Krasnov and Mitsou, Eqs. (5.66) and (6.1)](https://arxiv.org/pdf/2012.05706#page=29). Compare the homogeneous solution with [earlier work](https://arxiv.org/pdf/1510.05820#page=21). The [six-component Lorentz theory](https://arxiv.org/pdf/2106.05803#page=16) has a different determinant density and counts modes on generic fields.
 
+**Linearized rank theorem.** [The proof by frequency direction](rank/README.md) covers every positive anisotropic diagonal event of the specified system. The [three-eigenspace argument](rank/full.md) bounds the time order of a common determinant factor. A [double zero](rank/contact.md) rules out a simple-root shortcut. Isotropic nonzero modes stop at 22 and homogeneous modes at 19. The [13 separate checks](rank/check.py) need [additional dependencies](rank/requirements.txt). These ranks concern fixed multipliers and do not count nonlinear degrees of freedom.
+
 ## Can increasing prime precision give spacetime?
 
 [Overview and the example at seven](arithmetic/precision.md). The following arguments use three different spaces. The finite checks illustrate each proof.

@@ -1,0 +1,5 @@
+All 360 transport entries vanish identically.
+All reality entries vanish. Canonical residuals are zero or +/- 2 k_i H.
+Metric variations of the six rotations, three shifts and lapse verified.
+Fixed spatial and time changes preserve the background evolution.
+All sector rows, first derivatives and evolution transformations verified.

@@ -1,0 +1,5 @@
+26 by 26 determinant verified for row 25
+26 by 26 determinant verified for row 31
+26 by 26 determinant verified for row 37
+No common zero of the three reduced factors at real nonzero frequency.
+Through derivative two: rank at most 25 for every principal axis.

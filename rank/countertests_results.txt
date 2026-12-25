@@ -1,0 +1,4 @@
+Plane even minor zero [14, 20, 25, 26, 26]
+Plane odd minor zero [14, 20, 25, 26, 26]
+Perpendicular exceptional [14, 20, 23, 25, 26]
+Two axial minors zero [14, 20, 23, 25, 26]

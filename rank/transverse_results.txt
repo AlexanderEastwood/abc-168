@@ -1,0 +1,5 @@
+Half-turn splits both sectors, through derivative three.
+Oblique 14-minor and both 12-minors verified.
+Transverse 14-minor and 12-minor verified.
+Perpendicular upper bounds 10 and 11 on the smaller block verified.
+Perpendicular first derivative has exceptional factor a^3 x^2 + 8(a^3-1).

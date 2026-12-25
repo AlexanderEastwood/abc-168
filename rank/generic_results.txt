@@ -1,0 +1,4 @@
+The normalized 26 by 36 matrix kills all ten generator columns.
+Both complementary minors are nonzero polynomials.
+Coefficient identity for the complementary determinant ratio verified.
+Cleared determinant terms: 993 7

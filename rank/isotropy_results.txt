@@ -1,0 +1,4 @@
+Rescaled rows recover both original time derivatives.
+22-row minor: -8192*z**6
+Exact ranks of B and [B; dB/ds along evolution] are both 22.
+All-order row closure on the nonzero real frequency axis.

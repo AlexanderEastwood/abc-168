@@ -1,0 +1,17 @@
+"""Replay every certificate and compare with the included output."""
+import subprocess
+import sys
+from pathlib import Path
+
+if not __debug__:
+    raise RuntimeError("Run without -O so assertions are checked.")
+here = Path(__file__).resolve().parent
+scripts = sorted(p.name[:-12] for p in here.glob("*_results.txt"))
+assert set(scripts) == set("generic principal transport isotropy rechart phases plane propagation axial transverse contact countertests crosscheck".split())
+for name in scripts:
+    result = subprocess.run([sys.executable, "-B", name+".py"], cwd=here,
+                            text=True, stdout=subprocess.PIPE, check=True)
+    if result.stdout.strip() != (here/(name+"_results.txt")).read_text().strip():
+        raise RuntimeError(name+" output mismatch\n"+result.stdout)
+    print("PASS", name, flush=True)
+print("All",len(scripts),"certificates replayed.")

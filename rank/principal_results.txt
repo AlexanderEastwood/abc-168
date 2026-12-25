@@ -1,0 +1,9 @@
+Independent ten-column kernel verified through order four.
+14 minor verified
+20 minor verified
+22 minor verified
+24 minor verified
+26 minor verified
+Isotropic upper bound through order four verified.
+26 rows, exact rank 22 over the function field.
+32 rows, exact rank 24 over the function field.
