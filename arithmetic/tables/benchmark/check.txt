@@ -1,0 +1,19 @@
+Darwin arm64
+Apple M5 Max
+Apple clang version 21.0.0 (clang-2100.5.3.3)
+C++17 -O2 -fsanitize=undefined,address -fno-sanitize-recover=all
+PASS each of 392 direction-only IDs hides 3 distinct mod-7 triples
+PASS 115248 unit-coordinate pairs, 24696 joint transitions, 8232 unique payloads
+bytes: implementation transitions decoder live_state
+joint_shared 49392 4704 2
+joint_full 49392 32928 2
+split 14112 4704 4
+relaxed 9408 4704 4
+xy_inverses 0 686 4
+xy_no_table 0 0 4
+PASS 159139 integer paths with hypotenuse <= 1000000, 3483925 moves
+PASS decoded outputs at every prefix, 8232 distinct post-step IDs
+PASS decoded outputs at every prefix, 8232 distinct post-step IDs
+workload integer_paths, moves 3483925, outputs 159139, checksum 0237871440dcf390
+workload synthetic, moves 4194304, outputs 4194304, checksum 6f0d3ca3557f7909
+workload update_only, moves 4194304, outputs 1, checksum 0000000004b41c0e

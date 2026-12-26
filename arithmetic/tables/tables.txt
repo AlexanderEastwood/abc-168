@@ -1,0 +1,11 @@
+all reachable generating pairs 115248 all reachable triples 57624
+all triple transitions checked 172872
+individual and joint label counts 1176 1176 8232
+relaxed split: 1176 + 392 = 1568 rows, each direction merges 3 base triples
+equivalent output for all 24696 joint transitions
+transition bytes, 16-bit index: joint 49392 two separate 14112 saving 35280 (71.4286%)
+index loads per step: joint 1, two separate 2
+minimum fixed binary ID bits: joint 14, two separate 22
+pair (1, 3) triple mod 343 (3, 4, 5) label IDs (0, 0)
+pair (8, 24) triple mod 343 (192, 256, 320) label IDs (633, 0)
+pair (1, 52) triple mod 343 (52, 151, 152) label IDs (0, 1021)

@@ -1,0 +1,9 @@
+PASS unique unordered minimum in divisor class, shared modulus 1: 16 + 25 = 41 rows
+PASS unique unordered minimum in divisor class, shared modulus 4: 16 + 100 = 116 rows
+PASS 4,000 digit transitions for each split, for every initial year residue
+moduli (400,) dense bytes 8000 distinct-row bytes 800
+moduli (16, 25) dense bytes 410 distinct-row bytes 130
+moduli (16, 100) dense bytes 1160 distinct-row bytes 180
+PASS all 10,000 year strings including 0000 for residue only
+PASS Python Gregorian oracle years 0001-9999: 3652059 valid dates, 67569 invalid day candidates
+PASS 1591 USGS timestamps, 125 years, leap days 1944-02-29 1972-02-29

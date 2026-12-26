@@ -10,6 +10,9 @@ sys.path.insert(0, str(ROOT / 'probes'))
 from draw_cycles import draw
 
 CASES = (
+    ('arithmetic/tables/tables.py', 'tables.txt'),
+    ('arithmetic/tables/prime_test.py', 'prime_test.txt'),
+    ('arithmetic/tables/calendar/calendar_test.py', 'calendar_test.txt'),
     ('arithmetic/returns.py', 'results.txt'),
     ('arithmetic/check_frames.py', 'frames_results.txt'),
     ('arithmetic/check_probes.py', 'probes_results.txt'),

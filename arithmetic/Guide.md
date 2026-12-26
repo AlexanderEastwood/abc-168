@@ -1,5 +1,7 @@
 # What Lean verifies about the three branches
 
+The [table decomposition proofs](tables/README.md) extend the classification below. They give the minimum number of labels for two records at any odd prime power and show why two members suffice in every finite family of at least two compatible records.
+
 [PrimeABC.lean](PrimeABC.lean) uses the Lean standard library. The following command type-checks every proof from source.
 
 ```sh

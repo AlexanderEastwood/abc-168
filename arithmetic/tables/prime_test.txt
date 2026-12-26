@@ -1,0 +1,21 @@
+Every target, q=2,3,4. 'all' also enumerates every compatible partition.
+PASS 3^1 orbit=4 records=1 scope=all subfamilies=0 top-proper/2-table-min=-
+PASS 3^2 orbit=36 records=3 scope=all subfamilies=4 top-proper/2-table-min=12/16
+PASS 3^3 orbit=324 records=6 scope=all subfamilies=57 top-proper/2-table-min=108/72
+PASS 3^4 orbit=2916 records=10 scope=all subfamilies=1013 top-proper/2-table-min=972/432
+PASS 3^5 orbit=26244 records=15 scope=depths subfamilies=32752 top-proper/2-table-min=8748/3240
+PASS 5^1 orbit=12 records=1 scope=all subfamilies=0 top-proper/2-table-min=-
+PASS 5^2 orbit=300 records=3 scope=all subfamilies=4 top-proper/2-table-min=60/72
+PASS 5^3 orbit=7500 records=6 scope=depths subfamilies=57 top-proper/2-table-min=1500/600
+PASS 7^1 orbit=24 records=1 scope=all subfamilies=0 top-proper/2-table-min=-
+PASS 7^2 orbit=1176 records=3 scope=all subfamilies=4 top-proper/2-table-min=168/192
+PASS 7^3 orbit=57624 records=6 scope=depths subfamilies=57 top-proper/2-table-min=8232/2352
+PASS 11^1 orbit=60 records=1 scope=all subfamilies=0 top-proper/2-table-min=-
+PASS 11^2 orbit=7260 records=3 scope=depths subfamilies=4 top-proper/2-table-min=660/720
+PASS 13^1 orbit=84 records=1 scope=all subfamilies=0 top-proper/2-table-min=-
+PASS 13^2 orbit=14196 records=3 scope=depths subfamilies=4 top-proper/2-table-min=1092/1176
+EVEN 2 reached-pairs=1 primitive-pairs=3 orbit=1 primitive (1,0) absent
+EVEN 4 reached-pairs=4 primitive-pairs=12 orbit=2 primitive (1,0) absent
+EVEN 8 reached-pairs=16 primitive-pairs=48 orbit=4 primitive (1,0) absent
+EVEN 16 reached-pairs=64 primitive-pairs=192 orbit=16 primitive (1,0) absent
+EVEN 32 reached-pairs=256 primitive-pairs=768 orbit=64 primitive (1,0) absent

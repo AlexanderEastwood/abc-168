@@ -1,0 +1,123 @@
+be2c13cc3b04bf34fe09b86be1ee6e28a15fbf39ee7f7d3242412af0b591ff0f Calendar.lean
+ec75ca08a9e51d0b2766c104b56c7086a1097b4ab3decbdb9e7542b3c27007ef Compression.lean
+bd5988f143fdc5f676d47d7310d15a59fb5ba5109f34154f2fa745142e4280ba Even.lean
+9128541db8a5ccca129d4989acedd4f8ee7316d6143fb533d043774e3323b3f1 Examples.lean
+930f8747efcaee5c7641e976d7ee22c2ee62a37d199d7ebf5ffa3322175235fc Family.lean
+9a25ba46d43080bf091afd0e63a366e3f7d6d176233e69aa4acb988ea99e6c8c General.lean
+c08fe39a7e2b652c0c49c9c2328ca58534b66d4a4f8d0a63bc3567fed7b2b6d2 Limit.lean
+869138601166447e0e58ce10120a751f99eb958a43f64ef4fb5458e5e8cd6a5f Optimal.lean
+9c640549483b9d7ad0b9baa43990654b163c44a5f4060eeb30744947b15d96a7 PrimeABC.lean
+Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+PASS 56 declarations with checked axiom lists
+PASS ABC168.reachParity
+PASS ABC168.evenMissing
+PASS ABC168.only49
+PASS ABC168.allDepths
+PASS ABC168.counts49
+PASS ABC168.orderABC
+PASS ABC168.completeABC
+PASS ABC168.reach_iff
+PASS ABC168.threeMoves
+PASS ABC168.impossiblePair
+PASS ABC168.fullPositions
+PASS ABC168.noHundred
+PASS ABC168.sevenfold
+PASS ABC168.thirdTestRedundant
+PASS ABC168.saturated
+PASS ABC168.allPositions
+PASS ABC168.jointSize
+PASS ABC168.minimumRows
+PASS ABC168.attained
+PASS ABC168.savings343
+PASS ABC168.Power.rows
+PASS ABC168.Power.joinReads
+PASS ABC168.Power.minimumRows
+PASS ABC168.Power.attained
+PASS ABC168.Power.split_attained
+PASS ABC168.Power.saving
+PASS ABC168.Power.minimum_interior
+PASS ABC168.Power.minimum_boundary
+PASS ABC168.Power.allPositions
+PASS ABC168.Power.saturated
+PASS ABC168.Power.dichotomy
+PASS ABC168.Power.factor_p
+PASS ABC168.Power.topProper
+PASS ABC168.Power.twoSuffice
+PASS ABC168.Power.familyLower
+PASS ABC168.Power.familyAttained
+PASS Calendar.digit
+PASS Calendar.shared
+PASS Calendar.exact16_100
+PASS Calendar.exact16_25
+PASS Calendar.minima
+PASS Calendar.attained
+'ABC168.signedDepths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.classifyPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.classifyTripleLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.classifyF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.reach_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.classifyReach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.reachableTriples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.classifyABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.iffABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.allDepths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.orderABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.uniqueABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.gridCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.countABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.counts49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.completeABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.only49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.reachParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.evenMissing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.threeMoves' depends on axioms: [propext]
+'ABC168.impossiblePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.fullPositions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.noHundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.equalSizeDifferentData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.twoMovesForceThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.thirdTestRedundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.sevenfold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.jointReading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.jointSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.allPositions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.savings343' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.minimumRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.rows' depends on axioms: [propext, Classical.choice]
+'ABC168.Power.joinReads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.minimumRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.split_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.minimum_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.minimum_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.allPositions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.factor_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.topProper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.twoSuffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.familyLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ABC168.Power.familyAttained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Calendar.digit' depends on axioms: [propext]
+'Calendar.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Calendar.exact16_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Calendar.exact16_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Calendar.minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Calendar.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+1176 positions mod 49, 24 residues mod 7
+2352 reachable pairs, (7,14) impossible, (7,15) via AAB
+PASS 1176 individual readings each, 8232 joint readings mod 343
+all reachable generating pairs 115248 all reachable triples 57624
+all triple transitions checked 172872
+individual and joint label counts 1176 1176 8232
+relaxed split: 1176 + 392 = 1568 rows, each direction merges 3 base triples
+equivalent output for all 24696 joint transitions
+transition bytes, 16-bit index: joint 49392 two separate 14112 saving 35280 (71.4286%)
+index loads per step: joint 1, two separate 2
+minimum fixed binary ID bits: joint 14, two separate 22
+pair (1, 3) triple mod 343 (3, 4, 5) label IDs (0, 0)
+pair (8, 24) triple mod 343 (192, 256, 320) label IDs (633, 0)
+pair (1, 52) triple mod 343 (52, 151, 152) label IDs (0, 1021)

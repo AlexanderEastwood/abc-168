@@ -1,5 +1,7 @@
 # Can keeping information safe explain gravity?
 
+**We have no derivation of gravity from information preservation.** Our gravity tests start by choosing a family of equations. The triangle proofs can be checked independently.
+
 Imagine two tiny marbles floating side by side in space. Gravity can pull them closer together or stretch the gap between them. **Could we predict what the marbles will do just by knowing what a detector remembers?**
 
 [Compare three lights](https://abc-168.awake-rose-7336.chatgpt.site/#contrast) · [Try the two worlds](https://abc-168.awake-rose-7336.chatgpt.site/#marbles) · [Begin with the triangle](https://abc-168.awake-rose-7336.chatgpt.site/)
@@ -38,7 +40,7 @@ That comparison alone leaves many possible laws. In one mathematical family, als
 
 Imagine a machine with two knobs. One makes a tiny ripple in space from the left. The other makes a ripple from the right. Every rule we tested can make either ripple alone. Turn one pattern by 45 degrees. Now a rival rule says the machine cannot even start making both ripples at once in the ordinary smooth way. [Einstein’s rule can.](metric/wavepair.md)
 
-The surprise is how much that little word **both** buys us. In the larger family of rules, we found [eight ripple settings](metric/waverigidity.md) whose first effects must be free to mix in any amounts. Only Einstein’s rule passes. This concerns the very start of a change. Big waves can still change each other.
+The surprise is how much that little word **both** buys us. In the larger family of rules, we found [eight ripple settings](metric/waverigidity.md) whose first effects must be free to mix in any amounts. Only Einstein’s rule passes this test within the specified class of normalized holomorphic chiral actions on a de Sitter background, assuming the allowed metric scales and free mixing. This concerns the very start of a change. Big waves can still change each other.
 
 We put space, time and a particular kind of field into this puzzle. We have no proof the triangle moves create any of them. We also have no experiment showing the whole puzzle describes nature.
 

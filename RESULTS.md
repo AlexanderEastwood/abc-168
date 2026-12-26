@@ -6,7 +6,7 @@ Start with [the experiment and its assumptions](README.md). The links below lead
 
 Start with the [five results](README.md#five-results-worth-checking). The longer entries below form a research notebook. The arithmetic and sensor questions can be read separately from the chiral gravity calculations.
 
-The default for general claims in this index is a **written argument under the stated hypotheses**. The [single-prime classification](arithmetic/Guide.md) has also been checked in Lean. The geometric and physical arguments are separate. A result file records what the associated program reproduced. A program can use exact arithmetic on a sample without checking a universal statement.
+The default for general claims in this index is a **written argument under the stated hypotheses**. The [single-prime classification](arithmetic/Guide.md), [exact transition-table cost](arithmetic/tables/General.md) and [two-member theorem](arithmetic/tables/Family.md) are checked in Lean. The [calendar test](arithmetic/tables/calendar/README.md) has a separate Lean bound for two ordinary residue counters. The CPU timings are measurements. The geometric and physical arguments are separate. A result file records what the associated program reproduced. A program can use exact arithmetic on a sample without checking a universal statement.
 
 | Evidence | Example | What it covers |
 |---|---|---|
