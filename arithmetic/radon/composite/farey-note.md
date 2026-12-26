@@ -1,5 +1,7 @@
 # A check on the composite Farey graph spectrum
 
+**Update.** The [paper and full Lean proof](../../farey/README.md) now establish the exact criterion for all coprime factors above two. See the [downstream checks](../../farey/impact/README.md) for the thesis tables, Ramanujan classification and random-walk estimates.
+
 The published composite spectrum predicts a trace for the fourth power of **506,880** at level 24. Direct counting gives **534,528**. The discrepancy concerns Theorem 1.4(ii) and the paired-row step of Lemma 7.1 of M. Stanier, [*Regular coverings and parallel products of Farey maps*, pp. 6 and 14](https://www.iam.fmph.uniba.sk/amuc/ojs/index.php/amuc/article/download/1723/916/#page=6). The same claims appear in the [preprint, p. 5](https://arxiv.org/pdf/2104.03905v2#page=5) and [proof, p. 12](https://arxiv.org/pdf/2104.03905v2#page=12). This check does not challenge the prime-power recurrence.
 
 ## A check of the paired rows
@@ -66,4 +68,4 @@ It follows that within the stated hypotheses with both factors greater than two,
 - [Fourth.lean](Fourth.lean) proves the equivalence of the primitive-pair tests, sign normalization, vertex transitivity, the diagonal-to-trace identity and the discrepancy for the **actual real adjacency matrices**. [FourthCheck.lean](FourthCheck.lean) checks the two real trace expressions and their difference. These proofs use no native evaluator.
 - [Spectrum.lean](Spectrum.lean) proves the real symmetric matrix has a different eigenvalue multiset from the pairwise products with 48 copies each of the two signed square roots of 24. It applies the spectral theorem with multiplicities. Matching those definitions to the printed statement is a reading of the paper. The general parity criterion above is a hand proof. The graph ranks use separate exact computation. [Lean transcript](verified.txt)
 
-Searches for corrections and subsequent treatments also found the same proof in [Stanier's thesis, §4.5, p. 73](https://oro.open.ac.uk/85206/1/Thesisfinal.pdf#page=73). I found no correction in the sources inspected. This does not establish priority or exclude an earlier correction.
+Searches for corrections and subsequent treatments also found the same proof in [Stanier's thesis, §4.5, p. 73](https://oro.open.ac.uk/85206/1/Thesisfinal.pdf#page=75). I found no correction in the sources inspected. This does not establish priority or exclude an earlier correction.

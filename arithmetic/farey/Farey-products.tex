@@ -1,0 +1,181 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[letterpaper,left=1.04in,right=1.04in,top=1.02in,bottom=0.98in,headheight=15pt,headsep=17pt,footskip=32pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,fancyhdr,xcolor}
+\definecolor{ink}{HTML}{183349}
+\definecolor{teal}{HTML}{086A70}
+\usepackage[colorlinks=true,allcolors=teal,pdfauthor={Alexander Eastwood},pdftitle={When does the two-root product formula hold for Farey graphs?}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}A. Eastwood}
+\fancyhead[R]{\sffamily\small\color{ink}Spectra of Farey graphs at coprime products}
+\fancyfoot[C]{\sffamily\small\thepage}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\sffamily\small\thepage}}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\spec}{\mathrm{Spec}}
+\newcommand{\tr}{\mathrm{tr}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\head}[1]{\par\medskip\noindent{\large\sffamily\bfseries\color{ink}#1}\par\nobreak\smallskip}
+\newcommand{\ic}[1]{\mathbf{1}_{\{#1\}}}
+\newcommand{\cprod}{\mathbin{\cdot}}
+\setlength\parindent{1.15em}
+\setlength\parskip{2.5pt}
+\raggedbottom
+\begin{document}
+\setlength\abovedisplayskip{7pt}
+\setlength\belowdisplayskip{7pt}
+\thispagestyle{first}
+\begin{center}
+{\LARGE\bfseries\color{ink}When does the two-root product formula\\[4pt] hold for Farey graphs?}\\[12pt]
+{\large Alexander Eastwood}\\[4pt]
+{\small Draft for comment, 26 December 2026}
+\end{center}
+\smallskip
+\begin{abstract}
+For coprime factors $\ell,m>2$, we determine exactly when the extra eigenvalues in the product formula of Stanier, Theorem~1.4(ii), consist of the two values $\pm\sqrt{\ell m}$ with the stated multiplicities. Each factor must be an odd prime or $4$, and these conditions suffice. At level $24$ the proposed fourth moment is $506\,880$, whereas the adjacency matrix gives $534\,528$. We give a signed determinant formula valid for all such coprime factors, including even levels, and a Lean formalization of the formula and the criterion.
+\end{abstract}
+
+\head{1. The graph and the product question}
+\noindent
+For $n>2$, let $V_n$ consist of the pairs $v=(a,c)$ over $\Z/n$ with $\gcd(a,c,n)=1$, modulo $v\sim-v$. Write $q_n=|V_n|$. The graph underlying $\mathcal M_3(n)$ has adjacency matrix $A_n$ given by the condition $\det(v,w)\equiv\pm1\pmod n$ \cite[pp.~3, 5]{stanier}. The sign is simultaneous across the prime factors of $n$. Spectra here are multisets. We use $\uplus$ for addition of multiplicities, $X\cprod Y$ for all pairwise products, and $t^{[k]}$ for $k$ copies of $t$.
+
+Choose one representative $v_i$ of each vertex. Define a real skew-symmetric matrix by
+\[
+ S_n(i,j)=\ic{\det(v_i,v_j)=1}-\ic{\det(v_i,v_j)=-1}.
+\]
+Changing representatives conjugates $S_n$ by a diagonal sign matrix. Its spectral data are therefore intrinsic.
+
+\begin{thm}\label{main}
+Suppose $\ell,m>2$ are coprime and $N=\ell m$. Then
+\begin{equation}\label{split}
+\spec(A_N)=(\spec(A_\ell)\cprod\spec(A_m))\uplus\spec(S_\ell\otimes S_m).
+\end{equation}
+The identity
+\begin{equation}\label{old}
+\spec(A_N)=(\spec(A_\ell)\cprod\spec(A_m))
+\uplus\{(\sqrt N)^{[q_N/4]},(-\sqrt N)^{[q_N/4]}\}
+\end{equation}
+holds if and only if each of $\ell,m$ is prime or $4$.
+\end{thm}
+
+\noindent
+Equation~\eqref{old} is the prescription of \cite[Thm.~1.4(ii)]{stanier}, which excludes factors congruent to $2$ modulo $4$. Both $8\cdot3$ and $9\cdot5$ satisfy that restriction. Theorem~\ref{main} applies to both, and also to factors greater than two outside that restriction. It makes no assertion about a factor equal to $1$ or $2$.
+
+For odd moduli the parity decomposition underlying \eqref{split} already appears in Nica \cite[\S8, following Remark~8.2]{nica}. The argument below uses only the sign action and elementary congruences. The point of the criterion is to determine when the second summand can be replaced by two prescribed roots.
+\newpage
+\head{2. Proof of Theorem~\ref{main}}
+\noindent
+\textbf{Two choices of relative sign.}
+A primitive vector cannot equal its negative for $n>2$, since it extends to a determinant-one basis over $\Z/n$. Reduce such a vector modulo $\ell$ and $m$. By the Chinese remainder theorem the reductions are independently primitive. After dividing by the global sign, there is a unique description
+\[
+ (i,j,\sigma)\longleftrightarrow [(v_i,\sigma w_j)],\qquad
+ i\in V_\ell,\quad j\in V_m,\quad \sigma\in\{1,-1\},
+\]
+using fixed local representatives $v_i,w_j$. In particular $q_N=2q_\ell q_m$. Put
+\[
+ P=A_\ell\otimes A_m,\qquad T=S_\ell\otimes S_m.
+\]
+Between two triples the local determinants must both be signs. These signs must agree when the labels $\sigma$ agree, and be opposite otherwise. Thus, in the order given by the two labels,
+\begin{equation}\label{blocks}
+ A_N=\frac12
+ \begin{pmatrix} P+T&P-T\\P-T&P+T\end{pmatrix}
+ \quad\sim\quad P\oplus T .
+\end{equation}
+The spaces of vectors $(x,x)$ and $(x,-x)$ carry $P$ and $T$, respectively. This proves \eqref{split}. Equivalently, the second multiset consists of the products of the complex eigenvalues of the two skew matrices. These products are real.
+
+\medskip\noindent
+\textbf{When the second summand has only two roots.}
+Write $G_n=S_nS_n^{\mathsf T}=-S_n^2$. Every row of $S_n$ has $n$ nonzero entries, as the parametrization below shows, so $(G_n)_{ii}=n$. The matrix $T$ is real symmetric of trace zero. By the spectral theorem its spectrum consists of equal numbers of $\sqrt N$ and $-\sqrt N$ exactly when $T^2=NI$. Since
+\[
+ T^2=G_\ell\otimes G_m,
+\]
+fixing a diagonal index of one factor shows that this condition is equivalent to $G_\ell=\ell I$ and $G_m=mI$. Cancelling the common multiset $\spec(P)$ is valid even when some product eigenvalues coincide with the two roots.
+
+\begin{lem}\label{gram}
+For $n>2$, one has $G_n=nI$ exactly when $n$ is prime or $n=4$.
+\end{lem}
+\begin{proof}
+Extend a representative $v$ to a basis $(v,u)$ with $\det(v,u)=1$. Each neighbor of $[v]$ has a unique representative $xv+u$ with $x\in\Z/n$. For $w=av+bu$, the corresponding signed row inner product is
+\begin{equation}\label{signedcount}
+ \sum_{x\in\Z/n}\big(\ic{a-bx=1}-\ic{a-bx=-1}\big).
+\end{equation}
+Changing an intermediate representative leaves the product unchanged. If $b=0$, a nonzero contribution requires $w=\pm v$. For $b\ne0$ and $n$ prime or $4$, there is a $t$ with $bt=2$. Translation by $t$ pairs the two solution sets, so the sum vanishes.
+
+Every other $n>2$ has a divisor $d$ with $2<d<n$. Indeed, in a nontrivial factorization some factor exceeds $2$ unless $n=4$. Take $v=(1,0)$, $u=(0,1)$ and $w=(1,d)$. The vertices are distinct. The first congruence in \eqref{signedcount} has $d$ solutions and the second has none, since $d\nmid 2$. The off-diagonal entry therefore has absolute value $d$.
+\end{proof}
+\noindent
+Applying the lemma to each factor proves the criterion in Theorem~\ref{main}.
+\newpage
+\head{3. Two direct tests of the printed formula}
+\noindent
+\textbf{Unequal entries in the paired rows.}
+In the proof of \cite[Lem.~7.1, p.~14]{stanier} the two vertices above a fixed local pair are related by multiplication by the unit $u\equiv1\pmod\ell$, $u\equiv-1\pmod m$. That proof identifies the relevant off-diagonal entries of $A_N^2-NI$. At $N=24$, use $\ell=8$, $m=3$ and $u=17$. Set
+\[
+ f=[1,0],\qquad f'=[17,0],\qquad g=[1,12].
+\]
+The neighbors of $f$ have representatives $(x,1)$. Their determinants with $g$, taken with $g$ first, are $1-12x$, which are signs precisely for even $x$. As $17^2\equiv1\pmod{24}$, the analogous representatives for $f'$ are $(x,17)$. Now the determinants are $17-12x$, always $17$ or $5$. Hence
+\[
+ (A_{24}^2-24I)_{f,g}=12,\qquad
+ (A_{24}^2-24I)_{f',g}=0 .
+\]
+The distinction can be seen in the coordinates on p.~11 of \cite{stanier}. For a fixed second column $(b,d)$, the first transformed coordinate is $\beta=\lambda b+\mu d$. Multiplying the two B\'ezout coefficients by $u$ multiplies $\beta$ by $u$ as well. Here $17$ is neither $1$ nor $-1$ modulo the determinant gcd $12$. The third vertex $g$ lies outside the paired fiber.
+
+\medskip\noindent
+\textbf{A fourth moment independent of the block proof.}
+For $f=[1,0]$, $w=[a,b]$ and $e=\gcd(b,n)$, the walk count in \cite[Lem.~6.1]{stanier} takes the form
+\begin{equation}\label{unsigned}
+ (A_n^2)_{f,w}=e\big(\ic{a\equiv1\pmod e}+\ic{a\equiv-1\pmod e}\big).
+\end{equation}
+Indeed, count the solutions to $a-bx=\pm1$ modulo $n$. The congruences on $a$ coincide for $e\mid 2$, but the solution sets in $x$ are disjoint since $n>2$. For each $e\mid n$ there are $\varphi(n/e)$ choices for $b$. Each sign admits $n/e$ choices of $a$, all primitive with $b$. Squaring \eqref{unsigned}, summing over pairs and dividing by two for global sign yields
+\[
+ (A_n^4)_{f,f}= n\sum_{e\mid n}e\,\varphi(n/e)(1+\ic{e\mid2}).
+\]
+This value is independent of the initial vertex by transitivity of $\SL_2(\Z/n)$. Write $M_n=\tr(A_n^4)$. Equation~\eqref{old} predicts $M_\ell M_m+(q_N/2)N^2$.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Factors & $q_N$ & $(A_N^4)_{f,f}$ & Predicted trace & Actual trace\\
+\midrule
+$4\cdot3$ & 48 & 576 & $27\,648$ & $27\,648$\\
+$3\cdot5$ & 96 & 795 & $76\,320$ & $76\,320$\\
+$8\cdot3$ & 192 & $2\,784$ & $506\,880$ & $534\,528$\\
+$9\cdot5$ & 864 & $9\,585$ & $7\,698\,240$ & $8\,281\,440$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent
+For example $M_8=5\,376$ and $M_3=84$. Thus at $24$ the discrepancy is $534\,528-(5\,376\cdot84+96\cdot24^2)=27\,648$. The level $45$ example shows that restricting to odd factors would not repair \eqref{old}.
+\newpage
+\head{4. The missing multiplicities at level 24}
+\noindent
+We can compute the extra spectrum by hand. By Lemma~\ref{gram}, $G_3=3I_4$. For $G_8$, partition the $24$ vertices into the six fibers of reduction to $V_4$. Over $[1,0]$ take, in order,
+\[
+ [1,0],\quad [5,0],\quad [1,4],\quad [5,4].
+\]
+These representatives are all congruent to $(1,0)$ modulo $4$. For any two of them the coordinate $a$ of \eqref{signedcount} is $1$ modulo $4$ in a determinant-one basis starting at the first vector. Between the first two and last two representatives the determinant has gcd $4$ with $8$. Within either pair it vanishes, and the two vectors differ by the scalar $5\not\equiv\pm1\pmod8$, so the entry is zero. Thus on this fiber, with $J_2$ the all-ones matrix of order two,
+\[
+ G_8\big|_{\rm fiber}=
+ 8I_4+4\begin{pmatrix}0&J_2\\J_2&0\end{pmatrix}.
+\]
+Different fibers have determinant gcd $1$ or $2$, giving zero signed inner product. A determinant-one change of basis transports this calculation to every fiber up to sign conjugation. It follows that $G_8$ has eigenvalues $16,8,0$ with multiplicities $6,12,6$, respectively. The square of $S_8\otimes S_3$ is $G_8\otimes G_3$. Its nonzero square roots occur in opposite pairs since the eigenvalues of each real skew-symmetric factor occur in conjugate pairs. Consequently
+\[
+ \det(xI-S_8\otimes S_3)=x^{24}(x^2-24)^{24}(x^2-48)^{12}.
+\]
+
+To check for overlap with the product sector, note that $A_3$ is the adjacency of $K_4$. On functions constant on the six fibers, $A_8$ acts as $2A_4$, since among the four lifts of an adjacent class, exactly two satisfy the determinant condition modulo $8$ (one nonzero linear constraint on two binary digits). Reduction modulo $2$ identifies the graph at $4$ with $K_{2,2,2}$. On the subspace summing to zero in each fiber, $A_8^2$ acts by the same diagonal blocks just computed, since \eqref{unsigned} is constant on each cross-fiber block. Thus the only possible squared eigenvalues of $A_8$ are $64,16,8,0$. Multiplying by $9$ or $1$ cannot give $24$. The \emph{total} multiplicity at the two roots $\pm\sqrt{24}$ is therefore $48$, with $24$ of each sign. If all the paired rows agreed, the $96$ independent differences of paired basis vectors would belong to $\ker(A_{24}^2-24I)$, whose dimension is only $48$. This also contradicts the lower bound in the argument for \cite[Lem.~7.1]{stanier}.
+
+\head{Verification and disclosure}
+\noindent
+The accompanying Lean~4.35 package proves \eqref{split}, the equivalence in Theorem~\ref{main}, and the independent fourth-trace contradiction at $24$. The main declarations are \texttt{corrected\_spectrum} and \texttt{prescription\_iff} in \texttt{Correction.lean}. The fiber calculation above is a hand proof. A separate integer program verifies the characteristic polynomials at $15,24,45$. The comparison with the printed statement requires reading the source. AI tools assisted with the argument, code, writing and review.
+
+\begingroup\small\setlength{\parskip}{0pt}
+\begin{thebibliography}{9}
+\bibitem{nica} B. Nica, \href{https://doi.org/10.1007/s10801-016-0712-8}{Unimodular graphs and Eisenstein sums}, \emph{J. Algebraic Combin.} \textbf{45} (2017), 423--454. See also \href{https://arxiv.org/pdf/1505.05034v2\#page=18}{arXiv:1505.05034v2, p.~18}.
+\bibitem{stanier} M. Stanier, \href{https://www.iam.fmph.uniba.sk/amuc/ojs/index.php/amuc/article/view/1723}{Regular coverings and parallel products of Farey maps}, \emph{Acta Math. Univ. Comenianae} \textbf{91} (2022), 1--18. See also \href{https://arxiv.org/abs/2104.03905}{arXiv:2104.03905}.
+\end{thebibliography}
+\endgroup
+\end{document}

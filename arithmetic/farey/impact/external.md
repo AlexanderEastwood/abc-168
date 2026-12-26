@@ -1,0 +1,26 @@
+# External use of the composite Farey spectrum
+
+**Among the works examined, the audit found no independent use of the disputed spectral formula.** The question is whether another result needs the extra eigenvalues or their multiplicities in Margaret Stanier’s [Theorem 1.4(ii), p. 6](https://www.iam.fmph.uniba.sk/amuc/ojs/index.php/amuc/article/download/1723/916/#page=6). The theorem assigns the entire contribution beyond the product spectrum to two values, $+\sqrt{lm}$ and $-\sqrt{lm}$. A citation to a covering construction alone does not establish that dependence.
+
+The [arXiv versions](https://arxiv.org/abs/2104.03905), [journal article](https://www.iam.fmph.uniba.sk/amuc/ojs/index.php/amuc/article/view/1723) and [author’s thesis, Theorem 4.1.2(ii) and §4.5](https://doi.org/10.21954/ou.ro.00014cd6) form one line of work. The audit below concerns other authors.
+
+## Direct references
+
+- **Maxwell Levit, 2023.** In [*Graph Coverings with Few Eigenvalues or No Short Cycles*](https://hdl.handle.net/10012/19459), §6.3.2, pp. 61–62, reference [130] supports a statement about triangular embeddings at **prime** levels. The wider construction uses a finite field. A field of order $p^k$ differs from the residue ring modulo $p^k$ when $k>1$. A second passage in §3.4, p. 28, names Stanier in connection with four eigenvalues but points to [129], which the [bibliography, p. 117](https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/45db744e-f09f-4d0f-906a-95c9e4d00903/content#page=128) assigns to Zoran Stanić. Neither passage uses the composite formula.
+- **Two AI-authored Hexagon manuscripts, December 2026.** [*Odd-level Farey polyhedra*, Proposition 3.1 and Remark 3.2, p. 7](https://hexagonmath.org/pdf/2612.00011v4#page=7) addresses the **degree** of a covering in Stanier’s Lemma 2.1. Its correction concerns the size of a reduction kernel. [*Noncongruence towers of simultaneous triangulations*, p. 4](https://hexagonmath.org/pdf/2612.00009v2#page=4) cites Definition 3.1 for intersections of kernels. Neither manuscript evaluates the extra eigenvalues.
+
+## Independent results closest to the claim
+
+**Bogdan Nica’s [*Unimodular graphs and Eisenstein sums*](https://arxiv.org/abs/1505.05034) (2017)** is the closest spectral comparison. [Stanier lists Nica as reference 17](https://www.iam.fmph.uniba.sk/amuc/ojs/index.php/amuc/article/download/1723/916/#page=18). For odd levels, [§8, p. 18 of the preprint](https://arxiv.org/pdf/1505.05034v2#page=18) gives a multiset formula for the same graphs under the name *Platonic graphs*. Simultaneous sign reversal retains products with an even number of odd eigenfunctions. For two factors, the product of two odd eigenfunctions is globally even. Nica explicitly distinguishes the multiset from the set of distinct values. This matters because agreement on distinct or extreme eigenvalues can miss an error in multiplicities.
+
+Nica’s [Theorems 1.12–1.13 and discussion, pp. 5–6](https://arxiv.org/pdf/1505.05034v2#page=6) already give the odd composite Ramanujan levels $9,15,21,27,33$. The local calculation [assumes odd residue characteristic](https://arxiv.org/pdf/1505.05034v2#page=17), excluding the factor modulo eight at level 24. Earlier, [Lanphier and Rosenhouse, Theorem 3(ii), 2011](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v18i1p164/pdf/#page=3) obtained a sufficient condition for failure of the Ramanujan bound through isoperimetric estimates.
+
+Two other close matches use different operators or constructions. [Asciak et al. (2023)](https://doi.org/10.1016/j.jalgebra.2023.01.004) construct parallel products via group quotients in [§3](https://oro.open.ac.uk/86890/1/1-s2.0-S0021869323000042-main.pdf). [Kattan and Singerman, p. 2 (2024)](https://arxiv.org/pdf/2402.08782#page=2) compute eigenvalues of a two-by-two matrix representing a Hecke group element. Neither calculation uses the adjacency spectrum of a composite Farey graph.
+
+## Continued-fraction estimates
+
+Chapter 6 uses the erroneous extremal rate within the same thesis. Its walk estimate needs the nontrivial modulus, independently of the multiplicities. A further search for work citing the thesis’s [§§6.1–6.2](https://oro.open.ac.uk/85206/1/Thesisfinal.pdf#page=108) found no independently verified use of that convergence constant. For comparison, [Borda’s study of continued fractions modulo an integer](https://arxiv.org/pdf/2303.08504#page=19) concerns regular continued fractions of real numbers under assumptions on their distribution. The [uniform-digit walk here](walks.md) uses negative continued fractions with coefficients drawn directly from the residue ring.
+
+## Search limits
+
+The search covered title and reference variants, arXiv full text, thesis repositories, and the terms *Farey maps*, *Platonic graphs*, *unimodular graphs*, *parallel products*, *Ramanujan* and *spectrum*. At the 26 December 2026 check, [OpenAlex’s preprint record](https://api.openalex.org/works/W3144587776) counted one 2023 citation, while its [citing-works query](https://api.openalex.org/works?filter=cites:W3144587776) returned no items. That citation remains unidentified in the index. Incomplete indexing, inaccessible texts and uncited reuse limit any inference beyond the documents checked.

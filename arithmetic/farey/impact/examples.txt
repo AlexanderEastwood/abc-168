@@ -1,0 +1,16 @@
+n=20 vertices=144 match=True
+direct x^36 (x-2)^10 (x+4)^5 (x+10)^2 (x-20) (x^2-20)^42 (x^2-80)^3
+two-root rule x^36 (x-2)^10 (x+4)^5 (x+10)^2 (x-20) (x^2-20)^42 (x^2-80)^3
+Fourth traces 253440 253440
+n=24 vertices=192 match=False
+direct x^60 (x-4)^6 (x+8)^3 (x+12)^2 (x-24) (x^2-8)^18 (x^2-24)^24 (x^2-48)^12 (x^2-72)^6
+two-root rule x^36 (x-4)^6 (x+8)^3 (x+12)^2 (x-24) (x^2-8)^18 (x^2-24)^48 (x^2-72)^6
+Fourth traces 534528 506880
+n=36 vertices=432 match=False
+direct x^180 (x-6)^102 (x+6)^96 (x-12)^12 (x+12)^15 (x+18)^2 (x-36) (x^2-108)^12
+two-root rule x^132 (x-6)^138 (x+6)^132 (x-12)^12 (x+12)^15 (x+18)^2 (x-36)
+Fourth traces 2985984 2799360
+M4(45) verified 746496 incidence entries.
+Fourth traces, direct and using the two-root input 16562880 15396480
+M6(40) verified 331776 incidence entries.
+Fourth traces, direct and using the two-root input 9768960 9308160

@@ -1,0 +1,46 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'Farey24.unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.diagonal_twenty_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.fourth_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.realA_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.proposed_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.spectrum_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.row_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.row_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.signed_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.adjacent_vertexCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.vertex_card_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.block_charpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.corrected_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.corrected_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.scalar_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.tensor_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.corrected_charpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.corrected_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.prescription_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level24_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.printed_case24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level45_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level12_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level15_bound_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level21_bound_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level20_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level36_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.return_rate_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+db2bfff0d349e9b3dce7b7a868cb470688a7b67d7eb4fce610e5b6568524d2b8 Block.lean
+5d1c406a42cb71c3138ebb037384784388652c7dd179e773213af2c456f40e2d Consequences.lean
+69d1d0a2174fc1758e3918b50bbc00a268bb9a31b646882d2ca34a4307b6323f Correction.lean
+c08c57ec8f55e0fc133b83fa91ed94862c547c4b830b7f1028c26e7f2ed16574 Criterion.lean
+c84941f76317c60776790482e7b89fb60bacb73beb1e0732bd9ce9059919e2b4 Farey.lean
+03806e88978299629160242a17ec4672c13b5b9c84d5ee93f778ceaff4a24097 FareyCRT.lean
+60b154247c8964088a6e0133c92f8fcd6a759b8c4b5470d25c0e25bdc4fa45f9 FareyTrace.lean
+052c3c7566c10a5f2530b95cd37e3f12f5fcea171c677fe12be74355efe918b9 Fourth.lean
+89da4a9f2ceda2bd5740843feb8957b52a985ea062ffd0635469125504332bda Row.lean
+4b144cf18f3933ae130688b85e1fb762538155bd3c9e1e402e3c2329b865d0f6 Scalar.lean
+f118ba6d7f16a8ba2cb553574e6657c6e6be7655cacffe7b7b12a0f50dc9a9c9 Signed.lean
+dd9fd6d13c5d5900376af9612a96a378d9c9ea6a1d5ba6264c015dd93a54772f Spectrum.lean
+33ab5c01d4e2f93728ad9af060a8bbbf991882b607fb3184f7610051a58b9ae7 TensorCriterion.lean
+Lean PASS, 13 modules, 29 audited declarations with standard axioms only
+Exact checks at 24, 15 and 45 reproduced poly24.txt
+Paired rows and 887 fourth-moment comparisons reproduced moments.txt

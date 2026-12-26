@@ -1,0 +1,76 @@
+Levels 2..50. Spectra use signed square:multiplicity.
+n V second_squared lemma8.1_squared threshold_squared strict_Ramanujan
+2 3 1 - 4 yes
+3 4 1 - 8 yes
+4 6 4 - 12 yes
+5 12 5 5 16 yes
+6 12 9 9 20 yes
+8 24 16 16 28 yes
+9 36 9 9 32 yes
+10 36 25 25 36 yes
+12 48 36 36 44 yes
+14 72 49 49 52 yes
+15 96 45 25 56 yes
+16 96 64 64 60 no
+18 108 81 81 68 no
+20 144 100 100 76 no
+21 192 63 49 80 yes
+24 192 144 144 92 no
+25 300 125 125 96 no
+27 324 81 81 104 yes
+28 288 196 196 108 no
+30 288 225 225 116 no
+33 480 121 121 128 yes
+35 576 245 245 136 no
+36 432 324 324 140 no
+39 672 169 169 152 no
+45 864 405 225 176 no
+All levels 2..50 attain the corrected nontrivial modulus at a negative root.
+Two-step congruence counts and direct fourth traces agree throughout.
+Prime or prime-power spectra agree: 2 3 4 5 7 8 9 11 13 16 17 19 23 25 27 29 31 32 37 41 43 47 49
+Twice-odd spectra agree: 6 10 14 18 22 26 30 34 38 42 46 50
+Lemma 8.1 disagreements: 15 21 45
+Composite Ramanujan levels: 4 6 8 9 10 12 14 15 21 27 33
+
+Splits in Theorem 1.4(ii) with 2 < l < m and lm <= 50
+n l m |V|/2 product_pmroot total_pmroot sector_pmroot tr4_actual tr4_proposed full_match
+12 3 4 24 0 24 24 27648 27648 True
+15 3 5 48 0 48 48 76320 76320 True
+20 4 5 72 12 84 72 253440 253440 True
+21 3 7 96 0 96 96 310464 310464 True
+24 3 8 96 0 48 48 534528 506880 False
+28 4 7 144 32 176 144 1032192 1032192 True
+33 3 11 240 0 240 240 1980000 1980000 True
+35 5 7 288 96 384 288 2842560 2842560 True
+36 4 9 216 54 198 144 2985984 2799360 False
+39 3 13 336 0 336 336 3904992 3904992 True
+40 5 8 288 72 216 144 4884480 4654080 False
+44 4 11 360 96 456 360 6589440 6589440 True
+45 5 9 432 162 450 288 8281440 7698240 False
+48 3 16 384 0 192 192 10027008 9142272 False
+Total multiplicity differs from half: 20 24 28 35 36 40 44 45 48
+Combined multiplicity below half: 24 36 40 48
+Full spectrum differs: 24 36 40 45 48
+n=12 actual -36:2 -16:3 -12:12 0:12 4:6 12:12 144:1
+n=12 after subtracting product multiplicities -12:12 12:12
+n=15 actual -45:3 -25:3 -15:24 -9:5 -5:9 1:15 5:9 15:24 45:3 225:1
+n=15 after subtracting product multiplicities -15:24 15:24
+n=20 actual -100:2 -80:3 -20:42 -16:5 0:36 4:10 20:42 80:3 400:1
+n=20 after subtracting product multiplicities -20:36 20:36
+n=21 actual -63:8 -49:3 -21:48 -9:7 -7:24 1:21 7:24 21:48 63:8 441:1
+n=21 after subtracting product multiplicities -21:48 21:48
+n=24 actual -144:2 -72:6 -64:3 -48:12 -24:24 -8:18 0:60 8:18 16:6 24:24 48:12 72:6 576:1
+n=24 after subtracting product multiplicities -48:12 -24:24 0:24 24:24 48:12
+n=28 actual -196:2 -112:8 -28:88 -16:7 0:72 4:14 28:88 112:8 784:1
+n=28 after subtracting product multiplicities -28:72 28:72
+n=35 actual -245:3 -175:8 -49:5 -35:192 -25:7 -7:40 -5:21 1:35 5:21 7:40 35:192 175:8 245:3 1225:1
+n=35 after subtracting product multiplicities -35:144 35:144
+n=36 actual -324:2 -144:15 -108:12 -36:96 0:180 36:102 108:12 144:12 1296:1
+n=36 after subtracting product multiplicities -108:12 -36:72 0:48 36:72 108:12
+n=45 actual -405:3 -225:15 -135:24 -81:5 -45:225 -9:60 0:192 9:75 45:225 135:24 225:12 405:3 2025:1
+n=45 after subtracting product multiplicities -135:24 -45:144 0:96 45:144 135:24
+
+Hecke graphs in Theorem 9.4 through level 12, level:diameter
+M4 3:3 5:4 7:4 9:4 11:4
+M6 2:3 4:3 5:4 7:4 8:4 10:4 11:4
+All exact audit checks passed.

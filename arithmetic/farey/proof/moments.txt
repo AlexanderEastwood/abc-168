@@ -1,0 +1,7 @@
+Paired-row counts: level 24 (12, 0), level 45 (15, 0)
+3 x 4 : 48 vertices, predicted 27648, actual 27648
+3 x 5 : 96 vertices, predicted 76320, actual 76320
+3 x 8 : 192 vertices, predicted 506880, actual 534528
+5 x 9 : 864 vertices, predicted 7698240, actual 8281440
+Printed conditions, both factors > 2, product <= 1000: 887 pairs
+Fourth moments agree 246, disagree 641. No criterion exceptions.

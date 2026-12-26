@@ -1,0 +1,40 @@
+Exact integer arithmetic over all vertices. K4 control passed.
+
+N=24 = 8 * 3. Direct adjacency has 192 vertices.
+Checked all 36864 adjacency entries against the two-sheet split.
+Verified monic annihilator of degree 13 on all columns.
+Annihilator      x (x-4) (x+8) (x+12) (x-24) (x^2-8) (x^2-24) (x^2-48) (x^2-72)
+Direct det(xI-A) x^60 (x-4)^6 (x+8)^3 (x+12)^2 (x-24) (x^2-8)^18 (x^2-24)^24 (x^2-48)^12 (x^2-72)^6
+Product sector   x^36 (x-4)^6 (x+8)^3 (x+12)^2 (x-24) (x^2-8)^18 (x^2-72)^6
+Signed sector    x^24 (x^2-24)^24 (x^2-48)^12
+Printed proposal x^36 (x-4)^6 (x+8)^3 (x+12)^2 (x-24) (x^2-8)^18 (x^2-24)^48 (x^2-72)^6
+All 193 coefficients match signed correction. Printed match = False.
+direct +sqrt(24) and -sqrt(24) multiplicities 24 each, 48 combined.
+printed +sqrt(24) and -sqrt(24) multiplicities 48 each, 96 combined.
+Fourth traces direct 534528, printed 506880, difference 27648.
+
+N=15 = 3 * 5. Direct adjacency has 96 vertices.
+Checked all 9216 adjacency entries against the two-sheet split.
+Verified monic annihilator of degree 10 on all columns.
+Annihilator      (x-1) (x+3) (x+5) (x-15) (x^2-5) (x^2-15) (x^2-45)
+Direct det(xI-A) (x-1)^15 (x+3)^5 (x+5)^3 (x-15) (x^2-5)^9 (x^2-15)^24 (x^2-45)^3
+Product sector   (x-1)^15 (x+3)^5 (x+5)^3 (x-15) (x^2-5)^9 (x^2-45)^3
+Signed sector    (x^2-15)^24
+Printed proposal (x-1)^15 (x+3)^5 (x+5)^3 (x-15) (x^2-5)^9 (x^2-15)^24 (x^2-45)^3
+All 97 coefficients match signed correction. Printed match = True.
+direct +sqrt(15) and -sqrt(15) multiplicities 24 each, 48 combined.
+printed +sqrt(15) and -sqrt(15) multiplicities 24 each, 48 combined.
+Fourth traces direct 76320, printed 76320, difference 0.
+
+N=45 = 9 * 5. Direct adjacency has 864 vertices.
+Checked all 746496 adjacency entries against the two-sheet split.
+Verified monic annihilator of degree 13 on all columns.
+Annihilator      x (x-3) (x+3) (x+9) (x-15) (x+15) (x-45) (x^2-45) (x^2-135) (x^2-405)
+Direct det(xI-A) x^192 (x-3)^75 (x+3)^60 (x+9)^5 (x-15)^12 (x+15)^15 (x-45) (x^2-45)^225 (x^2-135)^24 (x^2-405)^3
+Product sector   x^96 (x-3)^75 (x+3)^60 (x+9)^5 (x-15)^12 (x+15)^15 (x-45) (x^2-45)^81 (x^2-405)^3
+Signed sector    x^96 (x^2-45)^144 (x^2-135)^24
+Printed proposal x^96 (x-3)^75 (x+3)^60 (x+9)^5 (x-15)^12 (x+15)^15 (x-45) (x^2-45)^297 (x^2-405)^3
+All 865 coefficients match signed correction. Printed match = False.
+direct +sqrt(45) and -sqrt(45) multiplicities 225 each, 450 combined.
+printed +sqrt(45) and -sqrt(45) multiplicities 297 each, 594 combined.
+Fourth traces direct 8281440, printed 7698240, difference 583200.
