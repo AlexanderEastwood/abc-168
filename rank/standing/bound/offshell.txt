@@ -1,0 +1,27 @@
+First-order seed evolution agrees with recentering through degree three.
+free field coefficients 108 spatial constraints 12
+third harmonic forcing, prior to imposing the unit circle
+A = -8*p^8*s^2*c - 8*p^8*c^3 + 20*p^7*s^3 + 20*p^7*s*c^2 - 12*p^6*s^2*c
+B = -8*p^9*s^3 - 8*p^9*s*c^2 + 44*p^8*s^2*c + 44*p^8*c^3 - 152*p^7*s^3 - 116*p^7*s*c^2 + 72*p^6*s^2*c
+Verified row0 = A + sum WA*C and row1 = B + sum WB*C, as polynomial identities.
+Spatial weights (sector, harmonic, constraint) WA ; WB
+(1, 2, 'G') -1/2*p^4*s + 1/2*p^3*c + 2*p^2*s ; -3/2*p^5*c + p^4*s - 10*p^3*c - 23/2*p^2*s
+(1, 2, 'V') 4*p^5*c + 6*p^4*s + 10*p^3*c + 3*p^2*s ; -4*p^6*s - 34*p^5*c - 82*p^4*s - 73*p^3*c - 18*p^2*s
+(1, 2, 'H') -2*p^5*s + 2*p^4*c - 11*p^3*s ; -2*p^6*c + 18*p^5*s - 19*p^4*c + 96*p^3*s
+(1, 4, 'G') -1/2*p^4*s + 1/2*p^3*c - 1/4*p^2*s ; 9/2*p^5*c + 19*p^4*s - 31/4*p^3*c + 2*p^2*s
+(1, 4, 'V') -8*p^5*c - 30*p^4*s + 10*p^3*c - 3/2*p^2*s ; -40*p^6*s + 230*p^5*c + 338*p^4*s - 137/2*p^3*c + 9*p^2*s
+(1, 4, 'H') -4*p^5*s + 16*p^4*c + 11*p^3*s ; 20*p^6*c + 120*p^5*s - 191*p^4*c - 96*p^3*s
+(-1, 2, 'G') 1/2*p^4*s - 1/2*p^3*c - 2*p^2*s ; 3/2*p^5*c - p^4*s + 10*p^3*c + 23/2*p^2*s
+(-1, 2, 'V') -4*p^5*c - 6*p^4*s - 10*p^3*c - 3*p^2*s ; 4*p^6*s + 34*p^5*c + 82*p^4*s + 73*p^3*c + 18*p^2*s
+(-1, 2, 'H') -2*p^5*s + 2*p^4*c - 11*p^3*s ; -2*p^6*c + 18*p^5*s - 19*p^4*c + 96*p^3*s
+(-1, 4, 'G') 1/2*p^4*s - 1/2*p^3*c + 1/4*p^2*s ; -9/2*p^5*c - 19*p^4*s + 31/4*p^3*c - 2*p^2*s
+(-1, 4, 'V') 8*p^5*c + 30*p^4*s - 10*p^3*c + 3/2*p^2*s ; 40*p^6*s - 230*p^5*c - 338*p^4*s + 137/2*p^3*c - 9*p^2*s
+(-1, 4, 'H') -4*p^5*s + 16*p^4*c + 11*p^3*s ; 20*p^6*c + 120*p^5*s - 191*p^4*c - 96*p^3*s
+Differentiating the first recentered combination gives the second row.
+Counterexample to dropping the spatial equations at p=1, s=0, c=1
+T = [0, 0, 0, 0]
+row0,row1,A,B = [0, 0, -8, 44]
+(1, 2, 'G') -16/5
+(1, 2, 'H') 14/5
+(-1, 2, 'G') 16/5
+(-1, 2, 'H') 14/5

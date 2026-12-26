@@ -2,6 +2,8 @@
 
 **Can a wave allowed by the linearized equations be the start of a real solution?** For every temporal phase of the aligned standing wave below, both theories allow the first nonlinear correction. At the next order the determinant theory forces a term that is incompatible with a real spatial metric. Einstein gravity still admits a solution through that order.
 
+**[How large is the mismatch?](bound/README.md)** With the spatial constraints imposed, the smallest combined size of two specified cubic terms has order $p^{10}$ near zero and $p^8$ at large $p$ in our normalization. [Lean proves the scalar bound](bound/WaveBound.lean). A [counterexample](bound/README.md#an-attempt-to-break-the-argument) shows why the spatial hypotheses matter.
+
 | Power of the amplitude | Chiral determinant theory | Einstein gravity |
 | --- | --- | --- |
 | First | Real linearized wave | Same first-order metric |
@@ -76,4 +78,4 @@ The runner executes five scripts in separate Python processes. The [recorded out
 | Eliminate general corrections by Fourier coefficients and time derivatives | [Full matrices](cubic_witness.md) | [cubic_witness.py](cubic_witness.py) |
 | Check Einstein gravity in the same two-sector calculation | [Chiral control](einstein.md#a-second-control-in-the-chiral-variables) | [einstein_chiral.py](einstein_chiral.py) |
 
-The determinant computations share the same field-equation reduction. The gauge argument, Fourier support and interpretation of the covariant equations require mathematical review. The result assumes integer powers of the amplitude. It leaves open travelling waves, additional first-order modes or polarizations, convergence of the Einstein expansion, and what happens under different reality conditions. For $\delta=0$, both $f$ and $f'$ tend to zero as $p$ tends to zero. This test gives no uniform positive lower bound there. It makes no claim of priority or observational evidence.
+The determinant computations share the same field-equation reduction. The gauge argument, Fourier support and interpretation of the covariant equations require mathematical review. The result assumes integer powers of the amplitude. It leaves open travelling waves, additional first-order modes or polarizations, convergence of the Einstein expansion, and what happens under different reality conditions. For $\delta=0$, both $f$ and $f'$ tend to zero as $p$ tends to zero. No positive constant independent of $p$ works down to zero. The [two-sided estimate](bound/README.md) tracks the dependence on $p$. It makes no claim of priority or observational evidence.

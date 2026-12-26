@@ -1,0 +1,3 @@
+Verified A = F3, B = -p F3' on the circle
+At delta=0 near zero: 32*p**10/3 + O(p**12) ; at s=0,c=1: -8*p**8
+At delta=0 near zero: -320*p**10/3 + O(p**12) ; at s=0,c=1: 44*p**8

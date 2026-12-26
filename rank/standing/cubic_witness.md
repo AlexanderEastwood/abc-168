@@ -125,6 +125,8 @@ If $y\ge 1$ the right side is strictly negative. If $0\lt y\lt 1$, the first ide
 
 At a single slice, reality through time degree three would force both $F_3$ and $-pF_3'$ to vanish by the two identities at the third harmonic. Since $p>0$, this would require a multiple zero of $u$. This contradiction uses the prescribed first variation, both evolution equations and just the displayed subset of the quadratic spatial conditions. No minimality of time degree three is asserted.
 
+**[Quantitative version](bound/README.md).** The phase minimum of the norm of these two forced terms admits matching upper and lower power bounds. The estimate uses this same fixed-offset derivative and the spatial constraints above.
+
 ## Checking the time normalization
 
 Here is another way to find the left side of the second identity. Recenter the first identity at a nearby slice with $b=a/a_0$. The coordinate and time dilations contribute a factor $b^{-4-3j}$ to a metric Taylor coefficient of degree $j$. At the original center $db/dt=1$ and the recentered frequency has derivative $-p$. Thus the derivative of the recentered coefficient is

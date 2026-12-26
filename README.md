@@ -12,6 +12,8 @@ For the linearized determinant system of Eq. (5.19), with vanishing reality mult
 
 **[Standing-wave test on de Sitter spacetime](rank/standing/README.md)** · Both the determinant model and Einstein gravity admit a second-order correction to the same linear wave. At cubic order the determinant model fails the metric reality condition for every temporal phase of this wave. Einstein gravity passes. [Derivations and five reproducible checks](rank/standing/README.md#reproduce-the-checks) accompany this separate working note.
 
+**[How close can the wave come to passing both tests?](rank/standing/bound/README.md)** With the spatial constraints imposed, the minimum combined size of two normalized cubic terms has order $p^{10}$ near zero and $p^8$ at large $p$. [Lean checks the scalar estimate](rank/standing/bound/WaveBound.lean). A separate calculation shows what fails if the spatial constraints are dropped.
+
 [Read the four-page summary (PDF)](paper/ABC-168.pdf) · [LaTeX source](paper/ABC-168.tex) · [Proofs and checks](RESULTS.md)
 
 **[Open the public explorer](https://abc-168.awake-rose-7336.chatgpt.site/)** · [Try the notebook](https://abc-168.awake-rose-7336.chatgpt.site/#notebook) · [Try two waves](https://abc-168.awake-rose-7336.chatgpt.site/#wavepair) · [Compare three lights](https://abc-168.awake-rose-7336.chatgpt.site/#contrast) · [Start with two marbles](https://abc-168.awake-rose-7336.chatgpt.site/#marbles) · [Read the short explanation](START-HERE.md)
