@@ -28,6 +28,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 ## What we found
 
+**[8,232 distinct image scores have linear rank 7,560](arithmetic/radon/README.md).** For 343 × 343 periodic images, lag-seven differences of line sums give 8,232 distinct energy functions. A fixed linear decoder needs at least 7,560 real features even on binary images. [Lean proof](arithmetic/radon/Main.lean) · [Reconstruction](arithmetic/radon/Fold.lean) · [Prior work](arithmetic/radon/prior-work.md)
+
 **[Two records recover the entire family](arithmetic/tables/README.md).** At any odd prime power, two members of a finite family of at least two compatible ABC records determine the rest on the reachable orbit. Each record must retain the triple modulo the prime and update independently under each move. For the triple modulo 49 plus direction modulo 343, the [optimal pair](arithmetic/tables/Optimal.lean) uses 2,352 dense rows versus 8,232 in one table. Let one record forget the triple modulo 7 and 1,568 rows suffice. [General Lean proof](arithmetic/tables/Family.lean) · [CPU benchmark](arithmetic/tables/benchmark/README.md) · [Calendar application](arithmetic/tables/calendar/README.md)
 
 **The arithmetic and gravity questions are independent.** The triangle moves give an exact finite record. Choosing 168 requires a criterion. The gravity calculations start with a connection, a spacetime model and a reality condition. No implication from the record count to a gravitational law has been established.

@@ -1,0 +1,63 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'Spatial.isolate343' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spatial.isolate49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.key_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.all_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.range_eq_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.sign_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.card_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.range_eq_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.exact_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.exact_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.different_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.binary_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def Radon343.Z : Type :=
+ZMod 343
+@[reducible] def Radon343.G : Type :=
+Z × Z
+@[reducible] def Radon343.I : Type :=
+G → ℝ
+def Radon343.δ : Z → ℝ :=
+fun t => if t = 0 then 1 else 0
+@[reducible] def Radon343.Binary : Type :=
+{ x // ∀ (z : G), x z = 0 ∨ x z = 1 }
+def Radon343.OriginalFits : {X : Type} → (X → I) → ℕ → Prop :=
+fun {X} image n => ∃ F, ∀ (v : G), primitiveNormal v → ∃ a, ∀ (x : X), originalEnergy v (image x) = ∑ j, a j * F j x
+def Radon343.originalEnergy : G → I → ℝ :=
+fun v x => ∑ s, (originalBin v x (s + 7) - originalBin v x s) ^ 2
+def Radon343.originalBin : G → I → Z → ℝ :=
+fun v x s => ∑ z, x z * δ (s - (v.1 * z.1 + v.2 * z.2))
+def Radon343.primitiveNormal : G → Prop :=
+fun v => IsUnit v.1 ∨ IsUnit v.2
+Radon343.card_queries : Fintype.card Query = 57624
+Radon343.range_eq_queries : Set.range energy = Set.range fun q => originalEnergy (queryNormal q)
+Radon343.different_count : (Set.range energy).ncard = 8232
+Radon343.restore (d : Spatial.Dir) (l : Fin 7) (b : Fin 3) :
+  energy (d, l, b, 6) =
+    ∑ j, energy (d, l, 0, j) + ∑ j, energy (d, 0, b, j) - ∑ j, energy (d, 0, 0, j) -
+      ∑ j ∈ Finset.univ.erase 6, energy (d, l, b, j)
+Radon343.exact_rank : Module.finrank ℝ ↥(Submodule.span ℝ (Set.range energy)) = 7560
+Radon343.exact_nullity : Module.finrank ℝ ↥(Fintype.linearCombination ℝ energy).ker = 672
+Radon343.real_minimum : IsLeast {n | OriginalFits id n} 7560
+Radon343.binary_minimum : IsLeast {n | OriginalFits (fun x => ↑x) n} 7560
+'Radon343.energy_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.real_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radon343.binary_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+7eb095efe9cd91766f19e6a7b1ea64189e60110dbe08ddee11fdeb6eb01301d2 Binary.lean
+36f39811624b87eb95cb559639621adf632969775d5057672e08f58d2e2e47b0 Distinct.lean
+e2a58a2bf404ecc6384ead50cda12c5a5716c9a79bb0c8e01001137d9065ce41 Fold.lean
+f36c1e902e16ae21f3152423c64258f570df9d66ac32fef11859c459dda38fa3 Isolate.lean
+4b0dbe94eb05b2db96990db89316298a45e64ab06f708506845b3a5978027c7d Kernels.lean
+733d2dd002af112c5c170cb825343b4da9a799c5da43d8ffdfa20fe33c9538a7 Main.lean
+3dbc7233990ad76477a92b692498ed7eb91229770f8d3bf4789e79f6a8028b47 Rank.lean
+96ec1e6c52d74e88cb437621f758b28a11096dd5cce513c28fcb77ef1c6b1f2c Retained.lean
+34c494535e588f132584a38f491faefd1d1aef45feb781b503d07462d2ec99ac Scaling.lean
+3ec0bc456dfe16ee66366023459bf61da68ad9cbbbeac385bab01ebe9ac4b4c6 Spatial.lean
+Passed 18 declarations with standard axioms only
+normal count 57624 distinct Lean keys 8232 multiplicity {7}
+p=3 N=27 block_size=9 rank=9 retained_rank=9 blocks=12 total=108 dependencies=0 total_rank=108
+p=5 N=125 block_size=50 rank=46 retained_rank=46 blocks=30 total=1500 dependencies=120 total_rank=1380
+p=7 N=343 block_size=147 rank=135 retained_rank=135 blocks=56 total=8232 dependencies=672 total_rank=7560
