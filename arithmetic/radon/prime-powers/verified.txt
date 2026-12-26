@@ -1,0 +1,145 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'PPR.gcd_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.dvd_val_sub_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.same_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.mixed_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.gram_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.target_closed_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.target_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.target_le_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.no_savings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.rank_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.saving_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.even_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.restore_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@[reducible] def PPR.RingN : ℕ → ℕ → ℕ → Type :=
+fun p r s => ZMod (p ^ (r + s))
+@[reducible] def PPR.Grid : ℕ → ℕ → ℕ → Type :=
+fun p r s => RingN p r s × RingN p r s
+def PPR.hit : {n : ℕ} → ZMod n → ZMod n → ℝ :=
+fun {n} a x => if x = a then 1 else 0
+@[reducible] def PPR.Image : ℕ → ℕ → ℕ → Type :=
+fun p r s => Grid p r s → ℝ
+def PPR.originalNullity : {p r s : ℕ} → [NeZero p] → (RingN p r s)ˣ → ℕ :=
+fun {p r s} [NeZero p] c => Module.finrank ℝ ↥(Fintype.linearCombination ℝ fun f => ↑f).ker
+@[reducible] def PPR.Primitive : ℕ → ℕ → ℕ → Type :=
+fun p r s => { v // IsUnit v.1 ∨ IsUnit v.2 }
+def PPR.line : {p r s : ℕ} → [NeZero p] → Grid p r s → Image p r s → RingN p r s → ℝ :=
+fun {p r s} [NeZero p] v x t => ∑ z, x z * hit (v.1 * z.1 + v.2 * z.2) t
+def PPR.raw : {p r s : ℕ} → [NeZero p] → Grid p r s → RingN p r s → Image p r s → ℝ :=
+fun {p r s} [NeZero p] v h x => ∑ t, (line v x (t + h) - line v x t) ^ 2
+def PPR.original : {p r s : ℕ} → [NeZero p] → (RingN p r s)ˣ → Primitive p r s → Image p r s → ℝ :=
+fun {p r s} [NeZero p] c v => raw (↑v) (↑c * ↑p ^ r)
+def PPR.FeatureFit : {X J : Type} → (J → X → ℝ) → ℕ → Prop :=
+fun {X J} v n => ∃ F, ∀ (i : J), ∃ a, ∀ (x : X), v i x = ∑ k, a k * F k x
+@[reducible] def PPR.Binary : ℕ → ℕ → ℕ → Type :=
+fun p r s => { x // ∀ (z : Grid p r s), x z = 0 ∨ x z = 1 }
+def PPR.onBinary : {p r s : ℕ} → [NeZero p] → (RingN p r s)ˣ → Primitive p r s → Binary p r s → ℝ :=
+fun {p r s} [NeZero p] c v x => original c v ↑x
+def PPR.directions : ℕ → ℕ → ℕ :=
+fun p n => (p + 1) * p ^ (n - 1)
+def PPR.lags : ℕ → ℕ → ℕ :=
+fun p k => if k = 0 then 1 else (p - 1) / 2 * p ^ (k - 1)
+def PPR.target : ℕ → ℕ → ℕ → ℕ :=
+fun p r s => directions p (r + s) + ∑ k ∈ Finset.Icc 1 s, directions p (r + k) * (lags p k - lags p (k - 1))
+def PPR.keep : {p r s : ℕ} → Key p r s → Prop :=
+fun {p r s} i => ↑i.1.2 = 0 ∨ ↑i.2.1 = 0 ∧ ↑i.2.2 = 0 ∨ p ^ Nat.log p ↑i.1.2 ≤ ↑i.2.2
+def PPR.total : (p : ℕ) → ℕ → ℕ → [NeZero p] → ℕ :=
+fun p r s [NeZero p] => (Set.range (original 1)).ncard
+def PPR.savings : (p : ℕ) → ℕ → ℕ → [NeZero p] → ℕ :=
+fun p r s [NeZero p] => Module.finrank ℝ ↥(Fintype.linearCombination ℝ energy).ker
+PPR.unique_key {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) (c : (RingN p r s)ˣ)
+  (v : Primitive p r s) : ∃! i, energy i = original c v
+PPR.selected {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) (c : (RingN p r s)ˣ) :
+  have S := Set.range retained;
+  S ⊆ Set.range (original c) ∧
+    S.ncard = target p r s ∧
+      Set.range (original c) ⊆ ↑(Submodule.span ℤ S) ∧
+        ∀ (v : Primitive p r s), original c v ∈ S ↔ keep (indexOfNormal hp ho hs c v)
+PPR.savings_eq {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) (c : (RingN p r s)ˣ) :
+  savings p r s = originalNullity c
+PPR.original_cap {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) (c : (RingN p r s)ˣ) :
+  (p + 1) * originalNullity c < (Set.range (original c)).ncard
+PPR.original_formula {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) (c : (RingN p r s)ˣ) :
+  2 * originalNullity c = p ^ r * (p ^ (s - 1) - 1) * ((p - 1) * (p ^ (s - 1) - 1) - 4)
+PPR.original_count {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) (c : (RingN p r s)ˣ) :
+  (Set.range (original c)).ncard = directions p (r + s) * lags p s
+PPR.real_minimum {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) (c : (RingN p r s)ˣ) :
+  IsLeast {n | FeatureFit (original c) n} (target p r s)
+PPR.binary_minimum {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) (c : (RingN p r s)ˣ) :
+  IsLeast {n | FeatureFit (onBinary c) n} (target p r s)
+PPR.integer_span {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) (i : Key p r s) :
+  energy i ∈ Submodule.span ℤ (Set.range retained)
+PPR.retained_independent {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) :
+  LinearIndependent ℝ retained
+PPR.closed_nullity {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) :
+  2 * savings p r s = p ^ r * (p ^ (s - 1) - 1) * ((p - 1) * (p ^ (s - 1) - 1) - 4)
+PPR.zero_cases {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) :
+  savings p r s = 0 ↔ s = 1 ∨ p = 3 ∧ s = 2
+PPR.cap_on_savings {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) :
+  (p + 1) * savings p r s < total p r s
+PPR.all_real_dependencies {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) (a : Key p r s → ℝ) :
+  readout a = 0 ↔ Matrix.mulVec (projection p r s) a = 0
+PPR.least_norm {p r s : ℕ} [NeZero p] (hp : Nat.Prime p) (ho : 2 < p) (hs : 1 ≤ s) (a b : Key p r s → ℝ)
+  (h : ∀ (x : Binary p r s), readout b ↑x = readout a ↑x) :
+  have c := Matrix.mulVec (projection p r s) a;
+  c ⬝ᵥ c ≤ b ⬝ᵥ b ∧ (b ⬝ᵥ b = c ⬝ᵥ c ↔ b = c)
+PPR.example343 : total 7 1 2 = 8232 ∧ target 7 1 2 = 7560 ∧ savings 7 1 2 = 672
+'PPR.gram_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.energy_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.original_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.original_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.distinct_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.real_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.binary_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.all_dependencies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.all_real_dependencies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.canonical_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.least_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.fixes_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.generate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.integer_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.retained_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.count_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.retained_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.closed_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.zero_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.cap_on_savings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.example343' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.unique_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.index_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.original_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.original_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.savings_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PPR.original_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+b434cc4fefa2e22e9af27d494912f97692a0dded6111b94eca26d2dfda1ec1f8 Averages.lean
+057539999740ae59dad15d27c02b46b8e73b0634ea219174d578f0adb4209632 Closed.lean
+5131d5d08ab2d47e91dc1c630c3202540e30e2a2e36ae6c9f5268bf277f34fd2 Counts.lean
+89f40f195b866bb3ddcd9beeaf7cd45109112b8bd10298fb14c9ffeecfa71232 Fiber.lean
+4cf7b2421a781a7714668e44fbc5dcbfad142c12d537ce817e283e2d586fe5fa Fixed.lean
+7b292ec82d6a705daf3cacbc4febaf8896281dbe9222189f6b3fa41b8ff5fb96 General.lean
+5d74849978be73badc433e5b232810c1d8268f1e588f7d76d0ea92e306dd71a3 Gram.lean
+9f8a1b5a94e273879115e026adba7d9376a21f9696d4975b8625b66078d10eee GramDigits.lean
+285ccf0ba24e67ff0101c6350f9787c074de6298aedccdfd1ac9838bfbd9f620 GramFibers.lean
+7e0f90c69605cf174c266290b2ddab38851d5a363c42f6c5096787066d6e4cb5 Images.lean
+d15b1d3e17042f22ccc51884096c2080e79f732c0ea0d5a0db7b32efe90dc740 Keep.lean
+555f9ea79ca789a86d392f143b9cfaf1d895b86ad4cb2b4f5565587f10e1048d KeepCount.lean
+dc0fb95a012fb8be22d64986c7b67e10855057beaea032d0e0b8dd4199ee4f41 Layers.lean
+cc1b8129d7c530d326f75e660f35996f5e0ea0c23f5c8fd0e2dd5d3c0b755a37 Main.lean
+88055ae55115cf9da0071980b2c9314745ea2662dd223252d0e9f66ebe00cbae Normalize.lean
+17faa72be555a4690a920a6a7903ecafc46da9da69600daa1f986671e4b0682b Original.lean
+a141fe7d180e15da8a98794cf7ba2d4b73268f32396ebf1632345298c4d86ded Projectors.lean
+fa0fe68574555665540d7999ffec526b5858ebbe0f9142054c38ac3d7d4bd729 Readout.lean
+f7d2cdbea6c44f38598b10e43f4884e79a34838bfcbd32a1ed194a6cb30dd063 Recursive.lean
+52a1859e11083c1890e0d60e29134603665f74a9310b8d7004ce91430de03b59 Relations.lean
+cde71397de01baebf606d1c31228762ba5865fc3451d878ba37ff3c5b991a593 RelationsNorm.lean
+eb2628663c6d1f9c5af4c3d560288ede544b9b199ca3ba7db3dfb74c9cda3e2b Restore.lean
+558a56f71e13ca2b48aa5677a428ca4d9bca75ac8809956f2f1f6c629f133bbc Transport.lean
+3105eb69617691cca14a3b851148e70687ac01a90244f3c6677ab8575a5fc5f3 Types.lean
+Lean PASS, 24 modules, 43 audited declarations with standard axioms only
+stress.py reproduced stress.txt
+whole.py reproduced whole.txt
+decoder.py reproduced decoder.txt

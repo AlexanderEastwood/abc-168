@@ -1,0 +1,14 @@
+Full scores, stored scores and reconstructed scores per image.
+Each case checks both charts on binary and weighted images.
+p=3 r=0 s=1 N=3 full=4 stored=4 restored=0
+p=5 r=2 s=1 N=125 full=300 stored=300 restored=0
+p=3 r=0 s=2 N=9 full=36 stored=36 restored=0
+p=7 r=1 s=2 N=343 full=8232 stored=7560 restored=672
+p=3 r=1 s=3 N=81 full=972 stored=828 restored=144
+p=5 r=0 s=3 N=125 full=7500 stored=6396 restored=1104
+p=5 r=1 s=3 N=625 full=37500 stored=31980 restored=5520
+p=3 r=1 s=4 N=243 full=8748 stored=6876 restored=1872
+p=5 r=0 s=4 N=625 full=187500 stored=156996 restored=30504
+p=3 r=0 s=5 N=243 full=26244 stored=20004 restored=6240
+Wrong parent at N=81, lift=4, shift=12, two binary pixels: expected 4 got 8
+PASS

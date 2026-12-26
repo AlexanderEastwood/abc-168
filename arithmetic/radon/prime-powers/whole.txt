@@ -1,0 +1,5 @@
+N 81 lag 3 primitive normals 5832 up to sign 2916 columns 6561
+F7 pivots 828 integer null relations 2088 max |coefficient| 1
+relation length: count [(2, 1656), (12, 426), (18, 6)]
+exact real rank 828 sign-quotient nullity 2088
+distinct integer rows 972 nullity after deduplication 144

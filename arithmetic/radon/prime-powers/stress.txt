@@ -1,0 +1,29 @@
+Every primitive normal, every nonzero lag modulo sign.
+N=3 lags=1 counts/ranks by valuation: r0=4/4
+N=5 lags=2 counts/ranks by valuation: r0=12/12
+N=7 lags=3 counts/ranks by valuation: r0=24/24
+N=11 lags=5 counts/ranks by valuation: r0=60/60
+N=9 lags=4 counts/ranks by valuation: r0=36/36 r1=12/12
+N=25 lags=12 counts/ranks by valuation: r0=300/276 r1=60/60
+N=27 lags=13 counts/ranks by valuation: r0=324/276 r1=108/108 r2=36/36
+whole-grid lag checks 40
+Integer elimination per representative, times the proved block count.
+p=3 s=1 r=4 N=243 block_rank=1 total=324
+p=3 s=2 r=3 N=243 block_rank=9 total=972
+p=3 s=3 r=1 N=81 block_rank=69 total=828
+p=3 s=3 r=2 N=243 block_rank=69 total=2484
+p=5 s=2 r=1 N=125 block_rank=46 total=1380
+p=5 s=2 r=2 N=625 block_rank=46 total=6900
+p=7 s=2 r=1 N=343 block_rank=135 total=7560
+p=7 s=2 r=2 N=2401 block_rank=135 total=52920
+p=11 s=2 r=1 N=1331 block_rank=565 total=74580
+p=13 s=1 r=2 N=2197 block_rank=6 total=14196
+p=3 s=4 r=0 N=81 block_rank=573 total=2292
+Near misses.
+N=9 lag=3 primitive/all nonzero normals: 12/16
+N=25 lag=5 primitive/all nonzero normals: 60/72
+N=27 lag=3 primitive/all nonzero normals: 108/148
+N=15 lag=1 observed=96 extrapolated=112
+N=4 lag=2 observed=6 extrapolated=0
+N=8 lag=2 observed=12 extrapolated=18
+PASS
