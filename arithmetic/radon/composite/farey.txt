@@ -1,0 +1,6 @@
+4x3 vertices=48 product=12 odd=6x4 stated=36 observed=36
+3x5 vertices=96 product=48 odd=4x12 stated=96 observed=96
+4x5 vertices=144 product=36 odd=6x12 stated=108 observed=108
+8x3 vertices=192 product=60 odd=18x4 stated=156 observed=132
+Common neighbors at 24 for the proposed paired rows: 12 0
+PASS

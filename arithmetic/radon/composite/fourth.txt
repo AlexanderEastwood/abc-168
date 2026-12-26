@@ -1,0 +1,8 @@
+n=4 vertices=6 diagonal=48 trace=288
+n=3 vertices=4 diagonal=21 trace=84
+n=12 vertices=48 diagonal=576 trace=27648
+Trace at 4x3 from Theorem 1.4(ii)=27648 observed=27648
+n=8 vertices=24 diagonal=224 trace=5376
+n=3 vertices=4 diagonal=21 trace=84
+n=24 vertices=192 diagonal=2784 trace=534528
+Trace at 8x3 from Theorem 1.4(ii)=506880 observed=534528

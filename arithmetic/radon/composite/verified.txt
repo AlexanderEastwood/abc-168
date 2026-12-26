@@ -1,0 +1,87 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'CR.intersect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.det_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.isolate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.split_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.split_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.split_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.split_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.split_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.binary_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.raw_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.binary_raw_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.rank_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.profile_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.minimum_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.zero_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.composite_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.mean_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.mean_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.flip_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.avg_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.flip_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.local_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.local_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.local_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.local_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.local_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.factors_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.factors_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.prime_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.product_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.closed_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.exact_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.example24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Farey24.unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.diagonal_twenty_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.fourth_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.fourth_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.real_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.trace_twenty_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.trace_prediction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.realA_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.proposed_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.spectrum_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.distinct24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CR.binary_distinct24' depends on axioms: [propext, Classical.choice, Quot.sound]
+99160aa7c4c283b9d5d2e07e855dfcf51a5e1ffc9f27162abdf91ce07de00c3d Arithmetic.lean
+fc40afc95bcdb998c9a53a4639a6e543aeff86aae5b14a5e277c891462720abe Bank.lean
+6f3926975aa25081a9ac45c2544a38d75704b065f9ab758ff2b39f885e47abef CRT.lean
+37d759b56b2f7fc739dd1f2db934b12a5d6a1acab580ad84655ff1903c875738 Chart.lean
+bb06bb84ad5d3eb52e49950e3b711422336b0217034fb2dbc8ebdfee6acae67f ChartDefs.lean
+1dfdd234194f9052b05d4592d75e640beb3b3afc91224afb98efacd58109278a Combine.lean
+7059dff239a20df91a529d30da33d273973386b10bb405ba130f7eef6133926b Distinct24.lean
+2e1e92aa64f79cae18fd120eccbdf4b9366d1ec41c89d6f39b90eb2dcec31c7c Example.lean
+c84941f76317c60776790482e7b89fb60bacb73beb1e0732bd9ce9059919e2b4 Farey.lean
+60b154247c8964088a6e0133c92f8fcd6a759b8c4b5470d25c0e25bdc4fa45f9 FareyTrace.lean
+052c3c7566c10a5f2530b95cd37e3f12f5fcea171c677fe12be74355efe918b9 Fourth.lean
+35bc60fda67e9852fd1c55b27cb2f8dde5a64b020d7576c001d0834bad893a38 FourthCheck.lean
+90857e7a0b312eb34b34fb9422d5ada192b391b1f0a7b6d9bf9ac55734b81d63 Images.lean
+9d244dc865a30618acb3f24212961306a52b536596357e9ee1f15bb34928303c LocalChain.lean
+8e1a8e9d52a0a53fcd69018b8bc78fb9790663ce96f1b6c95b108290f335281b LocalCount.lean
+3f43f3916f98ab4f40bce7f5a101cd332bab0486bf4cddedea72476b29ebd448 LocalDefs.lean
+773266c6fe67e47981da76b5e2a463558fd69b34862042f206ece372046620c5 LocalExpansion.lean
+fd31110f2fed18a5db8d2b434a06d4633f9de511baa223755c41a0b5556ea8a6 LocalGram.lean
+ad877758946cfecd2ed1456a0c07217cf33620a52a3937cd20391c2b57ca9e9a LocalMean.lean
+c34a2b008c8c883aad5bec6f1b9dee033e92d9207331e8e8756c409d3190415b LocalProject.lean
+547c330038e3014dae965777afd0ef82cc9fe3e3ea68b8c1e6f6216bb41cbf9b LocalRank.lean
+27d193e8d8120b16b641af86315de37d479d5daf5241be5eef4446aeb368b9d6 LocalRankBase.lean
+e67affb12af740234dbebe8fb25912170ab7df60d58f514f54f95919b4ae96e8 LocalTrace.lean
+839926456cf352e54f3d6452c95906f5f156a5f3e5159d8115d4a34b2803a96c Main.lean
+a236d8f5ccabd327e7bc6e881adf98782139dfa67547cdee37004ecd3eae4fb3 Orbit.lean
+81c7c00b09625c36cb5d3436828ed449853b5c2a33e4df92d57c602f76b766e2 PrimeFiber.lean
+bde87d3b33fc1490d3fb270acf76db2e6051c24fdd040632cbbe7a409aa61983 Product.lean
+dd9fd6d13c5d5900376af9612a96a378d9c9ea6a1d5ba6264c015dd93a54772f Spectrum.lean
+8645d0b545fed3848d53c98c4bcecf410569405cee99a261885d05cf27acabe9 Split.lean
+dc38fcdae885b11cb6a51ea36fc7d963d2cec8956c80829aec47906e4146d498 Tensor.lean
+be676cc643a0714f426f344f304ce7362444c1902988b4c57dcec39c231acc00 TensorJoin.lean
+Lean PASS, 31 modules, 49 audited declarations with standard axioms only
+fourth.py reproduced fourth.txt
+farey.py reproduced farey.txt
+minimum.py reproduced minimum.txt
+composite.py reproduced composite.txt
+decoder24.py reproduced decoder24.txt

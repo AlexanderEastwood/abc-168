@@ -1,5 +1,7 @@
 # 8,232 distinct image scores, linear rank exactly 7,560
 
+**[Extension to all positive side lengths](composite/README.md)** · [Lean proof](composite/Main.lean) · [24 × 24 decoder](composite/decoder24.py)
+
 **[General theorem for all odd prime powers](prime-powers/README.md)** · [Lean proof](prime-powers/Main.lean) · [Recursive decoder](prime-powers/decoder.py)
 
 **7,559 real numbers cannot recover every score in this family by a fixed linear decoder. 7,560 suffice.** This holds even if the only allowed images contain zeros and ones. The encoder can compute any real-valued features it wants. Each output must be a linear combination of those features with coefficients fixed before seeing the image.

@@ -28,6 +28,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 ## What we found
 
+**[Exact minimum for every periodic square grid](arithmetic/radon/composite/README.md).** At 24 × 24, lag one, 168 of 192 distinct Radon energies suffice. No fixed linear decoder can use 167, even for binary images. Each missing score in this example is a signed sum of seven retained scores. [Lean theorem](arithmetic/radon/composite/Main.lean) · [Calculator](arithmetic/radon/composite/minimum.py) · [Decoder](arithmetic/radon/composite/decoder24.py) · [Separate Farey spectrum counterexample](arithmetic/radon/composite/farey-note.md)
+
 **[Exact minimum for all odd prime powers](arithmetic/radon/prime-powers/README.md).** At side 625 and lag one, keep 156,996 of 187,500 distinct periodic Radon energies and recover the other 30,504 by addition and subtraction. Even on binary images, no fixed linear decoder can use fewer real features. [Lean](arithmetic/radon/prime-powers/Main.lean) · [Decoder](arithmetic/radon/prime-powers/decoder.py) · [Prior work](arithmetic/radon/prime-powers/prior-art.md)
 
 **[8,232 distinct image scores have linear rank 7,560](arithmetic/radon/README.md).** For 343 × 343 periodic images, lag-seven differences of line sums give 8,232 distinct energy functions. A fixed linear decoder needs at least 7,560 real features even on binary images. [Lean proof](arithmetic/radon/Main.lean) · [Reconstruction](arithmetic/radon/Fold.lean) · [Prior work](arithmetic/radon/prior-work.md)
