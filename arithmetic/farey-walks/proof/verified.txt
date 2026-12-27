@@ -1,0 +1,192 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'Farey24.unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.diagonal_twenty_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.fourth_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.realA_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.proposed_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.spectrum_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.row_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.row_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.signed_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.adjacent_vertexCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.vertex_card_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.block_charpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.corrected_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.corrected_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.scalar_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.tensor_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.corrected_charpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.corrected_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.prescription_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level24_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.printed_case24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level45_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level12_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level15_bound_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level21_bound_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level20_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level36_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.return_rate_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.neighbour_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.word_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.probability_eq_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.endpoint_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.three_digits' depends on axioms: [propext, Quot.sound]
+'FareyMoment.Digits.unit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.three_unit_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.prime_power_nonunit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.prime_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.prime_power_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.return_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.word_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.word_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.farey_euclidean_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.farey_tv_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.push_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_orbits_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_bool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_orbits_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_orbits_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.poisson_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.two_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.two_signed_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.two_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.two_tv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.Fourth.local_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.Fourth.squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.product_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.quotient_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.level15_word_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.level15_word_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.primitive_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.marked_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.primitiveCRT_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.three_wordCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.orientedCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.project_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.paired_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.localCount_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.site_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.pairedSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.profile_eq_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.odd_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.prime_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.all_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.odd_farey_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.odd_digit_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.exists_digit_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_positive_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.geometric_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.geometric_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.abs_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.three_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.word_tv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.word_tv_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.rate_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.corrected_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.corrected_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.corrected_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.transition_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.local_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fourCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fourCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.witness_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.has_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.odd_farey_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.odd_farey_four_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.factor_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.phi_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.phi_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.transition_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.transition_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.beta_iff_minFac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fourth_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.phi_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fixed_three_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fixed_three_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.any_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.word_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fourth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.transition_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.digit_transition_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ee91badddfedd2c805a9dbccdae205bbffbc4d3e1eb76e6d556333839ea2e60c Addition.lean
+d8d000cfbcee5e779dd61cc5d25979c66787cd2b686ef3a9980ce474b0ab912b Assembly.lean
+db2bfff0d349e9b3dce7b7a868cb470688a7b67d7eb4fce610e5b6568524d2b8 Block.lean
+53815c388b9d40b7623d8ac385e22140236a46f74c11e2bfc4fdad7cea70c70f Bounds.lean
+5d1c406a42cb71c3138ebb037384784388652c7dd179e773213af2c456f40e2d Consequences.lean
+3175fe4f21689dcaf638a3c4813e05d3614d2cac03eb778f9fa3f808b1919da5 Contraction.lean
+a1605f05d81f171d392ee854b6d3d0188b24c628c7f26364f2eda4e22c57be5e Convergence.lean
+69d1d0a2174fc1758e3918b50bbc00a268bb9a31b646882d2ca34a4307b6323f Correction.lean
+250e1b4ea78efb98a60a4f057af63eef996bc4599e694c1ea04292462c97283a CountCRT.lean
+fdfb98074d168130688aee422dc064f7aa8e128c80eaedc12a217167962b9608 Counts.lean
+c08c57ec8f55e0fc133b83fa91ed94862c547c4b830b7f1028c26e7f2ed16574 Criterion.lean
+2d19b8f4726462a658c334852a0a1907dbcaedee42c208c13562b1665d5d4f11 Digits.lean
+382215192dcc962dc846579ba955469c25f763e6ba0ef06c79ad8bf7a9712723 FactorInduction.lean
+c84941f76317c60776790482e7b89fb60bacb73beb1e0732bd9ce9059919e2b4 Farey.lean
+03806e88978299629160242a17ec4672c13b5b9c84d5ee93f778ceaff4a24097 FareyCRT.lean
+60b154247c8964088a6e0133c92f8fcd6a759b8c4b5470d25c0e25bdc4fa45f9 FareyTrace.lean
+f4fcdbeee74b41163228ffba0619b0ccfbd8e1c158ff50cb8ec94ff900a1e657 FourBounds.lean
+6e97001f3281a8bb665d2cf45207fd8d31a10074020c94d457a7df126f99cc75 FourCRT.lean
+2a406cdae4f2e924041271edacf83482f80725c3cde352cb93b73d2c2004a2e7 FourCounter.lean
+791c57e6739117c7a7f24f5a74cacc6102198db7122a960fd4c64eb4b7e7a507 FourDef.lean
+f78e48446b4da5abe94caee80a2f25fe94f9042e98dffd0eac3e9654b1a6db43 FourEvent.lean
+41a006c3ab5a19bd0e12c058e0567492603127bc6dd7a52cb8d1bd6dd96cffbb FourLaw.lean
+09cc033d049fbda4afd7bc74e91dc933c8fdee66d958521ebab6ab7d824ff493 FourLocal.lean
+fb081425ac2a9270fa7b97d17f5d35a5ace9ff970d07590c006d1733594f118c FourNecessary.lean
+a7b56a9adffe33d8a794082d5aa0b55562929414d22e10971fde08064354d46b FourProduct.lean
+a69d36302265f831fb05a78f4e6929d914a699c0d9e29c2b0ca0edc6a1dceb08 FourProjection.lean
+052c3c7566c10a5f2530b95cd37e3f12f5fcea171c677fe12be74355efe918b9 Fourth.lean
+11c65e6bbae6167aed4edf0097d2e5b1388b734cabf1524facb4a1463abee480 FourthTV.lean
+e77689cdb8de4ea2160b1746c07dd91da2cbba1260d64f7c4c5bc70c082e247f LocalSite.lean
+474cefe0f25b0b5ca5f3fbd98a078137478bbd55d65382777771016b35a6fe8a Orbits.lean
+9c9e2bfd6a4f48a43c2c6fb9e9c9ffdbfca79edca3ae49f3f54589385983d453 Paired.lean
+aa1d9bc7800b34dc972a8f91de31c6ef697cd78bb57733443026809b008b8e35 PoissonLimit.lean
+55c163250bb26af85640e749216411566f552aca3af8d925a6c9e75b351d7d22 PoissonLimitExistence.lean
+bc03692cc4e1ce40b46eedb7c2ea304181b24f74cd7c5d7ab56ca79513bb1130 PoissonLimitTail.lean
+23e4d3313b1b8558cfa3518bdfd0d7c6ba7b687d7bb0304048f6fd894c9372bf PoissonNecessary.lean
+700f593fab459a03b520b148a2d869596aeb024ad770eed3178a609627e240c3 ProductProfile.lean
+818c67c47c28aafd105a9882990848ab44c6a41d37b3264d325deacb82b7e3c0 Profile.lean
+7c2d4b42e2d8cdff8cac6fa9bc8df2f85c8e0339b29a2a408cd3ba6320122eee QuotientBridge.lean
+5f129106450b502aec38838483d48d4e7878aafd25dbbc0bd0b84f4b53ca4dab Radius.lean
+d5c6ba5276832020506d333062b4c085ebcb58e88784fce1bb046dea991a1117 Reach.lean
+aab1017587788da822316cebec135f88d60171b63bd5c1e21255e35df1788329 Return.lean
+89da4a9f2ceda2bd5740843feb8957b52a985ea062ffd0635469125504332bda Row.lean
+4b144cf18f3933ae130688b85e1fb762538155bd3c9e1e402e3c2329b865d0f6 Scalar.lean
+f118ba6d7f16a8ba2cb553574e6657c6e6be7655cacffe7b7b12a0f50dc9a9c9 Signed.lean
+dd9fd6d13c5d5900376af9612a96a378d9c9ea6a1d5ba6264c015dd93a54772f Spectrum.lean
+0b3d4b91145ab3be8a80609ce9257491cc65765f9c4a0e1e74aa3519cb05bf5a TV.lean
+33ab5c01d4e2f93728ad9af060a8bbbf991882b607fb3184f7610051a58b9ae7 TensorCriterion.lean
+50f30941a45784e27e33e8bda1ff8f354c57b3af567e40327bf87b9efbf4545a Three.lean
+8154d0eb2450222f880ed6c16148a7605e2cac8f0d0559be51ea430080c973d4 Transition.lean
+0bf3fe0b360e646840e27911f20a9260deb9d2528fcc8d1e6985888d7f0d7018 Two.lean
+25df02a7f34c3dacef82f1acba95210b79fddb2d57231b52e41acb3099f9e725 UnitLift.lean
+Lean PASS, 51 modules, 134 audited declarations with standard axioms only
+Exact replay matched mixing.txt
+Exact replay matched profiles.txt
+Exact replay matched fourth_check.txt
+Exact replay matched challenge_transition.txt

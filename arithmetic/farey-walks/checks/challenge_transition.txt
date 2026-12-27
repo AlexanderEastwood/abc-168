@@ -1,0 +1,14 @@
+primes 401..775393 | factors 62053 | modulus digits 336145
+  alpha [0.810001276, 0.810001277] B [0.000358118, 0.000358119]
+  D3 [0.230811596, 0.231018424] D4 [0.000356844, 0.000357577]
+  independent local signs D3 <= 0.216629510 | guaranteed gap >= 0.014182087
+primes 151..988661 | factors 77649 | modulus digits 428697
+  alpha [1.000000350, 1.000000351] B [0.001106096, 0.001106097]
+  D3 [0.253359211, 0.254049783] D4 [0.001095120, 0.001101502]
+  independent local signs D3 <= 0.254049783 | guaranteed gap >= 0.000000000
+primes 41..546977 | factors 45079 | modulus digits 237157
+  alpha [1.250000913, 1.250000914] B [0.005465640, 0.005465641]
+  D3 [0.288728434, 0.292140950] D4 [0.005238822, 0.005372593]
+  independent local signs D3 <= 0.277173699 | guaranteed gap >= 0.011554736
+retained factor 3 | ordered counts [20, 20, 20, 21] | every odd multiple has D4 >= 1/108
+PASS

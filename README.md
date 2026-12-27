@@ -28,6 +28,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 ## What we found
 
+**[When a fourth digit changes the distribution](arithmetic/farey-walks/README.md).** For odd levels, the three-step distance to uniform tends to one and the four-step distance to zero exactly when the least prime divisor and the sum of the reciprocals of the distinct prime divisors both diverge. [Preprint](arithmetic/farey-walks/Farey-walks.pdf) · [Lean proof](arithmetic/farey-walks/proof/Transition.lean) · [Large numerical checks](arithmetic/farey-walks/checks/challenge_transition.txt)
+
 **[When the Farey spectrum formula works](arithmetic/farey/README.md).** For coprime factors above two, the two extra roots give the full spectrum exactly when each factor is an odd prime or 4. The correction changes two tabulated spectra. A separate error affects random-walk estimates, while the Ramanujan list survives. [Paper](arithmetic/farey/Farey-products.pdf) · [Lean](arithmetic/farey/proof/README.md) · [Impact](arithmetic/farey/impact/README.md)
 
 **[Exact minimum for every periodic square grid](arithmetic/radon/composite/README.md).** At 24 × 24, lag one, 168 of 192 distinct Radon energies suffice. No fixed linear decoder can use 167, even for binary images. Each missing score in this example is a signed sum of seven retained scores. [Lean theorem](arithmetic/radon/composite/Main.lean) · [Calculator](arithmetic/radon/composite/minimum.py) · [Decoder](arithmetic/radon/composite/decoder24.py) · [Separate Farey spectrum counterexample](arithmetic/radon/composite/farey-note.md)

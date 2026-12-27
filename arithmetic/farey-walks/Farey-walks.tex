@@ -1,0 +1,402 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,graphicx}
+\usepackage[letterpaper,left=1.03in,right=1.03in,top=1in,bottom=1.01in,headheight=15pt,headsep=17pt,footskip=32pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{183349}
+\definecolor{teal}{HTML}{006D63}
+\usepackage[colorlinks=true,allcolors=teal,pdfauthor={Alexander Eastwood},pdftitle={Short-time mixing of modular continued fractions on Farey graphs}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}A. Eastwood}
+\fancyhead[R]{\sffamily\small\color{ink}Short-time mixing on Farey graphs}
+\fancyfoot[C]{\sffamily\small\thepage}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\sffamily\small\thepage}}
+\setlength\parindent{1.13em}
+\setlength\parskip{2.8pt}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newcommand{\head}[1]{\par\medskip\noindent{\large\sffamily\bfseries\color{ink}#1}\par\nobreak\smallskip}
+\newcommand{\subh}[1]{\par\smallskip\noindent\textbf{#1.}\enspace}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\tv}{\mathrm{TV}}
+\newcommand{\1}{\mathbf1}
+\newcommand{\tr}{\mathrm{tr}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Pois}{\mathrm{Pois}}
+\newcommand{\e}{\mathrm e}
+\newcommand{\q}{\quad}
+\newcommand{\pdiv}{p\mid n}
+\newcommand{\pl}{p^e\parallel n}
+\raggedbottom
+\linespread{1.00}
+\begin{document}
+\setlength\abovedisplayskip{7pt}
+\setlength\belowdisplayskip{7pt}
+\thispagestyle{first}
+\begin{center}
+{\LARGE\bfseries\color{ink}Short-time mixing of modular continued\\[4pt] fractions on Farey graphs}\\[11pt]
+{\large Alexander Eastwood}\\[4pt]
+{\small Research preprint \enspace$\cdot$\enspace 27 December 2026}
+\end{center}
+\begin{abstract}
+When can one more random digit take a modular continued fraction from almost maximal total variation distance to near uniformity? For independent uniform digits at odd levels, this happens between steps three and four exactly when the least prime divisor and the sum of reciprocal prime divisors both diverge. We prove a two-variable Poisson formula for the third step, a sharp fourth-step estimate and an obstruction from every fixed prime. Lean verifies the transition in both directions. We also correct a Euclidean rate at level 15.
+\end{abstract}
+\head{1. Results}
+\noindent
+Write $R_n=\Z/n\Z$ for $n>2$. Let $U_n$ consist of $(x,d)^t\in R_n^2$ with $\gcd(x,d,n)=1$ and put $V_n=U_n/\{\pm1\}$. Given independent uniform $b_i\in R_n$, form
+\[
+ s(b)=\begin{pmatrix}b&-1\\1&0\end{pmatrix},\qquad
+ Z_t=s(b_1)\cdots s(b_t)e_1,\qquad X_t=[Z_t]\in V_n .
+\]
+Here $e_1=(1,0)^t$ and $X_0=[e_1]$. Matrix columns define the convergents even when denominators are nonunits. Let $\pi$ be uniform on $V_n$, and put $D_t=\frac12\sum_{x\in V_n}|\Prob(X_t=x)-\pi(x)|$. All sums and products indexed by $p\mid n$ run over \emph{distinct} primes. Set
+\[
+ \alpha=\sum_{\pdiv}p^{-1},\qquad B=\sum_{\pdiv}p^{-2},\qquad P_*=\min_{\pdiv}p .
+\]
+\begin{thm}[Transition criterion]\label{jump}
+Along any sequence of odd $n>2$,
+\[
+ (D_3,D_4)\longrightarrow (1,0)
+ \quad\Longleftrightarrow\quad P_*\longrightarrow\infty\ \text{ and }\ \alpha\longrightarrow\infty .
+\]
+Such sequences exist. Moreover $D_4\to0$ alone is equivalent to $P_*\to\infty$.
+\end{thm}
+For independent $K,L\sim\Pois(a)$ define
+\begin{equation}\label{Phi}
+ \Phi(a)=\E\left(1-\e^{-a}\,\frac{2^K+2^L}{2}\right)_+,\qquad z_+=\max(z,0).
+\end{equation}
+\begin{thm}\label{main}
+For every odd $n>2$,
+\begin{align}
+ |D_2-(1-\e^{-\alpha})|&\le 3B,\qquad |D_3-\Phi(\alpha)|\le 7B,\label{short}\\
+ \prod_{\pdiv}\left(1-\frac{2}{p^2-1}\right)
+ -\prod_{\pdiv}\left(1-\frac{3}{p^2}+\frac{2}{p^3}\right)&\le D_4\le B. \label{four}
+\end{align}
+Consequently $D_4/B\to1$ as $P_*\to\infty$. These bounds require no upper bound on $\alpha$, the number of prime factors, or their exponents.
+\end{thm}
+
+\newpage
+\linespread{1.0}\selectfont
+\head{2. Interpretation and prior work}
+\noindent
+The distinction between two and three steps persists even when every individual prime is large. For example, along levels with $P_*\to\infty$ and $\alpha\to1$, the successive distances at times $1,2,3,4$ tend to $1$, $0.6321\ldots$, $0.2535\ldots$ and $0$. Along prime levels tending to infinity both middle limits are zero. Such examples with any prescribed positive limiting $\alpha$ exist by taking consecutive primes starting at a growing threshold until the reciprocal sum first reaches the target. The overshoot is at most $1/P_*$.
+
+\begin{center}
+\includegraphics[width=.96\linewidth]{profiles-figure.pdf}\\[3pt]
+\begin{minipage}{.96\linewidth}\small
+\textbf{Figure 1.} The limiting distances $1-\e^{-a}$ and $\Phi(a)$. The dashed curve is the oriented three-step profile $\E(1-\e^{-a}2^K)_+$ before the global sign is forgotten. The horizontal variable $a$ is the limiting sum of reciprocal prime divisors.
+\end{minipage}
+\end{center}
+
+The sum in \eqref{Phi} is finite after terms with $2^k+2^l\ge 2\e^a$ are discarded. The same finite range suffices on each compact interval of $a$. Thus $\Phi$ is continuous, and $\Phi(a)=\e^{-2a}(1-\e^{-a})$ for $0\le a\le\log(3/2)$. Since $B\le\sum_{m\ge P_*}m^{-2}$, the errors in \eqref{short} tend to zero. If $P_*\to\infty$ and $\alpha\to\infty$, both $K/\alpha$ and $L/\alpha$ tend to one in probability. As $\log 2<1$, the likelihood ratio in \eqref{Phi} tends to zero in probability, so $\Phi(\alpha)\to1$. The converse and a quantitative estimate are proved in \S5.
+
+\subh{Context}
+Stanier \cite[Ch.~6]{thesis} connects modular convergents with walks on Farey maps. Nica \cite[Thms.~1.12--1.13 and \S8]{nica} gives the extremal eigenvalues for odd levels and describes the global parity condition. Exact return counts can also be obtained from frieze enumeration \cite{boe,benz}. These results inform the Euclidean calculation in \S6. The total variation question requires control of the law at all endpoints.
+
+Stadje \cite{stadje} studies the distribution of products of uniform residues, which enter our third step. The approximation of rare independent events by Poisson variables is classical \cite{lecam}. Stanier \cite[Lem.~6.1]{stanier} already counts two-step walks. We propose the transition criterion, the explicit profiles with one simultaneous sign and the sharp fourth-step estimate.
+
+\newpage
+\head{3. The walk, the sign and the first two steps}
+\noindent
+Write $M_n=|U_n|=n^2\prod_{\pdiv}(1-p^{-2})$ by Chinese remaindering. Each primitive column extends to a determinant-one matrix by B\'ezout's identity. Hence a scalar fixing it must be one. In particular $N=|V_n|=M_n/2$ for $n>2$.
+
+\begin{lem}\label{frame}
+The oriented process $Z_t$ moves from $u$ uniformly to the $n$ columns $w$ with $\det(u,w)=1$. Its projection is the simple random walk on the Farey graph with edge test $\det(u,w)=\pm1$. Both walks have uniform stationary measure. The distance to stationarity is independent of the starting vertex.
+\end{lem}
+\begin{proof}
+Right multiplication sends a frame $(u,v)$ to $(bu+v,-u)$. The ordered list $bu+v$, $b\in R_n$, is precisely the set of determinant-one successors, with no repetitions. This holds conditional on the whole past. Each adjacent sign class contains exactly one such successor since $1\ne-1$. Each oriented vertex also has $n$ predecessors. Finally $\SL_2(R_n)$ acts transitively and preserves the transition rules.
+\end{proof}
+
+\subh{A direct convergence bound at every level}
+For $(x,d)^t\in U_n$ choose $a$ with $c=ad-x$ a unit. By primitivity at most one residue is forbidden at each prime, so this is possible by Chinese remaindering. Put $b=(d+1)/c$. Then $(a,b,c)$ reaches $(x,d)^t$. Both signs are attainable, so each three-step transition has probability at least $2/n^3$. Subtracting this constant from every entry preserves the action on rows of sum zero. The remaining nonnegative matrix has row sum $1-2N/n^3$. Hence by the triangle inequality
+\[
+ D_{t+3}\le (1-2N/n^3)D_t,\qquad D_t\le (1-2N/n^3)^{\lfloor t/3\rfloor}.
+\]
+This proves convergence for every fixed $n>2$.
+
+\noindent Also $D_1=1-n/N\to1$ as $P_*\to\infty$, by the formula for $M_n$ and $\prod(1-p^{-2})\ge1-B$. We now assume $n$ odd. For each $q=p^e\parallel n$ let $f_{t,q}$ be the density of the oriented endpoint relative to uniform measure on $U_q$. In products over $\pl$, $q$ always denotes $p^e$. Reducing the digits independently at each prime power gives the density on $V_n$, pulled back to $U_n$,
+\begin{equation}\label{global}
+ H_t(z)=\frac12\left(\prod_{\pl} f_{t,q}(z_q)+\prod_{\pl} f_{t,q}(-z_q)\right),
+ \qquad z_q=z\bmod q .
+\end{equation}
+The two products correspond to the two lifts of a single endpoint. Averaging the signs \emph{inside} the product would identify additional vertices. By summing the mass deficits,
+\begin{equation}\label{ov}
+ D_t=\E_{\rm unif}(1-H_t)_+=1-\E_{\rm unif}\min(1,H_t).
+\end{equation}
+
+\subh{The second step}
+Two digits give $(ab-1,b)^t$. If the second coordinate $d$ is a unit, there is one word for each oriented endpoint $(x,d)^t$, so $H_2=M_n/n^2\le1$. These endpoints contribute their entire walk probability $u=\prod_{\pdiv}(1-1/p)$ to the overlap in \eqref{ov}. For a reachable class with $p\mid d$, we must have $x\equiv\pm1\pmod p$. For a uniform primitive vector the probability of these two residue classes is $2/(p^2-1)$. Consequently
+\[
+  1-u-\sum_{\pdiv}\frac{2}{p^2-1}\le D_2\le 1-u .
+\]
+For $r\ge0$, $1-r\le\e^{-r}\le1-r+r^2/2$. Telescoping the products gives $0\le\e^{-\alpha}-u\le B/2$. Since $p\ge3$, the absolute error in the first estimate of \eqref{short} is at most $9B/4$.
+
+\newpage
+\linespread{1.065}\selectfont
+\head{4. Three digits and two Poisson counts}
+\noindent
+Fix $q=p^e$ and write $r=1/p$, $b_p=(1-r^2)(1-r)$. Define
+\[
+ F_q(u)=q^{-1}\#\{(b,c)\in R_q^2:bc=u\}.
+\]
+Three digits $a,b,c$ produce $(ad-c,d)^t$, where $d=bc-1$. For unit $d$, each choice of $b,c$ fixes a unique $a$ at prescribed first coordinate $x$. If $p\mid d$, primitivity forces $x$ to be a unit. Each $a$ gives a unit $c=ad-x$ and then a unique $b$. Thus
+\begin{equation}\label{local}
+ f_{3,q}(x,d)=(1-r^2)
+ \begin{cases}
+ F_q(d+1)&p\nmid d,\\
+ 1&p\mid d .
+ \end{cases}
+\end{equation}
+For every target $u$, taking $b$ over all units gives $q(1-r)$ solutions in total. For $p\mid u$ we can also take $c$ a unit, and these families are disjoint. Therefore
+\begin{equation}\label{minor}
+ f_{3,q}(x,d)\ge b_p\left(1+\1_{\{d\equiv-1\bmod p\}}\right).
+\end{equation}
+
+\subh{A lower bound of almost full mass}
+Under the uniform law on $U_n$ let $I,J$ count respectively the primes with $d\equiv-1,+1\pmod p$. At a given prime these disjoint marks have equal probability $a_p=p/(p^2-1)=r/(1-r^2)$, and the pairs of indicators are independent across primes. Put $W=(2^I+2^J)/2$, $\gamma=\prod b_p$. By \eqref{global} and \eqref{minor}, $H_3\ge \gamma W$. Moreover
+\[
+ \E_{\rm unif} \gamma W=\prod_{\pdiv} b_p(1+a_p)
+ =\prod_{\pdiv}(1-2r^2+r^3)\ge 1-2B,
+\]
+where $r=1/p$ inside products. Since $r\le1/3$, we have $b_p\le\e^{-r}$ and $a_p\le r+r^2/2\le\e^r-1$. Thus $\e^{-\alpha}W\ge \gamma W$ and $\E_{\rm unif}\e^{-\alpha}W\le1$. Replacing either $H_3$ or $\e^{-\alpha}W$ by $\gamma W$ decreases its expected overlap with $1$ by an amount in $[0,2B]$. The two original overlaps therefore differ by at most $2B$.
+
+\subh{Replacing the marks}
+Compare one pair of indicators to two independent $\Pois(r)$ increments. The categorical law has excess mass only at $(1,0),(0,1)$, since $1-2a_p\le\e^{-2r}$ and $a_p\ge r\e^{-2r}$. Its total variation distance is
+\[
+ 2(a_p-r\e^{-2r})\le 2(r^2/2+2r^2)=5r^2.
+\]
+Replacing one prime at a time changes the expectation of any $[0,1]$-valued test by at most $5B$ in total. Summing independent Poisson increments gives two independent $\Pois(\alpha)$ variables. Applying the estimate to the overlap with $1$ proves \eqref{short}. For the oriented walk one retains $2^I$ alone, giving the dashed curve in Figure~1 by the same argument.
+
+\newpage
+\head{5. A sharp estimate at four steps}
+\noindent
+Keep $q=p^e$, $r=1/p$. The predecessors $(u,v)^t$ of $(x,d)^t$ satisfy $ud-vx=1$. The fourth density is the average of \eqref{local} over these $q$ predecessors.
+
+\subh{Local calculation}
+If $d$ is a unit, $v$ runs through $R_q$. The mean of $F_q(v+1)$ is one by counting all $q^2$ pairs. When $p\mid v$, the value is $1-r$ since $v+1$ is a unit. Replacing this value by one on a fraction $r$ of the residues gives
+\[
+ f_{4,q}(x,d)=(1-r^2)(1+r^2)=1-r^4\qquad(p\nmid d).
+\]
+If $p\mid d$, then $x$ is a unit, $v\equiv-1/x\bmod p$, and $f_{4,q}(x,d)\ge b_p$. Equality holds if $x\not\equiv1\bmod p$, since then $v+1$ is a unit. Under the uniform law on $U_q$, the two cases $p\nmid d$ and $p\mid d$ have probabilities $p/(p+1)$ and $1/(p+1)$. Integrating the local deficit gives the upper bound
+\[
+ \frac{p}{p+1}r^4+\frac1{p+1}(1-b_p)=r^2 .
+\]
+Total variation of products is bounded by the sum of the local distances by telescoping. Projection can only decrease distance. Hence $D_4\le B$.
+
+\subh{A sign-invariant event}
+Let $G_p$ exclude $p\mid d$ with $x\equiv\pm1\bmod p$, and let $G=\bigcap_{\pdiv}G_p$. Both signs have the same local density on $G_p$, always below one. Under the uniform law and the oriented four-step law respectively, its masses are
+\begin{align*}
+ \Prob_{\rm unif}(G_p)&=1-\frac{2}{p^2-1},\\
+ \Prob(Z_4\bmod q\in G_p)&=\frac{p}{p+1}(1-r^4)+\frac{p-3}{p^2-1}b_p
+ =1-3r^2+2r^3 .
+\end{align*}
+On $G$ the product density is below one since every factor is. Independence across prime powers gives the two products in \eqref{four}. Their difference is precisely the deficit on $G$, which survives passage to the sign quotient.
+
+For $0\le z_i\le1$, the expression $\prod(1-z_i)$ lies between $1-\sum z_i$ and $1-\sum z_i+\tfrac12(\sum z_i)^2$ by the first two inclusion-exclusion bounds. Applying the lower estimate to the first product and the upper estimate to the second gives
+\begin{equation}\label{err}
+ 0\le B-D_4\le \tfrac92 B^2+3\sum_{\pdiv}p^{-3}.
+\end{equation}
+Indeed $2/(p^2-1)-2r^2=2r^4/(1-r^2)\le r^3$. Since $\sum p^{-3}\le B/P_*$, this proves the final assertion of Theorem~\ref{main}.\hfill$\square$
+
+\newpage
+\head{The exact criterion for a transition}
+\noindent
+We now prove Theorem~\ref{jump}. For each prime divisor there is an obstruction to four-step mixing. It is enough to test $G_p$ at that prime and allow every outcome at all the others. This is a well-defined event on $V_n$, since $G_p$ is invariant under negation. Its two masses calculated in \S5 give, with $r=1/p$,
+\begin{equation}\label{floor}
+ D_4 \ \ge\ r^2\left(3-2r-\frac{2}{1-r^2}\right)
+ \ \ge\ \frac{1}{12p^2}.
+\end{equation}
+The bracket decreases on $[0,1/3]$ and its value at $1/3$ is $1/12$. Thus $D_4\to0$ forces $P_*\to\infty$. Conversely, $P_*\to\infty$ implies $B\to0$ by comparison with the tail of $\sum_{m\ge1}m^{-2}$, and now \eqref{four} gives $D_4\to0$.
+
+\subh{How much overlap remains at three steps}
+Let $a\ge0$ and use the independent Poisson variables from \eqref{Phi}. The overlap $1-\Phi(a)$ is the mean of $\min(1,Z)$ for $Z=\e^{-a}(2^K+2^L)/2$. Since $Z\ge\e^{-a}$ and $\min(1,Z)\le\sqrt Z$, we obtain
+\begin{equation}\label{poissonerror}
+ \e^{-a}\le 1-\Phi(a)\le 2\exp\!\left[-(3/2-\sqrt2)a\right].
+\end{equation}
+Indeed $\sqrt Z\le \e^{-a/2}((\sqrt2)^K+(\sqrt2)^L)$, and $\E s^K=\exp(a(s-1))$. This also yields the finite bounds
+\[
+ \e^{-\alpha}-7B\le 1-D_3\le 2\exp\!\left[-(3/2-\sqrt2)\alpha\right]+7B .
+\]
+Once $P_*\to\infty$, these bounds show that $D_3\to1$ holds exactly when $\alpha\to\infty$.
+
+\subh{Existence and two ways to fail}
+For each integer $j\ge3$, multiply consecutive primes exceeding $j$ until their reciprocal sum first exceeds $j$. Divergence of the reciprocal-prime series guarantees termination. The resulting sequence meets both hypotheses. By contrast, prime levels tending to infinity have $\alpha\to0$ and hence $D_3\to0$. Multiplying every level of the constructed sequence by $3$ preserves divergence of $\alpha$ but forces $D_4\ge1/108$ by \eqref{floor}. This completes the proof.\hfill$\square$
+
+\subh{Scale of the assertion}
+Even a large number of prime factors need not give a large reciprocal sum. The finite examples in \S7 test the profile for moderate $\alpha$. The limiting assertion at distance one follows from the inequalities and the existence argument.
+
+\newpage
+\subh{When the lower bound is exact}
+The event $G$ can miss a deficit. We can decide whether it does using only the factorization of $n$.
+
+\begin{thm}\label{attain}
+For odd $n>2$ put
+\[
+ c_p=\begin{cases}2+1/(p-1)&p\parallel n,\\2&p^2\mid n,\end{cases}
+ \qquad c=\begin{cases}c_3&3\mid n,\\ \min_{\pdiv}c_p&3\nmid n.\end{cases}
+\]
+The lower bound in \eqref{four} is attained exactly when
+\[
+ m_n=\frac{1+c}{2}\prod_{\pdiv}b_p\ \ge\ 1 .
+\]
+More precisely, $m_n$ is the minimum of $H_4$ on $G^c$.
+\end{thm}
+\begin{proof}
+Call a local vector exceptional if it lies outside $G_p$. Of its two signs, one has density $b_p$ and the other has density at least $c_p b_p$. To see this, take the sign with $x\equiv1\bmod p$. All its predecessors have $p\mid v+1$. The two disjoint unit choices in \S4 give at least $2b_p$. For $q=p$, $v+1=0$ and there are precisely $2p-1$ pairs with zero product, giving ratio $(2p-1)/(p-1)=c_p$. For $e\ge2$ take $d=0$, $x=1+p$. Then $v+1=p/(1+p)$ has valuation one, so exactly one of the two factors must be a unit. The ratio is precisely two.
+
+At every other prime each ratio to $b_p$ is at least one. Thus further exceptional primes cannot lower either product, even if their preferred signs disagree. If $3\nmid n$, choosing an exceptional vector at a minimizing prime and taking $(2,0)^t$ at all others attains the minimum stated. If $3\mid n$ and the vector is exceptional at 3, the same construction attains the minimum with the exceptional choice at 3. Otherwise $d$ is a unit at 3 and each sign there has density $(5/3)b_3$. An exceptional prime elsewhere then gives ratio at least $(5/3)(3/2)> (1+c_3)/2$ relative to $\prod b_p$. All these choices lift by Chinese remaindering. Since the uniform law has full support, the deficit outside $G$ vanishes exactly when $m_n\ge1$.
+\end{proof}
+
+At level 9, $m_9=8/9$. The lower bound is $1/108$, whereas $D_4=5/324$. Even among levels coprime to 3, strict inequality occurs at $175=5^2\cdot7$, where $m_{175}=41472/42875$. Among prime powers the bound is exact at $3$ and at all powers of primes $p\ge5$. It is strict at $3^e$ for $e\ge2$.
+
+\subh{Why the first three digits can still be far from uniform}
+A maximum-entry bound may be tiny on a graph with many vertices. At one step each occupied vertex has mass $1/n$, yet $D_1$ tends to one. The estimates above count aggregate deficits. This explains why the Euclidean estimate below does not determine the transition shown in Figure~1.
+
+\newpage
+\head{6. Euclidean convergence and the corrected rate}
+\noindent
+For this section allow all $n>2$, including even levels. Let $A_n$ be the adjacency matrix on $V_n$ with edge test $\det(u,w)=\pm1$, and put $P=A_n/n$. Let $J_N$ be the $N$-by-$N$ matrix with entries $1/N$.
+\begin{thm}\label{rate}
+The Euclidean operator norm $C_n=\|P-J_N\|_{2\to2}$ is
+\[
+ C_n=\max_{\pdiv}\rho_p,\qquad
+ \rho_2=\tfrac12,\q \rho_3=\tfrac13,\q \rho_p=p^{-1/2}\quad(p\ge5).
+\]
+For all $t\ge0$ and $x,y\in V_n$,
+\begin{align}
+ \|P^te_x-\pi\|_2^2&=P^{2t}(x,x)-1/N
+   =\frac{\tr(P^{2t})-1}{N}\le(1-1/N)C_n^{2t},\label{return}\\
+ |P^t(y,x)-1/N|&\le(1-1/N)C_n^t.\label{point}
+\end{align}
+\end{thm}
+\noindent
+For odd $n$, the norm follows from Nica \cite[Thms.~1.12--1.13]{nica}. We include a proof covering powers of two to make the dependence on the digits explicit.
+
+\begin{proof}
+On oriented primitive vectors set $T_q(v,w)=\1_{\{\det(v,w)=1\}}$, without normalization. Negation $R$ satisfies $T_q^*=RT_q=T_qR$. Thus $T_q$ is normal, its even part is Farey adjacency and its odd part is skew-symmetric. At level 2 negation acts trivially.
+
+At a prime $p$, distinct rows have one common successor for independent vectors and none for proportional vectors. Hence $T_pT_p^*=pI+\mathbf1\mathbf1^t-\bigoplus_L J'_L$, with $J'_L$ all ones on a punctured line. Functions constant on each line carry the adjacency of $K_{p+1}$, since every other line supplies one successor. On the orthogonal complement all singular values are $\sqrt p$. This complement has a nonzero even part exactly for $p\ge5$, as each line has $(p-1)/2$ sign pairs for odd $p$.
+
+Now take $q=p^e$ with $e\ge2$, $h=q/p$. Pulled-back functions from level $h$ carry $pT_h$, since a determinant-one solution has $p$ lifts for each fixed lifted row. The orthogonal complement consists of functions of sum zero on each reduction fiber. To compute the Gram matrix there, write $w=av+cu$ with $\det(v,u)=1$. Common successors have the form $sv+u$ with $cs=a-1$. Their number is $g=\gcd(c,q)$ if $w\equiv v\bmod g$, and zero otherwise. For distinct fibers this count depends only on the two reductions. Indeed if $h\nmid c$, the reductions fix $g$ and the congruence, while if $h\mid c$ the congruence fails.
+
+\newpage
+Inside one fiber label the $p^2$ lifts by $v_0+hz$ with $z\in\mathbb F_p^2$. Partition these labels into lines parallel to $v_0\bmod p$. Since $q\mid h^2$, the determinant of two lifts vanishes modulo $q$ precisely on the same line. The diagonal Gram block is
+\[
+ qI+h\left(\mathbf1\mathbf1^t-\bigoplus_{i=1}^p J'_i\right),
+\]
+where $J'_i$ is all ones on a line. On the fiber-sum-zero space its eigenvalues are zero on line constants and $q$ on line-sum-zero functions. Thus the new singular values after division by $q$ are zero or $1/\sqrt q$. The largest nonconstant even ratio remains $\rho_p$ at every power, including $q=4$. Odd ratios are at most $\rho_p$ for $p\ne3$, and at most $1/\sqrt3$ at powers of 3.
+
+The normalized oriented operator is the tensor product of the local ones. In an eigenbasis of definite parity, global evenness requires an even number of odd factors. A product involving odd factors therefore includes one at a prime other than 3. Every nonconstant globally even ratio is at most $\max\rho_p$ in modulus, and a single even nonconstant factor attains it. Symmetry and transitivity give both equalities in \eqref{return}. Applying the operator bound to $e_x-\pi$ gives the first estimate. Pairing with $e_y-\pi$ gives the second.
+\end{proof}
+
+\subh{The distinction at levels 15 and 21}
+The smallest-prime rule in \cite[Lem.~8.1]{stanier} and \cite[Lem.~4.7.1]{thesis} misses exactly the odd multiples of 15 or 21. Here $1/\sqrt5$ or $1/\sqrt7$ exceeds $1/3$. The two-root product identity itself holds at 15 and 21. The rate discrepancy occurs already among ordinary products, independently of the extra spectral multiplicities \cite{eastwood}.
+
+By \eqref{return} the Euclidean error is strictly below $\delta>0$ exactly when
+\[
+ \tr(P^{2t})<1+N\delta^2 .
+\]
+For the tolerance in \cite[Thm.~6.1.1]{thesis}, a sufficient test is $\sqrt{1-1/N}\,C_n^t<\delta$. The displayed $\delta\le C^t$ in that theorem reverses the direction needed for a guarantee. Even after correcting this direction, the value $C=1/3$ fails at level 15. Exact counting from any vertex gives
+\[
+ \|P^5e_x-\pi\|_2^2=\frac{6\,018\,996\,435}{15^{10}}-\frac1{96}
+ =\frac{26\,072\,603}{1\,230\,187\,500\,000}>3^{-10}.
+\]
+The same count refutes a coordinate bound of $3^{-10}$ after ten digits. Even with indexing from zero, the fourteen-digit return error exceeds $3^{-13}$ (see the supplement). For $\delta=0.0045$ the Euclidean error is $0.004604$ at five steps and $0.002026$ at six, rounded. Monotonicity shows the first success is six. The simpler sufficient test $C_n^t<\delta$ first succeeds at seven.
+
+\newpage
+\subh{The probability law on convergents}
+Corollary 6.2.3 of \cite{thesis} does not specify a distribution on the digits. With independent uniform residues the law of the convergent after $t$ digits satisfies \eqref{point}, by Lemma~\ref{frame}. This is an upper bound on the error. If the digits are indexed from $b_0$ through $b_k$, there are $k+1$ steps. A deterministic sequence need not give uniform frequencies even on its visited set. Repeating $(1,0,-1,0)$ yields the repeating sequence $1,\infty,0,\infty$, since $s(a)s(0)$ is minus the translation matrix of parameter $a$.
+
+\subh{What the earlier counts imply}
+Let $Q_k^\epsilon(q)$ count length-$k$ products of the matrices $s(b)$ equal to $\epsilon I$ over $R_q$. If a word ends at $\epsilon e_1$ its matrix is upper triangular with diagonal $\epsilon,\epsilon$. Adding $h$ to the first digit multiplies the product on the left by $\left(\begin{smallmatrix}1&h\\0&1\end{smallmatrix}\right)$. The oriented endpoint is preserved and exactly one value of $h$ kills the upper-right entry. Each orbit has size $n$. Consequently for $k\ge1$,
+\[
+ P^k([e_1],[e_1])=n^{1-k}\sum_{\epsilon=\pm1}
+     \prod_{\pl} Q_k^\epsilon(p^e).
+\]
+The prime-power counts in \cite{boe} and the path interpretation in \cite{benz} put the Euclidean identity \eqref{return} in an existing enumerative framework. We make no priority claim for the return counts.
+
+\head{7. Checks and attempts to falsify the formulas}
+\noindent
+We propagated a point mass by integer adjacency and independently computed the local column multiplicities. The two methods agreed at every endpoint at times 2, 3 and 4 for 27 levels, including $45$, $75$ and $105$. The table reports rounded values. For small primes the estimates can be vacuous, as $7B>1$ at level 15. All comparisons used rational arithmetic, with interval bounds for the exponentials.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$n$ & $D_2$ & $D_3$ & $\Phi(\alpha)$ & $D_4$ & $B$\\
+\midrule
+15   & .185417 & .103333 & .186320 & .028037 & .151111\\
+45   & .234028 & .120926 & .186320 & .033379 & .151111\\
+105  & .264862 & .139653 & .210054 & .038603 & .171519\\
+1001 & .221524 & .133258 & .143465 & .024074 & .034590\\
+$n_0$& .073155 & .063690 & .063520 & .000655 & .000667\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $n_0$ is the product of the nine primes from 101 to 139. For the last two rows we aggregated equal pairs of local counts using \eqref{global}. At $n_0$, the oriented profile differs from $D_3$ by more than $0.00491$, exceeding $7B<0.00468$. At 45, averaging signs separately at each prime gives $47/400$, whereas the true $D_3$ is $653/5400$.
+
+\newpage
+\linespread{1.0}\selectfont
+\subh{Independent fourth-step check}
+We also counted four-digit words by successively multiplying a vector on the left by $s(b)$, starting at $e_1$. Reversing a word preserves its probability at a fixed length, so this recurrence gives the same marginal law. It need not produce the same joint law over time. Direct enumeration checked the recurrence for every odd level from 3 through 17. Full-modulus counts agreed with the products of local counts for all odd levels from 3 through 201. Tests of Theorem~\ref{attain} included 110 distinct levels. These checks supplement the proofs.
+
+\subh{A finite test with 77,649 prime factors}
+Take the product of the primes from $151$ to $988\,661$ inclusive. It has $428\,697$ decimal digits and $\alpha$ lies between $1.000000350$ and $1.000000351$. The supplement gives the enclosures
+\[
+ 0.253359211\le D_3\le0.254049783,\qquad
+ 0.001095120\le D_4\le0.001101502 .
+\]
+These use integer arithmetic on the factors, with no Poisson approximation. At a prime $p$, the two marks in \S4 have probabilities $p/(p^2-1)$ each under the uniform law. Under the oriented three-digit law their probabilities are $(2p-1)/p^2$ and $(p-1)/p^2$, by counting $bc=0,2$. Convolving these two categorical laws separately gives tables of the two mark counts. Symmetrizing the walk table and testing the cells of positive deficit gives a lower bound. Integrating the deficit of $\gamma W$ gives an upper bound. We keep counts below five in each coordinate, verifying that $\gamma(2^5+1)/2\ge1$, so discarded cells contribute no upper deficit. Each retained probability is rounded down to a multiple of $10^{-40}$ at every step. Since convolution does not increase the sum of absolute errors, the total rounding loss per table is at most $25\cdot77\,649\cdot10^{-40}$.
+
+At four steps the lower bound is \eqref{four}. An upper bound is one minus the product of the local overlaps. This follows by taking the minimum of the two product laws pointwise. At a prime the only oriented surplus is at $(1,0)^t$, with probability $(2p-1)/p^3$ against $1/(p^2-1)$ under uniformity.
+
+The example near $\alpha=1$ tests the size of the drop. Its bounds do not distinguish the two ways of handling signs. For that test take the primes from $401$ through $775\,393$. The actual three-step distance exceeds $0.23081$, while averaging signs independently gives at most $0.21663$. The certified gap exceeds $7B$ at that level.
+
+\subh{Formal verification}
+The accompanying Lean development proves both directions of Theorem~\ref{jump} for actual uniform words from any initial frame, including existence of a sequence and the separate criterion for $D_4$. It proves the three-step part of \eqref{short}, both bounds in \eqref{four}, the asymptotic $D_4/B\to1$, and \eqref{floor}--\eqref{poissonerror}. The code uses left multiplication by the first digit to count the words at four steps. The proof in \S5 averages over the last transition. Both compute the same endpoint law.
+
+For all $n>2$, Lean proves convergence, the iterated bound in \S3, the exact Euclidean tolerance test and the spectral estimates with $C_n$ defined by the centered eigenvalues. Its arithmetic evaluation, the remaining two-step mass inputs and the minimum in Theorem~\ref{attain} have paper proofs. At 15 Lean verifies rate violations at sixteen steps for returns and eight for Euclidean distance. The sharper finite witnesses are computed separately.
+
+\newpage
+\head{Verification and references}
+\subh{Disclosure}
+OpenAI Codex agents developed the mathematical arguments, generated the formal proofs and numerical checks, and drafted the text. Claude critically reviewed the mathematics and selected proof statements. The Lean kernel checked the formal proofs. These checks address separate questions and the preprint has not undergone journal peer review.
+
+\subh{Reproducibility}
+The supplement includes the source of the preprint, the figure generator, the Lean modules, a script for a clean build, a verification transcript and four independent computational checks. The development uses Lean 4.35.0 with a pinned Mathlib revision. The numerical checks use only the Python standard library. The principal statements are \texttt{transition\_iff}, \texttt{digit\_transition\_iff}, \texttt{fourth\_iff}, \texttt{four\_sharp} and \texttt{realized} in \texttt{Transition.lean}.
+
+\noindent\href{https://github.com/AlexanderEastwood/abc-168/tree/main/arithmetic/farey-walks}{Source, proof and reproduction instructions on GitHub}
+
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\begin{thebibliography}{9}
+\bibitem{benz} S.~Benzaira, I.~Short, M.~van Son and A.~Zabolotskii,
+\href{https://arxiv.org/abs/2410.23400}{Enumerating tame friezes over $\Z/n\Z$}, arXiv:2410.23400 (2024), especially \S\S2 and 4.
+\bibitem{boe} B.~B\"ohmler and M.~Cuntz,
+\href{https://www.mat.univie.ac.at/~slc/wpapers/s91boecun.pdf}{Frieze patterns over finite commutative local rings},
+\emph{S\'em. Lothar. Combin.} \textbf{91} (2025), B91c, 18 pp.
+\bibitem{eastwood} A.~Eastwood,
+\href{https://github.com/AlexanderEastwood/abc-168/tree/45559f8e64b5a98bc8e4d4c41c0dcafa25dee9d2/arithmetic/farey}{When does the two-root product formula hold for Farey graphs?}
+Research note and Lean files (2026).
+\bibitem{lecam} L.~Le Cam,
+\href{https://msp.org/pjm/1960/10-4/pjm-v10-n4-p11-p.pdf}{An approximation theorem for the Poisson binomial distribution},
+\emph{Pacific J. Math.} \textbf{10} (1960), 1181--1197.
+\bibitem{nica} B.~Nica,
+\href{https://doi.org/10.1007/s10801-016-0712-8}{Unimodular graphs and Eisenstein sums},
+\emph{J. Algebraic Combin.} \textbf{45} (2017), 423--454. See also \href{https://arxiv.org/pdf/1505.05034v2}{arXiv:1505.05034v2}.
+\bibitem{stadje} W.~Stadje,
+\href{https://doi.org/10.1017/S0963548302005308}{The residues modulo $m$ of products of random integers},
+\emph{Combin. Probab. Comput.} \textbf{11} (2002), 529--540.
+\bibitem{thesis} M.~Stanier,
+\href{https://doi.org/10.21954/ou.ro.00014cd6}{Farey Maps, Spectra and Integer Continued Fractions},
+PhD thesis, The Open University (2022), \S\S4.7, 6.1--6.2.
+\bibitem{stanier} M.~Stanier,
+\href{https://www.iam.fmph.uniba.sk/amuc/ojs/index.php/amuc/article/view/1723}{Regular coverings and parallel products of Farey maps},
+\emph{Acta Math. Univ. Comenianae} \textbf{91} (2022), 1--18.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -4,6 +4,8 @@
 
 [Paper (PDF)](Farey-products.pdf) · [LaTeX source](Farey-products.tex) · [Full Lean proof](proof/README.md) · [Verification log](proof/verified.txt) · [Impact on other results](impact/README.md)
 
+**[Follow-up on random walks and modular continued fractions](../farey-walks/README.md)** · [Transition theorem in Lean](../farey-walks/proof/Transition.lean)
+
 For coprime integers $\ell,m>2$, the shortcut that adds equal numbers of the two roots $\pm\sqrt{\ell m}$ works **if and only if each factor is an odd prime or 4**. The first failure within the printed restrictions and this range is $24=8\cdot3$. The graph has 534,528 closed walks of length four, counting all starting vertices. The shortcut gives 506,880.
 
 ## What gets lost?

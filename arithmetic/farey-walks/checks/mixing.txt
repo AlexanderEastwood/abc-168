@@ -1,0 +1,21 @@
+n=15, N=96, all 96 starts x 96 endpoints, t=1..14
+  All 14 digit-product marginals from infinity match the walk.
+  First strict Euclidean violation at t=5.
+  First strict maximum-coordinate violation at t=10.
+  Returns at t=10 from each start = 6018996435 out of 576650390625.
+  ||p_5-u||_2^2 = p_10(x,x)-1/96 = 26072603/1230187500000 > 1/59049 = 3^-10.
+  Even allowing one extra digit, return error at t=14
+  is 50412307483/62278242187500000 > 1/1594323 = 3^-13.
+  Euclidean tolerance 0.0045 first reached at step 6.
+  Squared Euclidean error at step 6 = 1135660091/276792187500000.
+  Checked ||p_t-u||_2^2 <= (1-1/96)/5^t throughout.
+n=21, N=192, all 192 starts x 192 endpoints, t=1..30
+  All 30 digit-product marginals from infinity match the walk.
+  First strict Euclidean violation at t=10.
+  First strict maximum-coordinate violation at t=20.
+  Returns at t=20 from each start = 1449054403368824605098417 out of 278218429446951548637196401.
+  ||p_10-u||_2^2 = p_20(x,x)-1/192 = 253966075802249201/847903784981185672037169984 > 1/3486784401 = 3^-20.
+  Even allowing one extra digit, return error at t=30
+  is 249322501335788213583996041/14142934214452309639680156445153635518784 > 1/68630377364883 = 3^-29.
+  Checked ||p_t-u||_2^2 <= (1-1/192)/7^t throughout.
+PASS
