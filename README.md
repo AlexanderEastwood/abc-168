@@ -28,6 +28,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 ## What we found
 
+**[When six primes block a reversal](arithmetic/farey-blocks/README.md).** In a fixed three-step Farey walk comparison, all 62 nonempty proper subsets of six primes allow a reversal for suitable starting levels. Together the six block it. The construction works for every size from six onward. [Lean theorem](arithmetic/farey-blocks/proof/ArbitraryBlocks.lean) · [Proof guide](arithmetic/farey-blocks/Proof.md) · [AI authorship and verification](arithmetic/farey-blocks/Verification.md)
+
 **[When a fourth digit changes the distribution](arithmetic/farey-walks/README.md).** For odd levels, the three-step distance to uniform tends to one and the four-step distance to zero exactly when the least prime divisor and the sum of the reciprocals of the distinct prime divisors both diverge. [Preprint](arithmetic/farey-walks/Farey-walks.pdf) · [Lean proof](arithmetic/farey-walks/proof/Transition.lean) · [Large numerical checks](arithmetic/farey-walks/checks/challenge_transition.txt)
 
 **[When the Farey spectrum formula works](arithmetic/farey/README.md).** For coprime factors above two, the two extra roots give the full spectrum exactly when each factor is an odd prime or 4. The correction changes two tabulated spectra. A separate error affects random-walk estimates, while the Ramanujan list survives. [Paper](arithmetic/farey/Farey-products.pdf) · [Lean](arithmetic/farey/proof/README.md) · [Impact](arithmetic/farey/impact/README.md)

@@ -1,0 +1,15 @@
+Normalized slope upper bound from 23 and 29 alone, x 10^9 -5002/4097
+Smallest safe inverse multiplier 218901860/264743569 < 827/1000.
+Single-prime counterexample, G23(12)-G23(11.99) = 411707/23484059346132000
+Size 6 positive endpoint, all deletions negative, 52 terminal regions.
+Size 7 positive endpoint, all deletions negative, 64 terminal regions.
+Size 8 positive endpoint, all deletions negative, 83 terminal regions.
+Size 9 positive endpoint, all deletions negative, 77 terminal regions.
+Size 10 positive endpoint, all deletions negative, 63 terminal regions.
+Prefix width, density, shift range and common-factor obstruction pass.
+Seed interval 2999999/250000 to 12, 59 terminal regions for 1024 choices.
+Seed threshold residual 19982006113283489494638896135956273488017/55102223050149826746566842343486517076783497530984941423
+All ten seed deletions stay negative throughout the allowed tail budget.
+Postponement and crossing inequalities pass for all thresholds at least 10^7.
+Size 20 verified, including all twenty deletions. Added primes (65640889, 109401881, 182336489, 303894167, 506490407, 844150823, 1406918039, 2344863523, 3908105899, 3908105909)
+PASS
