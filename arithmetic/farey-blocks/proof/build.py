@@ -40,7 +40,8 @@ def run(dst, jobs):
     requested = set()
     for unit in units:
         requested.update(re.findall(r'^#print axioms (\S+)', (src/(unit+'.lean')).read_text(), re.M))
-    if names != requested or 'FareyProfile.Seed.arbitrary_blocks' not in names:
+    required = {"FareyProfile.Seed." + t for t in ("minimal_sizes", "strong_sizes", "sign_sizes", "walk_test", "five_test_fails_iff", "reversing_examples", "arbitrary_blocks")}
+    if names != requested or not required.issubset(names):
         raise RuntimeError(('Incomplete axiom audit', requested - names, names - requested))
     print(len(fs),'Lean files,',len(names),'named declarations audited')
     print(logs)

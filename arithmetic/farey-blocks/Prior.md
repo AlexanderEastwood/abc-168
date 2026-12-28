@@ -2,7 +2,7 @@
 
 [Research note](README.md) · [Proof guide](Proof.md)
 
-**The prime-selection idea has a clear precedent.** The narrower result here is a construction for a specified comparison of three-step total variation distances. We did not locate this statement in the sources reviewed. The search does not establish priority.
+**The prime-selection idea has a clear precedent.** This note classifies the possible sizes of minimal obstructions for a specified comparison of three-step total variation distances. Its exclusion of sizes three through five uses two bounds for a running maximum after fixing the small prime configuration. We did not locate this statement in the sources reviewed. The search does not establish priority.
 
 ## Prime products
 
@@ -19,4 +19,4 @@ The short-interval prime estimate is classical. Nagura's [*On The Interval Conta
 * Benzaira, Short, van Son and Zabolotskii use coprime products of directed Farey graphs and path counting in [*Enumerating tame friezes over the integers modulo n*, Lemmas 2.1–2.2](https://arxiv.org/pdf/2410.23400#page=3). The comparison in this note uses the full endpoint law after opposite orientations are paired.
 * Borda studies convergents of random real numbers for a fixed modulus in [*Equidistribution of continued fraction convergents*](https://arxiv.org/abs/2303.08504). Here the digit law is uniform on residues, the time is fixed, and the levels vary.
 
-The targeted search covered Farey and Platonic graphs, finite-ring walks, modular continued fractions, product total variation, prime-product thresholds and primitive abundant numbers. Alternative formulations, unindexed work and unpublished results remain possible. There is no claim of a new prime interval theorem, a general mixing law or a complete classification.
+The targeted search covered Farey and Platonic graphs, finite-ring walks, modular continued fractions, product total variation, prime-product thresholds and primitive abundant numbers. Alternative formulations, unindexed work and unpublished results remain possible. There is no claim of a new prime interval theorem, a general mixing law or an enumeration of all individual larger blocks.

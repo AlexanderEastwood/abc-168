@@ -10,9 +10,10 @@ for row in Path('SHA256SUMS').read_text().splitlines():
     h,f=row.split('  ',1)
     if hashlib.sha256(Path(f).read_bytes()).hexdigest()!=h:
         raise SystemExit('Checksum mismatch: '+f)
-r=subprocess.check_output([sys.executable,'-IB','-S','checks/SwarmAttack.py'])
-if r!=Path('checks/SwarmAttack.txt').read_bytes():
-    raise SystemExit('Independent check did not reproduce')
+for name in ('SwarmAttack','GapAttack'):
+    r=subprocess.check_output([sys.executable,'-IB','-S','checks/'+name+'.py'])
+    if r!=Path('checks/'+name+'.txt').read_bytes():
+        raise SystemExit('Independent check did not reproduce: '+name)
 print('Checksums and rational replay passed.')
 PY
 cd "${MATHLIB_PROJECT:-$root/proof}"

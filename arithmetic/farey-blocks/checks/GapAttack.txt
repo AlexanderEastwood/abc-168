@@ -1,0 +1,24 @@
+(19, 37, 41, 43, 47) floor 8897898229190885376000/10403102674222034983273 endpoint x 10^9 -147930462906961630859375/5664286628774314711772679
+  exact increasing upper envelope x 10^9 -147930462906961630859375/5664286628774314711772679
+(23, 29, 31, 37, 41) floor 26040197856205209600000/30861663072865225181729 endpoint x 10^9 -3343046163044862578125/355218909926614958294994
+  exact increasing upper envelope x 10^9 -3343046163044862578125/355218909926614958294994
+  loose envelope moving 19 too, x 10^9 12148836471914983515625/629365180974923856863631
+Upper score 12 times the floors at 37 and 41 straddles the root.
+  size 1 eligible 19 positive 2 insufficient room 0
+    largest eligible endpoint x 10^9 (19,) -4656927031250/11766390730479
+  size 2 eligible 168 positive 42 insufficient room 0
+    largest eligible endpoint x 10^9 (19, 37) -52481246406250/230692569776361
+  size 3 eligible 921 positive 409 insufficient room 0
+    largest eligible endpoint x 10^9 (19, 37, 41) -76150037016640625/552970089753937317
+  size 4 eligible 3515 positive 2470 insufficient room 4
+    largest eligible endpoint x 10^9 (19, 37, 41, 43) -215243412213907890625/3062190365603089450884
+  size 5 eligible 9933 positive 10416 insufficient room 260
+    largest eligible endpoint x 10^9 (23, 29, 31, 37, 41) -3343046163044862578125/355218909926614958294994
+Checked 27895 blocks on 21 primes from 13 to 101.
+Minimal positive endpoint cases [(13,), (17,), (19, 23), (19, 29), (19, 31)]
+Substituting 53 for 47 raises the raw endpoint x 10^9 by 115937500/14080527879
+Examples of sizes 6 through 11 pass every single deletion.
+Negative control (29, 31, 37, 41, 43, 47, 53, 59, 61, 67) negative endpoint but no reversal, 12F = 15849590626611363740351843118677911142400000000/1676388316335286128737447153174645355057881933
+Large-floor control (10007, 10009, 10037, 10039, 10061) negative endpoint, near-12 pre-score above root.
+Common witness ruled out for both 29 and 23*29.
+PASS

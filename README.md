@@ -28,7 +28,7 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 ## What we found
 
-**[When six primes block a reversal](arithmetic/farey-blocks/README.md).** In a fixed three-step Farey walk comparison, all 62 nonempty proper subsets of six primes allow a reversal for suitable starting levels. Together the six block it. The construction works for every size from six onward. [Lean theorem](arithmetic/farey-blocks/proof/ArbitraryBlocks.lean) · [Proof guide](arithmetic/farey-blocks/Proof.md) · [AI authorship and verification](arithmetic/farey-blocks/Verification.md)
+**[Why three, four and five are missing](arithmetic/farey-blocks/README.md).** For the specified three-step Farey walks, a minimal set of primes blocking a reversal can have size 1, 2 or any size from 6 onward. Five divisibility checks decide every case through size five. [Lean classification](arithmetic/farey-blocks/proof/BlockClassification.lean) · [Proof of the gap](arithmetic/farey-blocks/Classification.md) · [AI authorship and verification](arithmetic/farey-blocks/Verification.md)
 
 **[When a fourth digit changes the distribution](arithmetic/farey-walks/README.md).** For odd levels, the three-step distance to uniform tends to one and the four-step distance to zero exactly when the least prime divisor and the sum of the reciprocals of the distinct prime divisors both diverge. [Preprint](arithmetic/farey-walks/Farey-walks.pdf) · [Lean proof](arithmetic/farey-walks/proof/Transition.lean) · [Large numerical checks](arithmetic/farey-walks/checks/challenge_transition.txt)
 
