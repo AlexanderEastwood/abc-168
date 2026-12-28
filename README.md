@@ -28,6 +28,8 @@ This is an exploratory, AI-assisted research note with reproducible checks. The 
 
 ## What we found
 
+**[Changing one prime fills the gap](arithmetic/farey-pairs/README.md).** In the same three-step Farey walk window, minimal blockers of sizes 3, 4 and 5 are impossible for (7,11) and all occur for (7,17). For (11,q) with prime q ≥ 127, every eligible multiplier with at most ⌊q/20⌋ distinct prime factors above q permits a reversal. [Lean comparison](arithmetic/farey-pairs/proof/PairChange.lean) · [Growing lower bound](arithmetic/farey-pairs/proof/PairFamily.lean) · [AI authorship and verification](arithmetic/farey-pairs/Verification.md)
+
 **[Why three, four and five are missing](arithmetic/farey-blocks/README.md).** For the specified three-step Farey walks, a minimal set of primes blocking a reversal can have size 1, 2 or any size from 6 onward. Five divisibility checks decide every case through size five. [Lean classification](arithmetic/farey-blocks/proof/BlockClassification.lean) · [Proof of the gap](arithmetic/farey-blocks/Classification.md) · [AI authorship and verification](arithmetic/farey-blocks/Verification.md)
 
 **[When a fourth digit changes the distribution](arithmetic/farey-walks/README.md).** For odd levels, the three-step distance to uniform tends to one and the four-step distance to zero exactly when the least prime divisor and the sum of the reciprocals of the distinct prime divisors both diverge. [Preprint](arithmetic/farey-walks/Farey-walks.pdf) · [Lean proof](arithmetic/farey-walks/proof/Transition.lean) · [Large numerical checks](arithmetic/farey-walks/checks/challenge_transition.txt)

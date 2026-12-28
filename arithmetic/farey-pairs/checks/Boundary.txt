@@ -1,0 +1,17 @@
+q 127 size 6 strict start and shifted range pass full sum checked
+q 131 size 6 strict start and shifted range pass full sum checked
+q 139 size 6 strict start and shifted range pass full sum checked
+q 149 size 7 strict start and shifted range pass full sum checked
+q 157 size 7 strict start and shifted range pass full sum checked
+q 163 size 8 strict start and shifted range pass full sum checked
+q 179 size 8 strict start and shifted range pass full sum checked
+q 181 size 9 strict start and shifted range pass full sum checked
+q 191 size 9 strict start and shifted range pass full sum checked
+q 199 size 9 strict start and shifted range pass full sum checked
+q 211 size 10 strict start and shifted range pass full sum checked
+q 229 size 11 strict start and shifted range pass all base knots checked
+q 257 size 12 strict start and shifted range pass all base knots checked
+q 509 size 25 strict start and shifted range pass all base knots checked
+q 1009 size 50 strict start and shifted range pass all base knots checked
+q 5003 size 250 strict start and shifted range pass all base knots checked
+PASS
