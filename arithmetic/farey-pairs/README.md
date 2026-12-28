@@ -2,7 +2,7 @@
 
 **Replacing 11 with 17 fills all three missing sizes.** For the three-step Farey walks below, a minimal blocker can contain 3, 4 or 5 primes at $(7,17)$. All three sizes are impossible at $(7,11)$. The two pairs together realize every positive size. The [earlier proof](../farey-blocks/README.md) supplies sizes 1, 2 and every size from 6 onward at $(7,11)$.
 
-There is also an infinite family with the opposite behavior. At $(11,q)$ for prime $q\ge127$, **every** eligible multiplier using at most $\lfloor q/20\rfloor$ primes permits a reversal. The minimum possible number of primes in a blocker therefore grows without bound along this family, subject to the qualification about the score window below.
+**Update for $(11,q)$, prime $q\ge127$.** The [full reversal criterion](../farey-growth/README.md) now covers every multiplier regardless of size. A reversal exists exactly when both scores can fit inside the window. The original bound $\lfloor q/20\rfloor$ below is a special case.
 
 [Proof guide](Proof.md) · [Compare the two pairs](proof/PairChange.lean) · [Growing lower bound](proof/PairFamily.lean) · [Reproduce the checks](Verification.md) · [Related work](Prior.md)
 
@@ -16,7 +16,7 @@ Take the same multiplier $19\cdot23$ in both experiments. It blocks at $(7,11)$ 
 |---|---|---|
 | $(7,11)$ | 1, 2 | [Every size from six onward occurs](../farey-blocks/README.md) |
 | $(7,17)$ | 3, 4, 5 | Every eligible singleton and pair permits a reversal |
-| $(11,q)$, prime $q\ge127$ | None | Every blocker has more than $q/20$ factors |
+| $(11,q)$, prime $q\ge127$ | None | [Every blocker has an empty comparison set](../farey-growth/proof/Growth.lean) |
 
 The following are [strict examples](proof/PairExamples.lean) for $(7,17)$. For the full block, the right walk ends strictly closer for every allowed start. There is at least one allowed start at which it is closer both before and after. All statements hold for every auxiliary cutoff.
 
@@ -55,11 +55,11 @@ For minimality test every divisor $1<M<R$ using its own allowed start at that sa
 
 ## How far the result goes
 
-For $(11,127)$ every block through size 6 permits a reversal. For $(11,1009)$ every block through size 50 does. The bound gives no matching construction at 7 or 51. Neither 127 nor the factor 20 is claimed optimal.
+The original argument proves a reversal through size 6 for $(11,127)$ and through size 50 for $(11,1009)$. The [follow-up](../farey-growth/README.md) raises these guaranteed ranges to 60 and 654. At any size, the density alone decides feasibility and hence the existence of a reversal for this family.
 
-The ordinary definition counts a block with no allowed starts as a blocker. For each pair and cutoff, [existence](proof/PairExistence.lean) follows by exhausting the score window and taking a minimal divisor that still blocks. This argument leaves open whether a minimal blocker with an allowed start always exists for the large-prime family. The lower bound holds in either case. The explicit $(7,17)$ examples all have allowed starts.
+The ordinary definition counts a block with no allowed starts as a blocker. For each pair and cutoff, [existence](proof/PairExistence.lean) follows by exhausting the score window and taking a minimal divisor that still blocks. For $(11,q)$ with prime $q\ge127$, the [new proof](../farey-growth/proof/Growth.lean) shows every blocker has this empty-window property. The explicit $(7,17)$ examples all have allowed starts.
 
-Open questions include the exact minimum in the large-prime family, the sizes beyond five at $(7,17)$, and a classification over all prime pairs.
+Open questions include the least sufficient cutoff in the $(11,q)$ family, the sizes beyond five at $(7,17)$ and a classification over all prime pairs.
 
 ## Authorship and review
 

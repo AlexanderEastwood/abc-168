@@ -1,0 +1,14 @@
+Small-q control 13 (17, 19) F = 29859840/33698267 positive profile on (9.5,12], 2 proper subblock tests
+Small-q control 17 (19, 23, 29) F = 1770389913600/2035346265217 positive profile on (9.5,12], 6 proper subblock tests
+Small-q control 19 (23, 29, 31, 37) F = 387502944288768000/447783158585412649 positive profile on (9.5,12], 14 proper subblock tests
+First-prefix argument, relative positive contribution bounded by 24230088301977/36700160000000
+q, first infeasible size, last prime
+127 61 479
+131 64 503
+211 110 919
+503 300 2713
+1009 655 6329
+3001 2348 25171
+10007 9592 114377
+20011 21572 272347
+PASS

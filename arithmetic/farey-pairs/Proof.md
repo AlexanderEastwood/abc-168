@@ -2,6 +2,8 @@
 
 [Statement and definitions](README.md) · [Formal comparison](proof/PairChange.lean) · [Infinite family](proof/PairFamily.lean)
 
+**Follow-up.** The [complete criterion](../farey-growth/Proof.md) now covers every eligible multiplier at $(11,q)$ for prime $q\ge127$. This page preserves the earlier short-list argument and the proof for $(7,17)$.
+
 The argument has one part shared by all pairs and two ways to control the sign. At $(7,17)$ we bound a function on eight closed intervals and check each proper subset separately. At $(11,q)$ we can choose a reversal point by formula for every sufficiently short list of primes.
 
 ## From actual walks to a sign calculation
@@ -132,5 +134,5 @@ Therefore $z\le10.7(20/19)<11.4$ and $F(M)z>10.6(2539/2540)>10.55$. Both score t
 
 Write $\omega(M)$ for the number of distinct prime factors. **Every blocker** in this family satisfies $20\omega(M)>q$. The proof constructs reversals throughout the excluded range. It does not rely on an absence of allowed comparisons there.
 
-For the ordinary minimum, [PairExistence](proof/PairExistence.lean) supplies the additional existence argument. Choose squarefree $R$ on primes above $q$ with $1/2<F(R)<3/4$. For any proposed allowed start, the initial score would be $F(R)$ times a number below 12 and consequently below 9, which is impossible. Some blocker therefore exists. The least blocking product has no smaller blocking divisor. For any prescribed $N$, choose a prime $q\ge\max(127,20N)$. All minimal blockers have more than $N$ factors, for every cutoff. The existence step allows an empty set of admissible comparisons. Finding a strict, nonvacuous example for every such pair is a separate problem.
+For the ordinary minimum, [PairExistence](proof/PairExistence.lean) supplies the additional existence argument. Choose squarefree $R$ on primes above $q$ with $1/2<F(R)<3/4$. For any proposed allowed start, the initial score would be $F(R)$ times a number below 12 and consequently below 9, which is impossible. Some blocker therefore exists. The least blocking product has no smaller blocking divisor. For any prescribed $N$, choose a prime $q\ge\max(127,20N)$. All minimal blockers have more than $N$ factors, for every cutoff. The existence step allows an empty set of admissible comparisons. The [full criterion](../farey-growth/proof/Growth.lean) shows that a nonvacuous example is impossible throughout this family.
 

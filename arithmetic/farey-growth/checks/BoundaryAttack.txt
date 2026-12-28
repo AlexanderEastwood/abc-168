@@ -1,0 +1,8 @@
+q 127 card 62 last primes [467, 823, 556477] F-19/24 1.398489e-11 12-x 1.059908e-10 shifted 7 positive bound / one negative magnitude 1.936452e-05
+q 131 card 65 last primes [499, 1367, 966191] F-19/24 2.314446e-11 12-x 1.754106e-10 shifted 7 positive bound / one negative magnitude 2.632275e-06
+q 137 card 68 last primes [523, 3299, 392213] F-19/24 1.060247e-11 12-x 8.035558e-11 shifted 7 positive bound / one negative magnitude 1.540214e-07
+q 149 card 74 last primes [587, 7993, 2698303] F-19/24 1.417026e-12 12-x 1.073957e-11 shifted 8 positive bound / one negative magnitude 4.485855e-08
+q 151 card 76 last primes [601, 607, 7691] F-19/24 4.074591e-08 12-x 3.088111e-07 shifted 8 positive bound / one negative magnitude 1.418657e-08
+q 179 card 91 last primes [733, 739, 3121] F-19/24 1.214466e-07 12-x 9.204369e-07 shifted 9 positive bound / one negative magnitude 1.526217e-12
+q 199 card 108 last primes [881, 1567, 485593] F-19/24 9.727834e-12 12-x 7.372674e-11 shifted 11 positive bound / one negative magnitude 1.064485e-12
+q 251 card 135 last primes [1117, 1973, 193549] F-19/24 5.353836e-11 12-x 4.057644e-10 shifted 13 positive bound / one negative magnitude 7.672960e-20

@@ -1,0 +1,785 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+-DwarningAsError=true
+
+PASS LayerModel
+PASS Farey
+PASS LayerStep
+PASS FareyTrace
+PASS Fourth
+PASS Digits
+PASS Profile
+PASS Spectrum
+PASS Three
+PASS Bounds
+PASS FactorCount
+PASS Counts
+PASS TV
+PASS Orbits
+PASS Addition
+PASS ProductProfile
+PASS FareyCRT
+PASS FactorInduction
+PASS Paired
+PASS CountCRT
+PASS QuotientBridge
+PASS LocalSite
+PASS Assembly
+PASS FourthTV
+PASS FourDef
+PASS FourLaw
+PASS FourLocal
+PASS FourCRT
+PASS FourProjection
+PASS FourEvent
+PASS PoissonLimitExistence
+PASS FourProduct
+PASS PoissonLimit
+PASS FourBounds
+PASS UnitLift
+PASS PoissonLimitTail
+PASS Reach
+PASS PoissonNecessary
+PASS FourNecessary
+PASS Block
+PASS Signed
+PASS Scalar
+PASS Row
+PASS TensorCriterion
+PASS Criterion
+PASS Radius
+PASS Contraction
+PASS Correction
+PASS TiltLocal
+PASS Consequences
+PASS TiltBaseline
+PASS Return
+PASS TiltProjection
+PASS Convergence
+PASS Transition
+PASS TiltProduct
+PASS ClipTent
+PASS GapGlue
+PASS LayerDensity
+PASS DeepMark
+PASS LayerExpectation
+PASS EqualDensity
+PASS LayerPair
+PASS MatchNet
+PASS OddBeta
+PASS SparsePair
+PASS RoughNet
+PASS SparseBound
+PASS DensityFloor
+PASS SubsetMatch
+PASS ThreeMinimum
+PASS GapCriterion
+PASS CoreMin
+PASS LowChain
+PASS PowerGap
+PASS PositiveLift
+PASS CoreBounds
+PASS StrictLift
+PASS ProductTest
+PASS Plateau
+PASS SignAverage
+PASS SparseTransfer
+PASS CapSupport
+PASS FirstCap
+PASS SparseOrder
+PASS CapEdge
+PASS BlockMoment
+PASS WindowKernel
+PASS BlockPoint
+PASS LiftSix
+PASS Reduced
+PASS SweepThree
+PASS EdgeReduction
+PASS RemoveThree
+PASS SweepArm
+PASS JointOrder
+PASS FreshPrime
+PASS FlatMatch
+PASS FreshFive
+PASS LowMark
+PASS DivisorOrder
+PASS FiveFifteen
+PASS MarkBound
+PASS LeastDivisor
+PASS FreshThree
+PASS FlatFive
+PASS ThreeFlat
+PASS MarkCross
+PASS ThreeCriterion
+PASS AllOdd
+PASS CrossCap
+PASS WindowCrossing
+PASS SweepDifference
+PASS WindowApprox
+PASS SparseDistance
+PASS BlockKernel
+PASS WindowLimits
+PASS BlockStability
+PASS CrossFloor
+PASS StrictWindows
+PASS CrossNested
+PASS CrossWindows
+PASS SingleCross
+PASS SparseStability
+PASS SingleSign
+PASS BlockApproach
+PASS TargetPrime
+PASS BlockSupport
+PASS BlockNear
+PASS PrimeShift
+PASS BlockWeights
+PASS BlockRange
+PASS BlockAffine
+PASS BlockClosure
+PASS BlockRatio
+PASS BlockTarget
+PASS BlockReverse
+PASS BlockFold
+PASS BlockInheritance
+PASS PairWindow
+PASS ScoreApproach
+PASS SeedPieces
+PASS PairCore
+PASS PrimeWitness
+PASS PairUpper
+PASS SeedSlope
+PASS ObstructionKernel
+PASS SeedInt
+PASS ObstructionTail
+PASS PrimeBoundary
+PASS PairBarrier
+PASS MinimalBlock
+PASS SeedList
+PASS SeedMinimal
+PASS TailBuild
+PASS SeedLeaf
+PASS SeedCommon
+PASS SeedTail
+PASS SeedEval
+PASS SupplyKernel
+PASS SeedExtend
+PASS SupplyBounds
+PASS Supply
+PASS SeedCert
+PASS SeedSmall
+PASS GapBase
+PASS PairDecision
+PASS SeedMain
+PASS ArbitraryBlocks
+PASS GapDef
+PASS GapMeanDef
+PASS GapKinds
+PASS GapEnvelope
+PASS GapSmall
+PASS GapMean
+PASS GapForbidden
+PASS GapSort
+PASS GapShapes
+PASS GapSign
+PASS GapEscape
+PASS GapCompare
+PASS GapFive
+PASS BlockClassification
+PASS GapSix
+PASS PairBridge
+PASS PairDivisors
+PASS PairBound
+PASS PairLow
+PASS PairSpread
+PASS PairBox
+PASS PairGaps
+PASS PairCert
+PASS PairTransfer
+PASS PairLinear
+PASS PairEscape
+PASS PairRoot
+PASS PairEndpoint
+PASS PairSmall
+PASS PairExamples
+PASS PairLower
+PASS PairExistence
+PASS PairChange
+PASS PairFamily
+PASS ThinPrimes
+PASS KernelBounds
+PASS OrdinaryGrowth
+PASS SharpTarget
+PASS SharpEnvelope
+PASS SharpBase
+PASS SharpWeights
+PASS Growth
+PASS SmallCounter
+
+'FareyProfile.apply_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.layer_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.layer_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.layer_pair_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Farey24.unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FareyMoment.transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.diagonal_twenty_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.fourth_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.neighbour_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.word_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.probability_eq_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.endpoint_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.three_digits' depends on axioms: [propext, Quot.sound]
+'FareyMoment.Digits.unit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.three_unit_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.prime_power_nonunit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.prime_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.prime_power_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.product_count_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.primitive_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.marked_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.poisson_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.realA_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.proposed_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.spectrum_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.return_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.word_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.word_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.farey_euclidean_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.farey_tv_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.push_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_orbits_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_bool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_orbits_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.tv_orbits_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.product_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.quotient_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.project_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.paired_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.localCount_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.site_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.pairedSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.profile_eq_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.adjacent_vertexCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.vertex_card_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.primitiveCRT_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.three_wordCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Digits.orientedCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.odd_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.prime_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.transferred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.all_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.odd_farey_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.odd_digit_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FareyProfile.four_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.transition_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.Fourth.local_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.Fourth.squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fourCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fourCRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.witness_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.local_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.has_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.odd_farey_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.odd_farey_four_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.factor_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.transition_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.transition_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.phi_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.phi_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.beta_iff_minFac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fourth_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.phi_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.exists_digit_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_positive_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.block_charpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.corrected_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.corrected_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.scalar_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FareyMoment.tensor_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.row_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.row_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.signed_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.corrected_charpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.corrected_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.prescription_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level24_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.printed_case24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level45_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level12_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level15_bound_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level21_bound_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level20_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.level36_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.return_rate_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.level15_word_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.level15_word_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.abs_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.geometric_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.geometric_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.three_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.word_tv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.word_tv_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.rate_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.corrected_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.corrected_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyMoment.Walk.corrected_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.any_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.word_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.four_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fourth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.transition_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.digit_transition_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.threeMass_unmarked_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.tilt_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.tilt_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.tilt_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.tilt_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.tilt_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.distance_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.layer_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.deep_mark_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.nonunit_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.layer_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.clipGap_tent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.clipGap_positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.clipGap_dyadic_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.pairAvg_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.pairAvg_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.pairAvg_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.gap_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.pair_layer_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sparse_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sparse_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sparse_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sparse_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.matched_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.matched_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.matched_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.matched_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.match_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.floorDensity_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.rough_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.rough_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.matched_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.flat_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.floor_eq_flat_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.low_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.low_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.density_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.core_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.core_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.pairGap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.pairGap_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.power_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.power_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.power_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.power_strict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.core_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.strict_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.product_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.floor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.offset_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.product_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.first_tie_permanent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.plateau_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.lift_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.clip_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.clip_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.positive_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.noMarks.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fold_no_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.local_affine_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.diagMoment_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.diagMoment_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.flat_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sparse_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.offset_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.offset_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.firstCap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.firstCap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.lt_firstCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.firstCap_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.product_strict_firstCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.product_tie_firstCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.firstCap_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.walk3_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.repeated_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.repeated_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.repeated_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.tie_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.wide_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.six_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_arm_neg_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_arm_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_arm_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_arm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.tent_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.inner_no_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.inner_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.arm_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.arm_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.arm_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.reduced_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.reduced_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.reduced_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.reduced_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.tie_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.strict_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.same_support_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.same_support_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.same_support_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.cap_three_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.reduced_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.nine_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.matched_flat_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.flat_seven_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.flat_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.flat_no_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.coprime_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fresh_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fresh_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.marked_prime_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fresh_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.walk3_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.walk3_prime_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fresh_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.divisor_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.missing_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.leastLevel_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.leastLevel_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.leastLevel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.leastLevel_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.leastLevel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.leastLevel_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.leastLevel_comparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.markExtra_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.low_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.mark_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.distance_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.distance_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.distance_twentyfive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fresh_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.mark_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.unmarked_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fresh_three_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.fresh_three_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.flat_no_seven_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.floor_le_flat_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.flat_five_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.three_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.cutThree_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.threeTest_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.oddReduction_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.oddReduction_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.all_odd_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.comparable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.same_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.kernel_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_no_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.stable_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_root_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_slope_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_arm_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_arm_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_arm_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_arm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_arm_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_arm_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_arm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.window_near_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.window_near_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.walk3_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.walk3_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.gap_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.strict_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.strict_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.first_crossing_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.first_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.nested_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_windows_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.single_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.single_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.arbitrarily_close_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_approach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.scaled_gap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.scaled_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.folded_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.target_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.before_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.prime_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.subsequent_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_open_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.negative_block_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.diagMass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.diagMass_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_floor_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.reverse_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.score_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.reverse_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.endpoint_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.reverse_large_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.reverse_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.reverse_given_endpoint_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.block_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.positive_block_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.high_tents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.core_single_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.core_double_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.core_unit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.slope_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.slope_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.pair_core_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.forbidden_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.seed_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.smaller_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.reverse_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.every_subblock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.pair_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.score_approach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.prime_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.prescribed_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_obstruction_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_obstruction_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.swap_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.sign_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.blocker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.single_prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.negative_factor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.distances_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.positive_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.blocked_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.divisor_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.deletion_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.minimal_by_deletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FareyProfile.Seed.H_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.from_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.Obstruction.nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.nested_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.nested_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.no_common_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.no_common_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.no_common_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.no_common_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.leaf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.eval_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.pos_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.neg_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.tail_build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.rich_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.rich_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.rich_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.rich_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.extend_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.line_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.cut_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Supply.A_le_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Supply.psi_le_A_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Supply.A_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Supply.psi_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Supply.theta_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.prime_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.seed_line' does not depend on any axioms
+'FareyProfile.Seed.seed_cuts' does not depend on any axioms
+'FareyProfile.Seed.large_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.small_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.gap_as_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.band_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.allowed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.all_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.arbitrary_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FareyProfile.pair_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.pair_strict_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.pair_reversal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+'FareyProfile.Seed.singleton_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.pair_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.small_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.small_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.minimal_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.minimal_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.free_of_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.size1_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.size2_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.sorted_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FareyProfile.Seed.mean_neg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.mean_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.mean_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.mean_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.to_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.mean_env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.j_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.j_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.j_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.j19_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.j19_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.j19_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.box_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.box_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.strict_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.reversal_not_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.sign_inherits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.sign_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.gap_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.free_of_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.reversal_through_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.sign_through_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.minimal_iff_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.no_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.large_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.reversing_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.minimal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.sign_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.joint_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.minimal_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.strong_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.sign_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.walk_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.minimal_through_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.beyond_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.five_test_fails_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.explicit_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Seed.incompatible_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.H_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.H_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.base_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.base_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.all_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.den_pos' depends on axioms: [propext, Quot.sound]
+'FareyProfile.Vary.floor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.gap_as_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.transfer_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'FareyProfile.Vary.box_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.rect_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.rect_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.score_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.approach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.positive_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.strict_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.grid_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.pre_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.negBox_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.Small.one_reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.Small.two_reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.linear_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.large_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.spread_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.endpoint_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.positive_endpoint_reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.Small.at_least_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.size3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.size4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.size5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.original_reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.small_reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.changed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.through_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.gap_disappears' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.all_positive_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.minimal_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.large_reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.large_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Vary.unbounded_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.split_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.sparse_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.sparse_linear_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.sparse_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.ordinary_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.low_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.high_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.high_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.high_negative_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.kernel_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.weighted_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.sharp_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.landing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.power_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.density_of_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.reverses_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.allowed_iff_reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.no_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.minimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.superlinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FareyProfile.Growth.feasible_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+212 files, 558 declarations. Exact sources and axiom check passed.
